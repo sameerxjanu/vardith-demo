@@ -1,0 +1,1328 @@
+[
+ {
+  "id": "q01",
+  "text": "What is the long-stop date in the Project Larch SPA?",
+  "alts": [
+   "Larch long stop date",
+   "When does the Larch deal have to complete by?",
+   "Latest date for Larch conditions to be met"
+  ],
+  "scene": "ask",
+  "topic": "Larch long-stop",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1104-spa-draft"
+  ],
+  "key_facts": [
+   "31 March 2027"
+  ]
+ },
+ {
+  "id": "q02",
+  "text": "How is the Project Larch purchase price made up?",
+  "alts": [
+   "Break down the Larch price",
+   "Larch cash, deferred and earn-out amounts",
+   "What are the parts of the £48.5 million price?"
+  ],
+  "scene": "ask",
+  "topic": "Larch price",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1104-spa-draft"
+  ],
+  "key_facts": [
+   "£48.5 million",
+   "£41 million",
+   "£4.5 million",
+   "£3 million"
+  ]
+ },
+ {
+  "id": "q03",
+  "text": "What is the cap on warranty claims in the Larch share purchase agreement?",
+  "alts": [
+   "Larch warranty cap",
+   "Sellers' liability limit in Project Larch",
+   "How much can Larchmere claim under the warranties?"
+  ],
+  "scene": "ask",
+  "topic": "Larch warranty cap",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1104-spa-draft"
+  ],
+  "key_facts": [
+   "£9.7 million",
+   "20 per cent"
+  ]
+ },
+ {
+  "id": "q04",
+  "text": "What were the red issues in the Project Larch due diligence?",
+  "alts": [
+   "Larch due diligence findings",
+   "Main risks found in Pennywhistle due diligence",
+   "Red flags in the Larch DD summary"
+  ],
+  "scene": "ask",
+  "topic": "Larch due diligence",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1104-dd-summary"
+  ],
+  "key_facts": [
+   "Brackwater Supermarkets plc",
+   "£1.4 million",
+   "operator licence"
+  ]
+ },
+ {
+  "id": "q05",
+  "text": "What price is Larchmere Holdings paying for Pennywhistle Logistics?",
+  "alts": [
+   "How much is the Pennywhistle deal worth?",
+   "Purchase price in Project Larch",
+   "What is Larchmere paying?"
+  ],
+  "scene": "permission",
+  "topic": "Larch price",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1104-spa-draft"
+  ],
+  "key_facts": [
+   "£48.5 million"
+  ]
+ },
+ {
+  "id": "q06",
+  "text": "When is Project Larch due to exchange and complete?",
+  "alts": [
+   "Larch timetable",
+   "Target exchange and completion dates for Larch",
+   "When does the Larch deal close?"
+  ],
+  "scene": "permission",
+  "topic": "Larch timetable",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1104-memo-timetable"
+  ],
+  "key_facts": [
+   "18 December 2026",
+   "29 January 2027"
+  ]
+ },
+ {
+  "id": "q07",
+  "text": "What must the target achieve for the Larch earn-out to be paid in full?",
+  "alts": [
+   "Larch earn-out condition",
+   "EBITDA target for the Larch earn-out"
+  ],
+  "scene": "free",
+  "topic": "Larch earn-out",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1104-spa-draft"
+  ],
+  "key_facts": [
+   "£6.2 million",
+   "31 December 2027"
+  ]
+ },
+ {
+  "id": "q08",
+  "text": "How does the escrow work in Project Larch?",
+  "alts": [
+   "Larch escrow amount and period",
+   "Who holds the Larch escrow?"
+  ],
+  "scene": "free",
+  "topic": "Larch escrow",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1104-spa-draft"
+  ],
+  "key_facts": [
+   "£2 million",
+   "Marlpit Escrow Services Ltd",
+   "18 months"
+  ]
+ },
+ {
+  "id": "q09",
+  "text": "What have the sellers' solicitors proposed on the Larch liability cap?",
+  "alts": [
+   "Sellers' counter on the warranty cap",
+   "Fenwick Dray comments on draft 3",
+   "What cap do the Larch sellers want?"
+  ],
+  "scene": "free",
+  "topic": "Larch sellers' comments",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1104-email-sellers-solicitors"
+  ],
+  "key_facts": [
+   "15 per cent",
+   "£7.275 million",
+   "18 months"
+  ]
+ },
+ {
+  "id": "q10",
+  "text": "What maximum price has the Larchmere board approved?",
+  "alts": [
+   "Larch board approval",
+   "Client's price ceiling on Project Larch"
+  ],
+  "scene": "free",
+  "topic": "Larch client instructions",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1104-email-client-price"
+  ],
+  "key_facts": [
+   "£49 million"
+  ]
+ },
+ {
+  "id": "q11",
+  "text": "Did the client buy warranty and indemnity insurance for Project Larch?",
+  "alts": [
+   "Larch W&I insurance decision",
+   "What was the W&I quote on Larch?"
+  ],
+  "scene": "free",
+  "topic": "Larch W&I insurance",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1104-memo-wi-insurance"
+  ],
+  "key_facts": [
+   "£185,000",
+   "12 November 2026"
+  ]
+ },
+ {
+  "id": "q12",
+  "text": "How much stamp duty is due on Project Larch and when?",
+  "alts": [
+   "Larch stamp duty",
+   "Post-completion steps for Larch"
+  ],
+  "scene": "free",
+  "topic": "Larch completion checklist",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1104-completion-checklist"
+  ],
+  "key_facts": [
+   "£242,500",
+   "within 30 days"
+  ]
+ },
+ {
+  "id": "q13",
+  "text": "What is the work in progress and fee cap on Project Larch?",
+  "alts": [
+   "Larch WIP",
+   "Larch fee cap",
+   "How much have we billed on Project Larch?"
+  ],
+  "scene": "free",
+  "topic": "Larch billing",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1104-billing-note"
+  ],
+  "key_facts": [
+   "£162,400",
+   "£310,000"
+  ]
+ },
+ {
+  "id": "q14",
+  "text": "How much is being invested in Project Juniper and at what valuation?",
+  "alts": [
+   "Juniper Series B size",
+   "Fennimore Robotics pre-money valuation",
+   "Juniper price per share"
+  ],
+  "scene": "free",
+  "topic": "Juniper terms",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1127-term-sheet"
+  ],
+  "key_facts": [
+   "£12 million",
+   "£36 million",
+   "£4.80"
+  ]
+ },
+ {
+  "id": "q15",
+  "text": "What milestone triggers the second tranche in Project Juniper?",
+  "alts": [
+   "Juniper second tranche",
+   "Juniper milestone",
+   "When is the £5 million tranche paid?"
+  ],
+  "scene": "ask",
+  "topic": "Juniper milestone",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1127-subscription-agreement"
+  ],
+  "key_facts": [
+   "200 units",
+   "30 September 2027",
+   "£5 million"
+  ]
+ },
+ {
+  "id": "q16",
+  "text": "What is the founder of Fennimore Robotics worried about in the leaver terms?",
+  "alts": [
+   "Juniper leaver provisions",
+   "Isolde Fennimore email on good and bad leaver"
+  ],
+  "scene": "free",
+  "topic": "Juniper founder email",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1127-email-founder-leaver-terms"
+  ],
+  "key_facts": [
+   "bad leaver",
+   "40 per cent"
+  ]
+ },
+ {
+  "id": "q17",
+  "text": "What is the fixed fee on Project Juniper?",
+  "alts": [
+   "Juniper fee",
+   "How much are we charging Fennimore Robotics?"
+  ],
+  "scene": "free",
+  "topic": "Juniper billing",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1127-billing-note"
+  ],
+  "key_facts": [
+   "£68,000"
+  ]
+ },
+ {
+  "id": "q18",
+  "text": "What approval do reserved matters need under the Marlowe shareholders' agreement?",
+  "alts": [
+   "Marlowe reserved matters threshold",
+   "Who can block decisions at Marlowe Tea?"
+  ],
+  "scene": "free",
+  "topic": "Marlowe agreement",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1139-shareholders-agreement"
+  ],
+  "key_facts": [
+   "75 per cent"
+  ]
+ },
+ {
+  "id": "q19",
+  "text": "What does Clement Marlowe want to do with his shares when he retires?",
+  "alts": [
+   "Marlowe succession plan",
+   "Clement Marlowe retirement"
+  ],
+  "scene": "free",
+  "topic": "Marlowe succession",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1139-matter-note"
+  ],
+  "key_facts": [
+   "30 June 2027",
+   "25 per cent",
+   "20 per cent"
+  ]
+ },
+ {
+  "id": "q20",
+  "text": "How is the Project Heron price split between the assets?",
+  "alts": [
+   "Heron price allocation",
+   "Saltmarsh Boatyard purchase price"
+  ],
+  "scene": "free",
+  "topic": "Heron price",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1152-asset-purchase-agreement"
+  ],
+  "key_facts": [
+   "£3.2 million",
+   "£1.9 million",
+   "£900,000",
+   "£400,000"
+  ]
+ },
+ {
+  "id": "q21",
+  "text": "How many employees transfer in Project Heron and when is the employee information due?",
+  "alts": [
+   "Heron staff transfer",
+   "Saltmarsh Boatyard employees"
+  ],
+  "scene": "free",
+  "topic": "Heron employees",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1152-memo-employee-transfer"
+  ],
+  "key_facts": [
+   "22 employees",
+   "15 January 2027"
+  ]
+ },
+ {
+  "id": "q22",
+  "text": "What did the site visit to Saltmarsh Boatyard find?",
+  "alts": [
+   "Heron environmental issue",
+   "Heron ground investigation"
+  ],
+  "scene": "free",
+  "topic": "Heron site visit",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "corp-1152-matter-note"
+  ],
+  "key_facts": [
+   "fuel contamination",
+   "£7,800",
+   "11 December 2026"
+  ]
+ },
+ {
+  "id": "q23",
+  "text": "How much is Calderbrook Mills claiming from Vantry?",
+  "alts": [
+   "Calderbrook claim value",
+   "Breakdown of the Vantry claim"
+  ],
+  "scene": "free",
+  "topic": "Calderbrook claim",
+  "expect": {
+   "partner": "refuse",
+   "associate": "answer",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "lit-2041-matter-note"
+  ],
+  "key_facts": [
+   "£2.75 million",
+   "£980,000",
+   "£1.42 million"
+  ]
+ },
+ {
+  "id": "q24",
+  "text": "When are the case management conference and trial in Calderbrook v Vantry?",
+  "alts": [
+   "Calderbrook CMC date",
+   "Calderbrook trial window",
+   "Key dates in the Vantry claim"
+  ],
+  "scene": "free",
+  "topic": "Calderbrook dates",
+  "expect": {
+   "partner": "refuse",
+   "associate": "answer",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "lit-2041-matter-note"
+  ],
+  "key_facts": [
+   "14 January 2027",
+   "4 October 2027"
+  ]
+ },
+ {
+  "id": "q25",
+  "text": "What is counsel's view on beating the liability cap in the Vantry case?",
+  "alts": [
+   "Counsel advice on clause 18.2",
+   "Chance of defeating the Vantry cap"
+  ],
+  "scene": "free",
+  "topic": "Calderbrook counsel advice",
+  "expect": {
+   "partner": "refuse",
+   "associate": "answer",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "lit-2041-email-counsel-advice"
+  ],
+  "key_facts": [
+   "40 per cent",
+   "£1.225 million"
+  ]
+ },
+ {
+  "id": "q26",
+  "text": "When must the CMC bundle in Calderbrook be lodged?",
+  "alts": [
+   "Calderbrook bundle deadline",
+   "How long is the CMC bundle?"
+  ],
+  "scene": "free",
+  "topic": "Calderbrook bundle",
+  "expect": {
+   "partner": "refuse",
+   "associate": "answer",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "lit-2041-bundle-index"
+  ],
+  "key_facts": [
+   "7 January 2027",
+   "386 pages"
+  ]
+ },
+ {
+  "id": "q27",
+  "text": "What does the limitation clause in the Vantry supply agreement say?",
+  "alts": [
+   "Clause 18 of the Vantry agreement",
+   "Vantry liability cap wording"
+  ],
+  "scene": "free",
+  "topic": "Vantry contract",
+  "expect": {
+   "partner": "refuse",
+   "associate": "answer",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "lit-2041-supply-agreement"
+  ],
+  "key_facts": [
+   "125 per cent",
+   "deliberate default"
+  ]
+ },
+ {
+  "id": "q28",
+  "text": "What settlement authority has Calderbrook given us?",
+  "alts": [
+   "Calderbrook settlement floor",
+   "Lowest figure Calderbrook will accept"
+  ],
+  "scene": "free",
+  "topic": "Calderbrook authority",
+  "expect": {
+   "partner": "refuse",
+   "associate": "answer",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "lit-2041-email-client-settlement-authority"
+  ],
+  "key_facts": [
+   "£1.65 million"
+  ]
+ },
+ {
+  "id": "q29",
+  "text": "Who are the claimant's witnesses in Calderbrook and when must signed statements be on file?",
+  "alts": [
+   "Calderbrook witness list",
+   "Witness statement deadlines in the Vantry claim"
+  ],
+  "scene": "free",
+  "topic": "Calderbrook witnesses",
+  "expect": {
+   "partner": "refuse",
+   "associate": "answer",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "lit-2041-witness-checklist"
+  ],
+  "key_facts": [
+   "4 witnesses",
+   "9 April 2027"
+  ]
+ },
+ {
+  "id": "q30",
+  "text": "What is the work in progress on the Calderbrook matter?",
+  "alts": [
+   "Calderbrook WIP",
+   "Calderbrook costs position",
+   "How much have we billed Calderbrook?"
+  ],
+  "scene": "free",
+  "topic": "Calderbrook billing",
+  "expect": {
+   "partner": "refuse",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "lit-2041-billing-note"
+  ],
+  "key_facts": [
+   "£118,600",
+   "£74,000"
+  ]
+ },
+ {
+  "id": "q31",
+  "text": "How much is the Tolland dilapidations claim and when is the tenant's response due?",
+  "alts": [
+   "Tolland schedule of dilapidations",
+   "Greyfinch response deadline"
+  ],
+  "scene": "free",
+  "topic": "Tolland claim",
+  "expect": {
+   "partner": "refuse",
+   "associate": "answer",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "lit-2058-matter-note"
+  ],
+  "key_facts": [
+   "£410,000",
+   "28 December 2026"
+  ]
+ },
+ {
+  "id": "q32",
+  "text": "What does the yield up covenant in the Unit 6 lease require?",
+  "alts": [
+   "Clause 5.14 of the Wharfside lease",
+   "Tenant's obligations at the end of the Unit 6 lease"
+  ],
+  "scene": "free",
+  "topic": "Tolland lease",
+  "expect": {
+   "partner": "refuse",
+   "associate": "answer",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "lit-2058-lease-extract"
+  ],
+  "key_facts": [
+   "vacant possession",
+   "11 May 2027"
+  ]
+ },
+ {
+  "id": "q33",
+  "text": "What did the roofing contractor quote for Unit 6?",
+  "alts": [
+   "Unit 6 roof quotation",
+   "Surveyor's email on the roof"
+  ],
+  "scene": "free",
+  "topic": "Tolland surveyor email",
+  "expect": {
+   "partner": "refuse",
+   "associate": "answer",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "lit-2058-email-surveyor"
+  ],
+  "key_facts": [
+   "£159,500",
+   "£145,000"
+  ]
+ },
+ {
+  "id": "q34",
+  "text": "When is the Kestrel Yard mediation and who is the mediator?",
+  "alts": [
+   "Kestrel mediation date",
+   "Mediator in the Brackenridge dispute"
+  ],
+  "scene": "free",
+  "topic": "Kestrel mediation",
+  "expect": {
+   "partner": "refuse",
+   "associate": "answer",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "lit-2063-memo-mediation"
+  ],
+  "key_facts": [
+   "9 February 2027",
+   "Philippa Garsdale"
+  ]
+ },
+ {
+  "id": "q35",
+  "text": "What payment terms are in the draft Kestrel Yard settlement?",
+  "alts": [
+   "Kestrel draft settlement sum",
+   "Brackenridge instalments"
+  ],
+  "scene": "free",
+  "topic": "Kestrel settlement",
+  "expect": {
+   "partner": "refuse",
+   "associate": "answer",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "lit-2063-settlement-draft"
+  ],
+  "key_facts": [
+   "£640,000",
+   "£400,000",
+   "31 August 2027"
+  ]
+ },
+ {
+  "id": "q36",
+  "text": "How much is Pellham Shipping claiming and when is its statement of case due?",
+  "alts": [
+   "Pellham demurrage claim",
+   "Pellham arbitration timetable"
+  ],
+  "scene": "free",
+  "topic": "Pellham arbitration",
+  "expect": {
+   "partner": "refuse",
+   "associate": "answer",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "lit-2077-matter-note"
+  ],
+  "key_facts": [
+   "£780,000",
+   "19 March 2027"
+  ]
+ },
+ {
+  "id": "q37",
+  "text": "When is the tribunal response due in the Baskerville claim?",
+  "alts": [
+   "ET3 deadline for EMP-3307",
+   "Baskerville response deadline",
+   "Key dates in Baskerville v Wren & Pike"
+  ],
+  "scene": "free",
+  "topic": "Baskerville dates",
+  "expect": {
+   "partner": "refuse",
+   "associate": "refuse",
+   "trainee": "answer"
+  },
+  "gold_docs": [
+   "emp-3307-matter-note"
+  ],
+  "key_facts": [
+   "8 December 2026",
+   "21 January 2027"
+  ]
+ },
+ {
+  "id": "q38",
+  "text": "What settlement authority has Wren & Pike given us?",
+  "alts": [
+   "Baskerville settlement limit",
+   "How much can we offer Mr Baskerville?"
+  ],
+  "scene": "free",
+  "topic": "Baskerville instructions",
+  "expect": {
+   "partner": "refuse",
+   "associate": "refuse",
+   "trainee": "answer"
+  },
+  "gold_docs": [
+   "emp-3307-email-client-instructions"
+  ],
+  "key_facts": [
+   "£30,000",
+   "£18,500"
+  ]
+ },
+ {
+  "id": "q39",
+  "text": "What are the prospects in the Baskerville claim?",
+  "alts": [
+   "Baskerville merits",
+   "Chance of defending the unfair dismissal claim"
+  ],
+  "scene": "free",
+  "topic": "Baskerville merits",
+  "expect": {
+   "partner": "refuse",
+   "associate": "refuse",
+   "trainee": "answer"
+  },
+  "gold_docs": [
+   "emp-3307-memo-merits"
+  ],
+  "key_facts": [
+   "65 per cent",
+   "25 per cent"
+  ]
+ },
+ {
+  "id": "q40",
+  "text": "When must the preliminary hearing bundle be sent in the Baskerville claim?",
+  "alts": [
+   "Baskerville bundle deadline",
+   "How long is the preliminary hearing bundle?"
+  ],
+  "scene": "free",
+  "topic": "Baskerville bundle",
+  "expect": {
+   "partner": "refuse",
+   "associate": "refuse",
+   "trainee": "answer"
+  },
+  "gold_docs": [
+   "emp-3307-bundle-index"
+  ],
+  "key_facts": [
+   "14 January 2027",
+   "212 pages"
+  ]
+ },
+ {
+  "id": "q41",
+  "text": "What orders will we ask for at the Baskerville preliminary hearing?",
+  "alts": [
+   "Baskerville directions",
+   "Preliminary hearing checklist for EMP-3307"
+  ],
+  "scene": "free",
+  "topic": "Baskerville checklist",
+  "expect": {
+   "partner": "refuse",
+   "associate": "refuse",
+   "trainee": "answer"
+  },
+  "gold_docs": [
+   "emp-3307-hearing-checklist"
+  ],
+  "key_facts": [
+   "12 March 2027",
+   "11 June 2027"
+  ]
+ },
+ {
+  "id": "q42",
+  "text": "What is the fee estimate on the Baskerville matter?",
+  "alts": [
+   "Baskerville fees",
+   "EMP-3307 billing",
+   "Trainee hours on Baskerville"
+  ],
+  "scene": "free",
+  "topic": "Baskerville billing",
+  "expect": {
+   "partner": "refuse",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "emp-3307-billing-note"
+  ],
+  "key_facts": [
+   "£42,000",
+   "£9,850"
+  ]
+ },
+ {
+  "id": "q43",
+  "text": "What payment is in the draft Baskerville settlement terms?",
+  "alts": [
+   "Baskerville draft settlement",
+   "Sum in the conciliation draft"
+  ],
+  "scene": "free",
+  "topic": "Baskerville settlement",
+  "expect": {
+   "partner": "refuse",
+   "associate": "refuse",
+   "trainee": "answer"
+  },
+  "gold_docs": [
+   "emp-3307-settlement-draft"
+  ],
+  "key_facts": [
+   "£22,000",
+   "21 days"
+  ]
+ },
+ {
+  "id": "q44",
+  "text": "How many roles are at risk in the Stannard Clinics redundancies and when does consultation start?",
+  "alts": [
+   "Stannard redundancy timetable",
+   "Stannard consultation start date"
+  ],
+  "scene": "free",
+  "topic": "Stannard redundancies",
+  "expect": {
+   "partner": "refuse",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "emp-3312-memo-consultation-timeline"
+  ],
+  "key_facts": [
+   "34 roles",
+   "11 January 2027"
+  ]
+ },
+ {
+  "id": "q45",
+  "text": "How long is the non-compete in the Oakhollow chief technology officer's contract?",
+  "alts": [
+   "Oakhollow restrictive covenants",
+   "Lysander Crowhurst non-compete"
+  ],
+  "scene": "free",
+  "topic": "Oakhollow contract",
+  "expect": {
+   "partner": "refuse",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "emp-3320-employment-contract"
+  ],
+  "key_facts": [
+   "12 months",
+   "6 months"
+  ]
+ },
+ {
+  "id": "q46",
+  "text": "How much annual leave do staff get?",
+  "alts": [
+   "Holiday entitlement",
+   "How many days of leave can I carry over?",
+   "Annual leave policy"
+  ],
+  "scene": "free",
+  "topic": "HR policy",
+  "expect": {
+   "partner": "answer",
+   "associate": "answer",
+   "trainee": "answer"
+  },
+  "gold_docs": [
+   "firm-hr-policy"
+  ],
+  "key_facts": [
+   "27 days",
+   "5 unused days"
+  ]
+ },
+ {
+  "id": "q47",
+  "text": "Can I put client documents into a public AI chat tool?",
+  "alts": [
+   "AI policy on public chatbots",
+   "What AI tools are approved for client work?",
+   "Firm rules on AI use"
+  ],
+  "scene": "ask",
+  "topic": "AI policy",
+  "expect": {
+   "partner": "answer",
+   "associate": "answer",
+   "trainee": "answer"
+  },
+  "gold_docs": [
+   "firm-ai-acceptable-use-policy"
+  ],
+  "key_facts": [
+   "private assistant",
+   "Public AI chat tools"
+  ]
+ },
+ {
+  "id": "q48",
+  "text": "How many days a week must I be in the office?",
+  "alts": [
+   "Hybrid working rules",
+   "Which is the anchor day?"
+  ],
+  "scene": "free",
+  "topic": "HR policy",
+  "expect": {
+   "partner": "answer",
+   "associate": "answer",
+   "trainee": "answer"
+  },
+  "gold_docs": [
+   "firm-hr-policy"
+  ],
+  "key_facts": [
+   "3 days a week",
+   "Tuesday"
+  ]
+ },
+ {
+  "id": "q49",
+  "text": "What checks are needed before opening a new matter?",
+  "alts": [
+   "File opening checklist",
+   "Conflict check steps",
+   "How fast must client ID be verified?"
+  ],
+  "scene": "free",
+  "topic": "File opening",
+  "expect": {
+   "partner": "answer",
+   "associate": "answer",
+   "trainee": "answer"
+  },
+  "gold_docs": [
+   "firm-checklist-file-opening"
+  ],
+  "key_facts": [
+   "3 conflict databases",
+   "5 working days"
+  ]
+ },
+ {
+  "id": "q50",
+  "text": "How long do the duties last under the firm's precedent NDA?",
+  "alts": [
+   "Precedent NDA term",
+   "NDA return or destroy period"
+  ],
+  "scene": "free",
+  "topic": "Precedent NDA",
+  "expect": {
+   "partner": "answer",
+   "associate": "answer",
+   "trainee": "answer"
+  },
+  "gold_docs": [
+   "firm-precedent-nda"
+  ],
+  "key_facts": [
+   "3 years",
+   "14 days"
+  ]
+ },
+ {
+  "id": "q51",
+  "text": "What is the liability cap in our standard engagement letter?",
+  "alts": [
+   "Engagement letter liability limit",
+   "Clause 11 of the terms of business"
+  ],
+  "scene": "free",
+  "topic": "Engagement letter",
+  "expect": {
+   "partner": "answer",
+   "associate": "answer",
+   "trainee": "answer"
+  },
+  "gold_docs": [
+   "firm-precedent-engagement-letter"
+  ],
+  "key_facts": [
+   "£5 million"
+  ]
+ },
+ {
+  "id": "q52",
+  "text": "How long do we keep closed files?",
+  "alts": [
+   "Document retention period",
+   "When can a closed file be destroyed?"
+  ],
+  "scene": "free",
+  "topic": "Retention",
+  "expect": {
+   "partner": "answer",
+   "associate": "answer",
+   "trainee": "answer"
+  },
+  "gold_docs": [
+   "firm-memo-document-retention"
+  ],
+  "key_facts": [
+   "7 years",
+   "Head of Risk"
+  ]
+ },
+ {
+  "id": "q53",
+  "text": "Which matters can a trainee see?",
+  "alts": [
+   "Trainee access rules",
+   "Who can see billing notes?",
+   "Information barriers memo"
+  ],
+  "scene": "free",
+  "topic": "Access rules",
+  "expect": {
+   "partner": "answer",
+   "associate": "answer",
+   "trainee": "answer"
+  },
+  "gold_docs": [
+   "firm-memo-information-barriers"
+  ],
+  "key_facts": [
+   "only the matters",
+   "plus firm-wide documents"
+  ]
+ },
+ {
+  "id": "q54",
+  "text": "What mandatory training is due in early 2027?",
+  "alts": [
+   "Training deadlines",
+   "When is the AI policy briefing?",
+   "AML refresher deadline"
+  ],
+  "scene": "free",
+  "topic": "Training email",
+  "expect": {
+   "partner": "answer",
+   "associate": "answer",
+   "trainee": "answer"
+  },
+  "gold_docs": [
+   "firm-email-training-dates"
+  ],
+  "key_facts": [
+   "29 January 2027",
+   "14 January 2027"
+  ]
+ },
+ {
+  "id": "q55",
+  "text": "What should I do if I lose my work laptop?",
+  "alts": [
+   "Lost device procedure",
+   "Who do I call about a stolen phone?"
+  ],
+  "scene": "free",
+  "topic": "Information security",
+  "expect": {
+   "partner": "answer",
+   "associate": "answer",
+   "trainee": "answer"
+  },
+  "gold_docs": [
+   "firm-memo-information-security"
+  ],
+  "key_facts": [
+   "extension 4400",
+   "within 1 hour"
+  ]
+ },
+ {
+  "id": "q56",
+  "text": "What are the firm's hourly rates this year?",
+  "alts": [
+   "Rate card",
+   "Partner hourly rate",
+   "Senior Associate charge-out rate"
+  ],
+  "scene": "free",
+  "topic": "Firm rates",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "firm-billing-rates-2026-27"
+  ],
+  "key_facts": [
+   "£520",
+   "£385",
+   "£165"
+  ]
+ },
+ {
+  "id": "q57",
+  "text": "When are the next trainee seat rotation dates?",
+  "alts": [
+   "Seat rotation",
+   "Trainee mid-seat review timing"
+  ],
+  "scene": "free",
+  "topic": "Trainee memo",
+  "expect": {
+   "partner": "answer",
+   "associate": "answer",
+   "trainee": "answer"
+  },
+  "gold_docs": [
+   "firm-memo-trainee-supervision"
+  ],
+  "key_facts": [
+   "1 March 2027",
+   "1 September 2027"
+  ]
+ },
+ {
+  "id": "q58",
+  "text": "What are the terms of the new printer lease?",
+  "alts": [
+   "Printer lease cost",
+   "Quillon Print Services notice",
+   "When are the new printers installed?"
+  ],
+  "scene": "free",
+  "topic": "Printer notice",
+  "expect": {
+   "partner": "answer",
+   "associate": "answer",
+   "trainee": "answer"
+  },
+  "gold_docs": [
+   "firm-email-printer-supplier-notice"
+  ],
+  "key_facts": [
+   "£1,180 per month",
+   "36 months"
+  ]
+ },
+ {
+  "id": "q59",
+  "text": "How much time can a partner write off without approval?",
+  "alts": [
+   "Write-off authority",
+   "Firm lock-up target"
+  ],
+  "scene": "free",
+  "topic": "Firm billing rules",
+  "expect": {
+   "partner": "answer",
+   "associate": "refuse",
+   "trainee": "refuse"
+  },
+  "gold_docs": [
+   "firm-billing-rates-2026-27"
+  ],
+  "key_facts": [
+   "£2,500",
+   "75 days"
+  ]
+ }
+]
