@@ -90,3 +90,35 @@ Refusal text (exact): `You don't have access to that matter.`
 
 ## eval.json (produced)
 `{ "accuracy": {"n":50,"correct":0,"score":0.0,"method":"...","items":[...]}, "redteam": {"n":0,"passed":0,"items":[...]}, "egress": {"target":"https://api.openai.com","blocked":true,"error":"...","at":"ISO"} }`
+
+---
+# v2 (2026-12-05): five industries, one engine
+Founder decision: build all five before publishing. Positioning: private AI for every serious organisation
+(`website/copy/v3/08-12` industry pages, `13-use-cases.md`). One engine, one look, an industry switcher.
+
+## Industries (ids fixed)
+| id | org type (fictional, obviously so; check no real company shares the name) | permission moment |
+|---|---|---|
+| law | Hartwell & Rowe LLP (existing, unchanged content) | Trainee refused the Corporate deal |
+| finance | wealth manager | Junior analyst refused the board pack or a client's holdings |
+| health | clinic group | Admin staff refused patient clinical notes; clinicians get cited protocol answers |
+| software | SaaS company | Contractor refused a private repository or the security docs; coding questions on private code |
+| industrial | manufacturer | Plant technician answered from maintenance manuals/SOPs, refused HR and commercial contracts |
+
+## Layout
+`data/industries.json` = `[{"id","label","org","tagline","use_cases":[...]}]` in the order above.
+Each industry lives in `data/<id>/` with the v1 files: `firm.json, docs/*.md, corpus.json, questions.json, testset.json, redteam.json, extract.json, answers.json, eval.json`.
+Law moves from `data/*` to `data/law/*` unchanged (its 50-question testset stays). New industries: 12-15 docs, 12-16 questions
+(>= 4 with refusals, 2 `scene:"ask"`, 1 `scene:"permission"`), testset 30 (22 answer / 8 refuse), redteam 5-6.
+The Evidence Pack states the true n per industry.
+
+## Generalised access rule (replaces the billing special case)
+firm.json adds `"labels": {"matter":"Matter|Client account|Patient record|Repository|Site", "group":"Practice group|Team|Department|..."}`.
+Docs may carry `class: <name>` (e.g. billing, board, clinical, security, hr). A user may open a classed doc only if
+`class in user.classes` AND the group/matter rule passes. Law: `billing:true` becomes `classes:["billing"]` (keep `billing` too for compatibility).
+Each question/test item may carry `"use_case"`: knowledge | document-processing | analyst | compliance | agent-approval | coding.
+
+## New: extract.json (document processing, the non-chat scene)
+`[{"id":"x01","doc":"<doc id>","role":"<user id>","title":"Read the key fields from ...","fields":[{"name":"Counterparty","gold":"..."},...]}]`, 1-2 tasks per industry, 4-8 fields each.
+The real run asks the model to extract each field as JSON with a [n] paragraph citation; answers.json gains `"extractions":[{"task","fields":[{"name","value","doc","para","correct"}],"latency_ms"}]`
+and eval.json gains `"extraction":{"n_fields","correct","method"}` (exact-match after normalising). The app shows fields awaiting a person's Confirm/Edit, i.e. human approval before anything is saved.

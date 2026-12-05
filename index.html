@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Vardith product demo: a private AI assistant for a law firm</title>
+<meta name="description" content="Six scenes from a private AI assistant at a fictional 40-lawyer firm: cited answers, a permission test, the audit log, the firm boundary and the Evidence Pack. Synthetic demo data.">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#070B16" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/mona-sans-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="js/dom.js">
+<link rel="modulepreload" href="js/data.js">
+<link rel="modulepreload" href="js/store.js">
+<link rel="modulepreload" href="js/acl.js">
+<link rel="modulepreload" href="js/viewer.js">
+<link rel="modulepreload" href="js/console.js">
+<link rel="modulepreload" href="js/stream.js">
+<link rel="modulepreload" href="js/live.js">
+<link rel="modulepreload" href="js/match.js">
+<link rel="modulepreload" href="js/evidence-render.js">
+<link rel="modulepreload" href="js/scenes/ask.js">
+<link rel="modulepreload" href="js/scenes/audit.js">
+<link rel="modulepreload" href="js/scenes/boundary.js">
+<link rel="modulepreload" href="js/scenes/evidence.js">
+<link rel="modulepreload" href="js/scenes/permission.js">
+<link rel="modulepreload" href="js/scenes/signin.js">
+<link rel="preload" href="data/firm.json" as="fetch" type="application/json" crossorigin>
+<link rel="preload" href="data/corpus.json" as="fetch" type="application/json" crossorigin>
+<link rel="preload" href="data/questions.json" as="fetch" type="application/json" crossorigin>
+<link rel="preload" href="data/answers.json" as="fetch" type="application/json" crossorigin>
+<link rel="preload" href="data/eval.json" as="fetch" type="application/json" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/shell.css">
+<link rel="stylesheet" href="css/scenes.css">
+<link rel="stylesheet" href="css/evidence.css">
+<script src="js/theme-init.js"></script>
+<script src="js/config.js" defer></script>
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#stage">Skip to the demo</a>
+
+<div class="fixture-banner" id="fixture-banner" role="status" hidden>
+  <strong>FIXTURE, NOT A REAL RUN</strong>
+  <span>Development data. Answers and scores on this page are placeholders.</span>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="#signin" aria-label="Vardith product demo, start">Vardith</a>
+    <span class="mono-label header-context mono-square">Product demo · Hartwell &amp; Rowe LLP</span>
+    <div class="header-tools">
+      <span class="synthetic">Synthetic demo data</span>
+      <a class="role-chip" id="role-chip" href="#signin">
+        <span class="avatar" id="role-avatar" aria-hidden="true">··</span>
+        <span class="sr-only">Signed in as </span><span id="role-chip-label">Partner</span><span class="who" id="role-chip-who"></span>
+        <span class="sr-only">. Switch role</span>
+      </a>
+      <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+      </button>
+      <a class="btn btn-ink header-book js-book" href="mailto:sameerjanu165@gmail.com?subject=Vardith%20demo%3A%20book%20a%20call">Book a call</a>
+    </div>
+  </div>
+  <nav class="scene-nav" aria-label="Demo scenes">
+    <div class="wrap">
+      <ol id="scene-nav">
+        <li><a href="#signin"><span class="n">01</span>Sign in</a></li>
+        <li><a href="#ask"><span class="n">02</span>Ask</a></li>
+        <li><a href="#permission"><span class="n">03</span>Permission test</a></li>
+        <li><a href="#audit"><span class="n">04</span>Audit log</a></li>
+        <li><a href="#boundary"><span class="n">05</span>Where your data goes</a></li>
+        <li><a href="#evidence"><span class="n">06</span>Evidence Pack</a></li>
+      </ol>
+    </div>
+  </nav>
+</header>
+
+<main id="stage" class="wrap" tabindex="-1">
+  <noscript>
+    <p class="load-error">This demo replays recorded answers in your browser, so it needs JavaScript switched on.</p>
+  </noscript>
+</main>
+
+<div class="dock">
+  <div class="wrap dock-inner">
+    <form class="ask-form" id="ask-form" autocomplete="off">
+      <div class="ask-field">
+        <label class="mono-label" for="ask-input" id="ask-label">Ask as Partner</label>
+        <input id="ask-input" name="q" type="text" maxlength="240" enterkeyhint="send" placeholder="Type a question about the firm's matters" aria-labelledby="ask-label">
+      </div>
+      <button class="btn btn-primary" type="submit">Ask</button>
+    </form>
+    <div class="tour" id="tour" role="group" aria-label="Guided tour">
+      <button class="btn" type="button" id="tour-back" aria-label="Back to the previous scene">Back</button>
+      <div class="tour-progress">
+        <span class="mono-label" id="tour-label"><span class="tour-word">Tour · step </span>1 of 6</span>
+        <div class="tour-track" aria-hidden="true"><div class="tour-fill" id="tour-fill"></div></div>
+      </div>
+      <button class="btn btn-quiet" type="button" id="tour-skip">Skip tour</button>
+      <button class="btn btn-ink" type="button" id="tour-next"><span id="tour-next-text">Next</span></button>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>Answers recorded from a real run of the Vardith stack on synthetic data.</p>
+    <div class="footer-links">
+      <span class="synthetic">Synthetic demo data</span>
+      <a class="text-link" href="evidence/index.html">Evidence Pack, print version</a>
+      <a class="text-link js-book" href="mailto:sameerjanu165@gmail.com?subject=Vardith%20demo%3A%20book%20a%20call">Book a call</a>
+    </div>
+  </div>
+</footer>
+
+<dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+  <div class="viewer-bar">
+    <span class="synthetic">Synthetic demo data</span>
+    <button class="btn btn-sm" type="button" id="viewer-close">Close</button>
+  </div>
+  <div class="viewer-scroll" id="viewer-body"></div>
+</dialog>
+</body>
+</html>

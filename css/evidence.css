@@ -1,0 +1,150 @@
+/* Evidence Pack: Exhibit sheets and the Seal. Shared by scene 06 and evidence/index.html (print). */
+
+.pack {
+  display: grid; gap: 0;
+  max-width: 1040px;
+  border: 1px solid var(--ink);
+  background: var(--sheet);
+  box-shadow: var(--shadow);
+}
+.pack-head {
+  display: grid; gap: 14px;
+  padding: clamp(20px, 4vw, 48px);
+  border-bottom: 1px solid var(--ink);
+}
+.pack-head h2 {
+  font-size: clamp(1.75rem, 1.3rem + 2vw, 3rem);
+  font-weight: 450; font-stretch: 96%;
+  letter-spacing: -0.03em; line-height: 1.05;
+}
+.pack-head .pack-meta { display: flex; flex-wrap: wrap; gap: 6px 24px; }
+.exhibit {
+  display: grid; gap: 20px;
+  padding: clamp(20px, 4vw, 48px);
+  border-bottom: 1px solid var(--rule-strong);
+  break-inside: avoid;
+}
+.exhibit-label { color: var(--accent); }
+.exhibit h3 {
+  font-size: clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem);
+  font-weight: 500; letter-spacing: -0.02em; line-height: 1.2;
+  max-width: 34ch;
+}
+.exhibit p { max-width: 68ch; }
+.exhibit .small { font-size: 14.5px; color: var(--slate); }
+
+.score { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 32px; }
+.score-num {
+  font-size: clamp(3.5rem, 2.4rem + 6vw, 7rem);
+  font-weight: 400; font-stretch: 88%;
+  letter-spacing: -0.05em; line-height: 0.9;
+}
+.score-num small { font-size: 0.36em; letter-spacing: -0.02em; color: var(--slate); margin-left: 0.2em; }
+.score-side { display: grid; gap: 8px; padding-bottom: 6px; }
+.score-bar { display: flex; gap: 2px; flex-wrap: wrap; max-width: 420px; }
+.score-bar i { width: 6px; height: 18px; background: var(--accent); }
+.score-bar i.miss { background: transparent; box-shadow: inset 0 0 0 1px var(--deny); }
+
+.x-table { font-size: 14.5px; }
+.x-table th {
+  padding: 10px 12px 10px 0; text-align: left; white-space: nowrap;
+  border-bottom: 1px solid var(--ink);
+  font-family: var(--font-mono); font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--slate);
+}
+.x-table td { padding: 12px 12px 12px 0; vertical-align: top; border-bottom: 1px solid var(--rule); }
+.x-table td:last-child, .x-table th:last-child { padding-right: 0; }
+.x-table .id { font-family: var(--font-mono); font-size: 11.5px; white-space: nowrap; }
+.x-table .prompt { max-width: 44ch; color: var(--slate); }
+
+.exhibit details { border-top: 1px solid var(--rule); }
+.exhibit summary {
+  display: flex; align-items: center; gap: 10px;
+  min-height: 48px; cursor: pointer; font-weight: 500; color: var(--accent);
+  list-style: none;
+}
+.exhibit summary::-webkit-details-marker { display: none; }
+.exhibit summary::before { content: "+"; font-family: var(--font-mono); width: 14px; }
+.exhibit details[open] summary::before { content: "\2212"; }
+
+.policy-list { display: grid; gap: 0; counter-reset: pol; }
+.policy-list li {
+  display: grid; grid-template-columns: 44px 1fr; gap: 8px;
+  padding: 12px 0; border-top: 1px solid var(--rule);
+}
+.policy-list .pn { font-family: var(--font-mono); font-size: 11px; color: var(--slate); padding-top: 5px; }
+.run-list { display: grid; grid-template-columns: auto 1fr; gap: 6px 24px; font-size: 14.5px; }
+.run-list dt { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--slate); padding-top: 3px; }
+.run-list dd { overflow-wrap: anywhere; }
+.egress-quote {
+  padding: 14px 16px;
+  border-left: 3px solid var(--deny);
+  background: var(--surface);
+  font-family: var(--font-mono); font-size: 12.5px; line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.pack-foot {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px;
+  padding: clamp(20px, 4vw, 48px);
+}
+.pack-foot p { max-width: 46ch; font-size: 15px; color: var(--slate); }
+.seal { width: 148px; height: 148px; flex: none; color: var(--accent); transform: rotate(-8deg); }
+.seal.is-fixture { color: var(--deny); }
+.seal circle { fill: none; stroke: currentColor; }
+.seal text { fill: currentColor; font-family: var(--font-mono); font-size: 10.5px; font-weight: 500; letter-spacing: 0.14em; }
+.seal .seal-mark { font-family: var(--font-sans); font-size: 44px; font-weight: 600; letter-spacing: -0.04em; }
+.seal.is-stamped { animation: stamp var(--dur-3) var(--ease-out) both; }
+@keyframes stamp {
+  from { opacity: 0; transform: rotate(-8deg) scale(1.4); }
+  to { opacity: 1; transform: rotate(-8deg) scale(1); }
+}
+
+@media (max-width: 719px) {
+  .x-table thead { display: none; }
+  .x-table, .x-table tbody, .x-table tr, .x-table td { display: block; }
+  .x-table tr { padding: 12px 0; border-bottom: 1px solid var(--rule); }
+  .x-table td { padding: 3px 0; border: 0; }
+  .x-table td[data-label]::before {
+    content: attr(data-label) "  ";
+    font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--slate);
+  }
+}
+
+/* Print page */
+.print-page { background: var(--surface); }
+.print-page .print-bar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+  max-width: 1040px; margin: 0 auto; padding: 20px 0;
+}
+.print-page main { padding: 0 var(--gutter) 64px; }
+.print-page .print-title {
+  max-width: 1040px; margin: 8px auto 24px;
+  font-size: clamp(1.75rem, 1.3rem + 2vw, 3rem); font-weight: 450; font-stretch: 96%; letter-spacing: -0.03em; line-height: 1.05;
+}
+.print-page #pack-root { min-height: 100vh; }
+.print-page .pack { margin-inline: auto; }
+.print-page .print-footer { max-width: 1040px; margin: 20px auto 0; font-size: 13.5px; color: var(--slate); }
+
+@page { size: A4; margin: 14mm 12mm; }
+@media print {
+  :root, :root[data-theme="dark"] {
+    color-scheme: light;
+    --bg: #FFFFFF; --surface: #F4F6FA; --sheet: #FFFFFF; --rule: #E2E6EE; --rule-strong: #C5CCDA;
+    --ink: #0A0E1A; --slate: #566074; --accent: #1F3FE0; --wash: #E9EDFF;
+    --ok: #1B7045; --ok-wash: #E4F4EC; --deny: #B3261E; --deny-wash: #FCEBE9; --flag: #7A5200; --flag-wash: #FBF1D9;
+  }
+  body { font-size: 10.5pt; background: #FFFFFF; }
+  body::before, .print-bar, .no-print { display: none !important; }
+  .print-page main { padding: 0; }
+  .pack { max-width: none; border: 0; box-shadow: none; }
+  .pack-head, .exhibit, .pack-foot { padding: 0 0 7mm; margin-bottom: 7mm; }
+  .pack-head h2 { font-size: 20pt; }
+  .print-page .print-title { font-size: 13pt; margin: 0 0 6mm; }
+  .print-page #pack-root { min-height: 0; }
+  .score-num { font-size: 54pt; }
+  .exhibit details > *:not(summary) { display: block; }
+  .exhibit summary { min-height: 0; color: var(--ink); }
+  .x-table tr { break-inside: avoid; }
+  .seal { animation: none !important; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

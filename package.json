@@ -1,0 +1,14 @@
+{
+  "name": "vardith-product-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"functions/_tests/*.test.js\"",
+    "build": "bash tools/build-public.sh",
+    "dev": "npm run build && wrangler pages dev public",
+    "deploy": "npm run build && wrangler pages deploy public --project-name vardith-demo"
+  },
+  "devDependencies": {
+    "wrangler": "^4.171.0"
+  }
+}

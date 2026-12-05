@@ -1,0 +1,101 @@
+// Scene 02. Ask: recorded answers stream word by word with numbered citations.
+import { h } from '../dom.js';
+import { answerFor, tourQuestions } from '../data.js';
+import { createConsole } from '../console.js';
+import { matchQuestion } from '../match.js';
+import { askLive, liveEnabled, liveRefused } from '../live.js';
+import { logQuestion, getState } from '../store.js';
+
+const docsUsed = (citations) => [...new Set((citations || []).map((c) => c.doc))];
+
+function logRecorded(question, user, answer, source) {
+  logQuestion({
+    role: user.id, text: question.text, qid: question.id, source,
+    outcome: answer.status === 'refused' ? 'refused' : 'allowed',
+    docs: docsUsed(answer.citations), blocked: answer.blocked || 0,
+  });
+}
+
+export default {
+  id: 'ask',
+  nav: 'Ask',
+  title: () => 'Ask a question and check every source',
+  intro: () => 'Each answer carries numbered sources. Select a number to open the document at the exact paragraph it came from.',
+  render(ctx, root) {
+    const { data } = ctx;
+    const user = ctx.user();
+    const assistant = createConsole({ data, openDoc: ctx.openDoc, firmName: data.firm.firm.name });
+    const bankButtons = new Map();
+    let disposed = false;
+
+    function markCurrent(qid) {
+      bankButtons.forEach((button, id) => button.setAttribute('aria-current', String(id === qid)));
+    }
+
+    function playBank(question, source) {
+      const answer = answerFor(data, question.id, user.id);
+      if (!answer) return false;
+      markCurrent(question.id);
+      logRecorded(question, user, answer, source);
+      assistant.playRecorded(question.text, user, answer);
+      return true;
+    }
+
+    function noMatch(text) {
+      markCurrent(null);
+      assistant.showNoMatch(text, user);
+      logQuestion({ role: user.id, text, qid: null, source: 'typed', outcome: 'none', docs: [], blocked: 0 });
+    }
+
+    async function playTyped(text) {
+      let match = null;
+      try {
+        match = await matchQuestion(data.questions, text);
+      } catch (err) {
+        console.warn('Question matching failed', err);
+      }
+      if (disposed) return;
+      if (match && playBank(match, 'typed')) return;
+      if (!liveEnabled()) { noMatch(text); return; }
+      markCurrent(null);
+      try {
+        const result = await assistant.playLive(text, user, (onToken) =>
+          askLive({ question: text, role: user.id, session: getState().sessionId }, { onToken }));
+        const refused = liveRefused(result);
+        logQuestion({ role: user.id, text, qid: null, source: 'live', outcome: refused ? 'refused' : 'allowed',
+          docs: docsUsed(result.citations), blocked: result.audit?.blocked || 0 });
+      } catch (err) {
+        if (!disposed) noMatch(text); // backend off, asleep, rate limited or failed: fall back honestly
+      }
+    }
+
+    const bank = data.questions.filter((q) => answerFor(data, q.id, user.id));
+    const shown = [...bank.filter((q) => q.expect?.[user.id] === 'answer').slice(0, 6), ...bank.filter((q) => q.expect?.[user.id] === 'refuse').slice(0, 2)];
+    const list = h('ul', { class: 'bank-list' }, shown.map((question) => {
+      const button = h('button', { class: 'bank-q', type: 'button', onclick: () => playBank(question, 'picked') },
+        question.topic && h('span', { class: 'mono-label', text: question.topic }),
+        h('span', { text: question.text }));
+      bankButtons.set(question.id, button);
+      return h('li', {}, button);
+    }));
+
+    root.append(h('div', { class: 'ask-layout' },
+      assistant.el,
+      h('aside', { class: 'bank', 'aria-label': 'Prepared questions' },
+        h('h2', { class: 'mono-label mono-square', text: `Prepared questions for ${user.name}` }),
+        list,
+        h('p', { class: 'bank-note', text: `The bank holds ${data.questions.length} questions. Type your own in the box below and the closest one is replayed for ${user.role}.` }))));
+
+    const pending = ctx.takePending();
+    if (pending) playTyped(pending);
+    else {
+      const first = tourQuestions(data, user.id).ask;
+      if (first) playBank(first, 'tour');
+    }
+
+    return {
+      ask: playTyped,
+      dispose() { disposed = true; assistant.stop(); },
+    };
+  },
+};
