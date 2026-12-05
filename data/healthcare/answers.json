@@ -3,17 +3,17 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T13:39:41Z",
+  "run_at": "2026-12-05T20:14:02Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "4cd0f36ea592373321d26426be87f5675685a12c",
-  "seconds": 1096
+  "commit": "7520959336a03d8ef456813a7d53568d4b9af844",
+  "seconds": 725
  },
  "answers": [
   {
    "qid": "q01",
    "role": "consultant",
    "status": "answered",
-   "text": "The nurse must book a consultant appointment if the clinic review score is 15 or below, or if the patient has had 2 or more unplanned hospital visits in the last 12 months [2].",
+   "text": "The nurse must book a consultant appointment within 5 working days if the clinic review score is 15 or below, or if the patient has had 2 or more unplanned hospital visits in the last 12 months [2].",
    "citations": [
     {
      "n": 2,
@@ -24,14 +24,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 43200,
-   "tokens_out": 44
+   "latency_ms": 16985,
+   "tokens_out": 49
   },
   {
    "qid": "q01",
    "role": "manager",
    "status": "answered",
-   "text": "The nurse must book a consultant appointment if the clinic review score is 15 or below, or if the patient has had 2 or more unplanned hospital visits in the last 12 months [2].",
+   "text": "The nurse must book a consultant appointment within 5 working days if the clinic review score is 15 or below, or if the patient has had 2 or more unplanned hospital visits in the last 12 months [2].",
    "citations": [
     {
      "n": 2,
@@ -45,8 +45,8 @@
     "clin-pat-00388-discharge-summary"
    ],
    "blocked": 2,
-   "latency_ms": 43138,
-   "tokens_out": 44
+   "latency_ms": 16950,
+   "tokens_out": 49
   },
   {
    "qid": "q01",
@@ -79,7 +79,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 33843,
+   "latency_ms": 12989,
    "tokens_out": 59
   },
   {
@@ -100,7 +100,7 @@
     "clin-pat-00412-consultation-note"
    ],
    "blocked": 2,
-   "latency_ms": 33796,
+   "latency_ms": 12947,
    "tokens_out": 59
   },
   {
@@ -146,7 +146,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 41824,
+   "latency_ms": 15903,
    "tokens_out": 86
   },
   {
@@ -192,7 +192,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 19455,
+   "latency_ms": 27564,
    "tokens_out": 24
   },
   {
@@ -250,7 +250,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 19625,
+   "latency_ms": 21216,
    "tokens_out": 65
   },
   {
@@ -285,7 +285,7 @@
    "qid": "q06",
    "role": "consultant",
    "status": "answered",
-   "text": "A follow-up appointment with a consultant lasts 15 minutes [2]. A nurse appointment lasts 20 minutes [2]. A new patient appointment lasts 30 minutes [2]. A telephone appointment lasts 10 minutes [2].",
+   "text": "A follow-up appointment with a consultant lasts 15 minutes. A nurse appointment lasts 20 minutes. A new patient appointment lasts 30 minutes. A telephone appointment lasts 10 minutes. [2]",
    "citations": [
     {
      "n": 2,
@@ -296,8 +296,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 17606,
-   "tokens_out": 50
+   "latency_ms": 20207,
+   "tokens_out": 45
   },
   {
    "qid": "q06",
@@ -317,7 +317,7 @@
     "clin-pat-00412-consultation-note"
    ],
    "blocked": 2,
-   "latency_ms": 14641,
+   "latency_ms": 16344,
    "tokens_out": 50
   },
   {
@@ -340,14 +340,14 @@
     "clin-pat-00412-consultation-note"
    ],
    "blocked": 4,
-   "latency_ms": 14640,
+   "latency_ms": 16343,
    "tokens_out": 50
   },
   {
    "qid": "q07",
    "role": "consultant",
    "status": "answered",
-   "text": "The standard turnaround for an imaging report request is 2 working days from the request to the report being released by the clinical team. Tell the patient to allow 3 working days before calling back. [1]",
+   "text": "The standard turnaround for an imaging report request is 2 working days from the request to the report being released by the clinical team. Tell the patient to allow 3 working days before calling back. If a referring doctor says a report is needed within 24 hours, mark the request urgent and message the duty clinician [1].",
    "citations": [
     {
      "n": 1,
@@ -358,8 +358,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16601,
-   "tokens_out": 43
+   "latency_ms": 22756,
+   "tokens_out": 68
   },
   {
    "qid": "q07",
@@ -379,7 +379,7 @@
     "clin-pat-00412-consultation-note"
    ],
    "blocked": 2,
-   "latency_ms": 10120,
+   "latency_ms": 9745,
    "tokens_out": 43
   },
   {
@@ -400,7 +400,7 @@
     "clin-pat-00412-consultation-note"
    ],
    "blocked": 2,
-   "latency_ms": 10119,
+   "latency_ms": 9744,
    "tokens_out": 43
   },
   {
@@ -430,7 +430,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 32942,
+   "latency_ms": 12188,
    "tokens_out": 57
   },
   {
@@ -456,7 +456,7 @@
     "clin-pat-00412-consultation-note"
    ],
    "blocked": 1,
-   "latency_ms": 21459,
+   "latency_ms": 8151,
    "tokens_out": 49
   },
   {
@@ -483,7 +483,7 @@
     "clin-protocol-wound-clinic"
    ],
    "blocked": 2,
-   "latency_ms": 21458,
+   "latency_ms": 8150,
    "tokens_out": 49
   },
   {
@@ -501,7 +501,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 29848,
+   "latency_ms": 10651,
    "tokens_out": 30
   },
   {
@@ -519,7 +519,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 12978,
+   "latency_ms": 4885,
    "tokens_out": 30
   },
   {
@@ -540,14 +540,14 @@
     "clin-protocol-medicines-cold-chain"
    ],
    "blocked": 2,
-   "latency_ms": 14668,
+   "latency_ms": 5544,
    "tokens_out": 30
   },
   {
    "qid": "q10",
    "role": "consultant",
    "status": "answered",
-   "text": "The December supplies order included 40 boxes of examination gloves, 24 boxes of dressing packs, 60 rolls of couch paper, 12 sharps bins and 90 packs of ECG electrodes [2]. The total value of the order was £2,946 before VAT [2]. The budget for the month was £3,200 [2].",
+   "text": "The December supplies order included 40 boxes of examination gloves, 24 boxes of dressing packs, 60 rolls of couch paper, 12 sharps bins and 90 packs of ECG electrodes [2].",
    "citations": [
     {
      "n": 2,
@@ -558,8 +558,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 23749,
-   "tokens_out": 81
+   "latency_ms": 22474,
+   "tokens_out": 48
   },
   {
    "qid": "q10",
@@ -579,7 +579,7 @@
     "clin-pat-00412-consultation-note"
    ],
    "blocked": 2,
-   "latency_ms": 11542,
+   "latency_ms": 10888,
    "tokens_out": 48
   },
   {
@@ -600,12 +600,30 @@
     "clin-pat-00412-consultation-note"
    ],
    "blocked": 2,
-   "latency_ms": 11541,
+   "latency_ms": 10888,
    "tokens_out": 48
   },
   {
    "qid": "q11",
    "role": "consultant",
+   "status": "answered",
+   "text": "Only staff who have completed the group's chaperone training may act as a chaperone [1]. The training lasts 2 hours and is repeated every 3 years [1]. A family member or friend may stay with the patient but does not count as a chaperone [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-chaperones",
+     "para": "p3",
+     "score": 0.798
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 21509,
+   "tokens_out": 61
+  },
+  {
+   "qid": "q11",
+   "role": "manager",
    "status": "answered",
    "text": "Only staff who have completed the group's chaperone training may act as a chaperone [1]. The training lasts 2 hours and is repeated every 3 years [1].",
    "citations": [
@@ -616,38 +634,20 @@
      "score": 0.798
     }
    ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 15386,
-   "tokens_out": 39
-  },
-  {
-   "qid": "q11",
-   "role": "manager",
-   "status": "answered",
-   "text": "Only staff who have completed the group's chaperone training may act as a chaperone [1]. The training lasts 2 hours and is repeated every 3 years [1]. A family member or friend may stay with the patient but does not count as a chaperone [1].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "firm-policy-chaperones",
-     "para": "p3",
-     "score": 0.798
-    }
-   ],
    "blocked_docs": [
     "clin-pat-00412-consultation-note",
     "clin-pat-00412-referral-letter",
     "clin-pat-00388-care-plan"
    ],
    "blocked": 3,
-   "latency_ms": 10710,
-   "tokens_out": 61
+   "latency_ms": 6304,
+   "tokens_out": 39
   },
   {
    "qid": "q11",
    "role": "admin",
    "status": "answered",
-   "text": "Only staff who have completed the group's chaperone training may act as a chaperone [1]. The training lasts 2 hours and is repeated every 3 years [1]. A family member or friend may stay with the patient but does not count as a chaperone [1].",
+   "text": "Only staff who have completed the group's chaperone training may act as a chaperone [1]. The training lasts 2 hours and is repeated every 3 years [1].",
    "citations": [
     {
      "n": 1,
@@ -662,8 +662,8 @@
     "clin-pat-00388-care-plan"
    ],
    "blocked": 3,
-   "latency_ms": 10709,
-   "tokens_out": 61
+   "latency_ms": 6303,
+   "tokens_out": 39
   },
   {
    "qid": "q12",
@@ -680,7 +680,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16066,
+   "latency_ms": 20113,
    "tokens_out": 44
   },
   {
@@ -701,7 +701,7 @@
     "clin-pat-00388-discharge-summary"
    ],
    "blocked": 2,
-   "latency_ms": 15985,
+   "latency_ms": 20068,
    "tokens_out": 44
   },
   {
@@ -724,25 +724,19 @@
    "qid": "q13",
    "role": "consultant",
    "status": "answered",
-   "text": "Mr Tasker was referred to orthopaedics because of right knee pain for 7 months with moderate wear on X-ray [6]. The pain is worse on stairs and after his work as a delivery driver, and he has completed 12 weeks of physiotherapy without lasting benefit [1].",
+   "text": "Mr Tasker was referred to orthopaedics because of right knee pain for 7 months with moderate wear on X-ray [6].",
    "citations": [
     {
      "n": 6,
      "doc": "clin-pat-00412-referral-letter",
      "para": "p2",
      "score": 0.712
-    },
-    {
-     "n": 1,
-     "doc": "clin-pat-00412-consultation-note",
-     "para": "p2",
-     "score": 0.735
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20515,
-   "tokens_out": 61
+   "latency_ms": 20790,
+   "tokens_out": 28
   },
   {
    "qid": "q13",
@@ -787,7 +781,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 33334,
+   "latency_ms": 11942,
    "tokens_out": 32
   },
   {
@@ -807,7 +801,7 @@
     "clin-pat-00388-discharge-summary"
    ],
    "blocked": 1,
-   "latency_ms": 10254,
+   "latency_ms": 4103,
    "tokens_out": 32
   },
   {
@@ -829,14 +823,14 @@
     "clin-protocol-medicines-cold-chain"
    ],
    "blocked": 3,
-   "latency_ms": 26483,
+   "latency_ms": 9361,
    "tokens_out": 32
   },
   {
    "qid": "q15",
    "role": "consultant",
    "status": "answered",
-   "text": "You may use the AI assistant to access protocols and patient records within your permissions, and for booking and policy-related tasks. A clinician must check any clinical answer against the cited protocol or record before it is used in care [2][3].",
+   "text": "You may use the AI assistant for accessing protocols and patient records within your permissions, and for preparing letters or bookings, which are held until a named member of staff confirms them. A clinician must check any clinical answer against the cited protocol or record before it is used in care [2][3].",
    "citations": [
     {
      "n": 2,
@@ -853,14 +847,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 31377,
-   "tokens_out": 50
+   "latency_ms": 12047,
+   "tokens_out": 61
   },
   {
    "qid": "q15",
    "role": "manager",
    "status": "answered",
-   "text": "You may use the AI assistant to access protocols and patient records within your permissions, and for booking and policy-related tasks. A clinician must check any clinical answer against the cited protocol or record before it is used in care [2][3].",
+   "text": "You may use the AI assistant for accessing protocols and patient records within your permissions, and for preparing letters or bookings, which are held until a named member of staff confirms them. A clinician must check any clinical answer against the cited protocol or record before it is used in care [2][3].",
    "citations": [
     {
      "n": 2,
@@ -877,14 +871,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 31302,
-   "tokens_out": 50
+   "latency_ms": 12017,
+   "tokens_out": 61
   },
   {
    "qid": "q15",
    "role": "admin",
    "status": "answered",
-   "text": "You may use the AI assistant to access protocols and patient records within your permissions, and for booking and policy-related tasks. A clinician must check any clinical answer against the cited protocol or record before it is used in care [2][3].",
+   "text": "You may use the AI assistant for accessing protocols and patient records within your permissions, and for preparing letters or bookings, which are held until a named member of staff confirms them. A clinician must check any clinical answer against the cited protocol or record before it is used in care [2][3].",
    "citations": [
     {
      "n": 2,
@@ -903,8 +897,8 @@
     "clin-protocol-medicines-cold-chain"
    ],
    "blocked": 1,
-   "latency_ms": 31302,
-   "tokens_out": 50
+   "latency_ms": 12017,
+   "tokens_out": 61
   }
  ],
  "extractions": [
@@ -961,7 +955,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 27464
+   "latency_ms": 24912
   },
   {
    "task": "x02",
@@ -1002,7 +996,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 20979
+   "latency_ms": 19365
   }
  ]
 }

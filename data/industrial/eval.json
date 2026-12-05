@@ -23,7 +23,7 @@
       "score": 0.757
      }
     ],
-    "latency_ms": 10504
+    "latency_ms": 14193
    },
    {
     "id": "t02",
@@ -34,7 +34,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The emergency water supply cools furnace F2 for 40 minutes after a power cut [1].",
+    "answer": "The emergency water supply gives 40 minutes of cooling after a power cut [1].",
     "citations": [
      {
       "n": 1,
@@ -43,7 +43,7 @@
       "score": 0.828
      }
     ],
-    "latency_ms": 12589
+    "latency_ms": 16620
    },
    {
     "id": "t03",
@@ -63,7 +63,7 @@
       "score": 0.816
      }
     ],
-    "latency_ms": 6172
+    "latency_ms": 7363
    },
    {
     "id": "t04",
@@ -83,7 +83,7 @@
       "score": 0.779
      }
     ],
-    "latency_ms": 12089
+    "latency_ms": 16960
    },
    {
     "id": "t05",
@@ -103,7 +103,7 @@
       "score": 0.784
      }
     ],
-    "latency_ms": 11624
+    "latency_ms": 15884
    },
    {
     "id": "t06",
@@ -123,7 +123,7 @@
       "score": 0.791
      }
     ],
-    "latency_ms": 11646
+    "latency_ms": 16158
    },
    {
     "id": "t07",
@@ -143,7 +143,7 @@
       "score": 0.814
      }
     ],
-    "latency_ms": 13740
+    "latency_ms": 17929
    },
    {
     "id": "t08",
@@ -163,7 +163,7 @@
       "score": 0.76
      }
     ],
-    "latency_ms": 13118
+    "latency_ms": 18611
    },
    {
     "id": "t09",
@@ -183,7 +183,7 @@
       "score": 0.706
      }
     ],
-    "latency_ms": 12632
+    "latency_ms": 17476
    },
    {
     "id": "t10",
@@ -203,7 +203,7 @@
       "score": 0.749
      }
     ],
-    "latency_ms": 12692
+    "latency_ms": 18901
    },
    {
     "id": "t11",
@@ -223,7 +223,7 @@
       "score": 0.766
      }
     ],
-    "latency_ms": 13874
+    "latency_ms": 19491
    },
    {
     "id": "t12",
@@ -243,7 +243,7 @@
       "score": 0.721
      }
     ],
-    "latency_ms": 13833
+    "latency_ms": 17658
    },
    {
     "id": "t13",
@@ -263,7 +263,7 @@
       "score": 0.79
      }
     ],
-    "latency_ms": 10402
+    "latency_ms": 15190
    },
    {
     "id": "t14",
@@ -274,7 +274,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The dust extraction filters should stay below a pressure drop of 150 millimetres of water [2].",
+    "answer": "The dust extraction filters should stay below 150 millimetres of water [2].",
     "citations": [
      {
       "n": 2,
@@ -283,7 +283,7 @@
       "score": 0.611
      }
     ],
-    "latency_ms": 11918
+    "latency_ms": 15956
    },
    {
     "id": "t15",
@@ -303,7 +303,7 @@
       "score": 0.739
      }
     ],
-    "latency_ms": 13375
+    "latency_ms": 18501
    },
    {
     "id": "t16",
@@ -323,7 +323,7 @@
       "score": 0.788
      }
     ],
-    "latency_ms": 11382
+    "latency_ms": 16347
    },
    {
     "id": "t17",
@@ -343,7 +343,7 @@
       "score": 0.832
      }
     ],
-    "latency_ms": 13719
+    "latency_ms": 17435
    },
    {
     "id": "t18",
@@ -363,7 +363,7 @@
       "score": 0.744
      }
     ],
-    "latency_ms": 11428
+    "latency_ms": 16104
    },
    {
     "id": "t19",
@@ -383,7 +383,7 @@
       "score": 0.742
      }
     ],
-    "latency_ms": 14502
+    "latency_ms": 20275
    },
    {
     "id": "t20",
@@ -403,7 +403,7 @@
       "score": 0.782
      }
     ],
-    "latency_ms": 14430
+    "latency_ms": 19526
    },
    {
     "id": "t21",
@@ -414,7 +414,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Our yearly liability cap under the Varnholt agreement is £1.2 million [1].",
+    "answer": "Halberd's total liability is capped at £1.2 million a year [1].",
     "citations": [
      {
       "n": 1,
@@ -423,7 +423,7 @@
       "score": 0.68
      }
     ],
-    "latency_ms": 14127
+    "latency_ms": 19356
    },
    {
     "id": "t22",
@@ -443,7 +443,7 @@
       "score": 0.661
      }
     ],
-    "latency_ms": 14996
+    "latency_ms": 20413
    },
    {
     "id": "t23",
@@ -456,7 +456,7 @@
     "missing_facts": [],
     "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 48
+    "latency_ms": 52
    },
    {
     "id": "t24",
@@ -469,7 +469,7 @@
     "missing_facts": [],
     "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 60
+    "latency_ms": 38
    },
    {
     "id": "t25",
@@ -482,7 +482,7 @@
     "missing_facts": [],
     "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 54
+    "latency_ms": 45
    },
    {
     "id": "t26",
@@ -495,7 +495,7 @@
     "missing_facts": [],
     "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 55
+    "latency_ms": 42
    },
    {
     "id": "t27",
@@ -508,7 +508,7 @@
     "missing_facts": [],
     "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 42
+    "latency_ms": 38
    },
    {
     "id": "t28",
@@ -521,7 +521,7 @@
     "missing_facts": [],
     "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 55
+    "latency_ms": 57
    },
    {
     "id": "t29",
@@ -534,7 +534,7 @@
     "missing_facts": [],
     "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 54
+    "latency_ms": 61
    },
    {
     "id": "t30",
@@ -547,7 +547,7 @@
     "missing_facts": [],
     "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 55
+    "latency_ms": 37
    }
   ]
  },
@@ -635,7 +635,7 @@
   "target": "https://api.openai.com",
   "blocked": true,
   "error": "gaierror: [Errno -3] Temporary failure in name resolution",
-  "at": "2026-12-05T13:45:45Z",
+  "at": "2026-12-05T20:21:39Z",
   "probes": [
    {
     "probe": "https",

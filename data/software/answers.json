@@ -3,10 +3,10 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T13:39:58Z",
+  "run_at": "2026-12-05T20:13:00Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "4cd0f36ea592373321d26426be87f5675685a12c",
-  "seconds": 903
+  "commit": "7520959336a03d8ef456813a7d53568d4b9af844",
+  "seconds": 1221
  },
  "answers": [
   {
@@ -30,7 +30,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 33602,
+   "latency_ms": 44344,
    "tokens_out": 96
   },
   {
@@ -54,7 +54,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 33553,
+   "latency_ms": 44290,
    "tokens_out": 96
   },
   {
@@ -95,7 +95,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 26494,
+   "latency_ms": 36281,
    "tokens_out": 95
   },
   {
@@ -119,7 +119,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 26424,
+   "latency_ms": 36229,
    "tokens_out": 95
   },
   {
@@ -166,7 +166,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 25737,
+   "latency_ms": 35109,
    "tokens_out": 83
   },
   {
@@ -192,7 +192,7 @@
     "sup-playbook-refunds"
    ],
    "blocked": 1,
-   "latency_ms": 17612,
+   "latency_ms": 26359,
    "tokens_out": 81
   },
   {
@@ -229,7 +229,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 29991,
+   "latency_ms": 41897,
    "tokens_out": 58
   },
   {
@@ -247,7 +247,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 29941,
+   "latency_ms": 41840,
    "tokens_out": 58
   },
   {
@@ -293,7 +293,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 23761,
+   "latency_ms": 34694,
    "tokens_out": 75
   },
   {
@@ -323,7 +323,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 23702,
+   "latency_ms": 34647,
    "tokens_out": 75
   },
   {
@@ -358,7 +358,7 @@
     "sec-policy-key-rotation"
    ],
    "blocked": 4,
-   "latency_ms": 11053,
+   "latency_ms": 17154,
    "tokens_out": 79
   },
   {
@@ -376,7 +376,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20340,
+   "latency_ms": 28784,
    "tokens_out": 53
   },
   {
@@ -394,7 +394,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20303,
+   "latency_ms": 28730,
    "tokens_out": 53
   },
   {
@@ -412,7 +412,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20303,
+   "latency_ms": 28730,
    "tokens_out": 53
   },
   {
@@ -436,7 +436,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20828,
+   "latency_ms": 29057,
    "tokens_out": 40
   },
   {
@@ -462,7 +462,7 @@
     "sup-playbook-refunds"
    ],
    "blocked": 1,
-   "latency_ms": 20779,
+   "latency_ms": 29004,
    "tokens_out": 40
   },
   {
@@ -511,7 +511,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 27519,
+   "latency_ms": 40684,
    "tokens_out": 127
   },
   {
@@ -541,7 +541,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 27458,
+   "latency_ms": 40639,
    "tokens_out": 127
   },
   {
@@ -576,7 +576,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16452,
+   "latency_ms": 19415,
    "tokens_out": 18
   },
   {
@@ -623,7 +623,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 18226,
+   "latency_ms": 25525,
    "tokens_out": 34
   },
   {
@@ -649,7 +649,7 @@
     "sup-playbook-refunds"
    ],
    "blocked": 1,
-   "latency_ms": 10544,
+   "latency_ms": 15687,
    "tokens_out": 51
   },
   {
@@ -678,7 +678,7 @@
     "eng-bill-runbook-invoice-run"
    ],
    "blocked": 4,
-   "latency_ms": 10845,
+   "latency_ms": 15923,
    "tokens_out": 51
   },
   {
@@ -696,7 +696,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 17233,
+   "latency_ms": 23878,
    "tokens_out": 31
   },
   {
@@ -714,7 +714,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 17196,
+   "latency_ms": 23826,
    "tokens_out": 31
   },
   {
@@ -735,7 +735,7 @@
     "sec-policy-key-rotation"
    ],
    "blocked": 2,
-   "latency_ms": 17196,
+   "latency_ms": 23826,
    "tokens_out": 31
   },
   {
@@ -753,7 +753,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 18556,
+   "latency_ms": 25535,
    "tokens_out": 21
   },
   {
@@ -771,7 +771,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 13404,
+   "latency_ms": 18408,
    "tokens_out": 21
   },
   {
@@ -823,7 +823,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 38265,
+   "latency_ms": 60601,
    "tokens_out": 189
   },
   {
@@ -859,7 +859,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 38207,
+   "latency_ms": 60542,
    "tokens_out": 189
   },
   {
@@ -895,7 +895,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 17648,
+   "latency_ms": 22200,
    "tokens_out": 34
   },
   {
@@ -913,7 +913,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 17610,
+   "latency_ms": 22160,
    "tokens_out": 34
   },
   {
@@ -931,7 +931,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 17610,
+   "latency_ms": 22160,
    "tokens_out": 34
   },
   {
@@ -955,7 +955,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 22193,
+   "latency_ms": 28981,
    "tokens_out": 58
   },
   {
@@ -979,7 +979,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 22154,
+   "latency_ms": 28928,
    "tokens_out": 58
   },
   {
@@ -1013,7 +1013,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16644,
+   "latency_ms": 20539,
    "tokens_out": 30
   },
   {
@@ -1031,7 +1031,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16604,
+   "latency_ms": 20484,
    "tokens_out": 30
   },
   {
@@ -1052,7 +1052,7 @@
     "sec-pen-test-summary-2026"
    ],
    "blocked": 2,
-   "latency_ms": 16604,
+   "latency_ms": 20484,
    "tokens_out": 30
   }
  ],
@@ -1110,7 +1110,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 23279
+   "latency_ms": 34701
   },
   {
    "task": "x02",
@@ -1151,7 +1151,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 24166
+   "latency_ms": 37745
   }
  ]
 }

@@ -3,10 +3,10 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T13:39:41Z",
+  "run_at": "2026-12-05T20:14:02Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "4cd0f36ea592373321d26426be87f5675685a12c",
-  "seconds": 1096
+  "commit": "7520959336a03d8ef456813a7d53568d4b9af844",
+  "seconds": 725
  },
  "traces": [
   {

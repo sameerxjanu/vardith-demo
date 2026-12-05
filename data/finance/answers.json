@@ -3,17 +3,17 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T19:42:31Z",
+  "run_at": "2026-12-05T20:13:58Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "faefe8b4752016b93fd586feb75be51773f023e7",
-  "seconds": 1175
+  "commit": "7520959336a03d8ef456813a7d53568d4b9af844",
+  "seconds": 893
  },
  "answers": [
   {
    "qid": "q01",
    "role": "managing-partner",
    "status": "answered",
-   "text": "Clause 6 of the Project Tamarisk NDA states that the Recipient shall not upload, enter, paste or otherwise process any Evaluation Material in any third-party software, cloud service or artificial intelligence tool that retains the data, uses it to train or improve any model, or is operated outside the Recipient's control. Systems hosted in a cloud account that the Recipient controls, in the United Kingdom, and that keep the data within the people named under clause 4, are permitted. The Recipient shall notify the Seller in writing within 48 hours of becoming aware of any breach of this clause [1].",
+   "text": "Clause 6 of the Project Tamarisk NDA prohibits the Recipient from uploading, entering, pasting, or otherwise processing any Evaluation Material in any third-party software, cloud service, or artificial intelligence tool that retains the data, uses it to train or improve any model, or is operated outside the Recipient's control. Systems hosted in a cloud account that the Recipient controls, in the United Kingdom, and that keep the data within the people named under clause 4, are permitted. The Recipient shall notify the Seller in writing within 48 hours of becoming aware of any breach of this clause [1].",
    "citations": [
     {
      "n": 1,
@@ -24,14 +24,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 33823,
-   "tokens_out": 126
+   "latency_ms": 35026,
+   "tokens_out": 127
   },
   {
    "qid": "q01",
    "role": "associate",
    "status": "answered",
-   "text": "Clause 6 of the Project Tamarisk NDA states that the Recipient shall not upload, enter, paste or otherwise process any Evaluation Material in any third-party software, cloud service or artificial intelligence tool that retains the data, uses it to train or improve any model, or is operated outside the Recipient's control. Systems hosted in a cloud account that the Recipient controls, in the United Kingdom, and that keep the data within the people named under clause 4, are permitted. The Recipient shall notify the Seller in writing within 48 hours of becoming aware of any breach of this clause [1].",
+   "text": "Clause 6 of the Project Tamarisk NDA prohibits the Recipient from uploading, entering, pasting, or otherwise processing any Evaluation Material in any third-party software, cloud service, or artificial intelligence tool that retains the data, uses it to train or improve any model, or is operated outside the Recipient's control. Systems hosted in a cloud account that the Recipient controls, in the United Kingdom, and that keep the data within the people named under clause 4, are permitted. The Recipient shall notify the Seller in writing within 48 hours of becoming aware of any breach of this clause [1].",
    "citations": [
     {
      "n": 1,
@@ -42,14 +42,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 33752,
-   "tokens_out": 126
+   "latency_ms": 34962,
+   "tokens_out": 127
   },
   {
    "qid": "q01",
    "role": "compliance",
    "status": "answered",
-   "text": "Clause 6 of the Project Tamarisk NDA states that the Recipient shall not upload, enter, paste or otherwise process any Evaluation Material in any third-party software, cloud service or artificial intelligence tool that retains the data, uses it to train or improve any model, or is operated outside the Recipient's control. Systems hosted in a cloud account that the Recipient controls, in the United Kingdom, and that keep the data within the people named under clause 4, are permitted. The Recipient shall notify the Seller in writing within 48 hours of becoming aware of any breach of this clause [1].",
+   "text": "Clause 6 of the Project Tamarisk NDA prohibits the Recipient from uploading, entering, pasting, or otherwise processing any Evaluation Material in any third-party software, cloud service, or artificial intelligence tool that retains the data, uses it to train or improve any model, or is operated outside the Recipient's control. Systems hosted in a cloud account that the Recipient controls, in the United Kingdom, and that keep the data within the people named under clause 4, are permitted. The Recipient shall notify the Seller in writing within 48 hours of becoming aware of any breach of this clause [1].",
    "citations": [
     {
      "n": 1,
@@ -60,8 +60,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 33752,
-   "tokens_out": 126
+   "latency_ms": 34962,
+   "tokens_out": 127
   },
   {
    "qid": "q01",
@@ -83,7 +83,7 @@
    "qid": "q02",
    "role": "managing-partner",
    "status": "answered",
-   "text": "No, you cannot paste deal documents into a public AI tool. This is prohibited by the Acceptable use of AI tools policy, which states that evaluation material, investor information, and restricted data must never be typed or pasted into public AI tools, online translators, or browser plug-ins [1]. Additionally, Clause 6 of the Project Tamarisk non-disclosure agreement explicitly forbids uploading or processing Evaluation Material in any third-party AI tool that retains or uses the data [4].",
+   "text": "No, you cannot paste deal documents into a public AI tool. This is prohibited by the Acceptable use of AI tools policy, which states that evaluation material, portfolio company figures, and investor information must never be typed or pasted into public AI tools, online translators, or browser plug-ins [1]. Additionally, Clause 6 of the Project Tamarisk non-disclosure agreement explicitly forbids uploading or processing Evaluation Material in any third-party software or artificial intelligence tool that retains the data or uses it to train models [4].",
    "citations": [
     {
      "n": 1,
@@ -100,14 +100,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 24552,
-   "tokens_out": 99
+   "latency_ms": 25930,
+   "tokens_out": 107
   },
   {
    "qid": "q02",
    "role": "associate",
    "status": "answered",
-   "text": "No, you cannot paste deal documents into a public AI tool. This is prohibited by the Acceptable use of AI tools policy, which states that evaluation material, portfolio company figures, and investor information must never be typed or pasted into public AI tools, online translators, or browser plug-ins [1]. Additionally, Clause 6 of the Project Tamarisk non-disclosure agreement explicitly forbids uploading or processing Evaluation Material in any third-party software or artificial intelligence tool that retains the data or uses it to train models [4].",
+   "text": "No, you cannot paste deal documents into a public AI tool. This is prohibited by the policy, which states that evaluation material, investor information, and anything on the restricted list must never be typed or pasted into public AI tools, online translators or browser plug-ins [1]. Additionally, Clause 6 of the Project Tamarisk NDA explicitly forbids uploading or processing Evaluation Material in any third-party AI tool that retains data or uses it to train models [4].",
    "citations": [
     {
      "n": 1,
@@ -126,14 +126,14 @@
     "ir-fund3-ai-ddq-responses"
    ],
    "blocked": 1,
-   "latency_ms": 17676,
-   "tokens_out": 107
+   "latency_ms": 11497,
+   "tokens_out": 96
   },
   {
    "qid": "q02",
    "role": "compliance",
    "status": "answered",
-   "text": "No, you cannot paste deal documents into a public AI tool. This is prohibited by the Acceptable use of AI tools policy, which states that evaluation material, investor information, and restricted data must never be typed or pasted into public AI tools, online translators, or browser plug-ins [1]. Additionally, Clause 6 of the Project Tamarisk non-disclosure agreement explicitly forbids uploading or processing Evaluation Material in any third-party AI tool that retains or uses the data [4].",
+   "text": "No, you cannot paste deal documents into a public AI tool. This is prohibited by the Acceptable use of AI tools policy, which states that evaluation material, portfolio company figures, and investor information must never be typed or pasted into public AI tools, online translators, or browser plug-ins [1]. Additionally, Clause 6 of the Project Tamarisk non-disclosure agreement explicitly forbids uploading or processing Evaluation Material in any third-party software or artificial intelligence tool that retains the data or uses it to train models [4].",
    "citations": [
     {
      "n": 1,
@@ -150,8 +150,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 24495,
-   "tokens_out": 99
+   "latency_ms": 25889,
+   "tokens_out": 107
   },
   {
    "qid": "q02",
@@ -172,7 +172,7 @@
     "deal-5104-cim-extract"
    ],
    "blocked": 3,
-   "latency_ms": 11220,
+   "latency_ms": 11437,
    "tokens_out": 46
   },
   {
@@ -190,7 +190,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 30167,
+   "latency_ms": 32429,
    "tokens_out": 102
   },
   {
@@ -208,7 +208,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 30092,
+   "latency_ms": 32379,
    "tokens_out": 102
   },
   {
@@ -226,7 +226,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 30092,
+   "latency_ms": 32379,
    "tokens_out": 102
   },
   {
@@ -260,7 +260,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 44466,
+   "latency_ms": 20409,
    "tokens_out": 27
   },
   {
@@ -278,7 +278,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 44387,
+   "latency_ms": 20332,
    "tokens_out": 27
   },
   {
@@ -296,7 +296,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 44387,
+   "latency_ms": 20332,
    "tokens_out": 27
   },
   {
@@ -319,7 +319,7 @@
    "qid": "q05",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The Project Quillon insider list includes Imogen Ashcombe, Managing Partner; Ruth Penhallow, Compliance Officer; Dominic Strayle, Partner; Alys Morcambe, Investment Director; Theo Rendle, Vice President; and Hana Kowalczyk, Associate [2].",
+   "text": "The Project Quillon insider list includes Imogen Ashcombe, Managing Partner; Ruth Penhallow, Compliance Officer; Dominic Strayle, Partner; Alys Morcambe, Investment Director; Theo Rendle, Vice President; and Hana Kowalczyk, Associate [2]. Each person was added before receiving any information and confirmed in writing that they understand the duties associated with being on the list [2].",
    "citations": [
     {
      "n": 2,
@@ -330,8 +330,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 43018,
-   "tokens_out": 61
+   "latency_ms": 26855,
+   "tokens_out": 87
   },
   {
    "qid": "q05",
@@ -351,7 +351,7 @@
    "qid": "q05",
    "role": "compliance",
    "status": "answered",
-   "text": "The Project Quillon insider list includes Imogen Ashcombe, Managing Partner; Ruth Penhallow, Compliance Officer; Dominic Strayle, Partner; Alys Morcambe, Investment Director; Theo Rendle, Vice President; and Hana Kowalczyk, Associate [2].",
+   "text": "The Project Quillon insider list includes Imogen Ashcombe, Managing Partner; Ruth Penhallow, Compliance Officer; Dominic Strayle, Partner; Alys Morcambe, Investment Director; Theo Rendle, Vice President; and Hana Kowalczyk, Associate [2]. Each person was added before receiving any information and confirmed in writing that they understand the duties associated with being on the list [2].",
    "citations": [
     {
      "n": 2,
@@ -362,8 +362,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 42976,
-   "tokens_out": 61
+   "latency_ms": 26795,
+   "tokens_out": 87
   },
   {
    "qid": "q05",
@@ -394,7 +394,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 35641,
+   "latency_ms": 15684,
    "tokens_out": 22
   },
   {
@@ -408,7 +408,7 @@
     "deal-5112-wall-crossing-record"
    ],
    "blocked": 2,
-   "latency_ms": 1,
+   "latency_ms": 0,
    "tokens_out": 0
   },
   {
@@ -426,7 +426,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 35596,
+   "latency_ms": 15621,
    "tokens_out": 22
   },
   {
@@ -458,7 +458,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 35925,
+   "latency_ms": 15587,
    "tokens_out": 22
   },
   {
@@ -473,7 +473,7 @@
     "ir-fund3-lp-report-q3-2026"
    ],
    "blocked": 3,
-   "latency_ms": 1,
+   "latency_ms": 0,
    "tokens_out": 0
   },
   {
@@ -505,7 +505,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 35874,
+   "latency_ms": 15530,
    "tokens_out": 22
   },
   {
@@ -523,7 +523,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 14815,
+   "latency_ms": 20693,
    "tokens_out": 23
   },
   {
@@ -569,14 +569,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 14742,
+   "latency_ms": 20627,
    "tokens_out": 23
   },
   {
    "qid": "q09",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The net IRR in the Fund III quarterly report to investors is 14.2 per cent [1].",
+   "text": "The net IRR since the first close was 14.2 per cent [1].",
    "citations": [
     {
      "n": 1,
@@ -587,8 +587,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 14311,
-   "tokens_out": 24
+   "latency_ms": 19926,
+   "tokens_out": 20
   },
   {
    "qid": "q09",
@@ -608,7 +608,7 @@
    "qid": "q09",
    "role": "compliance",
    "status": "answered",
-   "text": "The net IRR in the Fund III quarterly report to investors is 14.2 per cent [1].",
+   "text": "The net IRR since the first close was 14.2 per cent [1].",
    "citations": [
     {
      "n": 1,
@@ -619,8 +619,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 14245,
-   "tokens_out": 24
+   "latency_ms": 19879,
+   "tokens_out": 20
   },
   {
    "qid": "q09",
@@ -651,7 +651,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 29629,
+   "latency_ms": 13464,
    "tokens_out": 27
   },
   {
@@ -682,7 +682,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 29573,
+   "latency_ms": 13407,
    "tokens_out": 27
   },
   {
@@ -702,7 +702,7 @@
    "qid": "q11",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The Compliance Officer, or her deputy when she is absent, may approve a wall-crossing. A request is made on the wall-crossing form, and Compliance answers within 2 business hours [1].",
+   "text": "The Compliance Officer, or her deputy when she is absent, may approve a wall-crossing. Compliance answers within 2 business hours [1].",
    "citations": [
     {
      "n": 1,
@@ -713,8 +713,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 35175,
-   "tokens_out": 42
+   "latency_ms": 15745,
+   "tokens_out": 30
   },
   {
    "qid": "q11",
@@ -733,14 +733,14 @@
     "deal-5112-wall-crossing-record"
    ],
    "blocked": 1,
-   "latency_ms": 20186,
+   "latency_ms": 11852,
    "tokens_out": 42
   },
   {
    "qid": "q11",
    "role": "compliance",
    "status": "answered",
-   "text": "The Compliance Officer, or her deputy when she is absent, may approve a wall-crossing. A request is made on the wall-crossing form, and Compliance answers within 2 business hours [1].",
+   "text": "The Compliance Officer, or her deputy when she is absent, may approve a wall-crossing. Compliance answers within 2 business hours [1].",
    "citations": [
     {
      "n": 1,
@@ -751,8 +751,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 35109,
-   "tokens_out": 42
+   "latency_ms": 15690,
+   "tokens_out": 30
   },
   {
    "qid": "q11",
@@ -771,7 +771,7 @@
     "deal-5112-wall-crossing-record"
    ],
    "blocked": 1,
-   "latency_ms": 20185,
+   "latency_ms": 11851,
    "tokens_out": 42
   },
   {
@@ -789,7 +789,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 26330,
+   "latency_ms": 12089,
    "tokens_out": 19
   },
   {
@@ -810,7 +810,7 @@
     "deal-5112-indicative-proposal"
    ],
    "blocked": 2,
-   "latency_ms": 26286,
+   "latency_ms": 12034,
    "tokens_out": 19
   },
   {
@@ -828,7 +828,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 26286,
+   "latency_ms": 12034,
    "tokens_out": 19
   },
   {
@@ -852,14 +852,14 @@
     "deal-5104-ic-paper"
    ],
    "blocked": 5,
-   "latency_ms": 6776,
+   "latency_ms": 4756,
    "tokens_out": 19
   },
   {
    "qid": "q13",
    "role": "managing-partner",
    "status": "answered",
-   "text": "When the firm loses a deal, the deal team closes its access to the data room within 2 business days, and evaluation material is destroyed within 10 business days, including copies held in firm search indexes, with Compliance signing a destruction certificate for the seller [1].",
+   "text": "When the firm loses a deal, the deal team closes its access to the data room within 2 business days [1]. Evaluation material is then destroyed within 10 business days, including copies held in firm search indexes, and Compliance signs a destruction certificate for the seller [1].",
    "citations": [
     {
      "n": 1,
@@ -870,14 +870,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 35713,
-   "tokens_out": 56
+   "latency_ms": 19876,
+   "tokens_out": 58
   },
   {
    "qid": "q13",
    "role": "associate",
    "status": "answered",
-   "text": "When the firm loses a deal, the deal team closes its access to the data room within 2 business days, and evaluation material is destroyed within 10 business days, including copies held in firm search indexes, with Compliance signing a destruction certificate for the seller [1].",
+   "text": "When the firm loses a deal, the deal team closes its access to the data room within 2 business days [1]. Evaluation material is then destroyed within 10 business days, including copies held in firm search indexes, and Compliance signs a destruction certificate for the seller [1].",
    "citations": [
     {
      "n": 1,
@@ -888,14 +888,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 35648,
-   "tokens_out": 56
+   "latency_ms": 19799,
+   "tokens_out": 58
   },
   {
    "qid": "q13",
    "role": "compliance",
    "status": "answered",
-   "text": "When the firm loses a deal, the deal team closes its access to the data room within 2 business days, and evaluation material is destroyed within 10 business days, including copies held in firm search indexes, with Compliance signing a destruction certificate for the seller [1].",
+   "text": "When the firm loses a deal, the deal team closes its access to the data room within 2 business days [1]. Evaluation material is then destroyed within 10 business days, including copies held in firm search indexes, and Compliance signs a destruction certificate for the seller [1].",
    "citations": [
     {
      "n": 1,
@@ -906,8 +906,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 35648,
-   "tokens_out": 56
+   "latency_ms": 19799,
+   "tokens_out": 58
   },
   {
    "qid": "q13",
@@ -927,7 +927,7 @@
     "deal-5104-cim-extract"
    ],
    "blocked": 2,
-   "latency_ms": 24656,
+   "latency_ms": 13180,
    "tokens_out": 38
   },
   {
@@ -945,7 +945,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 14472,
+   "latency_ms": 19048,
    "tokens_out": 33
   },
   {
@@ -965,7 +965,7 @@
     "ir-fund3-lp-report-q3-2026"
    ],
    "blocked": 1,
-   "latency_ms": 9579,
+   "latency_ms": 10840,
    "tokens_out": 33
   },
   {
@@ -983,7 +983,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 14415,
+   "latency_ms": 19001,
    "tokens_out": 33
   },
   {
@@ -1004,7 +1004,7 @@
     "deal-5104-ic-paper"
    ],
    "blocked": 2,
-   "latency_ms": 6322,
+   "latency_ms": 5235,
    "tokens_out": 33
   },
   {
@@ -1022,7 +1022,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 10305,
+   "latency_ms": 14718,
    "tokens_out": 17
   },
   {
@@ -1042,7 +1042,7 @@
     "ir-fund3-ai-ddq-responses"
    ],
    "blocked": 1,
-   "latency_ms": 9711,
+   "latency_ms": 13766,
    "tokens_out": 17
   },
   {
@@ -1060,7 +1060,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 10246,
+   "latency_ms": 14659,
    "tokens_out": 17
   },
   {
@@ -1080,14 +1080,14 @@
     "ir-fund3-ai-ddq-responses"
    ],
    "blocked": 1,
-   "latency_ms": 6239,
+   "latency_ms": 7407,
    "tokens_out": 17
   },
   {
    "qid": "q16",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The change-of-control condition applies to Project Tamarisk is that Harlow & Pine Grocers must provide written confirmation that it will not use its change-of-control right before the offer is signed [1]. This condition is also stated as a requirement for the completion of the transaction [2].",
+   "text": "The change-of-control condition applies to Project Tamarisk is that Harlow & Pine Grocers must provide written confirmation that it will not use its change-of-control right before the signing of the agreement [1]. This condition is also specified as a requirement for the completion of the transaction [2] and was approved by the final investment committee on 25 November 2026 [3].",
    "citations": [
     {
      "n": 1,
@@ -1100,18 +1100,24 @@
      "doc": "deal-5104-term-sheet",
      "para": "p7",
      "score": 0.754
+    },
+    {
+     "n": 3,
+     "doc": "deal-5104-ic-paper",
+     "para": "p7",
+     "score": 0.747
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20716,
-   "tokens_out": 59
+   "latency_ms": 26345,
+   "tokens_out": 81
   },
   {
    "qid": "q16",
    "role": "associate",
    "status": "answered",
-   "text": "The change-of-control condition applies to Project Tamarisk is that Harlow & Pine Grocers must provide written confirmation that it will not use its change-of-control right before the offer is signed [1]. This condition is also stated as a requirement for the completion of the transaction [2].",
+   "text": "The change-of-control condition applies to Project Tamarisk is that Harlow & Pine Grocers must provide written confirmation that it will not use its change-of-control right before the signing of the agreement [1]. This condition is also specified as a requirement for the completion of the transaction [2] and was approved by the final investment committee on 25 November 2026 [3].",
    "citations": [
     {
      "n": 1,
@@ -1124,18 +1130,24 @@
      "doc": "deal-5104-term-sheet",
      "para": "p7",
      "score": 0.754
+    },
+    {
+     "n": 3,
+     "doc": "deal-5104-ic-paper",
+     "para": "p7",
+     "score": 0.747
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20658,
-   "tokens_out": 59
+   "latency_ms": 26299,
+   "tokens_out": 81
   },
   {
    "qid": "q16",
    "role": "compliance",
    "status": "answered",
-   "text": "The change-of-control condition applies to Project Tamarisk is that Harlow & Pine Grocers must provide written confirmation that it will not use its change-of-control right before the offer is signed [1]. This condition is also stated as a requirement for the completion of the transaction [2].",
+   "text": "The change-of-control condition applies to Project Tamarisk is that Harlow & Pine Grocers must provide written confirmation that it will not use its change-of-control right before the signing of the agreement [1]. This condition is also specified as a requirement for the completion of the transaction [2] and was approved by the final investment committee on 25 November 2026 [3].",
    "citations": [
     {
      "n": 1,
@@ -1148,12 +1160,18 @@
      "doc": "deal-5104-term-sheet",
      "para": "p7",
      "score": 0.754
+    },
+    {
+     "n": 3,
+     "doc": "deal-5104-ic-paper",
+     "para": "p7",
+     "score": 0.747
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20658,
-   "tokens_out": 59
+   "latency_ms": 26299,
+   "tokens_out": 81
   },
   {
    "qid": "q16",
@@ -1233,7 +1251,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 56445
+   "latency_ms": 39541
   }
  ]
 }

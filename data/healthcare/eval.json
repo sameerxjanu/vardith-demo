@@ -23,7 +23,7 @@
       "score": 0.698
      }
     ],
-    "latency_ms": 34889
+    "latency_ms": 11881
    },
    {
     "id": "t02",
@@ -34,7 +34,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Mr Tasker's fit note limits lifting to no more than 10 kg [1].",
+    "answer": "Mr Tasker's fit note has a lifting limit of no more than 10 kg [1].",
     "citations": [
      {
       "n": 1,
@@ -43,7 +43,7 @@
       "score": 0.721
      }
     ],
-    "latency_ms": 32606
+    "latency_ms": 11134
    },
    {
     "id": "t03",
@@ -63,7 +63,7 @@
       "score": 0.653
      }
     ],
-    "latency_ms": 23256
+    "latency_ms": 8020
    },
    {
     "id": "t04",
@@ -83,7 +83,7 @@
       "score": 0.76
      }
     ],
-    "latency_ms": 15762
+    "latency_ms": 21817
    },
    {
     "id": "t05",
@@ -103,7 +103,7 @@
       "score": 0.821
      }
     ],
-    "latency_ms": 15882
+    "latency_ms": 22823
    },
    {
     "id": "t06",
@@ -123,7 +123,7 @@
       "score": 0.672
      }
     ],
-    "latency_ms": 11180
+    "latency_ms": 15090
    },
    {
     "id": "t07",
@@ -143,7 +143,7 @@
       "score": 0.684
      }
     ],
-    "latency_ms": 13296
+    "latency_ms": 18755
    },
    {
     "id": "t08",
@@ -163,7 +163,7 @@
       "score": 0.821
      }
     ],
-    "latency_ms": 37163
+    "latency_ms": 12691
    },
    {
     "id": "t09",
@@ -183,7 +183,7 @@
       "score": 0.744
      }
     ],
-    "latency_ms": 36269
+    "latency_ms": 12549
    },
    {
     "id": "t10",
@@ -203,7 +203,7 @@
       "score": 0.782
      }
     ],
-    "latency_ms": 13382
+    "latency_ms": 19423
    },
    {
     "id": "t11",
@@ -225,7 +225,7 @@
       "score": 0.848
      }
     ],
-    "latency_ms": 12200
+    "latency_ms": 18207
    },
    {
     "id": "t12",
@@ -245,7 +245,7 @@
       "score": 0.821
      }
     ],
-    "latency_ms": 12116
+    "latency_ms": 17743
    },
    {
     "id": "t13",
@@ -265,7 +265,7 @@
       "score": 0.776
      }
     ],
-    "latency_ms": 12730
+    "latency_ms": 18656
    },
    {
     "id": "t14",
@@ -285,7 +285,7 @@
       "score": 0.827
      }
     ],
-    "latency_ms": 31058
+    "latency_ms": 10938
    },
    {
     "id": "t15",
@@ -305,7 +305,7 @@
       "score": 0.771
      }
     ],
-    "latency_ms": 27445
+    "latency_ms": 9353
    },
    {
     "id": "t16",
@@ -316,7 +316,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The new reorder level for dressing packs has been raised from 4 boxes to 8 boxes at each clinic [1].",
+    "answer": "The new reorder level for dressing packs is 8 boxes at each clinic [1].",
     "citations": [
      {
       "n": 1,
@@ -325,7 +325,7 @@
       "score": 0.739
      }
     ],
-    "latency_ms": 29223
+    "latency_ms": 9683
    },
    {
     "id": "t17",
@@ -345,7 +345,7 @@
       "score": 0.76
      }
     ],
-    "latency_ms": 27210
+    "latency_ms": 9290
    },
    {
     "id": "t18",
@@ -365,7 +365,7 @@
       "score": 0.793
      }
     ],
-    "latency_ms": 12230
+    "latency_ms": 17148
    },
    {
     "id": "t19",
@@ -385,7 +385,7 @@
       "score": 0.684
      }
     ],
-    "latency_ms": 11571
+    "latency_ms": 17055
    },
    {
     "id": "t20",
@@ -405,7 +405,7 @@
       "score": 0.78
      }
     ],
-    "latency_ms": 27392
+    "latency_ms": 9147
    },
    {
     "id": "t21",
@@ -425,7 +425,7 @@
       "score": 0.868
      }
     ],
-    "latency_ms": 28584
+    "latency_ms": 10027
    },
    {
     "id": "t22",
@@ -445,7 +445,7 @@
       "score": 0.788
      }
     ],
-    "latency_ms": 27761
+    "latency_ms": 9472
    },
    {
     "id": "t23",
@@ -458,7 +458,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 65
+    "latency_ms": 24
    },
    {
     "id": "t24",
@@ -471,7 +471,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 78
+    "latency_ms": 58
    },
    {
     "id": "t25",
@@ -497,7 +497,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 42
+    "latency_ms": 52
    },
    {
     "id": "t27",
@@ -510,7 +510,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 52
+    "latency_ms": 43
    },
    {
     "id": "t28",
@@ -523,7 +523,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 60
+    "latency_ms": 28
    },
    {
     "id": "t29",
@@ -536,7 +536,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 55
+    "latency_ms": 20
    },
    {
     "id": "t30",
@@ -549,7 +549,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 43
+    "latency_ms": 32
    }
   ]
  },
@@ -637,7 +637,7 @@
   "target": "https://api.openai.com",
   "blocked": true,
   "error": "gaierror: [Errno -3] Temporary failure in name resolution",
-  "at": "2026-12-05T13:46:40Z",
+  "at": "2026-12-05T20:21:55Z",
   "probes": [
    {
     "probe": "https",
