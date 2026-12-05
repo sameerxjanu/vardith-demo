@@ -24,7 +24,14 @@
 .role-person { color: var(--slate); font-size: 15px; }
 .role-count { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--rule); font-size: 15px; color: var(--slate); }
 .role-count b { font-size: 1.5rem; font-weight: 550; color: var(--ink); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
-.role-limit { font-size: 14.5px; color: var(--slate); }
+/* Each card shares the grid's rows, so counts and limit lines line up across a row even when a job title wraps. */
+@supports (grid-template-rows: subgrid) {
+  .roles > li, .roles .role-card { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 6px; }
+  .roles .role-card { align-content: stretch; }
+}
+.roles-4 { max-width: none; }
+.role-limit { display: flex; align-items: flex-start; gap: 8px; margin-top: 4px; font-size: 15px; line-height: 1.4; color: var(--ink); }
+.role-limit svg { width: 16px; height: 16px; flex: none; margin-top: 2px; color: var(--slate); }
 
 /* 02 Ask: console, composer, a few questions to try */
 .ask-layout { display: grid; gap: 16px; max-width: 820px; }
@@ -52,7 +59,7 @@
   max-width: 62ch;
   min-height: 3.2em;
 }
-.answer .w { animation: fade-in var(--dur-2) ease-out both; }
+.answer .w { animation: fade-in var(--dur-1) ease-out both; }
 .answer.is-refused {
   font-size: clamp(1.375rem, 1.2rem + 1vw, 2rem);
   font-weight: 550; letter-spacing: -0.02em; line-height: 1.2;
@@ -204,7 +211,7 @@
 }
 .audit-table td { padding: 16px 18px; vertical-align: top; border-bottom: 1px solid var(--rule); font-size: 15px; }
 .audit-table tr:last-child td { border-bottom: 0; }
-.audit-table tr.is-new td { animation: fade-in var(--dur-2) ease-out both; }
+.audit-table tr.is-new td { animation: fade-in var(--dur-1) ease-out both; }
 .audit-table .when { white-space: nowrap; color: var(--slate); font-variant-numeric: tabular-nums; }
 .audit-table .who b { display: block; font-weight: 550; }
 .audit-table .who span { font-size: 14px; color: var(--slate); }
@@ -289,8 +296,10 @@
   .ask-layout > .console, .ask-layout > .composer { grid-column: 1; }
   .ask-layout > .bank { grid-column: 2; grid-row: 1 / span 2; margin-top: 0; }
 }
-@media (min-width: 1024px) {
+@media (min-width: 1180px) {
   .roles-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
   .process { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 40px; }
   .sheet { position: sticky; top: 24px; max-height: calc(100dvh - 140px); overflow-y: auto; }
 }

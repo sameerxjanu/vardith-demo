@@ -27,6 +27,7 @@ const ICONS = {
   open: 'M8 5h11v11M19 5L6 18',
   pause: 'M8 5v14M16 5v14',
   play: 'M8 5l11 7-11 7z',
+  lock: 'M6 11h12v10H6zM8.5 11V7.5a3.5 3.5 0 0 1 7 0V11',
 };
 
 export function icon(name) {

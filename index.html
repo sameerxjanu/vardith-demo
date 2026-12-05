@@ -6,8 +6,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="light">
-<title>Vardith product demo: a private AI assistant at work</title>
-<meta name="description" content="Seven scenes from a private AI assistant in five industries: cited answers, a permission test, document processing with human approval, the audit log, the boundary and the Evidence Pack. Synthetic demo data.">
+<title>Vardith: a private AI assistant at work</title>
+<meta name="description" content="Seven scenes from a private AI assistant in five industries: cited answers, a permission test, document processing with human approval, the audit log, the boundary and the Evidence Pack.">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/mona-sans-latin-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -21,6 +21,12 @@
 <link rel="modulepreload" href="js/scenes/ask.js">
 <link rel="modulepreload" href="js/console.js">
 <link rel="modulepreload" href="js/stream.js">
+<link rel="modulepreload" href="js/scenes/permission.js">
+<link rel="modulepreload" href="js/scenes/process.js">
+<link rel="modulepreload" href="js/scenes/audit.js">
+<link rel="modulepreload" href="js/scenes/boundary.js">
+<link rel="modulepreload" href="js/scenes/evidence.js">
+<link rel="modulepreload" href="js/evidence-render.js">
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/shell.css">
 <link rel="stylesheet" href="css/scenes.css">
@@ -30,7 +36,7 @@
 <script type="module" src="js/main.js"></script>
 </head>
 <body>
-<a class="skip" href="#stage">Skip to the demo</a>
+<a class="skip" href="#stage">Skip to main content</a>
 
 <div class="fixture-banner" id="fixture-banner" role="status" hidden>
   <strong>FIXTURE, NOT A REAL RUN</strong>
@@ -39,9 +45,8 @@
 
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <a class="brand" href="#signin" aria-label="Vardith product demo, start">
+    <a class="brand" href="#signin" aria-label="Vardith, start">
       <span class="wordmark">Vardith</span>
-      <span class="brand-note">Demo on synthetic data</span>
     </a>
     <div class="topbar-tools">
       <div class="menu" id="industry-menu">
@@ -65,13 +70,13 @@
 
 <main id="stage" class="wrap" tabindex="-1">
   <noscript>
-    <p class="load-error">This demo replays recorded answers in your browser, so it needs JavaScript switched on.</p>
+    <p class="load-error">This page needs JavaScript switched on.</p>
   </noscript>
   <!-- First paint: the heading for the scene in the address bar shows before any script module loads. -->
   <section class="scene early" data-early="signin">
     <header class="scene-head">
       <h1 class="scene-title">Choose who you are</h1>
-      <p class="scene-intro">Each person sees different documents. The assistant answers from theirs alone.</p>
+      <p class="scene-intro">Each person can open different documents. The assistant answers only from what that person may open.</p>
     </header>
   </section>
   <section class="scene early" data-early="ask">

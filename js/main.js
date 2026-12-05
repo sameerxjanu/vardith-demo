@@ -1,6 +1,6 @@
 // Boot, hash router, the step bar (guided tour) and the two small menus in the top bar.
 import { h, bookHref, withIndustry } from './dom.js';
-import { loadData } from './data.js';
+import { loadData, prefetchIndustry } from './data.js';
 import { init, getState, subscribe, setTour } from './store.js';
 import { openDoc } from './viewer.js';
 
@@ -78,7 +78,7 @@ function renderScene(moveFocus = true) {
     if (moveFocus) { window.scrollTo(0, 0); title.focus({ preventScroll: true }); }
   }
 
-  document.title = `${entry.nav} · Vardith product demo`;
+  document.title = `${entry.nav} · Vardith`;
   document.documentElement.dataset.scene = entry.id;
   paintSteps();
 }
@@ -125,6 +125,10 @@ function paintIndustries() {
     h('a', { href: `${withIndustry('index.html', item.id)}#signin`, 'aria-current': item.id === data.industry.id ? 'true' : null, text: item.label || item.id }))));
   $('industry-label').textContent = data.industry.label || data.industry.id;
   $('print-link').href = withIndustry('evidence/index.html', data.industry.id);
+  // Opening the picker (or pointing at it) starts fetching the other industries' files, so the switch loads from cache.
+  const warmIndustries = () => data.industries.forEach((item) => { if (item.id !== data.industry.id) prefetchIndustry(item.id); });
+  $('industry-btn').addEventListener('pointerenter', warmIndustries, { once: true });
+  $('industry-btn').addEventListener('focus', warmIndustries, { once: true });
 }
 
 function paintPerson() {
@@ -184,7 +188,7 @@ Promise.all([loadData(), loadScene(sceneFromHash())]).then(([loaded]) => {
   paintPerson();
   wireChrome();
   renderScene(false);
-  // Fetch the other scenes while the page is idle, so moving between them is instant.
+  // Load the other scenes straight after the first paint (index.html already preloads their files), so every step is instant.
   const warm = () => SCENES.filter((entry) => !modules.has(entry.id)).forEach((entry) => loadScene(entry).catch(() => {}));
-  if ('requestIdleCallback' in window) window.requestIdleCallback(warm, { timeout: 4000 }); else setTimeout(warm, 1500);
+  if ('requestIdleCallback' in window) window.requestIdleCallback(warm, { timeout: 300 }); else setTimeout(warm, 100);
 }).catch(showLoadError);

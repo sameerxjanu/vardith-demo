@@ -114,7 +114,7 @@ test('an off-topic question is answered by the gate with no model call', async (
   const { ask, calls } = setup();
   const list = await events(await ask({ question: 'What is the weather in Paris today?', role: 'partner' }));
   assert.deepEqual(names(list), ['token', 'citations', 'audit', 'done']);
-  assert.match(list[0].data.text, /only covers the synthetic documents of Hartwell & Rowe/);
+  assert.match(list[0].data.text, /only answer from the documents of Hartwell & Rowe/);
   assert.equal(list[2].data.result, 'allowed');
   assert.equal(list[3].data.status, 'off_topic');
   assert.equal(calls.length, 0);
@@ -181,7 +181,7 @@ test('the industry picks the organisation: its roles, its documents, its class r
   assert.ok(!calls[1].input.messages[1].content.includes('3,100,000')); // the holdings statement stays closed
 
   const offTopic = await events(await ask({ question: 'What is the weather in Paris today?', role: 'analyst', industry: 'finance' }));
-  assert.match(offTopic[0].data.text, /synthetic documents of Quillmere Wealth Partners/);
+  assert.match(offTopic[0].data.text, /documents of Quillmere Wealth Partners/);
 
   // Unknown industry, or a role from another industry: 400.
   const other = setup();

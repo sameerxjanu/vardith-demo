@@ -46,7 +46,7 @@ export function refusalText(firm) {
   return typeof text === 'string' && text.trim() && text.length <= REFUSAL_MAX ? text.trim() : REFUSAL_TEXT;
 }
 export const NO_ANSWER_TEXT = "I can't find that in the documents you can open.";
-export const offTopicText = (org) => `This demo only covers the synthetic documents of ${org}. Ask about those.`;
+export const offTopicText = (org) => `I can only answer from the documents of ${org}. Ask about those.`;
 export const INDUSTRY_PATTERN = /^[a-z][a-z0-9-]{1,23}$/;
 export const NOT_IN_SOURCES = 'NOT_IN_SOURCES';
 

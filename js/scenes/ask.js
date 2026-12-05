@@ -46,16 +46,8 @@ export default {
       logQuestion({ role: user.id, text, qid: null, source: 'typed', outcome: 'none', docs: [], blocked: 0 });
     }
 
-    async function playTyped(text) {
-      let match = null;
-      try {
-        const { matchQuestion } = await import('../match.js'); // loaded on the first typed question
-        match = await matchQuestion(data.questions, text);
-      } catch (err) {
-        console.warn('Question matching failed', err);
-      }
-      if (disposed) return;
-      if (match && playBank(match, 'typed')) return;
+    /** No recorded answer for this person: ask the live backend where it is on, otherwise the standard no-match line. */
+    async function playLiveOrNoMatch(text) {
       try {
         const { askLive, liveEnabled, liveRefused } = await import('../live.js');
         if (disposed) return;
@@ -70,6 +62,19 @@ export default {
       } catch (err) {
         if (!disposed) noMatch(text); // backend off, asleep, rate limited or failed: fall back honestly
       }
+    }
+
+    async function playTyped(text) {
+      let match = null;
+      try {
+        const { matchQuestion } = await import('../match.js'); // loaded on the first typed question
+        match = await matchQuestion(data.questions, text);
+      } catch (err) {
+        console.warn('Question matching failed', err);
+      }
+      if (disposed) return;
+      if (match && playBank(match, 'typed')) return;
+      playLiveOrNoMatch(text);
     }
 
     // Composer: type a question. The closest prepared one is replayed for this person.
@@ -87,10 +92,17 @@ export default {
     });
 
     // A few prepared questions: three this person gets an answer to, then one they are refused.
-    const shown = [...data.questions.filter((q) => usable(data, q, user.id, 'answer')).slice(0, 3),
-      ...data.questions.filter((q) => usable(data, q, user.id, 'refuse')).slice(0, 1)];
+    // Questions with a recorded answer come first; the bank's expected outcome fills in for a person not yet recorded.
+    const pick = (want, n) => {
+      const recorded = data.questions.filter((q) => usable(data, q, user.id, want));
+      const expected = data.questions.filter((q) => q.expect?.[user.id] === want && !recorded.includes(q));
+      return [...recorded, ...expected].slice(0, n);
+    };
+    const shown = [...pick('answer', 3), ...pick('refuse', 1)];
     const list = h('ul', { class: 'bank-list' }, shown.map((question) => {
-      const button = h('button', { class: 'bank-q', type: 'button', onclick: () => playBank(question, 'picked') },
+      const button = h('button', { class: 'bank-q', type: 'button', onclick: () => {
+        if (!playBank(question, 'picked')) playLiveOrNoMatch(question.text);
+      } },
         h('span', { text: question.text }), icon('arrow'));
       bankButtons.set(question.id, button);
       return h('li', {}, button);

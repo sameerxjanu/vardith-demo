@@ -1,5 +1,6 @@
 // Loads the recorded data for one industry from data/<id>/.
 // The app only replays these files; it holds no answers or scores of its own.
+// boot.js preloads the same files (plus extract.json) for the industry in the address bar; keep the lists in step.
 const FILES = ['firm', 'corpus', 'questions', 'answers', 'eval'];
 const DEFAULT_INDUSTRY = 'law';
 const DEFAULT_LABELS = { matter: 'Matter', group: 'Practice group' };
@@ -30,6 +31,21 @@ function requireShape(condition, message) {
 export function pickIndustry(industries) {
   const wanted = new URLSearchParams(window.location.search).get('industry');
   return industries.find((item) => item.id === wanted) || industries.find((item) => item.id === DEFAULT_INDUSTRY) || industries[0];
+}
+
+/** Ask the browser to fetch an industry's files in the background, so switching to it is quick. Once per industry. */
+const prefetched = new Set();
+export function prefetchIndustry(id, base = '') {
+  if (prefetched.has(id) || !/^[a-z0-9-]+$/.test(id)) return;
+  prefetched.add(id);
+  [...FILES, 'extract'].forEach((name) => {
+    const link = document.createElement('link');
+    link.rel = 'prefetch';
+    link.as = 'fetch';
+    link.crossOrigin = 'anonymous';
+    link.href = `${base}data/${id}/${name}.json`;
+    document.head.append(link);
+  });
 }
 
 export async function loadIndustries(base = '') {

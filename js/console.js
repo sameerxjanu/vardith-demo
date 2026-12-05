@@ -6,7 +6,7 @@ import { blockedCount } from './data.js';
 /** A live reply is a refusal when its audit result (or status) says so. Same rule as live.js. */
 const liveRefused = (result) => result?.audit?.result === 'refused' || result?.status === 'refused';
 
-export const NO_MATCH = 'This demo answers prepared questions. Book a call to try it on your own documents.';
+export const NO_MATCH = 'This page answers prepared questions. Book a call to try it on your own documents.';
 /** Law keeps the original wording; other industries are not firms. */
 const liveNote = (data) => (data.industry.id === 'law'
   ? 'Live demo runs on Cloudflare. In your firm it runs inside your own systems.'
