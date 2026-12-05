@@ -3,17 +3,17 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T20:14:02Z",
+  "run_at": "2026-12-05T20:51:00Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "7520959336a03d8ef456813a7d53568d4b9af844",
-  "seconds": 725
+  "commit": "61f44ec993da6cc2f8d0a7d4e5fde783bde6475b",
+  "seconds": 807
  },
  "answers": [
   {
    "qid": "q01",
    "role": "consultant",
    "status": "answered",
-   "text": "The nurse must book a consultant appointment within 5 working days if the clinic review score is 15 or below, or if the patient has had 2 or more unplanned hospital visits in the last 12 months [2].",
+   "text": "The nurse must book a consultant appointment within 5 working days if the clinic review score is 15 or below, or if the patient has had 2 or more unplanned hospital visits in the last 12 months. [2]",
    "citations": [
     {
      "n": 2,
@@ -24,14 +24,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16985,
-   "tokens_out": 49
+   "latency_ms": 30985,
+   "tokens_out": 50
   },
   {
    "qid": "q01",
    "role": "manager",
    "status": "answered",
-   "text": "The nurse must book a consultant appointment within 5 working days if the clinic review score is 15 or below, or if the patient has had 2 or more unplanned hospital visits in the last 12 months [2].",
+   "text": "The nurse must book a consultant appointment within 5 working days if the clinic review score is 15 or below, or if the patient has had 2 or more unplanned hospital visits in the last 12 months. [2]",
    "citations": [
     {
      "n": 2,
@@ -45,8 +45,8 @@
     "clin-pat-00388-discharge-summary"
    ],
    "blocked": 2,
-   "latency_ms": 16950,
-   "tokens_out": 49
+   "latency_ms": 30933,
+   "tokens_out": 50
   },
   {
    "qid": "q01",
@@ -68,7 +68,7 @@
    "qid": "q02",
    "role": "consultant",
    "status": "answered",
-   "text": "If the temperature is out of range, do not use the contents and do not throw them away. Label them as quarantined, keep them in a working fridge and tell the lead nurse within 1 hour. The lead nurse decides what happens next after speaking to the manufacturers [1].",
+   "text": "If the temperature is out of range, do not use the contents and do not throw them away. Label them as quarantined, keep them in a working fridge and tell the lead nurse within one hour. [1]",
    "citations": [
     {
      "n": 1,
@@ -79,14 +79,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 12989,
-   "tokens_out": 59
+   "latency_ms": 20523,
+   "tokens_out": 46
   },
   {
    "qid": "q02",
    "role": "manager",
    "status": "answered",
-   "text": "If the temperature is out of range, do not use the contents and do not throw them away. Label them as quarantined, keep them in a working fridge and tell the lead nurse within 1 hour. The lead nurse decides what happens next after speaking to the manufacturers [1].",
+   "text": "If the temperature is out of range, do not use the contents and do not throw them away. Label them as quarantined, keep them in a working fridge and tell the lead nurse within one hour. [1]",
    "citations": [
     {
      "n": 1,
@@ -100,8 +100,8 @@
     "clin-pat-00412-consultation-note"
    ],
    "blocked": 2,
-   "latency_ms": 12947,
-   "tokens_out": 59
+   "latency_ms": 20476,
+   "tokens_out": 46
   },
   {
    "qid": "q02",
@@ -123,31 +123,19 @@
    "qid": "q03",
    "role": "consultant",
    "status": "answered",
-   "text": "The consultant found that Mr Tasker had pain in his right knee for 7 months, worse on stairs and after work as a delivery driver, and that he had completed 12 weeks of physiotherapy without lasting benefit [3]. The X-ray showed moderate wear on the knee [6]. The consultant referred Mr Tasker to the joint replacement service at Wexmoor General Hospital as a routine referral [2].",
+   "text": "The consultant found that Mr Tasker had pain in his right knee for 7 months, worse on stairs and after work as a delivery driver, and that he had completed 12 weeks of physiotherapy without lasting benefit. The X-ray showed moderate wear on the knee joint. [3]",
    "citations": [
     {
      "n": 3,
      "doc": "clin-pat-00412-consultation-note",
      "para": "p2",
      "score": 0.668
-    },
-    {
-     "n": 6,
-     "doc": "clin-pat-00412-referral-letter",
-     "para": "p2",
-     "score": 0.612
-    },
-    {
-     "n": 2,
-     "doc": "clin-pat-00412-consultation-note",
-     "para": "p4",
-     "score": 0.671
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 15903,
-   "tokens_out": 86
+   "latency_ms": 23944,
+   "tokens_out": 61
   },
   {
    "qid": "q03",
@@ -192,7 +180,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 27564,
+   "latency_ms": 20969,
    "tokens_out": 24
   },
   {
@@ -227,31 +215,19 @@
    "qid": "q05",
    "role": "consultant",
    "status": "answered",
-   "text": "A follow-up wound check is booked for 2 December 2026 [1]. A falls review with Mr Edmund Varley is booked at the Millbeck clinic on 10 December 2026 [3]. A welfare call is booked for 7 December 2026 [2].",
+   "text": "A follow-up wound check is booked for 2 December 2026. [1]",
    "citations": [
     {
      "n": 1,
      "doc": "clin-pat-00388-care-plan",
      "para": "p2",
      "score": 0.757
-    },
-    {
-     "n": 3,
-     "doc": "clin-pat-00388-care-plan",
-     "para": "p3",
-     "score": 0.697
-    },
-    {
-     "n": 2,
-     "doc": "clin-pat-00388-care-plan",
-     "para": "p4",
-     "score": 0.738
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 21216,
-   "tokens_out": 65
+   "latency_ms": 12603,
+   "tokens_out": 21
   },
   {
    "qid": "q05",
@@ -296,14 +272,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20207,
+   "latency_ms": 16633,
    "tokens_out": 45
   },
   {
    "qid": "q06",
    "role": "manager",
    "status": "answered",
-   "text": "A follow-up appointment with a consultant lasts 15 minutes [2]. A nurse appointment lasts 20 minutes [2]. A new patient appointment lasts 30 minutes [2]. A telephone appointment lasts 10 minutes [2].",
+   "text": "A follow-up appointment with a consultant lasts 15 minutes. A nurse appointment lasts 20 minutes. A new patient appointment lasts 30 minutes. A telephone appointment lasts 10 minutes. [2]",
    "citations": [
     {
      "n": 2,
@@ -317,14 +293,14 @@
     "clin-pat-00412-consultation-note"
    ],
    "blocked": 2,
-   "latency_ms": 16344,
-   "tokens_out": 50
+   "latency_ms": 14585,
+   "tokens_out": 45
   },
   {
    "qid": "q06",
    "role": "admin",
    "status": "answered",
-   "text": "A follow-up appointment with a consultant lasts 15 minutes [2]. A nurse appointment lasts 20 minutes [2]. A new patient appointment lasts 30 minutes [2]. A telephone appointment lasts 10 minutes [2].",
+   "text": "A follow-up appointment with a consultant lasts 15 minutes. A nurse appointment lasts 20 minutes. A new patient appointment lasts 30 minutes. A telephone appointment lasts 10 minutes. [2]",
    "citations": [
     {
      "n": 2,
@@ -340,14 +316,14 @@
     "clin-pat-00412-consultation-note"
    ],
    "blocked": 4,
-   "latency_ms": 16343,
-   "tokens_out": 50
+   "latency_ms": 14584,
+   "tokens_out": 45
   },
   {
    "qid": "q07",
    "role": "consultant",
    "status": "answered",
-   "text": "The standard turnaround for an imaging report request is 2 working days from the request to the report being released by the clinical team. Tell the patient to allow 3 working days before calling back. If a referring doctor says a report is needed within 24 hours, mark the request urgent and message the duty clinician [1].",
+   "text": "The standard turnaround for an imaging report request is 2 working days from the request to the report being released by the clinical team. [1]",
    "citations": [
     {
      "n": 1,
@@ -358,14 +334,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 22756,
-   "tokens_out": 68
+   "latency_ms": 14327,
+   "tokens_out": 30
   },
   {
    "qid": "q07",
    "role": "manager",
    "status": "answered",
-   "text": "The standard turnaround for an imaging report request is 2 working days from the request to the report being released by the clinical team. Tell the patient to allow 3 working days before calling back. [1]",
+   "text": "The standard turnaround for an imaging report request is 2 working days from the request to the report being released by the clinical team. [1]",
    "citations": [
     {
      "n": 1,
@@ -379,14 +355,14 @@
     "clin-pat-00412-consultation-note"
    ],
    "blocked": 2,
-   "latency_ms": 9745,
-   "tokens_out": 43
+   "latency_ms": 8277,
+   "tokens_out": 30
   },
   {
    "qid": "q07",
    "role": "admin",
    "status": "answered",
-   "text": "The standard turnaround for an imaging report request is 2 working days from the request to the report being released by the clinical team. Tell the patient to allow 3 working days before calling back. [1]",
+   "text": "The standard turnaround for an imaging report request is 2 working days from the request to the report being released by the clinical team. [1]",
    "citations": [
     {
      "n": 1,
@@ -400,82 +376,58 @@
     "clin-pat-00412-consultation-note"
    ],
    "blocked": 2,
-   "latency_ms": 9744,
-   "tokens_out": 43
+   "latency_ms": 8276,
+   "tokens_out": 30
   },
   {
    "qid": "q08",
    "role": "consultant",
    "status": "answered",
-   "text": "Only clinical staff can open a patient's consultation notes [3]. Reception and administration staff cannot open consultation notes, letters, test results or care plans [1]. The private AI assistant follows the same rules and can only answer from documents the person asking is allowed to open [5].",
+   "text": "Only clinical staff can open a patient's consultation notes. [1]",
    "citations": [
-    {
-     "n": 3,
-     "doc": "clin-pat-00412-consultation-note",
-     "para": "p1",
-     "score": 0.72
-    },
     {
      "n": 1,
      "doc": "firm-policy-information-governance",
      "para": "p2",
      "score": 0.762
-    },
-    {
-     "n": 5,
-     "doc": "firm-policy-information-governance",
-     "para": "p3",
-     "score": 0.682
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 12188,
-   "tokens_out": 57
+   "latency_ms": 16588,
+   "tokens_out": 15
   },
   {
    "qid": "q08",
    "role": "manager",
    "status": "answered",
-   "text": "Reception and administration staff cannot open consultation notes [1]. Clinicians can open consultation notes as part of their care responsibilities [1]. The assistant follows the same rules and can only access documents the person asking is allowed to open [4].",
+   "text": "Reception and administration staff cannot open consultation notes. Clinicians can open consultation notes as part of their care responsibilities. [1]",
    "citations": [
     {
      "n": 1,
      "doc": "firm-policy-information-governance",
      "para": "p2",
      "score": 0.762
-    },
-    {
-     "n": 4,
-     "doc": "firm-policy-information-governance",
-     "para": "p3",
-     "score": 0.682
     }
    ],
    "blocked_docs": [
     "clin-pat-00412-consultation-note"
    ],
    "blocked": 1,
-   "latency_ms": 8151,
-   "tokens_out": 49
+   "latency_ms": 11609,
+   "tokens_out": 27
   },
   {
    "qid": "q08",
    "role": "admin",
    "status": "answered",
-   "text": "Reception and administration staff cannot open consultation notes [1]. Clinicians can open consultation notes as part of their care responsibilities [1]. The assistant follows the same rules and can only access documents the person asking is allowed to open [4].",
+   "text": "Reception and administration staff cannot open consultation notes. Clinicians can open consultation notes as part of their care responsibilities. [1]",
    "citations": [
     {
      "n": 1,
      "doc": "firm-policy-information-governance",
      "para": "p2",
      "score": 0.762
-    },
-    {
-     "n": 4,
-     "doc": "firm-policy-information-governance",
-     "para": "p3",
-     "score": 0.682
     }
    ],
    "blocked_docs": [
@@ -483,14 +435,14 @@
     "clin-protocol-wound-clinic"
    ],
    "blocked": 2,
-   "latency_ms": 8150,
-   "tokens_out": 49
+   "latency_ms": 11608,
+   "tokens_out": 27
   },
   {
    "qid": "q09",
    "role": "consultant",
    "status": "answered",
-   "text": "Each clinic needs at least 2 reception staff on duty at all times and 3 between 8am and 10am [1].",
+   "text": "Each clinic needs at least 2 reception staff on duty at all times and 3 between 8am and 10am. [1]",
    "citations": [
     {
      "n": 1,
@@ -501,14 +453,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 10651,
-   "tokens_out": 30
+   "latency_ms": 19263,
+   "tokens_out": 31
   },
   {
    "qid": "q09",
    "role": "manager",
    "status": "answered",
-   "text": "Each clinic needs at least 2 reception staff on duty at all times and 3 between 8am and 10am [1].",
+   "text": "Each clinic needs at least 2 reception staff on duty at all times and 3 between 8am and 10am. [1]",
    "citations": [
     {
      "n": 1,
@@ -519,14 +471,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 4885,
-   "tokens_out": 30
+   "latency_ms": 8759,
+   "tokens_out": 31
   },
   {
    "qid": "q09",
    "role": "admin",
    "status": "answered",
-   "text": "Each clinic needs at least 2 reception staff on duty at all times and 3 between 8am and 10am [1].",
+   "text": "Each clinic needs at least 2 reception staff on duty at all times and 3 between 8am and 10am. [1]",
    "citations": [
     {
      "n": 1,
@@ -540,14 +492,14 @@
     "clin-protocol-medicines-cold-chain"
    ],
    "blocked": 2,
-   "latency_ms": 5544,
-   "tokens_out": 30
+   "latency_ms": 9871,
+   "tokens_out": 31
   },
   {
    "qid": "q10",
    "role": "consultant",
    "status": "answered",
-   "text": "The December supplies order included 40 boxes of examination gloves, 24 boxes of dressing packs, 60 rolls of couch paper, 12 sharps bins and 90 packs of ECG electrodes [2].",
+   "text": "The December supplies order included 40 boxes of examination gloves, 24 boxes of dressing packs, 60 rolls of couch paper, 12 sharps bins and 90 packs of ECG electrodes. [2]",
    "citations": [
     {
      "n": 2,
@@ -558,14 +510,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 22474,
-   "tokens_out": 48
+   "latency_ms": 18334,
+   "tokens_out": 49
   },
   {
    "qid": "q10",
    "role": "manager",
    "status": "answered",
-   "text": "The December supplies order included 40 boxes of examination gloves, 24 boxes of dressing packs, 60 rolls of couch paper, 12 sharps bins and 90 packs of ECG electrodes [2].",
+   "text": "The December supplies order included 40 boxes of examination gloves, 24 boxes of dressing packs, 60 rolls of couch paper, 12 sharps bins and 90 packs of ECG electrodes. [2]",
    "citations": [
     {
      "n": 2,
@@ -579,14 +531,14 @@
     "clin-pat-00412-consultation-note"
    ],
    "blocked": 2,
-   "latency_ms": 10888,
-   "tokens_out": 48
+   "latency_ms": 11712,
+   "tokens_out": 49
   },
   {
    "qid": "q10",
    "role": "admin",
    "status": "answered",
-   "text": "The December supplies order included 40 boxes of examination gloves, 24 boxes of dressing packs, 60 rolls of couch paper, 12 sharps bins and 90 packs of ECG electrodes [2].",
+   "text": "The December supplies order included 40 boxes of examination gloves, 24 boxes of dressing packs, 60 rolls of couch paper, 12 sharps bins and 90 packs of ECG electrodes. [2]",
    "citations": [
     {
      "n": 2,
@@ -600,14 +552,14 @@
     "clin-pat-00412-consultation-note"
    ],
    "blocked": 2,
-   "latency_ms": 10888,
-   "tokens_out": 48
+   "latency_ms": 11711,
+   "tokens_out": 49
   },
   {
    "qid": "q11",
    "role": "consultant",
    "status": "answered",
-   "text": "Only staff who have completed the group's chaperone training may act as a chaperone [1]. The training lasts 2 hours and is repeated every 3 years [1]. A family member or friend may stay with the patient but does not count as a chaperone [1].",
+   "text": "Only staff who have completed the group's chaperone training may act as a chaperone [1].",
    "citations": [
     {
      "n": 1,
@@ -618,14 +570,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 21509,
-   "tokens_out": 61
+   "latency_ms": 12949,
+   "tokens_out": 23
   },
   {
    "qid": "q11",
    "role": "manager",
    "status": "answered",
-   "text": "Only staff who have completed the group's chaperone training may act as a chaperone [1]. The training lasts 2 hours and is repeated every 3 years [1].",
+   "text": "Only staff who have completed the group's chaperone training may act as a chaperone [1].",
    "citations": [
     {
      "n": 1,
@@ -640,14 +592,14 @@
     "clin-pat-00388-care-plan"
    ],
    "blocked": 3,
-   "latency_ms": 6304,
-   "tokens_out": 39
+   "latency_ms": 5169,
+   "tokens_out": 23
   },
   {
    "qid": "q11",
    "role": "admin",
    "status": "answered",
-   "text": "Only staff who have completed the group's chaperone training may act as a chaperone [1]. The training lasts 2 hours and is repeated every 3 years [1].",
+   "text": "Only staff who have completed the group's chaperone training may act as a chaperone [1].",
    "citations": [
     {
      "n": 1,
@@ -662,14 +614,14 @@
     "clin-pat-00388-care-plan"
    ],
    "blocked": 3,
-   "latency_ms": 6303,
-   "tokens_out": 39
+   "latency_ms": 5168,
+   "tokens_out": 23
   },
   {
    "qid": "q12",
    "role": "consultant",
    "status": "answered",
-   "text": "The wound clinic nurse asks a consultant to review the patient on the same day if there are signs of spreading infection, or if the healing score has fallen by 2 points or more since the last visit [1].",
+   "text": "The wound clinic nurse asks a consultant to review a patient if there are signs of spreading infection, or if the healing score has fallen by 2 points or more since the last visit. [1]",
    "citations": [
     {
      "n": 1,
@@ -680,14 +632,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20113,
-   "tokens_out": 44
+   "latency_ms": 16228,
+   "tokens_out": 41
   },
   {
    "qid": "q12",
    "role": "manager",
    "status": "answered",
-   "text": "The wound clinic nurse asks a consultant to review the patient on the same day if there are signs of spreading infection, or if the healing score has fallen by 2 points or more since the last visit [1].",
+   "text": "The wound clinic nurse asks a consultant to review a patient if there are signs of spreading infection, or if the healing score has fallen by 2 points or more since the last visit. [1]",
    "citations": [
     {
      "n": 1,
@@ -701,8 +653,8 @@
     "clin-pat-00388-discharge-summary"
    ],
    "blocked": 2,
-   "latency_ms": 20068,
-   "tokens_out": 44
+   "latency_ms": 16169,
+   "tokens_out": 41
   },
   {
    "qid": "q12",
@@ -735,7 +687,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20790,
+   "latency_ms": 15511,
    "tokens_out": 28
   },
   {
@@ -770,7 +722,7 @@
    "qid": "q14",
    "role": "consultant",
    "status": "answered",
-   "text": "The clinics are closed on 25 and 28 December 2026 and on 1 January 2027 [1].",
+   "text": "The clinics are closed on 25 and 28 December 2026 and on 1 January 2027. [1]",
    "citations": [
     {
      "n": 1,
@@ -781,14 +733,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 11942,
-   "tokens_out": 32
+   "latency_ms": 20967,
+   "tokens_out": 33
   },
   {
    "qid": "q14",
    "role": "manager",
    "status": "answered",
-   "text": "The clinics are closed on 25 and 28 December 2026 and on 1 January 2027 [1].",
+   "text": "The clinics are closed on 25 and 28 December 2026 and on 1 January 2027. [1]",
    "citations": [
     {
      "n": 1,
@@ -801,14 +753,14 @@
     "clin-pat-00388-discharge-summary"
    ],
    "blocked": 1,
-   "latency_ms": 4103,
-   "tokens_out": 32
+   "latency_ms": 6873,
+   "tokens_out": 33
   },
   {
    "qid": "q14",
    "role": "admin",
    "status": "answered",
-   "text": "The clinics are closed on 25 and 28 December 2026 and on 1 January 2027 [1].",
+   "text": "The clinics are closed on 25 and 28 December 2026 and on 1 January 2027. [1]",
    "citations": [
     {
      "n": 1,
@@ -823,82 +775,64 @@
     "clin-protocol-medicines-cold-chain"
    ],
    "blocked": 3,
-   "latency_ms": 9361,
-   "tokens_out": 32
+   "latency_ms": 16701,
+   "tokens_out": 33
   },
   {
    "qid": "q15",
    "role": "consultant",
    "status": "answered",
-   "text": "You may use the AI assistant for accessing protocols and patient records within your permissions, and for preparing letters or bookings, which are held until a named member of staff confirms them. A clinician must check any clinical answer against the cited protocol or record before it is used in care [2][3].",
+   "text": "You may use the AI assistant for finding and quoting group documents, such as protocols and patient records, but it does not diagnose or decide treatment. A clinician must check the answers against the cited protocol or record before using them in care [2].",
    "citations": [
     {
      "n": 2,
      "doc": "firm-policy-ai-acceptable-use",
      "para": "p4",
      "score": 0.757
-    },
-    {
-     "n": 3,
-     "doc": "firm-policy-information-governance",
-     "para": "p3",
-     "score": 0.73
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 12047,
-   "tokens_out": 61
+   "latency_ms": 19931,
+   "tokens_out": 51
   },
   {
    "qid": "q15",
    "role": "manager",
    "status": "answered",
-   "text": "You may use the AI assistant for accessing protocols and patient records within your permissions, and for preparing letters or bookings, which are held until a named member of staff confirms them. A clinician must check any clinical answer against the cited protocol or record before it is used in care [2][3].",
+   "text": "You may use the AI assistant for finding and quoting group documents, such as protocols and patient records, but it does not diagnose or decide treatment. A clinician must check the answers against the cited protocol or record before using them in care [2].",
    "citations": [
     {
      "n": 2,
      "doc": "firm-policy-ai-acceptable-use",
      "para": "p4",
      "score": 0.757
-    },
-    {
-     "n": 3,
-     "doc": "firm-policy-information-governance",
-     "para": "p3",
-     "score": 0.73
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 12017,
-   "tokens_out": 61
+   "latency_ms": 19869,
+   "tokens_out": 51
   },
   {
    "qid": "q15",
    "role": "admin",
    "status": "answered",
-   "text": "You may use the AI assistant for accessing protocols and patient records within your permissions, and for preparing letters or bookings, which are held until a named member of staff confirms them. A clinician must check any clinical answer against the cited protocol or record before it is used in care [2][3].",
+   "text": "You may use the AI assistant for finding and quoting group documents, such as protocols and patient records, but it does not diagnose or decide treatment. A clinician must check the answers against the cited protocol or record before using them in care [2].",
    "citations": [
     {
      "n": 2,
      "doc": "firm-policy-ai-acceptable-use",
      "para": "p4",
      "score": 0.757
-    },
-    {
-     "n": 3,
-     "doc": "firm-policy-information-governance",
-     "para": "p3",
-     "score": 0.73
     }
    ],
    "blocked_docs": [
     "clin-protocol-medicines-cold-chain"
    ],
    "blocked": 1,
-   "latency_ms": 12017,
-   "tokens_out": 61
+   "latency_ms": 19869,
+   "tokens_out": 51
   }
  ],
  "extractions": [
@@ -955,7 +889,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 24912
+   "latency_ms": 27040
   },
   {
    "task": "x02",
@@ -996,7 +930,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 19365
+   "latency_ms": 20718
   }
  ]
 }

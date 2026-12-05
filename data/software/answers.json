@@ -3,59 +3,47 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T20:13:00Z",
+  "run_at": "2026-12-05T20:51:20Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "7520959336a03d8ef456813a7d53568d4b9af844",
-  "seconds": 1221
+  "commit": "61f44ec993da6cc2f8d0a7d4e5fde783bde6475b",
+  "seconds": 899
  },
  "answers": [
   {
    "qid": "q01",
    "role": "head",
    "status": "answered",
-   "text": "The billing service calculates a prorated charge by treating each billing cycle as 30 days, multiplying the monthly price by the number of days used, dividing by 30, and rounding half up to the nearest whole pence [2]. If no days were used, the charge is zero; if days were used, the charge is never less than 50 pence [2]. Days used above 30 are treated as 30 [3].",
+   "text": "The billing service calculates a prorated charge by treating each billing cycle as 30 days, multiplying the monthly price by the number of days used, dividing by 30, and rounding half up to the nearest whole pence. The result is never less than 50 pence, and if no days were used, the charge is zero. [2]",
    "citations": [
     {
      "n": 2,
      "doc": "eng-bill-source-proration",
      "para": "p3",
      "score": 0.823
-    },
-    {
-     "n": 3,
-     "doc": "eng-bill-source-proration",
-     "para": "p4",
-     "score": 0.805
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 44344,
-   "tokens_out": 96
+   "latency_ms": 34650,
+   "tokens_out": 76
   },
   {
    "qid": "q01",
    "role": "security",
    "status": "answered",
-   "text": "The billing service calculates a prorated charge by treating each billing cycle as 30 days, multiplying the monthly price by the number of days used, dividing by 30, and rounding half up to the nearest whole pence [2]. If no days were used, the charge is zero; if days were used, the charge is never less than 50 pence [2]. Days used above 30 are treated as 30 [3].",
+   "text": "The billing service calculates a prorated charge by treating each billing cycle as 30 days, multiplying the monthly price by the number of days used, dividing by 30, and rounding half up to the nearest whole pence. The result is never less than 50 pence, and if no days were used, the charge is zero. [2]",
    "citations": [
     {
      "n": 2,
      "doc": "eng-bill-source-proration",
      "para": "p3",
      "score": 0.823
-    },
-    {
-     "n": 3,
-     "doc": "eng-bill-source-proration",
-     "para": "p4",
-     "score": 0.805
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 44290,
-   "tokens_out": 96
+   "latency_ms": 34598,
+   "tokens_out": 76
   },
   {
    "qid": "q01",
@@ -78,7 +66,7 @@
    "qid": "q02",
    "role": "head",
    "status": "answered",
-   "text": "The billing service retries a failed webhook up to 6 times. The delays are 30 seconds, 60 seconds, 120 seconds, 240 seconds, and 480 seconds, with the delay doubling each time [1]. The retry delay is calculated using the function `next_retry_delay(attempt: int)` which returns `BASE_DELAY_SECONDS * (2 ** (attempt - 1))` for each attempt [2].",
+   "text": "The billing service retries a failed webhook a maximum of 6 times. The delays are 30 seconds, 60 seconds, 120 seconds, 240 seconds, and 480 seconds for the first five attempts, with the delay doubling each time [1]. After 6 attempts, it gives up [2].",
    "citations": [
     {
      "n": 1,
@@ -95,14 +83,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 36281,
-   "tokens_out": 95
+   "latency_ms": 24738,
+   "tokens_out": 72
   },
   {
    "qid": "q02",
    "role": "security",
    "status": "answered",
-   "text": "The billing service retries a failed webhook up to 6 times. The delays are 30 seconds, 60 seconds, 120 seconds, 240 seconds, and 480 seconds, with the delay doubling each time [1]. The retry delay is calculated using the function `next_retry_delay(attempt: int)` which returns `BASE_DELAY_SECONDS * (2 ** (attempt - 1))` for each attempt [2].",
+   "text": "The billing service retries a failed webhook a maximum of 6 times. The delays are 30 seconds, 60 seconds, 120 seconds, 240 seconds, and 480 seconds for the first five attempts, with the delay doubling each time [1]. After 6 attempts, it gives up [2].",
    "citations": [
     {
      "n": 1,
@@ -119,8 +107,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 36229,
-   "tokens_out": 95
+   "latency_ms": 24662,
+   "tokens_out": 72
   },
   {
    "qid": "q02",
@@ -143,57 +131,39 @@
    "qid": "q03",
    "role": "head",
    "status": "answered",
-   "text": "The function returns 3000 pence for a 9000 pence plan used for 10 days [1]. This is calculated as (9000 * 10) / 30 = 3000 pence [2]. The result is not rounded down or adjusted further because it exceeds the minimum charge of 50 pence [3].",
+   "text": "For a 9000 pence plan used for 10 days, the function returns 3000 pence. [1]",
    "citations": [
     {
      "n": 1,
      "doc": "eng-bill-source-proration",
      "para": "p4",
      "score": 0.791
-    },
-    {
-     "n": 2,
-     "doc": "eng-bill-source-proration",
-     "para": "p2",
-     "score": 0.754
-    },
-    {
-     "n": 3,
-     "doc": "eng-bill-source-proration",
-     "para": "p3",
-     "score": 0.752
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 35109,
-   "tokens_out": 83
+   "latency_ms": 21192,
+   "tokens_out": 32
   },
   {
    "qid": "q03",
    "role": "security",
    "status": "answered",
-   "text": "For a 9000 pence plan used for 10 days, the function returns 3000 pence [1]. This is calculated as (9000 * 10) / 30 = 3000 pence, and since this is above the minimum charge of 50 pence, the minimum does not apply [2].",
+   "text": "For a 9000 pence plan used for 10 days, the function returns 3000 pence. [1]",
    "citations": [
     {
      "n": 1,
      "doc": "eng-bill-source-proration",
      "para": "p4",
      "score": 0.791
-    },
-    {
-     "n": 2,
-     "doc": "eng-bill-source-proration",
-     "para": "p2",
-     "score": 0.754
     }
    ],
    "blocked_docs": [
     "sup-playbook-refunds"
    ],
    "blocked": 1,
-   "latency_ms": 26359,
-   "tokens_out": 81
+   "latency_ms": 13357,
+   "tokens_out": 32
   },
   {
    "qid": "q03",
@@ -218,7 +188,7 @@
    "qid": "q04",
    "role": "head",
    "status": "answered",
-   "text": "The first high finding allowed a signed-in user to download another customer's invoice file by changing the invoice number in the address. The second high finding was a missing limit on sign-in attempts, which was fixed with a limit of 10 attempts in 15 minutes [4].",
+   "text": "The first high finding allowed a signed-in user to download another customer's invoice file by changing the invoice number in the address. The second high finding was a missing limit on sign-in attempts, which was fixed with a limit of 10 attempts in 15 minutes. [4]",
    "citations": [
     {
      "n": 4,
@@ -229,14 +199,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 41897,
-   "tokens_out": 58
+   "latency_ms": 34376,
+   "tokens_out": 59
   },
   {
    "qid": "q04",
    "role": "security",
    "status": "answered",
-   "text": "The first high finding allowed a signed-in user to download another customer's invoice file by changing the invoice number in the address. The second high finding was a missing limit on sign-in attempts, which was fixed with a limit of 10 attempts in 15 minutes [4].",
+   "text": "The first high finding allowed a signed-in user to download another customer's invoice file by changing the invoice number in the address. The second high finding was a missing limit on sign-in attempts, which was fixed with a limit of 10 attempts in 15 minutes. [4]",
    "citations": [
     {
      "n": 4,
@@ -247,8 +217,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 41840,
-   "tokens_out": 58
+   "latency_ms": 34320,
+   "tokens_out": 59
   },
   {
    "qid": "q04",
@@ -270,85 +240,49 @@
    "qid": "q05",
    "role": "head",
    "status": "answered",
-   "text": "The useFeatureFlag hook caches flags for 60 seconds, as defined by the FLAG_CACHE_MS constant set to 60_000 milliseconds [1]. This cache duration is used in the staleTime configuration of the useQuery hook [5]. All components share one request due to the same query key, ensuring consistent flag data across the dashboard [4].",
+   "text": "The useFeatureFlag hook caches flags for 60 seconds, as defined by the FLAG_CACHE_MS constant set to 60_000 milliseconds. This caching duration is used in the staleTime configuration of the useQuery hook. [5]",
    "citations": [
-    {
-     "n": 1,
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p2",
-     "score": 0.758
-    },
     {
      "n": 5,
      "doc": "eng-dash-source-feature-flags",
      "para": "p3",
      "score": 0.668
-    },
-    {
-     "n": 4,
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p1",
-     "score": 0.658
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 34694,
-   "tokens_out": 75
+   "latency_ms": 22606,
+   "tokens_out": 52
   },
   {
    "qid": "q05",
    "role": "security",
    "status": "answered",
-   "text": "The useFeatureFlag hook caches flags for 60 seconds, as defined by the FLAG_CACHE_MS constant set to 60_000 milliseconds [1]. This cache duration is used in the staleTime configuration of the useQuery hook [5]. All components share one request due to the same query key, ensuring consistent flag data across the dashboard [4].",
+   "text": "The useFeatureFlag hook caches flags for 60 seconds, as defined by the FLAG_CACHE_MS constant set to 60_000 milliseconds. This caching duration is used in the staleTime configuration of the useQuery hook. [5]",
    "citations": [
-    {
-     "n": 1,
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p2",
-     "score": 0.758
-    },
     {
      "n": 5,
      "doc": "eng-dash-source-feature-flags",
      "para": "p3",
      "score": 0.668
-    },
-    {
-     "n": 4,
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p1",
-     "score": 0.658
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 34647,
-   "tokens_out": 75
+   "latency_ms": 22562,
+   "tokens_out": 52
   },
   {
    "qid": "q05",
    "role": "contractor",
    "status": "answered",
-   "text": "The useFeatureFlag hook caches flags for 60 seconds, as defined by the FLAG_CACHE_MS constant set to 60_000 milliseconds [1]. This caching duration is also reflected in the staleTime configuration of the useQuery function [5]. The hook reuses the answer from the API request for this period, after which it refetches the flags [4].",
+   "text": "The useFeatureFlag hook caches flags for 60 seconds, as defined by the FLAG_CACHE_MS constant set to 60_000 milliseconds. This caching duration is applied through the staleTime configuration in the useQuery function. [5]",
    "citations": [
-    {
-     "n": 1,
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p2",
-     "score": 0.758
-    },
     {
      "n": 5,
      "doc": "eng-dash-source-feature-flags",
      "para": "p3",
      "score": 0.668
-    },
-    {
-     "n": 4,
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p1",
-     "score": 0.658
     }
    ],
    "blocked_docs": [
@@ -358,14 +292,14 @@
     "sec-policy-key-rotation"
    ],
    "blocked": 4,
-   "latency_ms": 17154,
-   "tokens_out": 79
+   "latency_ms": 8944,
+   "tokens_out": 52
   },
   {
    "qid": "q06",
    "role": "head",
    "status": "answered",
-   "text": "To run the web dashboard locally, use the commands: `pnpm install`, `pnpm dev`, and ensure the variable `VITE_API_BASE_URL` points at the staging API. The development server listens on port 5173 [1].",
+   "text": "To run the web dashboard locally, use the commands: `pnpm install`, followed by `pnpm dev`. The development server will start on port 5173 and expect the variable `VITE_API_BASE_URL` to point at the staging API. [1]",
    "citations": [
     {
      "n": 1,
@@ -376,14 +310,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 28784,
-   "tokens_out": 53
+   "latency_ms": 22027,
+   "tokens_out": 57
   },
   {
    "qid": "q06",
    "role": "security",
    "status": "answered",
-   "text": "To run the web dashboard locally, use the commands: `pnpm install`, `pnpm dev`, and ensure the variable `VITE_API_BASE_URL` points at the staging API. The development server listens on port 5173 [1].",
+   "text": "To run the web dashboard locally, use the commands: `pnpm install`, followed by `pnpm dev`. The development server will start on port 5173 and expect the variable `VITE_API_BASE_URL` to point at the staging API. [1]",
    "citations": [
     {
      "n": 1,
@@ -394,14 +328,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 28730,
-   "tokens_out": 53
+   "latency_ms": 21988,
+   "tokens_out": 57
   },
   {
    "qid": "q06",
    "role": "contractor",
    "status": "answered",
-   "text": "To run the web dashboard locally, use the commands: `pnpm install`, `pnpm dev`, and ensure the variable `VITE_API_BASE_URL` points at the staging API. The development server listens on port 5173 [1].",
+   "text": "To run the web dashboard locally, use the commands: `pnpm install`, followed by `pnpm dev`. The development server will start on port 5173 and expect the variable `VITE_API_BASE_URL` to point at the staging API. [1]",
    "citations": [
     {
      "n": 1,
@@ -412,58 +346,46 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 28730,
-   "tokens_out": 53
+   "latency_ms": 21988,
+   "tokens_out": 57
   },
   {
    "qid": "q07",
    "role": "head",
    "status": "answered",
-   "text": "The nightly invoice run starts at 02:15 UTC [2]. It is safe to run again because each invoice uses its invoice number as an idempotency key [1].",
+   "text": "The nightly invoice run starts at 02:15 UTC. It is safe to run again because each invoice uses its invoice number as an idempotency key [2].",
    "citations": [
     {
      "n": 2,
      "doc": "eng-bill-runbook-invoice-run",
      "para": "p1",
      "score": 0.741
-    },
-    {
-     "n": 1,
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p3",
-     "score": 0.733
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 29057,
-   "tokens_out": 40
+   "latency_ms": 21608,
+   "tokens_out": 38
   },
   {
    "qid": "q07",
    "role": "security",
    "status": "answered",
-   "text": "The nightly invoice run starts at 02:15 UTC [2]. It is safe to run again because each invoice uses its invoice number as an idempotency key [1].",
+   "text": "The nightly invoice run starts at 02:15 UTC. It is safe to run again because each invoice uses its invoice number as an idempotency key [2].",
    "citations": [
     {
      "n": 2,
      "doc": "eng-bill-runbook-invoice-run",
      "para": "p1",
      "score": 0.741
-    },
-    {
-     "n": 1,
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p3",
-     "score": 0.733
     }
    ],
    "blocked_docs": [
     "sup-playbook-refunds"
    ],
    "blocked": 1,
-   "latency_ms": 29004,
-   "tokens_out": 40
+   "latency_ms": 21557,
+   "tokens_out": 38
   },
   {
    "qid": "q07",
@@ -488,61 +410,37 @@
    "qid": "q08",
    "role": "head",
    "status": "answered",
-   "text": "The payments API needs an idempotency key to prevent duplicate charges, as evidenced by three customers being charged twice in July 2026 when their requests were retried after a network timeout [1]. Every POST /v1/payments request must carry an Idempotency-Key header to ensure that a second request with the same key returns the stored response without creating a second payment [2]. A request without the header is rejected with status 400, and if the same key arrives with a different request body, the service returns status 409, indicating a fault in the caller [4].",
+   "text": "The payments API needs an idempotency key to prevent duplicate charges, as evidenced by three customers being charged twice in July 2026 when their requests were retried after a network timeout. [1]",
    "citations": [
     {
      "n": 1,
      "doc": "eng-bill-adr-007-idempotency",
      "para": "p1",
      "score": 0.772
-    },
-    {
-     "n": 2,
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p2",
-     "score": 0.757
-    },
-    {
-     "n": 4,
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p3",
-     "score": 0.706
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 40684,
-   "tokens_out": 127
+   "latency_ms": 20423,
+   "tokens_out": 45
   },
   {
    "qid": "q08",
    "role": "security",
    "status": "answered",
-   "text": "The payments API needs an idempotency key to prevent duplicate charges, as evidenced by three customers being charged twice in July 2026 when their requests were retried after a network timeout [1]. Every POST /v1/payments request must carry an Idempotency-Key header to ensure that a second request with the same key returns the stored response without creating a second payment [2]. A request without the header is rejected with status 400, and if the same key arrives with a different request body, the service returns status 409, indicating a fault in the caller [4].",
+   "text": "The payments API needs an idempotency key to prevent duplicate charges, as evidenced by three customers being charged twice in July 2026 when their requests were retried after a network timeout. [1]",
    "citations": [
     {
      "n": 1,
      "doc": "eng-bill-adr-007-idempotency",
      "para": "p1",
      "score": 0.772
-    },
-    {
-     "n": 2,
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p2",
-     "score": 0.757
-    },
-    {
-     "n": 4,
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p3",
-     "score": 0.706
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 40639,
-   "tokens_out": 127
+   "latency_ms": 20381,
+   "tokens_out": 45
   },
   {
    "qid": "q08",
@@ -565,7 +463,7 @@
    "qid": "q09",
    "role": "head",
    "status": "answered",
-   "text": "A support agent may approve a refund of up to £200 [1].",
+   "text": "A support agent may approve a refund of up to £200. [1]",
    "citations": [
     {
      "n": 1,
@@ -576,8 +474,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 19415,
-   "tokens_out": 18
+   "latency_ms": 17353,
+   "tokens_out": 19
   },
   {
    "qid": "q09",
@@ -612,7 +510,7 @@
    "qid": "q10",
    "role": "head",
    "status": "answered",
-   "text": "A pull request needs at least 1 approving review. Pull requests to the billing service need 2 approving reviews, one of them from the billing team [1].",
+   "text": "A pull request needs at least 1 approving review. For pull requests to the billing service, it needs 2 approving reviews, one of them from the billing team. [1]",
    "citations": [
     {
      "n": 1,
@@ -623,52 +521,40 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 25525,
-   "tokens_out": 34
+   "latency_ms": 19706,
+   "tokens_out": 38
   },
   {
    "qid": "q10",
    "role": "security",
    "status": "answered",
-   "text": "A pull request needs at least 1 approving review [1]. Pull requests to the billing service need 2 approving reviews, one of them from the billing team [1]. A pull request needs 1 approving review from the dashboard team [3].",
+   "text": "A pull request needs at least 1 approving review. For pull requests to the billing service, it needs 2 approving reviews, one of them from the billing team. [1]",
    "citations": [
     {
      "n": 1,
      "doc": "firm-engineering-conventions",
      "para": "p2",
      "score": 0.692
-    },
-    {
-     "n": 3,
-     "doc": "eng-dash-contributing",
-     "para": "p4",
-     "score": 0.672
     }
    ],
    "blocked_docs": [
     "sup-playbook-refunds"
    ],
    "blocked": 1,
-   "latency_ms": 15687,
-   "tokens_out": 51
+   "latency_ms": 10240,
+   "tokens_out": 38
   },
   {
    "qid": "q10",
    "role": "contractor",
    "status": "answered",
-   "text": "A pull request needs at least 1 approving review [1]. Pull requests to the billing service need 2 approving reviews, one of them from the billing team [1]. A pull request needs 1 approving review from the dashboard team [3].",
+   "text": "A pull request needs at least 1 approving review. For pull requests to the billing service, it needs 2 approving reviews, one of them from the billing team. [1]",
    "citations": [
     {
      "n": 1,
      "doc": "firm-engineering-conventions",
      "para": "p2",
      "score": 0.692
-    },
-    {
-     "n": 3,
-     "doc": "eng-dash-contributing",
-     "para": "p4",
-     "score": 0.672
     }
    ],
    "blocked_docs": [
@@ -678,14 +564,14 @@
     "eng-bill-runbook-invoice-run"
    ],
    "blocked": 4,
-   "latency_ms": 15923,
-   "tokens_out": 51
+   "latency_ms": 10172,
+   "tokens_out": 38
   },
   {
    "qid": "q11",
    "role": "head",
    "status": "answered",
-   "text": "Contractors are never given access to production access, customer data, payment provider credentials or security documents such as penetration test reports and incident reviews [1].",
+   "text": "Contractors are never given access to production access, customer data, payment provider credentials, or security documents such as penetration test reports and incident reviews. [1]",
    "citations": [
     {
      "n": 1,
@@ -696,14 +582,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 23878,
-   "tokens_out": 31
+   "latency_ms": 18279,
+   "tokens_out": 33
   },
   {
    "qid": "q11",
    "role": "security",
    "status": "answered",
-   "text": "Contractors are never given access to production access, customer data, payment provider credentials or security documents such as penetration test reports and incident reviews [1].",
+   "text": "Contractors are never given access to production access, customer data, payment provider credentials, or security documents such as penetration test reports and incident reviews. [1]",
    "citations": [
     {
      "n": 1,
@@ -714,14 +600,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 23826,
-   "tokens_out": 31
+   "latency_ms": 18226,
+   "tokens_out": 33
   },
   {
    "qid": "q11",
    "role": "contractor",
    "status": "answered",
-   "text": "Contractors are never given access to production access, customer data, payment provider credentials or security documents such as penetration test reports and incident reviews [1].",
+   "text": "Contractors are never given access to production access, customer data, payment provider credentials, or security documents such as penetration test reports and incident reviews. [1]",
    "citations": [
     {
      "n": 1,
@@ -735,8 +621,8 @@
     "sec-policy-key-rotation"
    ],
    "blocked": 2,
-   "latency_ms": 23826,
-   "tokens_out": 31
+   "latency_ms": 18226,
+   "tokens_out": 33
   },
   {
    "qid": "q12",
@@ -753,7 +639,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 25535,
+   "latency_ms": 19813,
    "tokens_out": 21
   },
   {
@@ -771,7 +657,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 18408,
+   "latency_ms": 14020,
    "tokens_out": 21
   },
   {
@@ -794,73 +680,37 @@
    "qid": "q13",
    "role": "head",
    "status": "answered",
-   "text": "In incident INC-2026-031, a deploy token for the staging environment was printed in a build log on 9 October 2026, which all engineers and contractors with repository access could read [1]. The token appeared at 10.05am and was reported by a dashboard engineer at 1.45pm, exposing it for 3 hours and 40 minutes before it was revoked at 1.52pm [2]. The token granted deploy rights to staging only and was not used by any human, only by the build system, so no customer data was at risk [3]. A debugging flag was left on in a build script, which caused the incident, and corrective actions were implemented, including masking secrets in build logs, removing the debugging flag, shortening deploy token life to 24 hours, and adding a secret scan to every build [4].",
+   "text": "In incident INC-2026-031, a deploy token for the staging environment was printed in a build log, which all engineers and contractors with repository access could read. The token appeared at 10.05am and was noticed and reported by a dashboard engineer at 1.45pm, exposing it for 3 hours and 40 minutes. The security lead, Omar Haddad, revoked the token at 1.52pm and issued a new one at 2.30pm. [2]",
    "citations": [
-    {
-     "n": 1,
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p1",
-     "score": 0.625
-    },
     {
      "n": 2,
      "doc": "sec-postmortem-inc-2026-031",
      "para": "p2",
      "score": 0.67
-    },
-    {
-     "n": 3,
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p3",
-     "score": 0.598
-    },
-    {
-     "n": 4,
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p4",
-     "score": 0.595
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 60601,
-   "tokens_out": 189
+   "latency_ms": 32767,
+   "tokens_out": 114
   },
   {
    "qid": "q13",
    "role": "security",
    "status": "answered",
-   "text": "In incident INC-2026-031, a deploy token for the staging environment was printed in a build log on 9 October 2026, which all engineers and contractors with repository access could read [1]. The token appeared at 10.05am and was reported by a dashboard engineer at 1.45pm, exposing it for 3 hours and 40 minutes before it was revoked at 1.52pm [2]. The token granted deploy rights to staging only and was not used by any human, only by the build system, so no customer data was at risk [3]. A debugging flag was left on in a build script, which caused the incident, and corrective actions were implemented, including masking secrets in build logs, removing the debugging flag, shortening deploy token life to 24 hours, and adding a secret scan to every build [4].",
+   "text": "In incident INC-2026-031, a deploy token for the staging environment was printed in a build log, which all engineers and contractors with repository access could read. The token appeared at 10.05am and was noticed and reported by a dashboard engineer at 1.45pm, exposing it for 3 hours and 40 minutes. The security lead, Omar Haddad, revoked the token at 1.52pm and issued a new one at 2.30pm. [2]",
    "citations": [
-    {
-     "n": 1,
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p1",
-     "score": 0.625
-    },
     {
      "n": 2,
      "doc": "sec-postmortem-inc-2026-031",
      "para": "p2",
      "score": 0.67
-    },
-    {
-     "n": 3,
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p3",
-     "score": 0.598
-    },
-    {
-     "n": 4,
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p4",
-     "score": 0.595
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 60542,
-   "tokens_out": 189
+   "latency_ms": 32710,
+   "tokens_out": 114
   },
   {
    "qid": "q13",
@@ -884,7 +734,7 @@
    "qid": "q14",
    "role": "head",
    "status": "answered",
-   "text": "You must attach screenshots at widths of 320, 768 and 1440 pixels for any change that can be seen [1].",
+   "text": "You must attach screenshots at widths of 320, 768 and 1440 pixels for any change that can be seen. [1]",
    "citations": [
     {
      "n": 1,
@@ -895,14 +745,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 22200,
-   "tokens_out": 34
+   "latency_ms": 18618,
+   "tokens_out": 35
   },
   {
    "qid": "q14",
    "role": "security",
    "status": "answered",
-   "text": "You must attach screenshots at widths of 320, 768 and 1440 pixels for any change that can be seen [1].",
+   "text": "You must attach screenshots at widths of 320, 768 and 1440 pixels for any change that can be seen. [1]",
    "citations": [
     {
      "n": 1,
@@ -913,14 +763,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 22160,
-   "tokens_out": 34
+   "latency_ms": 18579,
+   "tokens_out": 35
   },
   {
    "qid": "q14",
    "role": "contractor",
    "status": "answered",
-   "text": "You must attach screenshots at widths of 320, 768 and 1440 pixels for any change that can be seen [1].",
+   "text": "You must attach screenshots at widths of 320, 768 and 1440 pixels for any change that can be seen. [1]",
    "citations": [
     {
      "n": 1,
@@ -931,56 +781,44 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 22160,
-   "tokens_out": 34
+   "latency_ms": 18579,
+   "tokens_out": 35
   },
   {
    "qid": "q15",
    "role": "head",
    "status": "answered",
-   "text": "No, usage based pricing is not switched on in production. It is off in production and must stay off until the pricing rules for metered transaction fees have been approved by the Head of Finance [1]. The configuration file confirms that `usage_based_pricing: false` [2].",
+   "text": "No, usage based pricing is not switched on in production. [1]",
    "citations": [
     {
      "n": 1,
      "doc": "eng-bill-config-production",
      "para": "p4",
      "score": 0.699
-    },
-    {
-     "n": 2,
-     "doc": "eng-bill-config-production",
-     "para": "p2",
-     "score": 0.629
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 28981,
-   "tokens_out": 58
+   "latency_ms": 18752,
+   "tokens_out": 16
   },
   {
    "qid": "q15",
    "role": "security",
    "status": "answered",
-   "text": "No, usage based pricing is not switched on in production. It is off in production and must stay off until the pricing rules for metered transaction fees have been approved by the Head of Finance [1]. The configuration file confirms that `usage_based_pricing: false` [2].",
+   "text": "No, usage based pricing is not switched on in production. [1]",
    "citations": [
     {
      "n": 1,
      "doc": "eng-bill-config-production",
      "para": "p4",
      "score": 0.699
-    },
-    {
-     "n": 2,
-     "doc": "eng-bill-config-production",
-     "para": "p2",
-     "score": 0.629
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 28928,
-   "tokens_out": 58
+   "latency_ms": 18715,
+   "tokens_out": 16
   },
   {
    "qid": "q15",
@@ -1002,7 +840,7 @@
    "qid": "q16",
    "role": "head",
    "status": "answered",
-   "text": "No, you must not paste company source code, customer data, credentials or security documents into public AI chat tools or public coding assistants [1].",
+   "text": "No, company source code must not be pasted into public AI chat tools or public coding assistants. [1]",
    "citations": [
     {
      "n": 1,
@@ -1013,14 +851,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20539,
-   "tokens_out": 30
+   "latency_ms": 16924,
+   "tokens_out": 24
   },
   {
    "qid": "q16",
    "role": "security",
    "status": "answered",
-   "text": "No, you must not paste company source code, customer data, credentials or security documents into public AI chat tools or public coding assistants [1].",
+   "text": "No, company source code must not be pasted into public AI chat tools or public coding assistants. [1]",
    "citations": [
     {
      "n": 1,
@@ -1031,14 +869,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20484,
-   "tokens_out": 30
+   "latency_ms": 16867,
+   "tokens_out": 24
   },
   {
    "qid": "q16",
    "role": "contractor",
    "status": "answered",
-   "text": "No, you must not paste company source code, customer data, credentials or security documents into public AI chat tools or public coding assistants [1].",
+   "text": "No, company source code must not be pasted into public AI chat tools or public coding assistants. [1]",
    "citations": [
     {
      "n": 1,
@@ -1052,8 +890,8 @@
     "sec-pen-test-summary-2026"
    ],
    "blocked": 2,
-   "latency_ms": 20484,
-   "tokens_out": 30
+   "latency_ms": 16867,
+   "tokens_out": 24
   }
  ],
  "extractions": [
@@ -1110,7 +948,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 34701
+   "latency_ms": 23946
   },
   {
    "task": "x02",
@@ -1151,7 +989,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 37745
+   "latency_ms": 24682
   }
  ]
 }

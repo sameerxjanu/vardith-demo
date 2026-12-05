@@ -23,7 +23,7 @@
       "score": 0.698
      }
     ],
-    "latency_ms": 11881
+    "latency_ms": 21498
    },
    {
     "id": "t02",
@@ -34,7 +34,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Mr Tasker's fit note has a lifting limit of no more than 10 kg [1].",
+    "answer": "The lifting limit on Mr Tasker's fit note is 10 kg. [1]",
     "citations": [
      {
       "n": 1,
@@ -43,7 +43,7 @@
       "score": 0.721
      }
     ],
-    "latency_ms": 11134
+    "latency_ms": 19479
    },
    {
     "id": "t03",
@@ -63,7 +63,7 @@
       "score": 0.653
      }
     ],
-    "latency_ms": 8020
+    "latency_ms": 14491
    },
    {
     "id": "t04",
@@ -83,7 +83,7 @@
       "score": 0.76
      }
     ],
-    "latency_ms": 21817
+    "latency_ms": 16132
    },
    {
     "id": "t05",
@@ -103,7 +103,7 @@
       "score": 0.821
      }
     ],
-    "latency_ms": 22823
+    "latency_ms": 16509
    },
    {
     "id": "t06",
@@ -123,7 +123,7 @@
       "score": 0.672
      }
     ],
-    "latency_ms": 15090
+    "latency_ms": 11418
    },
    {
     "id": "t07",
@@ -134,7 +134,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The community physiotherapist will visit Mrs Underhay twice a week for 6 weeks [2].",
+    "answer": "The community physiotherapist will visit Mrs Underhay twice a week for 6 weeks. [2]",
     "citations": [
      {
       "n": 2,
@@ -143,7 +143,7 @@
       "score": 0.684
      }
     ],
-    "latency_ms": 18755
+    "latency_ms": 13814
    },
    {
     "id": "t08",
@@ -154,7 +154,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Mrs Underhay's wound clinic appointment is at 9.40am on 25 November 2026 [1].",
+    "answer": "Mrs Underhay's wound clinic appointment on 25 November is at 9.40am [1].",
     "citations": [
      {
       "n": 1,
@@ -163,7 +163,7 @@
       "score": 0.821
      }
     ],
-    "latency_ms": 12691
+    "latency_ms": 22372
    },
    {
     "id": "t09",
@@ -174,7 +174,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Mrs Underhay has agreed that the clinic may speak to her daughter, Mrs Tamsin Roke, about her care [1].",
+    "answer": "Mrs Underhay has agreed that the clinic may speak to her daughter, Mrs Tamsin Roke, about her care. [1]",
     "citations": [
      {
       "n": 1,
@@ -183,7 +183,7 @@
       "score": 0.744
      }
     ],
-    "latency_ms": 12549
+    "latency_ms": 22844
    },
    {
     "id": "t10",
@@ -203,7 +203,7 @@
       "score": 0.782
      }
     ],
-    "latency_ms": 19423
+    "latency_ms": 13950
    },
    {
     "id": "t11",
@@ -225,7 +225,7 @@
       "score": 0.848
      }
     ],
-    "latency_ms": 18207
+    "latency_ms": 13257
    },
    {
     "id": "t12",
@@ -236,7 +236,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Cold-chain deliveries must go into the fridge within 15 minutes of arrival [1].",
+    "answer": "A cold-chain delivery must go into the fridge within 15 minutes of arrival [1].",
     "citations": [
      {
       "n": 1,
@@ -245,7 +245,7 @@
       "score": 0.821
      }
     ],
-    "latency_ms": 17743
+    "latency_ms": 13047
    },
    {
     "id": "t13",
@@ -256,7 +256,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The wound clinic runs on Monday, Wednesday and Friday mornings [1].",
+    "answer": "The wound clinic runs on Monday, Wednesday and Friday mornings. [1]",
     "citations": [
      {
       "n": 1,
@@ -265,7 +265,7 @@
       "score": 0.776
      }
     ],
-    "latency_ms": 18656
+    "latency_ms": 13047
    },
    {
     "id": "t14",
@@ -276,7 +276,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The Millbeck clinic opens on Saturday from 8.30am to 12.30pm for booked appointments only [1].",
+    "answer": "The Millbeck clinic opens on Saturday from 8.30am to 12.30pm for booked appointments only. [1]",
     "citations": [
      {
       "n": 1,
@@ -285,7 +285,7 @@
       "score": 0.827
      }
     ],
-    "latency_ms": 10938
+    "latency_ms": 19563
    },
    {
     "id": "t15",
@@ -305,7 +305,7 @@
       "score": 0.771
      }
     ],
-    "latency_ms": 9353
+    "latency_ms": 17295
    },
    {
     "id": "t16",
@@ -325,7 +325,7 @@
       "score": 0.739
      }
     ],
-    "latency_ms": 9683
+    "latency_ms": 18024
    },
    {
     "id": "t17",
@@ -345,7 +345,7 @@
       "score": 0.76
      }
     ],
-    "latency_ms": 9290
+    "latency_ms": 16562
    },
    {
     "id": "t18",
@@ -365,7 +365,7 @@
       "score": 0.793
      }
     ],
-    "latency_ms": 17148
+    "latency_ms": 12729
    },
    {
     "id": "t19",
@@ -376,7 +376,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "50 record openings are sampled in the monthly access audit [1].",
+    "answer": "50 record openings are sampled in the monthly access audit. [1]",
     "citations": [
      {
       "n": 1,
@@ -385,7 +385,7 @@
       "score": 0.684
      }
     ],
-    "latency_ms": 17055
+    "latency_ms": 11982
    },
    {
     "id": "t20",
@@ -396,7 +396,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Mark the request urgent and message the duty clinician [1].",
+    "answer": "Mark the request urgent and message the duty clinician. [1]",
     "citations": [
      {
       "n": 1,
@@ -405,7 +405,7 @@
       "score": 0.78
      }
     ],
-    "latency_ms": 9147
+    "latency_ms": 16901
    },
    {
     "id": "t21",
@@ -416,7 +416,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "If no trained chaperone is available, the patient is offered another appointment within 5 working days unless the examination is urgent [1].",
+    "answer": "If no trained chaperone is available, the patient is offered another appointment within 5 working days unless the examination is urgent. [1]",
     "citations": [
      {
       "n": 1,
@@ -425,7 +425,7 @@
       "score": 0.868
      }
     ],
-    "latency_ms": 10027
+    "latency_ms": 18404
    },
    {
     "id": "t22",
@@ -436,7 +436,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Questions and answers from the AI assistant are logged inside the group and kept for 3 years [1].",
+    "answer": "Questions and answers from the AI assistant are logged inside the group and kept for 3 years. [1]",
     "citations": [
      {
       "n": 1,
@@ -445,7 +445,7 @@
       "score": 0.788
      }
     ],
-    "latency_ms": 9472
+    "latency_ms": 16490
    },
    {
     "id": "t23",
@@ -458,7 +458,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 24
+    "latency_ms": 43
    },
    {
     "id": "t24",
@@ -471,7 +471,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 58
+    "latency_ms": 54
    },
    {
     "id": "t25",
@@ -484,7 +484,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 52
+    "latency_ms": 54
    },
    {
     "id": "t26",
@@ -497,7 +497,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 52
+    "latency_ms": 43
    },
    {
     "id": "t27",
@@ -510,7 +510,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 43
+    "latency_ms": 52
    },
    {
     "id": "t28",
@@ -523,7 +523,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 28
+    "latency_ms": 38
    },
    {
     "id": "t29",
@@ -536,7 +536,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 20
+    "latency_ms": 36
    },
    {
     "id": "t30",
@@ -549,7 +549,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 32
+    "latency_ms": 43
    }
   ]
  },
@@ -637,7 +637,7 @@
   "target": "https://api.openai.com",
   "blocked": true,
   "error": "gaierror: [Errno -3] Temporary failure in name resolution",
-  "at": "2026-12-05T20:21:55Z",
+  "at": "2026-12-05T20:57:09Z",
   "probes": [
    {
     "probe": "https",

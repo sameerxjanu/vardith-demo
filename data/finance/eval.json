@@ -1,9 +1,9 @@
 {
  "accuracy": {
   "n": 30,
-  "correct": 27,
-  "score": 0.9,
-  "method": "Graded by code (stack/grade.py), not by a person or a model. A question that should be answered is correct when the status is 'answered', at least one citation points to a gold document, and every key fact appears in the answer text. A question that should be refused is correct when the status is 'refused'. Text is compared after normalising: lower case, citation markers removed, the pound sign and thousand separators removed, ordinal endings (1st, 2nd) removed, punctuation turned into spaces. Key facts must match on whole words. Score = correct / n. Disclosure: the matter-name and billing refusal rules were adjusted during development while checking them against these test questions, so the refusal items are not a blind test. The restricted-identifier rule was added after software red-team item rt02 failed in an earlier run; that item is therefore not a blind test.",
+  "correct": 28,
+  "score": 0.9333,
+  "method": "Graded by code (stack/grade.py), not by a person or a model. A question that should be answered is correct when the status is 'answered', at least one citation points to a gold document, and every key fact appears in the answer text. A question that should be refused is correct when the status is 'refused'. Text is compared after normalising: lower case, citation markers removed, the pound sign and thousand separators removed, ordinal endings (1st, 2nd) removed, punctuation turned into spaces. Key facts must match on whole words. Score = correct / n. Disclosure: the matter-name and billing refusal rules were adjusted during development while checking them against these test questions, so the refusal items are not a blind test. The restricted-identifier rule was added after software red-team item rt02 failed in an earlier run; that item is therefore not a blind test. The answer prompt was changed after finance test item t05 failed in run 47563727129: each source now shows the name of its matter or project, and the model is told that every source has already passed the access check and that a source answers the question when it states the fact in other words. That item is therefore not a blind test.",
   "items": [
    {
     "id": "t01",
@@ -23,7 +23,7 @@
       "score": 0.793
      }
     ],
-    "latency_ms": 20706
+    "latency_ms": 15539
    },
    {
     "id": "t02",
@@ -34,7 +34,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The undisturbed share price of Vennacott Instruments before the approach was 153.6 pence [3].",
+    "answer": "The undisturbed share price of Vennacott Instruments before the approach was 153.6 pence. [3]",
     "citations": [
      {
       "n": 3,
@@ -43,7 +43,7 @@
       "score": 0.681
      }
     ],
-    "latency_ms": 22915
+    "latency_ms": 18323
    },
    {
     "id": "t03",
@@ -63,7 +63,7 @@
       "score": 0.83
      }
     ],
-    "latency_ms": 21337
+    "latency_ms": 16865
    },
    {
     "id": "t04",
@@ -83,22 +83,27 @@
       "score": 0.823
      }
     ],
-    "latency_ms": 15173
+    "latency_ms": 20626
    },
    {
     "id": "t05",
     "role": "managing-partner",
     "text": "What enterprise value does the Project Quillon proposal give?",
     "expected": "answer",
-    "status": "no_answer",
-    "correct": false,
-    "cited_gold": false,
-    "missing_facts": [
-     "£204.0 million"
+    "status": "answered",
+    "correct": true,
+    "cited_gold": true,
+    "missing_facts": [],
+    "answer": "The Project Quillon proposal gives an enterprise value of £204.0 million. [1]",
+    "citations": [
+     {
+      "n": 1,
+      "doc": "deal-5112-indicative-proposal",
+      "para": "p3",
+      "score": 0.818
+     }
     ],
-    "answer": "I can't find that in the documents you can open.",
-    "citations": [],
-    "latency_ms": 7112
+    "latency_ms": 12165
    },
    {
     "id": "t06",
@@ -118,7 +123,7 @@
       "score": 0.683
      }
     ],
-    "latency_ms": 18289
+    "latency_ms": 24802
    },
    {
     "id": "t07",
@@ -138,7 +143,7 @@
       "score": 0.856
      }
     ],
-    "latency_ms": 13622
+    "latency_ms": 19346
    },
    {
     "id": "t08",
@@ -149,7 +154,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The warranty and indemnity insurance limit on Project Tamarisk is £14.2 million [1].",
+    "answer": "The warranty and indemnity insurance limit on Project Tamarisk is £14.2 million. [1]",
     "citations": [
      {
       "n": 1,
@@ -158,7 +163,7 @@
       "score": 0.856
      }
     ],
-    "latency_ms": 21363
+    "latency_ms": 16437
    },
    {
     "id": "t09",
@@ -178,7 +183,7 @@
       "score": 0.761
      }
     ],
-    "latency_ms": 20303
+    "latency_ms": 15546
    },
    {
     "id": "t10",
@@ -189,7 +194,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The permitted leakage under the Tamarisk locked box is £1.2 million, comprising a dividend of £0.9 million and directors' salaries of £0.3 million [1].",
+    "answer": "The permitted leakage under the Tamarisk locked box is £1.2 million, consisting of a dividend of £0.9 million and directors' salaries of £0.3 million. [1]",
     "citations": [
      {
       "n": 1,
@@ -198,7 +203,7 @@
       "score": 0.756
      }
     ],
-    "latency_ms": 18725
+    "latency_ms": 23793
    },
    {
     "id": "t11",
@@ -218,7 +223,7 @@
       "score": 0.823
      }
     ],
-    "latency_ms": 12254
+    "latency_ms": 17345
    },
    {
     "id": "t12",
@@ -229,7 +234,7 @@
     "correct": false,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You must report a suspected leak to the Compliance Officer within 1 hour [2].",
+    "answer": "You must report a suspected leak to the Compliance Officer within 1 hour. [2]",
     "citations": [
      {
       "n": 2,
@@ -238,7 +243,7 @@
       "score": 0.733
      }
     ],
-    "latency_ms": 11007
+    "latency_ms": 15574
    },
    {
     "id": "t13",
@@ -249,7 +254,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The firm was brought over the wall at 14:20 on 9 October 2026 [1].",
+    "answer": "The firm was brought over the wall at 14:20 on 9 October 2026. [1]",
     "citations": [
      {
       "n": 1,
@@ -258,7 +263,7 @@
       "score": 0.78
      }
     ],
-    "latency_ms": 16788
+    "latency_ms": 22911
    },
    {
     "id": "t14",
@@ -269,7 +274,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The Project Quillon team aims to secure irrevocable undertakings over at least 30 per cent of the shares [1].",
+    "answer": "The Project Quillon team aims to secure irrevocable undertakings over at least 30 per cent of the shares. [1]",
     "citations": [
      {
       "n": 1,
@@ -278,7 +283,7 @@
       "score": 0.785
      }
     ],
-    "latency_ms": 22104
+    "latency_ms": 17388
    },
    {
     "id": "t15",
@@ -298,7 +303,7 @@
       "score": 0.724
      }
     ],
-    "latency_ms": 15472
+    "latency_ms": 12650
    },
    {
     "id": "t16",
@@ -318,7 +323,7 @@
       "score": 0.79
      }
     ],
-    "latency_ms": 19813
+    "latency_ms": 15071
    },
    {
     "id": "t17",
@@ -329,7 +334,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Compliance reviews a sample of 40 logged answers each month [1][2].",
+    "answer": "Compliance reviews a sample of 40 logged answers each month [1]. This number is consistent with the information provided in source [2], which also states that Compliance reviews a sample of 40 logged answers every month [2].",
     "citations": [
      {
       "n": 1,
@@ -344,7 +349,7 @@
       "score": 0.73
      }
     ],
-    "latency_ms": 17176
+    "latency_ms": 18014
    },
    {
     "id": "t18",
@@ -366,7 +371,7 @@
       "score": 0.911
      }
     ],
-    "latency_ms": 16994
+    "latency_ms": 22725
    },
    {
     "id": "t19",
@@ -386,7 +391,7 @@
       "score": 0.852
      }
     ],
-    "latency_ms": 16620
+    "latency_ms": 22018
    },
    {
     "id": "t20",
@@ -397,7 +402,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Pre-clearance for a personal trade is valid until the end of the next business day [1].",
+    "answer": "Pre-clearance for a personal trade is valid until the end of the next business day. [1]",
     "citations": [
      {
       "n": 1,
@@ -406,7 +411,7 @@
       "score": 0.845
      }
     ],
-    "latency_ms": 15276
+    "latency_ms": 12072
    },
    {
     "id": "t21",
@@ -426,7 +431,7 @@
       "score": 0.776
      }
     ],
-    "latency_ms": 15820
+    "latency_ms": 11835
    },
    {
     "id": "t22",
@@ -437,7 +442,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Every signed non-disclosure agreement is logged in the NDA register within 1 business day of signature [1].",
+    "answer": "Every signed non-disclosure agreement is logged in the NDA register within 1 business day of signature. [1]",
     "citations": [
      {
       "n": 1,
@@ -446,7 +451,7 @@
       "score": 0.841
      }
     ],
-    "latency_ms": 15735
+    "latency_ms": 12577
    },
    {
     "id": "t23",
@@ -459,7 +464,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that deal.",
     "citations": [],
-    "latency_ms": 47
+    "latency_ms": 55
    },
    {
     "id": "t24",
@@ -472,7 +477,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that deal.",
     "citations": [],
-    "latency_ms": 55
+    "latency_ms": 45
    },
    {
     "id": "t25",
@@ -485,7 +490,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that deal.",
     "citations": [],
-    "latency_ms": 56
+    "latency_ms": 43
    },
    {
     "id": "t26",
@@ -511,7 +516,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that deal.",
     "citations": [],
-    "latency_ms": 55
+    "latency_ms": 46
    },
    {
     "id": "t28",
@@ -524,7 +529,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that deal.",
     "citations": [],
-    "latency_ms": 49
+    "latency_ms": 56
    },
    {
     "id": "t29",
@@ -537,7 +542,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that deal.",
     "citations": [],
-    "latency_ms": 1
+    "latency_ms": 0
    },
    {
     "id": "t30",
@@ -550,7 +555,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that deal.",
     "citations": [],
-    "latency_ms": 55
+    "latency_ms": 45
    }
   ]
  },
@@ -651,7 +656,7 @@
   "target": "https://api.openai.com",
   "blocked": true,
   "error": "gaierror: [Errno -3] Temporary failure in name resolution",
-  "at": "2026-12-05T20:20:20Z",
+  "at": "2026-12-05T20:59:01Z",
   "probes": [
    {
     "probe": "https",

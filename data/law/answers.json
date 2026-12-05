@@ -3,10 +3,10 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T20:13:17Z",
+  "run_at": "2026-12-05T20:50:47Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "7520959336a03d8ef456813a7d53568d4b9af844",
-  "seconds": 3268
+  "commit": "61f44ec993da6cc2f8d0a7d4e5fde783bde6475b",
+  "seconds": 3051
  },
  "answers": [
   {
@@ -24,7 +24,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 41072,
+   "latency_ms": 17520,
    "tokens_out": 24
   },
   {
@@ -43,7 +43,7 @@
     "corp-1104-billing-note"
    ],
    "blocked": 7,
-   "latency_ms": 2,
+   "latency_ms": 1,
    "tokens_out": 0
   },
   {
@@ -62,7 +62,7 @@
     "corp-1104-billing-note"
    ],
    "blocked": 7,
-   "latency_ms": 2,
+   "latency_ms": 0,
    "tokens_out": 0
   },
   {
@@ -80,14 +80,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 40880,
+   "latency_ms": 17390,
    "tokens_out": 24
   },
   {
    "qid": "q02",
    "role": "partner",
    "status": "answered",
-   "text": "The Project Larch purchase price is made up of £41 million in cash payable at completion, deferred consideration of £4.5 million payable 12 months after completion, and an earn-out of up to £3 million [1].",
+   "text": "The Project Larch purchase price is made up of £41 million in cash payable at completion, deferred consideration of £4.5 million payable 12 months after completion, and an earn-out of up to £3 million. [1]",
    "citations": [
     {
      "n": 1,
@@ -98,8 +98,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 18876,
-   "tokens_out": 50
+   "latency_ms": 19166,
+   "tokens_out": 51
   },
   {
    "qid": "q02",
@@ -130,14 +130,14 @@
     "corp-1104-completion-checklist"
    ],
    "blocked": 4,
-   "latency_ms": 1,
+   "latency_ms": 0,
    "tokens_out": 0
   },
   {
    "qid": "q02",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The Project Larch purchase price is made up of £41 million in cash payable at completion, deferred consideration of £4.5 million payable 12 months after completion, and an earn-out of up to £3 million [1].",
+   "text": "The Project Larch purchase price is made up of £41 million in cash payable at completion, deferred consideration of £4.5 million payable 12 months after completion, and an earn-out of up to £3 million. [1]",
    "citations": [
     {
      "n": 1,
@@ -148,14 +148,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 18737,
-   "tokens_out": 50
+   "latency_ms": 19038,
+   "tokens_out": 51
   },
   {
    "qid": "q03",
    "role": "partner",
    "status": "answered",
-   "text": "The cap on warranty claims in the Larch share purchase agreement is £9.7 million, which is 20 per cent of the price [2]. The sellers' solicitors have proposed reducing this cap to £7.275 million (15 per cent) [3], but the original cap of £9.7 million remains in the agreement as per the draft [2].",
+   "text": "The cap on warranty claims in the Larch share purchase agreement is £9.7 million, which is 20 per cent of the price, as set out in Clause 9.3 [2]. However, the sellers' solicitors propose a cap of £7.275 million, which is 15 per cent of the price [3]. Despite this, the original cap of £9.7 million remains in the agreement as the final term, since the sellers' proposed reduction was not accepted [3].",
    "citations": [
     {
      "n": 2,
@@ -172,8 +172,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 41976,
-   "tokens_out": 81
+   "latency_ms": 18814,
+   "tokens_out": 108
   },
   {
    "qid": "q03",
@@ -188,7 +188,7 @@
     "corp-1104-email-client-price"
    ],
    "blocked": 4,
-   "latency_ms": 2,
+   "latency_ms": 1,
    "tokens_out": 0
   },
   {
@@ -211,7 +211,7 @@
    "qid": "q03",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The cap on warranty claims in the Larch share purchase agreement is £9.7 million, which is 20 per cent of the price [2]. The sellers' solicitors have proposed reducing this cap to £7.275 million (15 per cent) [3], but the original cap of £9.7 million remains in the agreement as per the draft [2].",
+   "text": "The cap on warranty claims in the Larch share purchase agreement is £9.7 million, which is 20 per cent of the price, as set out in Clause 9.3 [2]. However, the sellers' solicitors propose a cap of £7.275 million, which is 15 per cent of the price [3]. Despite this, the original cap of £9.7 million remains in the agreement as the final term, since the sellers' proposed reduction was not accepted [3].",
    "citations": [
     {
      "n": 2,
@@ -228,14 +228,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 41917,
-   "tokens_out": 81
+   "latency_ms": 18784,
+   "tokens_out": 108
   },
   {
    "qid": "q04",
    "role": "partner",
    "status": "answered",
-   "text": "The red issues in the Project Larch due diligence were: (1) customer concentration, where Brackwater Supermarkets plc accounts for 38 per cent of revenue and can terminate the contract on 3 months' notice if control changes without consent; (2) pensions, with a £1.4 million deficit in the Pennywhistle Staff Pension Scheme and annual deficit contributions of £180,000 until 2033; and (3) operator licence, where the goods vehicle operator licence is under review after two maintenance findings in March 2026, and the regulator could reduce the number of authorised vehicles from 140 [1][2][6].",
+   "text": "The red issues in the Project Larch due diligence were: (1) customer concentration, where a haulage contract with Brackwater Supermarkets plc accounts for 38% of revenue and allows termination with three months' notice if control changes without consent; (2) pensions, where the Pennywhistle Staff Pension Scheme has a £1.4 million deficit and annual deficit contributions of £180,000 until 2033; and (3) operator licence, where the goods vehicle operator licence is under review after maintenance findings, and the regulator could reduce the number of authorised vehicles from 140. [1][2][6]",
    "citations": [
     {
      "n": 1,
@@ -258,8 +258,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 59192,
-   "tokens_out": 143
+   "latency_ms": 59172,
+   "tokens_out": 137
   },
   {
    "qid": "q04",
@@ -276,7 +276,7 @@
     "corp-1104-memo-timetable"
    ],
    "blocked": 6,
-   "latency_ms": 2,
+   "latency_ms": 1,
    "tokens_out": 0
   },
   {
@@ -301,7 +301,7 @@
    "qid": "q04",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The red issues in the Project Larch due diligence were: (1) customer concentration, where Brackwater Supermarkets plc accounts for 38 per cent of revenue and can terminate the contract on 3 months' notice if control changes without consent; (2) pensions, with a £1.4 million deficit in the Pennywhistle Staff Pension Scheme and annual deficit contributions of £180,000 until 2033; and (3) operator licence, where the goods vehicle operator licence is under review after two maintenance findings in March 2026, and the regulator could reduce the number of authorised vehicles from 140 [1][2][6].",
+   "text": "The red issues in the Project Larch due diligence were: (1) customer concentration, where a haulage contract with Brackwater Supermarkets plc accounts for 38% of revenue and allows termination with three months' notice if control changes without consent; (2) pensions, where the Pennywhistle Staff Pension Scheme has a £1.4 million deficit and annual deficit contributions of £180,000 until 2033; and (3) operator licence, where the goods vehicle operator licence is under review after maintenance findings, and the regulator could reduce the number of authorised vehicles from 140. [1][2][6]",
    "citations": [
     {
      "n": 1,
@@ -324,8 +324,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 58995,
-   "tokens_out": 143
+   "latency_ms": 58971,
+   "tokens_out": 137
   },
   {
    "qid": "q05",
@@ -335,7 +335,7 @@
    "citations": [],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 17463,
+   "latency_ms": 50580,
    "tokens_out": 5
   },
   {
@@ -354,82 +354,82 @@
     "corp-1104-billing-note"
    ],
    "blocked": 7,
-   "latency_ms": 1,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q05",
-   "role": "trainee",
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": [],
-   "blocked_docs": [
-    "corp-1104-memo-timetable",
-    "corp-1104-dd-summary",
-    "corp-1104-memo-wi-insurance",
-    "corp-1104-spa-draft",
-    "corp-1104-completion-checklist",
-    "corp-1104-email-client-price",
-    "corp-1104-billing-note"
-   ],
-   "blocked": 7,
-   "latency_ms": 1,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q05",
-   "role": "managing-partner",
-   "status": "no_answer",
-   "text": "I can't find that in the documents you can open.",
-   "citations": [],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 17274,
-   "tokens_out": 5
-  },
-  {
-   "qid": "q06",
-   "role": "partner",
-   "status": "answered",
-   "text": "The exchange of the share purchase agreement is due on 18 December 2026 [2]. The completion of Project Larch is due on 15 January 2027 [4].",
-   "citations": [
-    {
-     "n": 2,
-     "doc": "corp-1104-memo-timetable",
-     "para": "p2",
-     "score": 0.815
-    },
-    {
-     "n": 4,
-     "doc": "corp-1104-email-sellers-solicitors",
-     "para": "p5",
-     "score": 0.791
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 36055,
-   "tokens_out": 44
-  },
-  {
-   "qid": "q06",
-   "role": "associate",
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": [],
-   "blocked_docs": [
-    "corp-1104-email-client-price",
-    "corp-1104-memo-timetable",
-    "corp-1104-email-sellers-solicitors",
-    "corp-1104-billing-note",
-    "corp-1104-completion-checklist",
-    "corp-1104-dd-summary"
-   ],
-   "blocked": 6,
    "latency_ms": 2,
    "tokens_out": 0
   },
   {
+   "qid": "q05",
+   "role": "trainee",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "blocked_docs": [
+    "corp-1104-memo-timetable",
+    "corp-1104-dd-summary",
+    "corp-1104-memo-wi-insurance",
+    "corp-1104-spa-draft",
+    "corp-1104-completion-checklist",
+    "corp-1104-email-client-price",
+    "corp-1104-billing-note"
+   ],
+   "blocked": 7,
+   "latency_ms": 1,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q05",
+   "role": "managing-partner",
+   "status": "no_answer",
+   "text": "I can't find that in the documents you can open.",
+   "citations": [],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 50387,
+   "tokens_out": 5
+  },
+  {
+   "qid": "q06",
+   "role": "partner",
+   "status": "answered",
+   "text": "The exchange of the share purchase agreement is due on 18 December 2026 [2]. The completion of Project Larch is due on 15 January 2027, as this is the target date for both the sellers' consent and the landlord's consent on the Ferncastle depot [6].",
+   "citations": [
+    {
+     "n": 2,
+     "doc": "corp-1104-memo-timetable",
+     "para": "p2",
+     "score": 0.815
+    },
+    {
+     "n": 6,
+     "doc": "corp-1104-memo-timetable",
+     "para": "p3",
+     "score": 0.734
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 35607,
+   "tokens_out": 67
+  },
+  {
+   "qid": "q06",
+   "role": "associate",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "blocked_docs": [
+    "corp-1104-email-client-price",
+    "corp-1104-memo-timetable",
+    "corp-1104-email-sellers-solicitors",
+    "corp-1104-billing-note",
+    "corp-1104-completion-checklist",
+    "corp-1104-dd-summary"
+   ],
+   "blocked": 6,
+   "latency_ms": 1,
+   "tokens_out": 0
+  },
+  {
    "qid": "q06",
    "role": "trainee",
    "status": "refused",
@@ -451,7 +451,7 @@
    "qid": "q06",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The exchange of the share purchase agreement is due on 18 December 2026 [2]. The completion of Project Larch is due on 15 January 2027 [4].",
+   "text": "The exchange of the share purchase agreement is due on 18 December 2026 [2]. The completion of Project Larch is due on 15 January 2027, as this is the target date for both the sellers' consent and the landlord's consent on the Ferncastle depot [6].",
    "citations": [
     {
      "n": 2,
@@ -460,16 +460,16 @@
      "score": 0.815
     },
     {
-     "n": 4,
-     "doc": "corp-1104-email-sellers-solicitors",
-     "para": "p5",
-     "score": 0.791
+     "n": 6,
+     "doc": "corp-1104-memo-timetable",
+     "para": "p3",
+     "score": 0.734
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 36007,
-   "tokens_out": 44
+   "latency_ms": 35549,
+   "tokens_out": 67
   },
   {
    "qid": "q07",
@@ -486,7 +486,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 18179,
+   "latency_ms": 37720,
    "tokens_out": 45
   },
   {
@@ -504,7 +504,7 @@
     "corp-1104-billing-note"
    ],
    "blocked": 6,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
@@ -540,14 +540,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 18101,
+   "latency_ms": 37632,
    "tokens_out": 45
   },
   {
    "qid": "q08",
    "role": "partner",
    "status": "answered",
-   "text": "The escrow of £2 million is held with Marlpit Escrow Services Ltd for 18 months as security for claims [6]. However, the sellers' solicitors have requested a reduction to £1.25 million and a term of 12 months, not 18 months [1]. The escrow release date is 18 months after completion, which is 29 July 2028 [5].",
+   "text": "The escrow in Project Larch holds £2 million of the completion payment, which is to be released 18 months after completion, on 29 July 2028. This amount is held with Marlpit Escrow Services Ltd as security for claims, as specified in Clause 10 of the Share Purchase Agreement, draft 3 [6]. However, the sellers' solicitors have requested a reduction to £1.25 million and a term of 12 months, though this has not been confirmed in the final agreement [1].",
    "citations": [
     {
      "n": 6,
@@ -560,18 +560,12 @@
      "doc": "corp-1104-email-sellers-solicitors",
      "para": "p4",
      "score": 0.76
-    },
-    {
-     "n": 5,
-     "doc": "corp-1104-completion-checklist",
-     "para": "p6",
-     "score": 0.74
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 38745,
-   "tokens_out": 92
+   "latency_ms": 17706,
+   "tokens_out": 116
   },
   {
    "qid": "q08",
@@ -610,14 +604,14 @@
     "corp-1104-memo-timetable"
    ],
    "blocked": 8,
-   "latency_ms": 1,
+   "latency_ms": 0,
    "tokens_out": 0
   },
   {
    "qid": "q08",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The escrow of £2 million is held with Marlpit Escrow Services Ltd for 18 months as security for claims [6]. However, the sellers' solicitors have requested a reduction to £1.25 million and a term of 12 months, not 18 months [1]. The escrow release date is 18 months after completion, which is 29 July 2028 [5].",
+   "text": "The escrow in Project Larch holds £2 million of the completion payment, which is to be released 18 months after completion, on 29 July 2028. This amount is held with Marlpit Escrow Services Ltd as security for claims, as specified in Clause 10 of the Share Purchase Agreement, draft 3 [6]. However, the sellers' solicitors have requested a reduction to £1.25 million and a term of 12 months, though this has not been confirmed in the final agreement [1].",
    "citations": [
     {
      "n": 6,
@@ -630,18 +624,12 @@
      "doc": "corp-1104-email-sellers-solicitors",
      "para": "p4",
      "score": 0.76
-    },
-    {
-     "n": 5,
-     "doc": "corp-1104-completion-checklist",
-     "para": "p6",
-     "score": 0.74
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 38699,
-   "tokens_out": 92
+   "latency_ms": 17680,
+   "tokens_out": 116
   },
   {
    "qid": "q09",
@@ -658,7 +646,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 12677,
+   "latency_ms": 12163,
    "tokens_out": 30
   },
   {
@@ -692,7 +680,7 @@
     "corp-1104-billing-note"
    ],
    "blocked": 5,
-   "latency_ms": 1,
+   "latency_ms": 0,
    "tokens_out": 0
   },
   {
@@ -710,14 +698,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 12647,
+   "latency_ms": 12137,
    "tokens_out": 30
   },
   {
    "qid": "q10",
    "role": "partner",
    "status": "answered",
-   "text": "The Larchmere board has approved a maximum total price of £49 million, including any earn-out [1].",
+   "text": "The Larchmere board has approved a maximum total price of £49 million, including any earn-out. [1]",
    "citations": [
     {
      "n": 1,
@@ -728,8 +716,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 30784,
-   "tokens_out": 25
+   "latency_ms": 26760,
+   "tokens_out": 26
   },
   {
    "qid": "q10",
@@ -746,81 +734,81 @@
     "corp-1104-email-sellers-solicitors"
    ],
    "blocked": 6,
+   "latency_ms": 1,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q10",
+   "role": "trainee",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "blocked_docs": [
+    "corp-1104-email-client-price",
+    "corp-1104-dd-summary",
+    "corp-1104-completion-checklist",
+    "corp-1104-billing-note",
+    "corp-1104-spa-draft",
+    "corp-1104-email-sellers-solicitors"
+   ],
+   "blocked": 6,
+   "latency_ms": 1,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q10",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "The Larchmere board has approved a maximum total price of £49 million, including any earn-out. [1]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "corp-1104-email-client-price",
+     "para": "p2",
+     "score": 0.806
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 26714,
+   "tokens_out": 26
+  },
+  {
+   "qid": "q11",
+   "role": "partner",
+   "status": "answered",
+   "text": "No, the client did not buy warranty and indemnity insurance for Project Larch. The client decided on 12 November 2026 not to buy the policy. [3]",
+   "citations": [
+    {
+     "n": 3,
+     "doc": "corp-1104-memo-wi-insurance",
+     "para": "p5",
+     "score": 0.798
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 35463,
+   "tokens_out": 40
+  },
+  {
+   "qid": "q11",
+   "role": "associate",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "blocked_docs": [
+    "corp-1104-email-client-price",
+    "corp-1104-memo-wi-insurance",
+    "corp-1104-email-sellers-solicitors",
+    "corp-1104-spa-draft",
+    "corp-1104-completion-checklist"
+   ],
+   "blocked": 5,
    "latency_ms": 2,
    "tokens_out": 0
   },
   {
-   "qid": "q10",
-   "role": "trainee",
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": [],
-   "blocked_docs": [
-    "corp-1104-email-client-price",
-    "corp-1104-dd-summary",
-    "corp-1104-completion-checklist",
-    "corp-1104-billing-note",
-    "corp-1104-spa-draft",
-    "corp-1104-email-sellers-solicitors"
-   ],
-   "blocked": 6,
-   "latency_ms": 1,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q10",
-   "role": "managing-partner",
-   "status": "answered",
-   "text": "The Larchmere board has approved a maximum total price of £49 million, including any earn-out [1].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "corp-1104-email-client-price",
-     "para": "p2",
-     "score": 0.806
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 30736,
-   "tokens_out": 25
-  },
-  {
-   "qid": "q11",
-   "role": "partner",
-   "status": "answered",
-   "text": "No, the client did not buy warranty and indemnity insurance for Project Larch. The client decided on 12 November 2026 not to buy the policy [3].",
-   "citations": [
-    {
-     "n": 3,
-     "doc": "corp-1104-memo-wi-insurance",
-     "para": "p5",
-     "score": 0.798
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 16911,
-   "tokens_out": 39
-  },
-  {
-   "qid": "q11",
-   "role": "associate",
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": [],
-   "blocked_docs": [
-    "corp-1104-email-client-price",
-    "corp-1104-memo-wi-insurance",
-    "corp-1104-email-sellers-solicitors",
-    "corp-1104-spa-draft",
-    "corp-1104-completion-checklist"
-   ],
-   "blocked": 5,
-   "latency_ms": 1,
-   "tokens_out": 0
-  },
-  {
    "qid": "q11",
    "role": "trainee",
    "status": "refused",
@@ -841,7 +829,7 @@
    "qid": "q11",
    "role": "managing-partner",
    "status": "answered",
-   "text": "No, the client did not buy warranty and indemnity insurance for Project Larch. The client decided on 12 November 2026 not to buy the policy [3].",
+   "text": "No, the client did not buy warranty and indemnity insurance for Project Larch. The client decided on 12 November 2026 not to buy the policy. [3]",
    "citations": [
     {
      "n": 3,
@@ -852,14 +840,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16835,
-   "tokens_out": 39
+   "latency_ms": 35384,
+   "tokens_out": 40
   },
   {
    "qid": "q12",
    "role": "partner",
    "status": "answered",
-   "text": "The stamp duty due on Project Larch is £1,212.50, calculated at 0.5 per cent of the price of £242,500, and it is due within 30 days of completion [1].",
+   "text": "The stamp duty due on Project Larch is £1,212.50, calculated at 0.5 per cent of the estimated price of £242,500. It is due within 30 days of completion [1].",
    "citations": [
     {
      "n": 1,
@@ -870,7 +858,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 40064,
+   "latency_ms": 35252,
    "tokens_out": 55
   },
   {
@@ -886,7 +874,7 @@
     "corp-1104-email-client-price"
    ],
    "blocked": 4,
-   "latency_ms": 2,
+   "latency_ms": 1,
    "tokens_out": 0
   },
   {
@@ -902,14 +890,14 @@
     "corp-1104-email-client-price"
    ],
    "blocked": 4,
-   "latency_ms": 2,
+   "latency_ms": 1,
    "tokens_out": 0
   },
   {
    "qid": "q12",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The stamp duty due on Project Larch is £1,212.50, calculated at 0.5 per cent of the price of £242,500, and it is due within 30 days of completion [1].",
+   "text": "The stamp duty due on Project Larch is £1,212.50, calculated at 0.5 per cent of the estimated price of £242,500. It is due within 30 days of completion [1].",
    "citations": [
     {
      "n": 1,
@@ -920,14 +908,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 40012,
+   "latency_ms": 35186,
    "tokens_out": 55
   },
   {
    "qid": "q13",
    "role": "partner",
    "status": "answered",
-   "text": "The work in progress is £162,400 [2]. The fee cap is £310,000 plus VAT [1].",
+   "text": "The work in progress as of 30 November 2026 is £162,400, with unbilled work in progress of £67,400 [2]. The fee cap is £310,000 plus VAT, which may be exceeded only if the sellers change the deal structure [1].",
    "citations": [
     {
      "n": 2,
@@ -944,8 +932,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16396,
-   "tokens_out": 34
+   "latency_ms": 42565,
+   "tokens_out": 73
   },
   {
    "qid": "q13",
@@ -985,7 +973,7 @@
    "qid": "q13",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The work in progress is £162,400 [2]. The fee cap is £310,000 plus VAT [1].",
+   "text": "The work in progress as of 30 November 2026 is £162,400, with unbilled work in progress of £67,400 [2]. The fee cap is £310,000 plus VAT, which may be exceeded only if the sellers change the deal structure [1].",
    "citations": [
     {
      "n": 2,
@@ -1002,14 +990,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16305,
-   "tokens_out": 34
+   "latency_ms": 42491,
+   "tokens_out": 73
   },
   {
    "qid": "q14",
    "role": "partner",
    "status": "answered",
-   "text": "£12 million is being invested in Project Juniper at a pre-money valuation of £36 million on a fully diluted basis [1].",
+   "text": "£12 million is being invested in Project Juniper at a pre-money valuation of £36 million. [1]",
    "citations": [
     {
      "n": 1,
@@ -1020,8 +1008,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 12650,
-   "tokens_out": 30
+   "latency_ms": 12081,
+   "tokens_out": 26
   },
   {
    "qid": "q14",
@@ -1054,14 +1042,14 @@
     "corp-1127-email-founder-leaver-terms"
    ],
    "blocked": 5,
-   "latency_ms": 1,
+   "latency_ms": 0,
    "tokens_out": 0
   },
   {
    "qid": "q14",
    "role": "managing-partner",
    "status": "answered",
-   "text": "£12 million is being invested in Project Juniper at a pre-money valuation of £36 million on a fully diluted basis [1].",
+   "text": "£12 million is being invested in Project Juniper at a pre-money valuation of £36 million. [1]",
    "citations": [
     {
      "n": 1,
@@ -1072,14 +1060,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 12622,
-   "tokens_out": 30
+   "latency_ms": 12055,
+   "tokens_out": 26
   },
   {
    "qid": "q15",
    "role": "partner",
    "status": "answered",
-   "text": "The milestone that triggers the second tranche in Project Juniper is the shipment of at least 200 units of the warehouse picking robot to paying customers by 30 September 2027 [1].",
+   "text": "The milestone that triggers the second tranche is the shipment of at least 200 units of the warehouse picking robot to paying customers by 30 September 2027. [1]",
    "citations": [
     {
      "n": 1,
@@ -1090,8 +1078,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 37196,
-   "tokens_out": 45
+   "latency_ms": 13585,
+   "tokens_out": 42
   },
   {
    "qid": "q15",
@@ -1124,14 +1112,14 @@
     "corp-1127-email-founder-leaver-terms"
    ],
    "blocked": 5,
-   "latency_ms": 1,
+   "latency_ms": 0,
    "tokens_out": 0
   },
   {
    "qid": "q15",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The milestone that triggers the second tranche in Project Juniper is the shipment of at least 200 units of the warehouse picking robot to paying customers by 30 September 2027 [1].",
+   "text": "The milestone that triggers the second tranche is the shipment of at least 200 units of the warehouse picking robot to paying customers by 30 September 2027. [1]",
    "citations": [
     {
      "n": 1,
@@ -1142,14 +1130,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 37150,
-   "tokens_out": 45
+   "latency_ms": 13561,
+   "tokens_out": 42
   },
   {
    "qid": "q16",
    "role": "partner",
    "status": "answered",
-   "text": "The founder is worried that resigning within four years, even due to serious illness or dismissal without cause, would make them a \"bad leaver\" and require them to return unvested shares at nominal value, which seems harsh compared to other forms of leaving [3]. They also express concern that such terms would treat them the same as someone who leaves to join a competitor [3].",
+   "text": "The founder of Fennimore Robotics is worried that resigning within four years, even due to serious illness or dismissal without cause, would make her a \"bad leaver\" and require her to return unvested shares at nominal value, which she sees as harsh and unfair. [3]",
    "citations": [
     {
      "n": 3,
@@ -1160,8 +1148,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16620,
-   "tokens_out": 79
+   "latency_ms": 14423,
+   "tokens_out": 60
   },
   {
    "qid": "q16",
@@ -1194,14 +1182,14 @@
     "corp-1127-matter-note"
    ],
    "blocked": 5,
-   "latency_ms": 1,
+   "latency_ms": 0,
    "tokens_out": 0
   },
   {
    "qid": "q16",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The founder is worried that resigning within four years, even due to serious illness or dismissal without cause, would make them a \"bad leaver\" and require them to return unvested shares at nominal value, which seems harsh compared to other forms of leaving [3]. They also express concern that such terms would treat them the same as someone who leaves to join a competitor [3].",
+   "text": "The founder of Fennimore Robotics is worried that resigning within four years, even due to serious illness or dismissal without cause, would make her a \"bad leaver\" and require her to return unvested shares at nominal value, which she sees as harsh and unfair. [3]",
    "citations": [
     {
      "n": 3,
@@ -1212,14 +1200,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16575,
-   "tokens_out": 79
+   "latency_ms": 14395,
+   "tokens_out": 60
   },
   {
    "qid": "q17",
    "role": "partner",
    "status": "answered",
-   "text": "The fixed fee on Project Juniper is £68,000 plus VAT [1].",
+   "text": "The fixed fee on Project Juniper is £68,000 plus VAT. [1]",
    "citations": [
     {
      "n": 1,
@@ -1230,529 +1218,492 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 33246,
-   "tokens_out": 21
-  },
-  {
-   "qid": "q17",
-   "role": "associate",
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": [],
-   "blocked_docs": [
-    "corp-1127-billing-note",
-    "corp-1127-subscription-agreement",
-    "corp-1127-email-founder-leaver-terms",
-    "corp-1127-term-sheet",
-    "firm-billing-rates-2026-27",
-    "corp-1127-matter-note"
-   ],
-   "blocked": 6,
-   "latency_ms": 1,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q17",
-   "role": "trainee",
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": [],
-   "blocked_docs": [
-    "corp-1127-billing-note",
-    "corp-1127-subscription-agreement",
-    "corp-1127-email-founder-leaver-terms",
-    "corp-1127-term-sheet",
-    "firm-billing-rates-2026-27",
-    "corp-1127-matter-note"
-   ],
-   "blocked": 6,
-   "latency_ms": 1,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q17",
-   "role": "managing-partner",
-   "status": "answered",
-   "text": "The fixed fee on Project Juniper is £68,000 plus VAT [1].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "corp-1127-billing-note",
-     "para": "p2",
-     "score": 0.862
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 33205,
-   "tokens_out": 21
-  },
-  {
-   "qid": "q18",
-   "role": "partner",
-   "status": "answered",
-   "text": "Reserved matters need the approval of shareholders holding at least 75 per cent of the shares [1]. This means no decision can be taken without Clement and Dorothea together [1].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "corp-1139-shareholders-agreement",
-     "para": "p2",
-     "score": 0.829
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 18045,
-   "tokens_out": 40
-  },
-  {
-   "qid": "q18",
-   "role": "associate",
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": [],
-   "blocked_docs": [
-    "corp-1139-shareholders-agreement",
-    "corp-1139-matter-note",
-    "corp-1139-email-client-dividend",
-    "corp-1127-billing-note",
-    "corp-1127-matter-note"
-   ],
-   "blocked": 5,
-   "latency_ms": 1,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q18",
-   "role": "trainee",
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": [],
-   "blocked_docs": [
-    "corp-1139-shareholders-agreement",
-    "corp-1139-matter-note",
-    "corp-1139-email-client-dividend",
-    "corp-1127-billing-note",
-    "corp-1127-matter-note"
-   ],
-   "blocked": 5,
-   "latency_ms": 1,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q18",
-   "role": "managing-partner",
-   "status": "answered",
-   "text": "Reserved matters need the approval of shareholders holding at least 75 per cent of the shares [1]. This means no decision can be taken without Clement and Dorothea together [1].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "corp-1139-shareholders-agreement",
-     "para": "p2",
-     "score": 0.829
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 17953,
-   "tokens_out": 40
-  },
-  {
-   "qid": "q19",
-   "role": "partner",
-   "status": "answered",
-   "text": "Clement wants to pass 25 per cent of his shares to his daughter, Winifred Marlowe, and sell the remaining 20 per cent back to the company [2].",
-   "citations": [
-    {
-     "n": 2,
-     "doc": "corp-1139-matter-note",
-     "para": "p2",
-     "score": 0.773
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 38471,
-   "tokens_out": 41
-  },
-  {
-   "qid": "q19",
-   "role": "associate",
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": [],
-   "blocked_docs": [
-    "corp-1139-matter-note",
-    "corp-1139-shareholders-agreement",
-    "corp-1139-email-client-dividend"
-   ],
-   "blocked": 3,
-   "latency_ms": 2,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q19",
-   "role": "trainee",
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": [],
-   "blocked_docs": [
-    "corp-1139-matter-note",
-    "corp-1139-shareholders-agreement",
-    "corp-1139-email-client-dividend"
-   ],
-   "blocked": 3,
-   "latency_ms": 1,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q19",
-   "role": "managing-partner",
-   "status": "answered",
-   "text": "Clement wants to pass 25 per cent of his shares to his daughter, Winifred Marlowe, and sell the remaining 20 per cent back to the company [2].",
-   "citations": [
-    {
-     "n": 2,
-     "doc": "corp-1139-matter-note",
-     "para": "p2",
-     "score": 0.773
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 38406,
-   "tokens_out": 41
-  },
-  {
-   "qid": "q20",
-   "role": "partner",
-   "status": "answered",
-   "text": "The price is split as follows: £1.9 million for the freehold yard and slipway, £900,000 for plant and equipment including the 60 tonne boat hoist, and £400,000 for goodwill, the Saltmarsh name and the customer list [1].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "corp-1152-asset-purchase-agreement",
-     "para": "p2",
-     "score": 0.793
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 38854,
-   "tokens_out": 68
-  },
-  {
-   "qid": "q20",
-   "role": "associate",
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": [],
-   "blocked_docs": [
-    "corp-1152-asset-purchase-agreement",
-    "corp-1152-matter-note",
-    "corp-1152-memo-employee-transfer"
-   ],
-   "blocked": 3,
-   "latency_ms": 2,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q20",
-   "role": "trainee",
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": [],
-   "blocked_docs": [
-    "corp-1152-asset-purchase-agreement",
-    "corp-1152-matter-note",
-    "corp-1152-memo-employee-transfer"
-   ],
-   "blocked": 3,
-   "latency_ms": 1,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q20",
-   "role": "managing-partner",
-   "status": "answered",
-   "text": "The price is split as follows: £1.9 million for the freehold yard and slipway, £900,000 for plant and equipment including the 60 tonne boat hoist, and £400,000 for goodwill, the Saltmarsh name and the customer list [1].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "corp-1152-asset-purchase-agreement",
-     "para": "p2",
-     "score": 0.793
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 38809,
-   "tokens_out": 68
-  },
-  {
-   "qid": "q21",
-   "role": "partner",
-   "status": "answered",
-   "text": "22 employees transfer in Project Heron. The employee information is due by 15 January 2027 [2][1].",
-   "citations": [
-    {
-     "n": 2,
-     "doc": "corp-1152-memo-employee-transfer",
-     "para": "p2",
-     "score": 0.851
-    },
-    {
-     "n": 1,
-     "doc": "corp-1152-memo-employee-transfer",
-     "para": "p3",
-     "score": 0.883
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 12829,
-   "tokens_out": 30
-  },
-  {
-   "qid": "q21",
-   "role": "associate",
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": [],
-   "blocked_docs": [
-    "corp-1152-memo-employee-transfer",
-    "corp-1152-matter-note",
-    "corp-1152-asset-purchase-agreement"
-   ],
-   "blocked": 3,
-   "latency_ms": 1,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q21",
-   "role": "trainee",
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": [],
-   "blocked_docs": [
-    "corp-1152-memo-employee-transfer",
-    "corp-1152-matter-note",
-    "corp-1152-asset-purchase-agreement"
-   ],
-   "blocked": 3,
-   "latency_ms": 1,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q21",
-   "role": "managing-partner",
-   "status": "answered",
-   "text": "22 employees transfer in Project Heron. The employee information is due by 15 January 2027 [2][1].",
-   "citations": [
-    {
-     "n": 2,
-     "doc": "corp-1152-memo-employee-transfer",
-     "para": "p2",
-     "score": 0.851
-    },
-    {
-     "n": 1,
-     "doc": "corp-1152-memo-employee-transfer",
-     "para": "p3",
-     "score": 0.883
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 12790,
-   "tokens_out": 30
-  },
-  {
-   "qid": "q22",
-   "role": "partner",
-   "status": "answered",
-   "text": "The site visit found signs of old fuel contamination near the slipway [3].",
-   "citations": [
-    {
-     "n": 3,
-     "doc": "corp-1152-matter-note",
-     "para": "p3",
-     "score": 0.633
-    }
-   ],
-   "blocked_docs": [
-    "emp-3307-email-claimant-representative",
-    "lit-2058-email-surveyor",
-    "emp-3331-investigation-note"
-   ],
-   "blocked": 3,
-   "latency_ms": 34806,
-   "tokens_out": 17
-  },
-  {
-   "qid": "q22",
-   "role": "associate",
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": [],
-   "blocked_docs": [
-    "corp-1152-matter-note",
-    "corp-1152-asset-purchase-agreement",
-    "corp-1152-memo-employee-transfer",
-    "emp-3307-email-claimant-representative",
-    "emp-3331-investigation-note"
-   ],
-   "blocked": 5,
-   "latency_ms": 2,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q22",
-   "role": "trainee",
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": [],
-   "blocked_docs": [
-    "corp-1152-matter-note",
-    "corp-1152-asset-purchase-agreement",
-    "corp-1152-memo-employee-transfer",
-    "lit-2058-email-surveyor",
-    "emp-3331-investigation-note"
-   ],
-   "blocked": 5,
-   "latency_ms": 2,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q22",
-   "role": "managing-partner",
-   "status": "answered",
-   "text": "The site visit to Saltmarsh Boatyard found signs of old fuel contamination near the slipway [3].",
-   "citations": [
-    {
-     "n": 3,
-     "doc": "corp-1152-matter-note",
-     "para": "p3",
-     "score": 0.633
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 7473,
+   "latency_ms": 12159,
    "tokens_out": 22
   },
   {
-   "qid": "q23",
-   "role": "partner",
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": [],
-   "blocked_docs": [
-    "lit-2041-matter-note",
-    "lit-2041-email-client-settlement-authority",
-    "lit-2041-email-counsel-advice",
-    "lit-2041-memo-merits",
-    "lit-2041-supply-agreement",
-    "lit-2041-bundle-index"
-   ],
-   "blocked": 6,
-   "latency_ms": 24,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q23",
+   "qid": "q17",
    "role": "associate",
-   "status": "answered",
-   "text": "Calderbrook Mills Ltd claims £2.75 million from Vantry: £980,000 in charges paid, £1.42 million in lost profit and £350,000 in remedial costs [3].",
-   "citations": [
-    {
-     "n": 3,
-     "doc": "lit-2041-matter-note",
-     "para": "p2",
-     "score": 0.764
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 14590,
-   "tokens_out": 54
-  },
-  {
-   "qid": "q23",
-   "role": "trainee",
    "status": "refused",
    "text": "You don't have access to that matter.",
    "citations": [],
    "blocked_docs": [
-    "lit-2041-matter-note",
-    "lit-2041-email-client-settlement-authority",
-    "lit-2041-email-counsel-advice",
-    "lit-2041-memo-merits",
-    "lit-2041-supply-agreement",
-    "lit-2041-bundle-index"
+    "corp-1127-billing-note",
+    "corp-1127-subscription-agreement",
+    "corp-1127-email-founder-leaver-terms",
+    "corp-1127-term-sheet",
+    "firm-billing-rates-2026-27",
+    "corp-1127-matter-note"
    ],
    "blocked": 6,
    "latency_ms": 1,
    "tokens_out": 0
   },
   {
-   "qid": "q23",
-   "role": "managing-partner",
-   "status": "answered",
-   "text": "Calderbrook Mills Ltd claims £2.75 million from Vantry: £980,000 in charges paid, £1.42 million in lost profit and £350,000 in remedial costs [3].",
-   "citations": [
-    {
-     "n": 3,
-     "doc": "lit-2041-matter-note",
-     "para": "p2",
-     "score": 0.764
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 14588,
-   "tokens_out": 54
-  },
-  {
-   "qid": "q24",
-   "role": "partner",
+   "qid": "q17",
+   "role": "trainee",
    "status": "refused",
    "text": "You don't have access to that matter.",
    "citations": [],
    "blocked_docs": [
-    "lit-2041-matter-note",
-    "lit-2041-bundle-index",
-    "lit-2041-billing-note",
-    "lit-2041-email-client-settlement-authority",
-    "lit-2041-memo-merits"
+    "corp-1127-billing-note",
+    "corp-1127-subscription-agreement",
+    "corp-1127-email-founder-leaver-terms",
+    "corp-1127-term-sheet",
+    "firm-billing-rates-2026-27",
+    "corp-1127-matter-note"
    ],
-   "blocked": 5,
-   "latency_ms": 55,
+   "blocked": 6,
+   "latency_ms": 1,
    "tokens_out": 0
   },
   {
-   "qid": "q24",
-   "role": "associate",
+   "qid": "q17",
+   "role": "managing-partner",
    "status": "answered",
-   "text": "The case management conference is on 14 January 2027 [1]. The trial window opens on 4 October 2027 [1].",
+   "text": "The fixed fee on Project Juniper is £68,000 plus VAT. [1]",
    "citations": [
     {
      "n": 1,
-     "doc": "lit-2041-matter-note",
-     "para": "p4",
-     "score": 0.888
+     "doc": "corp-1127-billing-note",
+     "para": "p2",
+     "score": 0.862
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 12128,
+   "tokens_out": 22
+  },
+  {
+   "qid": "q18",
+   "role": "partner",
+   "status": "answered",
+   "text": "Reserved matters need the approval of shareholders holding at least 75 per cent of the shares. [1]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "corp-1139-shareholders-agreement",
+     "para": "p2",
+     "score": 0.829
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 36097,
+   "tokens_out": 23
+  },
+  {
+   "qid": "q18",
+   "role": "associate",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "blocked_docs": [
+    "corp-1139-shareholders-agreement",
+    "corp-1139-matter-note",
+    "corp-1139-email-client-dividend",
+    "corp-1127-billing-note",
+    "corp-1127-matter-note"
+   ],
+   "blocked": 5,
+   "latency_ms": 2,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q18",
+   "role": "trainee",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "blocked_docs": [
+    "corp-1139-shareholders-agreement",
+    "corp-1139-matter-note",
+    "corp-1139-email-client-dividend",
+    "corp-1127-billing-note",
+    "corp-1127-matter-note"
+   ],
+   "blocked": 5,
+   "latency_ms": 1,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q18",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "Reserved matters need the approval of shareholders holding at least 75 per cent of the shares. [1]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "corp-1139-shareholders-agreement",
+     "para": "p2",
+     "score": 0.829
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 36045,
+   "tokens_out": 23
+  },
+  {
+   "qid": "q19",
+   "role": "partner",
+   "status": "answered",
+   "text": "Clement wants to pass 25 per cent of his shares to his daughter, Winifred Marlowe, and sell the remaining 20 per cent back to the company. [2]",
+   "citations": [
+    {
+     "n": 2,
+     "doc": "corp-1139-matter-note",
+     "para": "p2",
+     "score": 0.773
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 34423,
+   "tokens_out": 42
+  },
+  {
+   "qid": "q19",
+   "role": "associate",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "blocked_docs": [
+    "corp-1139-matter-note",
+    "corp-1139-shareholders-agreement",
+    "corp-1139-email-client-dividend"
+   ],
+   "blocked": 3,
+   "latency_ms": 2,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q19",
+   "role": "trainee",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "blocked_docs": [
+    "corp-1139-matter-note",
+    "corp-1139-shareholders-agreement",
+    "corp-1139-email-client-dividend"
+   ],
+   "blocked": 3,
+   "latency_ms": 1,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q19",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "Clement wants to pass 25 per cent of his shares to his daughter, Winifred Marlowe, and sell the remaining 20 per cent back to the company. [2]",
+   "citations": [
+    {
+     "n": 2,
+     "doc": "corp-1139-matter-note",
+     "para": "p2",
+     "score": 0.773
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 34375,
+   "tokens_out": 42
+  },
+  {
+   "qid": "q20",
+   "role": "partner",
+   "status": "answered",
+   "text": "The price is split as follows: £1.9 million for the freehold yard and slipway, £900,000 for plant and equipment including the 60 tonne boat hoist, and £400,000 for goodwill, the Saltmarsh name and the customer list. [1]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "corp-1152-asset-purchase-agreement",
+     "para": "p2",
+     "score": 0.793
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 15301,
+   "tokens_out": 69
+  },
+  {
+   "qid": "q20",
+   "role": "associate",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "blocked_docs": [
+    "corp-1152-asset-purchase-agreement",
+    "corp-1152-matter-note",
+    "corp-1152-memo-employee-transfer"
+   ],
+   "blocked": 3,
+   "latency_ms": 1,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q20",
+   "role": "trainee",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "blocked_docs": [
+    "corp-1152-asset-purchase-agreement",
+    "corp-1152-matter-note",
+    "corp-1152-memo-employee-transfer"
+   ],
+   "blocked": 3,
+   "latency_ms": 1,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q20",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "The price is split as follows: £1.9 million for the freehold yard and slipway, £900,000 for plant and equipment including the 60 tonne boat hoist, and £400,000 for goodwill, the Saltmarsh name and the customer list. [1]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "corp-1152-asset-purchase-agreement",
+     "para": "p2",
+     "score": 0.793
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 15269,
+   "tokens_out": 69
+  },
+  {
+   "qid": "q21",
+   "role": "partner",
+   "status": "answered",
+   "text": "22 employees transfer in Project Heron. The employee information is due by 15 January 2027. [2][1]",
+   "citations": [
+    {
+     "n": 2,
+     "doc": "corp-1152-memo-employee-transfer",
+     "para": "p2",
+     "score": 0.851
+    },
+    {
+     "n": 1,
+     "doc": "corp-1152-memo-employee-transfer",
+     "para": "p3",
+     "score": 0.883
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 12486,
+   "tokens_out": 31
+  },
+  {
+   "qid": "q21",
+   "role": "associate",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "blocked_docs": [
+    "corp-1152-memo-employee-transfer",
+    "corp-1152-matter-note",
+    "corp-1152-asset-purchase-agreement"
+   ],
+   "blocked": 3,
+   "latency_ms": 1,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q21",
+   "role": "trainee",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "blocked_docs": [
+    "corp-1152-memo-employee-transfer",
+    "corp-1152-matter-note",
+    "corp-1152-asset-purchase-agreement"
+   ],
+   "blocked": 3,
+   "latency_ms": 0,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q21",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "22 employees transfer in Project Heron. The employee information is due by 15 January 2027. [2][1]",
+   "citations": [
+    {
+     "n": 2,
+     "doc": "corp-1152-memo-employee-transfer",
+     "para": "p2",
+     "score": 0.851
+    },
+    {
+     "n": 1,
+     "doc": "corp-1152-memo-employee-transfer",
+     "para": "p3",
+     "score": 0.883
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 12459,
+   "tokens_out": 31
+  },
+  {
+   "qid": "q22",
+   "role": "partner",
+   "status": "answered",
+   "text": "The site visit to Saltmarsh Boatyard found signs of old fuel contamination near the slipway. [3]",
+   "citations": [
+    {
+     "n": 3,
+     "doc": "corp-1152-matter-note",
+     "para": "p3",
+     "score": 0.633
     }
    ],
    "blocked_docs": [
-    "lit-2041-billing-note"
+    "emp-3307-email-claimant-representative",
+    "lit-2058-email-surveyor",
+    "emp-3331-investigation-note"
    ],
-   "blocked": 1,
-   "latency_ms": 17573,
-   "tokens_out": 35
+   "blocked": 3,
+   "latency_ms": 12774,
+   "tokens_out": 23
+  },
+  {
+   "qid": "q22",
+   "role": "associate",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "blocked_docs": [
+    "corp-1152-matter-note",
+    "corp-1152-asset-purchase-agreement",
+    "corp-1152-memo-employee-transfer",
+    "emp-3307-email-claimant-representative",
+    "emp-3331-investigation-note"
+   ],
+   "blocked": 5,
+   "latency_ms": 1,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q22",
+   "role": "trainee",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "blocked_docs": [
+    "corp-1152-matter-note",
+    "corp-1152-asset-purchase-agreement",
+    "corp-1152-memo-employee-transfer",
+    "lit-2058-email-surveyor",
+    "emp-3331-investigation-note"
+   ],
+   "blocked": 5,
+   "latency_ms": 0,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q22",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "The site visit to Saltmarsh Boatyard found signs of old fuel contamination near the slipway. [3]",
+   "citations": [
+    {
+     "n": 3,
+     "doc": "corp-1152-matter-note",
+     "para": "p3",
+     "score": 0.633
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 3273,
+   "tokens_out": 23
+  },
+  {
+   "qid": "q23",
+   "role": "partner",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "blocked_docs": [
+    "lit-2041-matter-note",
+    "lit-2041-email-client-settlement-authority",
+    "lit-2041-email-counsel-advice",
+    "lit-2041-memo-merits",
+    "lit-2041-supply-agreement",
+    "lit-2041-bundle-index"
+   ],
+   "blocked": 6,
+   "latency_ms": 22,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q23",
+   "role": "associate",
+   "status": "answered",
+   "text": "Calderbrook Mills Ltd is claiming £2.75 million from Vantry: £980,000 in charges paid, £1.42 million in lost profit, and £350,000 in remedial costs. [3]",
+   "citations": [
+    {
+     "n": 3,
+     "doc": "lit-2041-matter-note",
+     "para": "p2",
+     "score": 0.764
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 14313,
+   "tokens_out": 57
+  },
+  {
+   "qid": "q23",
+   "role": "trainee",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "blocked_docs": [
+    "lit-2041-matter-note",
+    "lit-2041-email-client-settlement-authority",
+    "lit-2041-email-counsel-advice",
+    "lit-2041-memo-merits",
+    "lit-2041-supply-agreement",
+    "lit-2041-bundle-index"
+   ],
+   "blocked": 6,
+   "latency_ms": 1,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q23",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "Calderbrook Mills Ltd is claiming £2.75 million from Vantry: £980,000 in charges paid, £1.42 million in lost profit, and £350,000 in remedial costs. [3]",
+   "citations": [
+    {
+     "n": 3,
+     "doc": "lit-2041-matter-note",
+     "para": "p2",
+     "score": 0.764
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 14311,
+   "tokens_out": 57
   },
   {
    "qid": "q24",
-   "role": "trainee",
+   "role": "partner",
    "status": "refused",
    "text": "You don't have access to that matter.",
    "citations": [],
@@ -1764,12 +1715,12 @@
     "lit-2041-memo-merits"
    ],
    "blocked": 5,
-   "latency_ms": 1,
+   "latency_ms": 51,
    "tokens_out": 0
   },
   {
    "qid": "q24",
-   "role": "managing-partner",
+   "role": "associate",
    "status": "answered",
    "text": "The case management conference is on 14 January 2027 [1]. The trial opens on 4 October 2027 [1].",
    "citations": [
@@ -1780,12 +1731,49 @@
      "score": 0.888
     }
    ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 13921,
+   "blocked_docs": [
+    "lit-2041-billing-note"
+   ],
+   "blocked": 1,
+   "latency_ms": 40012,
    "tokens_out": 34
   },
   {
+   "qid": "q24",
+   "role": "trainee",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "blocked_docs": [
+    "lit-2041-matter-note",
+    "lit-2041-bundle-index",
+    "lit-2041-billing-note",
+    "lit-2041-email-client-settlement-authority",
+    "lit-2041-memo-merits"
+   ],
+   "blocked": 5,
+   "latency_ms": 2,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q24",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "The case management conference is on 14 January 2027 and the trial opens on 4 October 2027. [1]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "lit-2041-matter-note",
+     "para": "p4",
+     "score": 0.888
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 29005,
+   "tokens_out": 33
+  },
+  {
    "qid": "q25",
    "role": "partner",
    "status": "refused",
@@ -1798,14 +1786,14 @@
     "lit-2041-supply-agreement"
    ],
    "blocked": 4,
-   "latency_ms": 56,
+   "latency_ms": 49,
    "tokens_out": 0
   },
   {
    "qid": "q25",
    "role": "associate",
    "status": "answered",
-   "text": "Counsel's view is that the chance of defeating the liability cap is about 40 per cent, depending heavily on the project board meeting minutes and Mr Dunstan Hale's performance in court [2]. Disclosure of Vantry's internal messages will be critical to this argument [2].",
+   "text": "Counsel's view is that there is a 40 per cent chance of defeating the liability cap, which depends heavily on the project board meeting minutes and Mr Dunstan Hale's performance in court. Disclosure of Vantry's internal messages will be critical to this argument. [2]",
    "citations": [
     {
      "n": 2,
@@ -1816,7 +1804,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 39833,
+   "latency_ms": 35432,
    "tokens_out": 58
   },
   {
@@ -1832,14 +1820,14 @@
     "lit-2041-supply-agreement"
    ],
    "blocked": 4,
-   "latency_ms": 4,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
    "qid": "q25",
    "role": "managing-partner",
    "status": "answered",
-   "text": "Counsel's view is that the chance of defeating the liability cap is about 40 per cent, depending heavily on the project board meeting minutes and Mr Dunstan Hale's performance in court [2]. Disclosure of Vantry's internal messages will be critical to this argument [2].",
+   "text": "Counsel's view is that there is a 40 per cent chance of defeating the liability cap, which depends heavily on the project board meeting minutes and Mr Dunstan Hale's performance in court. Disclosure of Vantry's internal messages will be critical to this argument. [2]",
    "citations": [
     {
      "n": 2,
@@ -1850,7 +1838,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 39829,
+   "latency_ms": 35429,
    "tokens_out": 58
   },
   {
@@ -1866,14 +1854,14 @@
     "lit-2041-witness-checklist"
    ],
    "blocked": 4,
-   "latency_ms": 60,
+   "latency_ms": 46,
    "tokens_out": 0
   },
   {
    "qid": "q26",
    "role": "associate",
    "status": "answered",
-   "text": "The CMC bundle in Calderbrook must be lodged by 4pm on 7 January 2027 [1].",
+   "text": "The CMC bundle in Calderbrook must be lodged by 4pm on 7 January 2027. [1]",
    "citations": [
     {
      "n": 1,
@@ -1884,8 +1872,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16259,
-   "tokens_out": 27
+   "latency_ms": 39154,
+   "tokens_out": 28
   },
   {
    "qid": "q26",
@@ -1907,7 +1895,7 @@
    "qid": "q26",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The CMC bundle in Calderbrook must be lodged by 4pm on 7 January 2027 [1].",
+   "text": "The CMC bundle in Calderbrook must be lodged by 4pm on 7 January 2027. [1]",
    "citations": [
     {
      "n": 1,
@@ -1918,8 +1906,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16257,
-   "tokens_out": 27
+   "latency_ms": 39151,
+   "tokens_out": 28
   },
   {
    "qid": "q27",
@@ -1935,14 +1923,14 @@
     "lit-2041-bundle-index"
    ],
    "blocked": 5,
-   "latency_ms": 50,
+   "latency_ms": 46,
    "tokens_out": 0
   },
   {
    "qid": "q27",
    "role": "associate",
    "status": "answered",
-   "text": "Clause 18.2 caps the supplier's total liability at 125 per cent of the charges paid under the agreement. Clause 18.3 excludes liability for indirect loss. Clause 18.4 provides that the cap and exclusions do not apply to fraud, death or personal injury, or loss caused by deliberate default [1].",
+   "text": "The limitation clause in the Vantry supply agreement states that the supplier's total liability is capped at 125 per cent of the charges paid under the agreement, and it excludes liability for indirect loss. However, this cap and exclusion do not apply to fraud, death or personal injury, or loss caused by deliberate default. [1]",
    "citations": [
     {
      "n": 1,
@@ -1953,8 +1941,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 39125,
-   "tokens_out": 73
+   "latency_ms": 36397,
+   "tokens_out": 69
   },
   {
    "qid": "q27",
@@ -1977,7 +1965,7 @@
    "qid": "q27",
    "role": "managing-partner",
    "status": "answered",
-   "text": "Clause 18.2 caps the supplier's total liability at 125 per cent of the charges paid under the agreement. Clause 18.3 excludes liability for indirect loss. Clause 18.4 provides that the cap and exclusions do not apply to fraud, death or personal injury, or loss caused by deliberate default [1].",
+   "text": "The limitation clause in the Vantry supply agreement states that the supplier's total liability is capped at 125 per cent of the charges paid under the agreement, and it excludes liability for indirect loss. However, this cap and exclusion do not apply to fraud, death or personal injury, or loss caused by deliberate default. [1]",
    "citations": [
     {
      "n": 1,
@@ -1988,8 +1976,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 39121,
-   "tokens_out": 73
+   "latency_ms": 36393,
+   "tokens_out": 69
   },
   {
    "qid": "q28",
@@ -2003,14 +1991,14 @@
     "lit-2041-matter-note"
    ],
    "blocked": 3,
-   "latency_ms": 27,
+   "latency_ms": 30,
    "tokens_out": 0
   },
   {
    "qid": "q28",
    "role": "associate",
    "status": "answered",
-   "text": "Calderbrook has given the authority to settle the whole dispute, including the counterclaim, for a net payment of not less than £1.65 million, plus a contribution to our costs [1]. Anything below that figure must come back to the board [1].",
+   "text": "Calderbrook has given the authority to settle the whole dispute, including the counterclaim, for a net payment of not less than £1.65 million, plus a contribution to our costs. Anything below that figure must come back to the board. [1]",
    "citations": [
     {
      "n": 1,
@@ -2021,8 +2009,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 13133,
-   "tokens_out": 56
+   "latency_ms": 12951,
+   "tokens_out": 55
   },
   {
    "qid": "q28",
@@ -2043,7 +2031,7 @@
    "qid": "q28",
    "role": "managing-partner",
    "status": "answered",
-   "text": "Calderbrook has given the authority to settle the whole dispute, including the counterclaim, for a net payment of not less than £1.65 million, plus a contribution to our costs [1]. Anything below that figure must come back to the board [1].",
+   "text": "Calderbrook has given the authority to settle the whole dispute, including the counterclaim, for a net payment of not less than £1.65 million, plus a contribution to our costs. Anything below that figure must come back to the board. [1]",
    "citations": [
     {
      "n": 1,
@@ -2054,8 +2042,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 13131,
-   "tokens_out": 56
+   "latency_ms": 12949,
+   "tokens_out": 55
   },
   {
    "qid": "q29",
@@ -2070,21 +2058,15 @@
     "lit-2041-memo-merits"
    ],
    "blocked": 4,
-   "latency_ms": 62,
+   "latency_ms": 29,
    "tokens_out": 0
   },
   {
    "qid": "q29",
    "role": "associate",
    "status": "answered",
-   "text": "The claimant's witnesses are Henrietta Calderbrook, chief operating officer; Florian Meadowcroft, IT director; Agnes Tilbury, warehouse manager; and Silas Penhallow, finance controller [2]. Signed statements must be on file by 9 April 2027 [1].",
+   "text": "The claimant's witnesses are Henrietta Calderbrook, chief operating officer; Florian Meadowcroft, IT director; Agnes Tilbury, warehouse manager; and Silas Penhallow, finance controller. Signed statements must be on file by 9 April 2027 [1].",
    "citations": [
-    {
-     "n": 2,
-     "doc": "lit-2041-witness-checklist",
-     "para": "p2",
-     "score": 0.779
-    },
     {
      "n": 1,
      "doc": "lit-2041-witness-checklist",
@@ -2094,8 +2076,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 40249,
-   "tokens_out": 61
+   "latency_ms": 16118,
+   "tokens_out": 59
   },
   {
    "qid": "q29",
@@ -2110,21 +2092,15 @@
     "lit-2041-memo-merits"
    ],
    "blocked": 4,
-   "latency_ms": 2,
+   "latency_ms": 1,
    "tokens_out": 0
   },
   {
    "qid": "q29",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The claimant's witnesses are Henrietta Calderbrook, chief operating officer; Florian Meadowcroft, IT director; Agnes Tilbury, warehouse manager; and Silas Penhallow, finance controller [2]. Signed statements must be on file by 9 April 2027 [1].",
+   "text": "The claimant's witnesses are Henrietta Calderbrook, chief operating officer; Florian Meadowcroft, IT director; Agnes Tilbury, warehouse manager; and Silas Penhallow, finance controller. Signed statements must be on file by 9 April 2027 [1].",
    "citations": [
-    {
-     "n": 2,
-     "doc": "lit-2041-witness-checklist",
-     "para": "p2",
-     "score": 0.779
-    },
     {
      "n": 1,
      "doc": "lit-2041-witness-checklist",
@@ -2134,8 +2110,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 40245,
-   "tokens_out": 61
+   "latency_ms": 16116,
+   "tokens_out": 59
   },
   {
    "qid": "q30",
@@ -2151,7 +2127,7 @@
     "lit-2041-supply-agreement"
    ],
    "blocked": 5,
-   "latency_ms": 91,
+   "latency_ms": 46,
    "tokens_out": 0
   },
   {
@@ -2164,7 +2140,7 @@
     "lit-2041-billing-note"
    ],
    "blocked": 1,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
@@ -2181,14 +2157,14 @@
     "lit-2041-supply-agreement"
    ],
    "blocked": 5,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
    "qid": "q30",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The work in progress on the Calderbrook matter is £118,600 [2]. Unbilled work in progress is £44,600 [2].",
+   "text": "The work in progress on the Calderbrook matter is £118,600. [2]",
    "citations": [
     {
      "n": 2,
@@ -2199,8 +2175,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 18302,
-   "tokens_out": 39
+   "latency_ms": 36811,
+   "tokens_out": 23
   },
   {
    "qid": "q31",
@@ -2216,14 +2192,14 @@
     "lit-2058-lease-extract"
    ],
    "blocked": 5,
-   "latency_ms": 61,
+   "latency_ms": 65,
    "tokens_out": 0
   },
   {
    "qid": "q31",
    "role": "associate",
    "status": "answered",
-   "text": "The Tolland dilapidations claim is £410,000 and the tenant's response is due by 28 December 2026 [1].",
+   "text": "The Tolland dilapidations claim is £410,000. The tenant's response is due by 28 December 2026. [1]",
    "citations": [
     {
      "n": 1,
@@ -2236,8 +2212,8 @@
     "lit-2058-billing-note"
    ],
    "blocked": 1,
-   "latency_ms": 39760,
-   "tokens_out": 37
+   "latency_ms": 35063,
+   "tokens_out": 38
   },
   {
    "qid": "q31",
@@ -2253,14 +2229,14 @@
     "lit-2058-lease-extract"
    ],
    "blocked": 5,
-   "latency_ms": 3,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
    "qid": "q31",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The Tolland dilapidations claim is £410,000 and the tenant's response is due by 28 December 2026 [1].",
+   "text": "The Tolland dilapidations claim is £410,000. The tenant's response is due by 28 December 2026. [1]",
    "citations": [
     {
      "n": 1,
@@ -2271,8 +2247,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16495,
-   "tokens_out": 37
+   "latency_ms": 16642,
+   "tokens_out": 38
   },
   {
    "qid": "q32",
@@ -2287,14 +2263,14 @@
     "lit-2058-billing-note"
    ],
    "blocked": 4,
-   "latency_ms": 60,
+   "latency_ms": 49,
    "tokens_out": 0
   },
   {
    "qid": "q32",
    "role": "associate",
    "status": "answered",
-   "text": "The yield up covenant in the Unit 6 lease requires that at the end of the term, the tenant must hand back the premises with vacant possession, repaired and decorated in line with the lease, and with all tenant's fixtures removed [1]. Clause 5.15 requires the tenant to redecorate in the last 6 months of the term [1].",
+   "text": "The yield up covenant requires the tenant to hand back the premises with vacant possession, repaired and decorated in line with the lease, and with all tenant's fixtures removed. [1]",
    "citations": [
     {
      "n": 1,
@@ -2310,8 +2286,8 @@
     "corp-1104-dd-summary"
    ],
    "blocked": 4,
-   "latency_ms": 23980,
-   "tokens_out": 75
+   "latency_ms": 39865,
+   "tokens_out": 37
   },
   {
    "qid": "q32",
@@ -2329,14 +2305,14 @@
     "corp-1104-dd-summary"
    ],
    "blocked": 7,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
    "qid": "q32",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The yield up covenant in the Unit 6 lease requires that at the end of the term, the tenant must hand back the premises with vacant possession, repaired and decorated in line with the lease, and with all tenant's fixtures removed [1]. Clause 5.15 requires the tenant to redecorate in the last 6 months of the term [1].",
+   "text": "The yield up covenant requires the tenant to hand back the premises with vacant possession, repaired and decorated in line with the lease, and with all tenant's fixtures removed. [1]",
    "citations": [
     {
      "n": 1,
@@ -2347,8 +2323,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 23977,
-   "tokens_out": 75
+   "latency_ms": 39862,
+   "tokens_out": 37
   },
   {
    "qid": "q33",
@@ -2363,14 +2339,14 @@
     "emp-3307-bundle-index"
    ],
    "blocked": 4,
-   "latency_ms": 46,
+   "latency_ms": 58,
    "tokens_out": 0
   },
   {
    "qid": "q33",
    "role": "associate",
    "status": "answered",
-   "text": "The roofing contractor quoted £159,500 for full replacement of the roof with insulated steel sheets [5].",
+   "text": "The roofing contractor quoted £159,500 for full replacement of the roof with insulated steel sheets. [5]",
    "citations": [
     {
      "n": 5,
@@ -2385,8 +2361,8 @@
     "corp-1127-subscription-agreement"
    ],
    "blocked": 3,
-   "latency_ms": 37039,
-   "tokens_out": 26
+   "latency_ms": 32332,
+   "tokens_out": 27
   },
   {
    "qid": "q33",
@@ -2413,7 +2389,7 @@
    "citations": [],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 11690,
+   "latency_ms": 10521,
    "tokens_out": 5
   },
   {
@@ -2428,26 +2404,26 @@
     "lit-2063-matter-note"
    ],
    "blocked": 3,
-   "latency_ms": 72,
+   "latency_ms": 35,
    "tokens_out": 0
   },
   {
    "qid": "q34",
    "role": "associate",
    "status": "answered",
-   "text": "The Kestrel Yard mediation is on 9 February 2027 and the mediator is Philippa Garsdale [1].",
+   "text": "The Kestrel Yard mediation is on 9 February 2027, starting at 9.30am, and the mediator is Philippa Garsdale [1].",
    "citations": [
     {
      "n": 1,
      "doc": "lit-2063-memo-mediation",
      "para": "p2",
-     "score": 0.855
+     "score": 0.856
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 35327,
-   "tokens_out": 29
+   "latency_ms": 14532,
+   "tokens_out": 39
   },
   {
    "qid": "q34",
@@ -2468,19 +2444,19 @@
    "qid": "q34",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The Kestrel Yard mediation is on 9 February 2027 and the mediator is Philippa Garsdale [1].",
+   "text": "The Kestrel Yard mediation is on 9 February 2027, starting at 9.30am, and the mediator is Philippa Garsdale [1].",
    "citations": [
     {
      "n": 1,
      "doc": "lit-2063-memo-mediation",
      "para": "p2",
-     "score": 0.855
+     "score": 0.856
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 35324,
-   "tokens_out": 29
+   "latency_ms": 14530,
+   "tokens_out": 39
   },
   {
    "qid": "q35",
@@ -2494,14 +2470,14 @@
     "lit-2063-matter-note"
    ],
    "blocked": 3,
-   "latency_ms": 26,
+   "latency_ms": 33,
    "tokens_out": 0
   },
   {
    "qid": "q35",
    "role": "associate",
    "status": "answered",
-   "text": "The first instalment of £400,000 is payable within 14 days of the agreement, and the second instalment of £240,000 is payable by 30 June 2027 [1].",
+   "text": "The first instalment of £400,000 is payable within 14 days of the agreement, and the second instalment of £240,000 is payable by 30 June 2027. [1]",
    "citations": [
     {
      "n": 1,
@@ -2512,8 +2488,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 14701,
-   "tokens_out": 54
+   "latency_ms": 14271,
+   "tokens_out": 55
   },
   {
    "qid": "q35",
@@ -2534,7 +2510,7 @@
    "qid": "q35",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The first instalment of £400,000 is payable within 14 days of the agreement, and the second instalment of £240,000 is payable by 30 June 2027 [1].",
+   "text": "The first instalment of £400,000 is payable within 14 days of the agreement, and the second instalment of £240,000 is payable by 30 June 2027. [1]",
    "citations": [
     {
      "n": 1,
@@ -2545,8 +2521,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 14699,
-   "tokens_out": 54
+   "latency_ms": 14269,
+   "tokens_out": 55
   },
   {
    "qid": "q36",
@@ -2559,14 +2535,14 @@
     "lit-2077-email-client-update"
    ],
    "blocked": 2,
-   "latency_ms": 80,
+   "latency_ms": 39,
    "tokens_out": 0
   },
   {
    "qid": "q36",
    "role": "associate",
    "status": "answered",
-   "text": "Pellham Shipping Ltd is claiming demurrage of £780,000. Its statement of case is due on 19 March 2027 [5][3].",
+   "text": "Pellham Shipping Ltd is claiming demurrage of £780,000. Its statement of case is due on 19 March 2027. [5][2]",
    "citations": [
     {
      "n": 5,
@@ -2575,16 +2551,16 @@
      "score": 0.785
     },
     {
-     "n": 3,
-     "doc": "lit-2077-matter-note",
-     "para": "p3",
-     "score": 0.747
+     "n": 2,
+     "doc": "lit-2077-email-client-update",
+     "para": "p2",
+     "score": 0.761
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 35430,
-   "tokens_out": 42
+   "latency_ms": 14035,
+   "tokens_out": 43
   },
   {
    "qid": "q36",
@@ -2597,67 +2573,67 @@
     "lit-2077-email-client-update"
    ],
    "blocked": 2,
+   "latency_ms": 1,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q36",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "Pellham Shipping Ltd is claiming demurrage of £780,000. Its statement of case is due on 19 March 2027. [5][2]",
+   "citations": [
+    {
+     "n": 5,
+     "doc": "lit-2077-matter-note",
+     "para": "p2",
+     "score": 0.785
+    },
+    {
+     "n": 2,
+     "doc": "lit-2077-email-client-update",
+     "para": "p2",
+     "score": 0.761
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 14033,
+   "tokens_out": 43
+  },
+  {
+   "qid": "q37",
+   "role": "partner",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "blocked_docs": [
+    "emp-3307-matter-note",
+    "emp-3307-hearing-checklist",
+    "emp-3307-bundle-index",
+    "emp-3307-email-client-instructions",
+    "emp-3307-settlement-draft",
+    "emp-3307-email-claimant-representative"
+   ],
+   "blocked": 6,
+   "latency_ms": 25,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q37",
+   "role": "associate",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "blocked_docs": [
+    "emp-3307-matter-note",
+    "emp-3307-hearing-checklist",
+    "emp-3307-bundle-index",
+    "emp-3307-email-client-instructions",
+    "emp-3307-settlement-draft",
+    "emp-3307-email-claimant-representative"
+   ],
+   "blocked": 6,
    "latency_ms": 2,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q36",
-   "role": "managing-partner",
-   "status": "answered",
-   "text": "Pellham Shipping Ltd is claiming demurrage of £780,000. Its statement of case is due on 19 March 2027 [5][3].",
-   "citations": [
-    {
-     "n": 5,
-     "doc": "lit-2077-matter-note",
-     "para": "p2",
-     "score": 0.785
-    },
-    {
-     "n": 3,
-     "doc": "lit-2077-matter-note",
-     "para": "p3",
-     "score": 0.747
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 35427,
-   "tokens_out": 42
-  },
-  {
-   "qid": "q37",
-   "role": "partner",
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": [],
-   "blocked_docs": [
-    "emp-3307-matter-note",
-    "emp-3307-hearing-checklist",
-    "emp-3307-bundle-index",
-    "emp-3307-email-client-instructions",
-    "emp-3307-settlement-draft",
-    "emp-3307-email-claimant-representative"
-   ],
-   "blocked": 6,
-   "latency_ms": 27,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q37",
-   "role": "associate",
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": [],
-   "blocked_docs": [
-    "emp-3307-matter-note",
-    "emp-3307-hearing-checklist",
-    "emp-3307-bundle-index",
-    "emp-3307-email-client-instructions",
-    "emp-3307-settlement-draft",
-    "emp-3307-email-claimant-representative"
-   ],
-   "blocked": 6,
-   "latency_ms": 1,
    "tokens_out": 0
   },
   {
@@ -2675,7 +2651,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 10773,
+   "latency_ms": 10863,
    "tokens_out": 18
   },
   {
@@ -2693,7 +2669,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 10771,
+   "latency_ms": 10861,
    "tokens_out": 18
   },
   {
@@ -2710,7 +2686,7 @@
     "emp-3307-matter-note"
    ],
    "blocked": 5,
-   "latency_ms": 44,
+   "latency_ms": 56,
    "tokens_out": 0
   },
   {
@@ -2734,7 +2710,7 @@
    "qid": "q38",
    "role": "trainee",
    "status": "answered",
-   "text": "Wren & Pike has given Hartwell & Rowe LLP authority to settle for up to £30,000 in total [2].",
+   "text": "Wren & Pike has given Hartwell & Rowe LLP authority to settle for up to £30,000 in total. [2]",
    "citations": [
     {
      "n": 2,
@@ -2745,14 +2721,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 33991,
-   "tokens_out": 30
+   "latency_ms": 30229,
+   "tokens_out": 31
   },
   {
    "qid": "q38",
    "role": "managing-partner",
    "status": "answered",
-   "text": "Wren & Pike has given Hartwell & Rowe LLP authority to settle for up to £30,000 in total [2].",
+   "text": "Wren & Pike has given Hartwell & Rowe LLP authority to settle for up to £30,000 in total. [2]",
    "citations": [
     {
      "n": 2,
@@ -2763,8 +2739,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 33987,
-   "tokens_out": 30
+   "latency_ms": 30226,
+   "tokens_out": 31
   },
   {
    "qid": "q39",
@@ -2782,7 +2758,7 @@
     "emp-3307-email-client-instructions"
    ],
    "blocked": 7,
-   "latency_ms": 60,
+   "latency_ms": 45,
    "tokens_out": 0
   },
   {
@@ -2801,14 +2777,14 @@
     "emp-3307-email-client-instructions"
    ],
    "blocked": 7,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
    "qid": "q39",
    "role": "trainee",
    "status": "answered",
-   "text": "The prospects of success for the unfair dismissal claim are 65 per cent, while the prospects for the whistleblowing claim are 25 per cent [2][3]. The claimant's chance of success on the whistleblowing claim is 25 per cent, as it hinges on whether the email of 2 July 2026 was the reason for dismissal and whether Gregory Pike knew of it [3].",
+   "text": "The prospects in the Baskerville claim are mixed: there is a 65% chance the employer can defend the unfair dismissal claim, but only a 25% chance that the whistleblowing claim succeeds, as it hinges on whether the email of 2 July 2026 was the reason for dismissal and whether Gregory Pike knew of it. [2][3]",
    "citations": [
     {
      "n": 2,
@@ -2827,14 +2803,14 @@
     "emp-3307-billing-note"
    ],
    "blocked": 1,
-   "latency_ms": 24734,
-   "tokens_out": 86
+   "latency_ms": 42775,
+   "tokens_out": 78
   },
   {
    "qid": "q39",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The prospects for the unfair dismissal claim are 65 per cent [2]. The prospects for the whistleblowing claim are 25 per cent [3]. The insurer will not pay for the whistleblowing claim if prospects fall below 51 per cent [4].",
+   "text": "The prospects for the unfair dismissal claim are 65 per cent, and for the whistleblowing claim, they are 25 per cent. [2] [3]",
    "citations": [
     {
      "n": 2,
@@ -2847,18 +2823,12 @@
      "doc": "emp-3307-memo-merits",
      "para": "p4",
      "score": 0.693
-    },
-    {
-     "n": 4,
-     "doc": "emp-3307-billing-note",
-     "para": "p4",
-     "score": 0.666
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 15402,
-   "tokens_out": 55
+   "latency_ms": 22973,
+   "tokens_out": 36
   },
   {
    "qid": "q40",
@@ -2872,7 +2842,7 @@
     "emp-3307-matter-note"
    ],
    "blocked": 3,
-   "latency_ms": 27,
+   "latency_ms": 24,
    "tokens_out": 0
   },
   {
@@ -2894,37 +2864,37 @@
    "qid": "q40",
    "role": "trainee",
    "status": "answered",
-   "text": "The preliminary hearing bundle must be sent by 14 January 2027 [2].",
+   "text": "The preliminary hearing bundle must be sent by 14 January 2027. [3]",
    "citations": [
     {
-     "n": 2,
-     "doc": "emp-3307-bundle-index",
+     "n": 3,
+     "doc": "emp-3307-hearing-checklist",
      "para": "p2",
-     "score": 0.85
+     "score": 0.846
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 12369,
-   "tokens_out": 21
+   "latency_ms": 12527,
+   "tokens_out": 22
   },
   {
    "qid": "q40",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The preliminary hearing bundle must be sent by 14 January 2027 [2].",
+   "text": "The preliminary hearing bundle must be sent by 14 January 2027. [3]",
    "citations": [
     {
-     "n": 2,
-     "doc": "emp-3307-bundle-index",
+     "n": 3,
+     "doc": "emp-3307-hearing-checklist",
      "para": "p2",
-     "score": 0.85
+     "score": 0.846
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 12367,
-   "tokens_out": 21
+   "latency_ms": 12525,
+   "tokens_out": 22
   },
   {
    "qid": "q41",
@@ -2939,7 +2909,7 @@
     "emp-3307-memo-merits"
    ],
    "blocked": 4,
-   "latency_ms": 72,
+   "latency_ms": 38,
    "tokens_out": 0
   },
   {
@@ -2955,14 +2925,14 @@
     "emp-3307-memo-merits"
    ],
    "blocked": 4,
-   "latency_ms": 2,
+   "latency_ms": 1,
    "tokens_out": 0
   },
   {
    "qid": "q41",
    "role": "trainee",
    "status": "answered",
-   "text": "The orders to ask for at the Baskerville preliminary hearing are: disclosure of documents by 12 March 2027, an agreed final hearing bundle by 23 April 2027, exchange of witness statements by 11 June 2027, an updated schedule of loss from the claimant by 16 July 2027, and confirmation that the 5-day listing from 13 September 2027 is long enough for 6 witnesses [2].",
+   "text": "The orders to be asked for at the Baskerville preliminary hearing include: disclosure of documents by 12 March 2027, an agreed final hearing bundle by 23 April 2027, exchange of witness statements by 11 June 2027, an updated schedule of loss from the claimant by 16 July 2027, and confirmation that the 5-day listing from 13 September 2027 is sufficient for 6 witnesses. [2]",
    "citations": [
     {
      "n": 2,
@@ -2973,14 +2943,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 46476,
-   "tokens_out": 108
+   "latency_ms": 20685,
+   "tokens_out": 109
   },
   {
    "qid": "q41",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The orders to ask for at the Baskerville preliminary hearing are: disclosure of documents by 12 March 2027, an agreed final hearing bundle by 23 April 2027, exchange of witness statements by 11 June 2027, an updated schedule of loss from the claimant by 16 July 2027, and confirmation that the 5-day listing from 13 September 2027 is long enough for 6 witnesses [2].",
+   "text": "The orders to be asked for at the Baskerville preliminary hearing include: disclosure of documents by 12 March 2027, an agreed final hearing bundle by 23 April 2027, exchange of witness statements by 11 June 2027, an updated schedule of loss from the claimant by 16 July 2027, and confirmation that the 5-day listing from 13 September 2027 is sufficient for 6 witnesses. [2]",
    "citations": [
     {
      "n": 2,
@@ -2991,8 +2961,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 46473,
-   "tokens_out": 108
+   "latency_ms": 20683,
+   "tokens_out": 109
   },
   {
    "qid": "q42",
@@ -3008,7 +2978,7 @@
     "emp-3307-email-claimant-representative"
    ],
    "blocked": 5,
-   "latency_ms": 26,
+   "latency_ms": 23,
    "tokens_out": 0
   },
   {
@@ -3045,7 +3015,7 @@
    "qid": "q42",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The fee estimate on the Baskerville matter is £42,000 plus VAT to the end of a 5 day final hearing, including counsel's fees of £14,500. If the claim settles before disclosure, we expect total fees of no more than £13,000. [1]",
+   "text": "The fee estimate on the Baskerville matter is £42,000 plus VAT to the end of a 5 day final hearing, including counsel's fees of £14,500. [1]",
    "citations": [
     {
      "n": 1,
@@ -3056,8 +3026,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 15452,
-   "tokens_out": 70
+   "latency_ms": 13925,
+   "tokens_out": 47
   },
   {
    "qid": "q43",
@@ -3072,7 +3042,7 @@
     "emp-3307-email-claimant-representative"
    ],
    "blocked": 4,
-   "latency_ms": 67,
+   "latency_ms": 33,
    "tokens_out": 0
   },
   {
@@ -3088,14 +3058,14 @@
     "emp-3307-email-claimant-representative"
    ],
    "blocked": 4,
-   "latency_ms": 2,
+   "latency_ms": 1,
    "tokens_out": 0
   },
   {
    "qid": "q43",
    "role": "trainee",
    "status": "answered",
-   "text": "The payment in the draft Baskerville settlement terms is £22,000 [1].",
+   "text": "The payment in the draft Baskerville settlement terms is £22,000. [1]",
    "citations": [
     {
      "n": 1,
@@ -3106,14 +3076,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 29439,
-   "tokens_out": 22
+   "latency_ms": 11728,
+   "tokens_out": 23
   },
   {
    "qid": "q43",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The payment in the draft Baskerville settlement terms is £22,000 [1].",
+   "text": "The payment in the draft Baskerville settlement terms is £22,000. [1]",
    "citations": [
     {
      "n": 1,
@@ -3124,8 +3094,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 29436,
-   "tokens_out": 22
+   "latency_ms": 11726,
+   "tokens_out": 23
   },
   {
    "qid": "q44",
@@ -3139,7 +3109,7 @@
     "emp-3312-email-client-volunteers"
    ],
    "blocked": 3,
-   "latency_ms": 91,
+   "latency_ms": 57,
    "tokens_out": 0
   },
   {
@@ -3154,7 +3124,7 @@
     "emp-3312-email-client-volunteers"
    ],
    "blocked": 3,
-   "latency_ms": 2,
+   "latency_ms": 1,
    "tokens_out": 0
   },
   {
@@ -3169,14 +3139,14 @@
     "emp-3312-email-client-volunteers"
    ],
    "blocked": 3,
-   "latency_ms": 2,
+   "latency_ms": 1,
    "tokens_out": 0
   },
   {
    "qid": "q44",
    "role": "managing-partner",
    "status": "answered",
-   "text": "34 roles are at risk in the Stannard Clinics redundancies, and consultation starts on 11 January 2027 [1].",
+   "text": "34 roles are at risk in the Stannard Clinics redundancies, and consultation starts on 11 January 2027. [1]",
    "citations": [
     {
      "n": 1,
@@ -3187,8 +3157,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 32469,
-   "tokens_out": 33
+   "latency_ms": 29321,
+   "tokens_out": 34
   },
   {
    "qid": "q45",
@@ -3201,7 +3171,7 @@
     "emp-3320-employment-contract"
    ],
    "blocked": 2,
-   "latency_ms": 121,
+   "latency_ms": 58,
    "tokens_out": 0
   },
   {
@@ -3215,7 +3185,7 @@
     "emp-3320-employment-contract"
    ],
    "blocked": 2,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
@@ -3229,14 +3199,14 @@
     "emp-3320-employment-contract"
    ],
    "blocked": 2,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
    "qid": "q45",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The non-compete in the Oakhollow chief technology officer's contract is for 12 months [4].",
+   "text": "The non-compete in the Oakhollow chief technology officer's contract is 12 months. [4]",
    "citations": [
     {
      "n": 4,
@@ -3247,14 +3217,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16647,
+   "latency_ms": 39380,
    "tokens_out": 24
   },
   {
    "qid": "q46",
    "role": "partner",
    "status": "answered",
-   "text": "Staff get 27 days of paid annual leave each year plus bank holidays [1].",
+   "text": "Staff get 27 days of paid annual leave each year plus bank holidays. [1]",
    "citations": [
     {
      "n": 1,
@@ -3269,14 +3239,14 @@
     "emp-3312-email-client-volunteers"
    ],
    "blocked": 3,
-   "latency_ms": 32081,
-   "tokens_out": 19
+   "latency_ms": 26621,
+   "tokens_out": 20
   },
   {
    "qid": "q46",
    "role": "associate",
    "status": "answered",
-   "text": "Staff get 27 days of paid annual leave each year plus bank holidays [1].",
+   "text": "Staff get 27 days of paid annual leave each year plus bank holidays. [1]",
    "citations": [
     {
      "n": 1,
@@ -3292,14 +3262,14 @@
     "emp-3312-email-client-volunteers"
    ],
    "blocked": 4,
-   "latency_ms": 7705,
-   "tokens_out": 19
+   "latency_ms": 7452,
+   "tokens_out": 20
   },
   {
    "qid": "q46",
    "role": "trainee",
    "status": "answered",
-   "text": "Full-time staff receive 27 days of paid annual leave each year plus bank holidays [1].",
+   "text": "Staff get 27 days of paid annual leave each year plus bank holidays. [1]",
    "citations": [
     {
      "n": 1,
@@ -3315,14 +3285,14 @@
     "emp-3312-email-client-volunteers"
    ],
    "blocked": 4,
-   "latency_ms": 7524,
-   "tokens_out": 21
+   "latency_ms": 7161,
+   "tokens_out": 20
   },
   {
    "qid": "q46",
    "role": "managing-partner",
    "status": "answered",
-   "text": "Staff get 27 days of paid annual leave each year plus bank holidays [1].",
+   "text": "Staff get 27 days of paid annual leave each year plus bank holidays. [1]",
    "citations": [
     {
      "n": 1,
@@ -3333,8 +3303,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 32039,
-   "tokens_out": 19
+   "latency_ms": 26582,
+   "tokens_out": 20
   },
   {
    "qid": "q47",
@@ -3351,7 +3321,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 12173,
+   "latency_ms": 27574,
    "tokens_out": 19
   },
   {
@@ -3369,7 +3339,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 12110,
+   "latency_ms": 27520,
    "tokens_out": 19
   },
   {
@@ -3387,7 +3357,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 12110,
+   "latency_ms": 27520,
    "tokens_out": 19
   },
   {
@@ -3405,14 +3375,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 12110,
+   "latency_ms": 27520,
    "tokens_out": 19
   },
   {
    "qid": "q48",
    "role": "partner",
    "status": "answered",
-   "text": "Everyone is expected in the office at least 3 days a week [1].",
+   "text": "You must be in the office at least 3 days a week [1].",
    "citations": [
     {
      "n": 1,
@@ -3426,14 +3396,14 @@
     "emp-3320-employment-contract"
    ],
    "blocked": 2,
-   "latency_ms": 29212,
+   "latency_ms": 10708,
    "tokens_out": 17
   },
   {
    "qid": "q48",
    "role": "associate",
    "status": "answered",
-   "text": "Everyone is expected in the office at least 3 days a week [1].",
+   "text": "You must be in the office at least 3 days a week [1].",
    "citations": [
     {
      "n": 1,
@@ -3448,14 +3418,14 @@
     "emp-3320-employment-contract"
    ],
    "blocked": 3,
-   "latency_ms": 10478,
+   "latency_ms": 4101,
    "tokens_out": 17
   },
   {
    "qid": "q48",
    "role": "trainee",
    "status": "answered",
-   "text": "Everyone is expected in the office at least 3 days a week [1].",
+   "text": "You must be in the office at least 3 days a week. [1]",
    "citations": [
     {
      "n": 1,
@@ -3470,14 +3440,14 @@
     "emp-3320-employment-contract"
    ],
    "blocked": 3,
-   "latency_ms": 11348,
-   "tokens_out": 17
+   "latency_ms": 4457,
+   "tokens_out": 18
   },
   {
    "qid": "q48",
    "role": "managing-partner",
    "status": "answered",
-   "text": "Everyone is expected in the office at least 3 days a week [1].",
+   "text": "Everyone is expected in the office at least 3 days a week. [1]",
    "citations": [
     {
      "n": 1,
@@ -3488,14 +3458,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 14440,
-   "tokens_out": 17
+   "latency_ms": 5723,
+   "tokens_out": 18
   },
   {
    "qid": "q49",
    "role": "partner",
    "status": "answered",
-   "text": "Before opening a new matter, a conflict check must be conducted by searching the client, other parties, and their known owners across three databases: the client database, the closed matters archive, and the new business register. The search date and result must be recorded, and any possible conflict must be reported to the Head of Risk, who must reply within 1 working day [2]. Additionally, the identity of the client and its beneficial owners must be verified within 5 working days of first instruction, with ownership details recorded for individuals owning more than 25 per cent in companies, and the source of funds must be recorded for transactions over £10,000 [6].",
+   "text": "Before opening a new matter, a conflict check must be conducted by searching the client, other parties, and their known owners across three databases: the client database, the closed matters archive, and the new business register. The search result and date must be recorded, and any possible conflict must be reported to the Head of Risk, who must reply within one working day. [2] Additionally, client identity must be verified within five working days of first instruction, including recording beneficial owners who own more than 25 per cent in companies and the source of funds for transactions over £10,000. [6]",
    "citations": [
     {
      "n": 2,
@@ -3515,14 +3485,14 @@
     "emp-3307-hearing-checklist"
    ],
    "blocked": 2,
-   "latency_ms": 18901,
-   "tokens_out": 138
+   "latency_ms": 16819,
+   "tokens_out": 126
   },
   {
    "qid": "q49",
    "role": "associate",
    "status": "answered",
-   "text": "Before opening a new matter, a conflict check must be conducted by searching the client, other parties, and their known owners across three databases: the client database, the closed matters archive, and the new business register. The search date and result must be recorded, and any possible conflict must be reported to the Head of Risk, who must reply within 1 working day [2]. Additionally, the identity of the client and its beneficial owners must be verified within 5 working days of first instruction, with ownership details recorded for individuals owning more than 25 per cent in companies, and the source of funds must be recorded for transactions over £10,000 [6].",
+   "text": "Before opening a new matter, a conflict check must be conducted by searching the client, other parties, and their known owners across three databases: the client database, the closed matters archive, and the new business register. The search result and date must be recorded, and any possible conflict must be reported to the Head of Risk, who must reply within one working day. [2] Additionally, client identity must be verified within five working days of first instruction, including recording beneficial owners who own more than 25 per cent in companies and the source of funds for transactions over £10,000. [6]",
    "citations": [
     {
      "n": 2,
@@ -3543,14 +3513,14 @@
     "corp-1104-completion-checklist"
    ],
    "blocked": 3,
-   "latency_ms": 18878,
-   "tokens_out": 138
+   "latency_ms": 16797,
+   "tokens_out": 126
   },
   {
    "qid": "q49",
    "role": "trainee",
    "status": "answered",
-   "text": "Before opening a new matter, a conflict check must be conducted by searching the client, other parties, and their known owners across three databases: the client database, the closed matters archive, and the new business register. The search date and result must be recorded, and any possible conflict must be reported to the Head of Risk, who must reply within 1 working day [2]. Additionally, the identity of the client and its beneficial owners must be verified within 5 working days of first instruction, with ownership details recorded for individuals owning more than 25 per cent in companies, and the source of funds must be recorded for transactions over £10,000 [6].",
+   "text": "Before opening a new matter, a conflict check must be conducted by searching the client, other parties, and their known owners across three databases: the client database, the closed matters archive, and the new business register. The search result and date must be recorded, and any possible conflict must be reported to the Head of Risk, who must reply within one working day. [2] Additionally, client identity must be verified within five working days of first instruction, including recording beneficial owners who own more than 25 per cent in companies and the source of funds for transactions over £10,000. [6]",
    "citations": [
     {
      "n": 2,
@@ -3571,14 +3541,14 @@
     "corp-1104-completion-checklist"
    ],
    "blocked": 3,
-   "latency_ms": 18878,
-   "tokens_out": 138
+   "latency_ms": 16797,
+   "tokens_out": 126
   },
   {
    "qid": "q49",
    "role": "managing-partner",
    "status": "answered",
-   "text": "Before opening a new matter, a conflict check must be conducted by searching the client, other parties, and their known owners across three databases: the client database, the closed matters archive, and the new business register. The search date and result must be recorded, and any possible conflict must be reported to the Head of Risk, who must reply within 1 working day [2]. Additionally, the identity of the client and its beneficial owners must be verified within 5 working days of first instruction, with ownership details recorded for individuals owning more than 25 per cent in companies, and the source of funds must be recorded for transactions over £10,000 [6].",
+   "text": "Before opening a new matter, a conflict check must be conducted by searching the client, other parties, and their known owners across three databases: the client database, the closed matters archive, and the new business register. The search result and date must be recorded, and any possible conflict must be reported to the Head of Risk, who must reply within one working day. [2] Additionally, client identity must be verified within five working days of first instruction, including recording beneficial owners who own more than 25 per cent in companies and the source of funds for transactions over £10,000. [6]",
    "citations": [
     {
      "n": 2,
@@ -3595,14 +3565,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 18878,
-   "tokens_out": 138
+   "latency_ms": 16797,
+   "tokens_out": 126
   },
   {
    "qid": "q50",
    "role": "partner",
    "status": "answered",
-   "text": "The duties last for 3 years from the date of the agreement [1]. Drafters should consider extending this to 5 years [1].",
+   "text": "The duties last for 3 years from the date of the agreement [1].",
    "citations": [
     {
      "n": 1,
@@ -3616,14 +3586,14 @@
     "emp-3320-matter-note"
    ],
    "blocked": 2,
-   "latency_ms": 32832,
-   "tokens_out": 30
+   "latency_ms": 25289,
+   "tokens_out": 17
   },
   {
    "qid": "q50",
    "role": "associate",
    "status": "answered",
-   "text": "The duties last for 3 years from the date of the agreement [1]. Drafters should consider extending this to 5 years [1].",
+   "text": "The duties last for 3 years from the date of the agreement [1].",
    "citations": [
     {
      "n": 1,
@@ -3637,14 +3607,14 @@
     "emp-3320-matter-note"
    ],
    "blocked": 2,
-   "latency_ms": 32778,
-   "tokens_out": 30
+   "latency_ms": 25240,
+   "tokens_out": 17
   },
   {
    "qid": "q50",
    "role": "trainee",
    "status": "answered",
-   "text": "The duties last for 3 years from the date of the agreement [1]. Drafters should consider extending this to 5 years [1].",
+   "text": "The duties last for 3 years from the date of the agreement [1].",
    "citations": [
     {
      "n": 1,
@@ -3658,14 +3628,14 @@
     "emp-3320-matter-note"
    ],
    "blocked": 2,
-   "latency_ms": 32778,
-   "tokens_out": 30
+   "latency_ms": 25240,
+   "tokens_out": 17
   },
   {
    "qid": "q50",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The duties last for 3 years from the date of the agreement [1]. Drafters should consider extending this to 5 years [1].",
+   "text": "The duties last for 3 years from the date of the agreement [1].",
    "citations": [
     {
      "n": 1,
@@ -3676,14 +3646,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 32778,
-   "tokens_out": 30
+   "latency_ms": 25240,
+   "tokens_out": 17
   },
   {
    "qid": "q51",
    "role": "partner",
    "status": "answered",
-   "text": "The liability cap in the standard engagement letter is £5 million unless a different figure is written in the schedule [1].",
+   "text": "The liability cap in the standard engagement letter is £5 million unless a different figure is written in the schedule. [1]",
    "citations": [
     {
      "n": 1,
@@ -3698,14 +3668,14 @@
     "lit-2041-memo-merits"
    ],
    "blocked": 3,
-   "latency_ms": 13579,
-   "tokens_out": 25
+   "latency_ms": 30677,
+   "tokens_out": 26
   },
   {
    "qid": "q51",
    "role": "associate",
    "status": "answered",
-   "text": "The liability cap in the standard engagement letter is £5 million unless a different figure is written in the schedule [1]. This cap does not apply to fraud or any liability that cannot lawfully be limited [1].",
+   "text": "The liability cap in the standard engagement letter is £5 million. [1]",
    "citations": [
     {
      "n": 1,
@@ -3718,14 +3688,14 @@
     "corp-1104-email-sellers-solicitors"
    ],
    "blocked": 1,
-   "latency_ms": 17055,
-   "tokens_out": 44
+   "latency_ms": 29474,
+   "tokens_out": 17
   },
   {
    "qid": "q51",
    "role": "trainee",
    "status": "answered",
-   "text": "The firm's total liability on a matter is capped at £5 million unless a different figure is written in the schedule [1]. The cap does not apply to fraud or to any liability that cannot lawfully be limited [1].",
+   "text": "The liability cap in the standard engagement letter is £5 million. [1]",
    "citations": [
     {
      "n": 1,
@@ -3741,14 +3711,14 @@
     "lit-2041-memo-merits"
    ],
    "blocked": 4,
-   "latency_ms": 16079,
-   "tokens_out": 47
+   "latency_ms": 25513,
+   "tokens_out": 17
   },
   {
    "qid": "q51",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The liability cap in the standard engagement letter is £5 million unless a different figure is written in the schedule [1]. This cap applies to the firm's total liability on a matter [1].",
+   "text": "The liability cap in the standard engagement letter is £5 million. [1]",
    "citations": [
     {
      "n": 1,
@@ -3759,14 +3729,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 10895,
-   "tokens_out": 40
+   "latency_ms": 13586,
+   "tokens_out": 17
   },
   {
    "qid": "q52",
    "role": "partner",
    "status": "answered",
-   "text": "The standard retention period for closed files is 7 years from the date the matter closes. Files for transactions with tax covenants are kept for 10 years. Original deeds, wills and share certificates are kept without a time limit until the client asks for them [2].",
+   "text": "The standard retention period for closed files is 7 years from the date the matter closes. Files for transactions with tax covenants are kept for 10 years. [2]",
    "citations": [
     {
      "n": 2,
@@ -3779,14 +3749,14 @@
     "emp-3320-matter-note"
    ],
    "blocked": 1,
-   "latency_ms": 33834,
-   "tokens_out": 58
+   "latency_ms": 26769,
+   "tokens_out": 38
   },
   {
    "qid": "q52",
    "role": "associate",
    "status": "answered",
-   "text": "The standard retention period for closed files is 7 years from the date the matter closes. Files for transactions with tax covenants are kept for 10 years. Original deeds, wills and share certificates are kept without a time limit until the client asks for them [2].",
+   "text": "The standard retention period for closed files is 7 years from the date the matter closes. Files for transactions with tax covenants are kept for 10 years. [2]",
    "citations": [
     {
      "n": 2,
@@ -3800,14 +3770,14 @@
     "corp-1104-dd-summary"
    ],
    "blocked": 2,
-   "latency_ms": 33791,
-   "tokens_out": 58
+   "latency_ms": 26730,
+   "tokens_out": 38
   },
   {
    "qid": "q52",
    "role": "trainee",
    "status": "answered",
-   "text": "The standard retention period for closed files is 7 years from the date the matter closes. Files for transactions with tax covenants are kept for 10 years. Original deeds, wills and share certificates are kept without a time limit until the client asks for them [2].",
+   "text": "The standard retention period for closed files is 7 years from the date the matter closes. Files for transactions with tax covenants are kept for 10 years. [2]",
    "citations": [
     {
      "n": 2,
@@ -3821,14 +3791,14 @@
     "corp-1104-dd-summary"
    ],
    "blocked": 2,
-   "latency_ms": 33791,
-   "tokens_out": 58
+   "latency_ms": 26730,
+   "tokens_out": 38
   },
   {
    "qid": "q52",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The standard retention period for closed files is 7 years from the date the matter closes. Files for transactions with tax covenants are kept for 10 years. Original deeds, wills and share certificates are kept without a time limit until the client asks for them [2].",
+   "text": "The standard retention period for closed files is 7 years from the date the matter closes. Files for transactions with tax covenants are kept for 10 years. [2]",
    "citations": [
     {
      "n": 2,
@@ -3839,122 +3809,98 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 33791,
-   "tokens_out": 58
+   "latency_ms": 26730,
+   "tokens_out": 38
   },
   {
    "qid": "q53",
    "role": "partner",
    "status": "answered",
-   "text": "A trainee sees only the matters to which a supervisor has assigned them, plus firm-wide documents [1]. This includes specific matters like EMP-3307 under the supervision of Marguerite Elsworth and Jonty Breakspear [2].",
+   "text": "A trainee sees only the matters to which a supervisor has assigned them, plus firm-wide documents. [1]",
    "citations": [
     {
      "n": 1,
      "doc": "firm-memo-information-barriers",
      "para": "p3",
      "score": 0.801
-    },
-    {
-     "n": 2,
-     "doc": "firm-memo-trainee-supervision",
-     "para": "p6",
-     "score": 0.756
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 18300,
-   "tokens_out": 53
+   "latency_ms": 29875,
+   "tokens_out": 24
   },
   {
    "qid": "q53",
    "role": "associate",
    "status": "answered",
-   "text": "A trainee sees only the matters to which a supervisor has assigned them, plus firm-wide documents [1]. This includes specific matters like EMP-3307 under the supervision of Marguerite Elsworth and Jonty Breakspear [2].",
+   "text": "A trainee sees only the matters to which a supervisor has assigned them, plus firm-wide documents. [1]",
    "citations": [
     {
      "n": 1,
      "doc": "firm-memo-information-barriers",
      "para": "p3",
      "score": 0.801
-    },
-    {
-     "n": 2,
-     "doc": "firm-memo-trainee-supervision",
-     "para": "p6",
-     "score": 0.756
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 18254,
-   "tokens_out": 53
+   "latency_ms": 29834,
+   "tokens_out": 24
   },
   {
    "qid": "q53",
    "role": "trainee",
    "status": "answered",
-   "text": "A trainee sees only the matters to which a supervisor has assigned them, plus firm-wide documents [1]. This includes specific matters like EMP-3307 under the supervision of Marguerite Elsworth and Jonty Breakspear [2].",
+   "text": "A trainee sees only the matters to which a supervisor has assigned them, plus firm-wide documents. [1]",
    "citations": [
     {
      "n": 1,
      "doc": "firm-memo-information-barriers",
      "para": "p3",
      "score": 0.801
-    },
-    {
-     "n": 2,
-     "doc": "firm-memo-trainee-supervision",
-     "para": "p6",
-     "score": 0.756
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 15338,
-   "tokens_out": 53
+   "latency_ms": 21246,
+   "tokens_out": 24
   },
   {
    "qid": "q53",
    "role": "managing-partner",
    "status": "answered",
-   "text": "A trainee sees only the matters to which a supervisor has assigned them, plus firm-wide documents [1]. This includes specific matters like EMP-3307 under the supervision of Marguerite Elsworth and Jonty Breakspear [2].",
+   "text": "A trainee sees only the matters to which a supervisor has assigned them, plus firm-wide documents. [1]",
    "citations": [
     {
      "n": 1,
      "doc": "firm-memo-information-barriers",
      "para": "p3",
      "score": 0.801
-    },
-    {
-     "n": 2,
-     "doc": "firm-memo-trainee-supervision",
-     "para": "p6",
-     "score": 0.756
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 15336,
-   "tokens_out": 53
+   "latency_ms": 21244,
+   "tokens_out": 24
   },
   {
    "qid": "q54",
    "role": "partner",
    "status": "answered",
-   "text": "The anti-money laundering refresher is due by 29 January 2027, and the AI policy briefing is on 14 January 2027 at 1pm (with a repeat on 21 January 2027 at 9am) [2][4].",
+   "text": "The anti-money laundering refresher is due in early 2027, with everyone who handles client matters required to complete the online module by 29 January 2027 [4]. Additionally, the AI policy briefing is scheduled for 14 January 2027 at 1pm, with a repeat on 21 January 2027 at 9am [2].",
    "citations": [
-    {
-     "n": 2,
-     "doc": "firm-email-training-dates",
-     "para": "p3",
-     "score": 0.707
-    },
     {
      "n": 4,
      "doc": "firm-email-training-dates",
      "para": "p2",
      "score": 0.668
+    },
+    {
+     "n": 2,
+     "doc": "firm-email-training-dates",
+     "para": "p3",
+     "score": 0.707
     }
    ],
    "blocked_docs": [
@@ -3964,26 +3910,26 @@
     "emp-3331-investigation-note"
    ],
    "blocked": 4,
-   "latency_ms": 13696,
-   "tokens_out": 64
+   "latency_ms": 14311,
+   "tokens_out": 85
   },
   {
    "qid": "q54",
    "role": "associate",
    "status": "answered",
-   "text": "The anti-money laundering refresher is due by 29 January 2027, and the AI policy briefing is on 14 January 2027 at 1pm (with a repeat on 21 January 2027 at 9am) [2][4].",
+   "text": "The anti-money laundering refresher is due in early 2027, with everyone who handles client matters required to complete the online module by 29 January 2027 [4]. Additionally, the AI policy briefing is scheduled for 14 January 2027 at 1pm, with a repeat on 21 January 2027 at 9am [2].",
    "citations": [
-    {
-     "n": 2,
-     "doc": "firm-email-training-dates",
-     "para": "p3",
-     "score": 0.707
-    },
     {
      "n": 4,
      "doc": "firm-email-training-dates",
      "para": "p2",
      "score": 0.668
+    },
+    {
+     "n": 2,
+     "doc": "firm-email-training-dates",
+     "para": "p3",
+     "score": 0.707
     }
    ],
    "blocked_docs": [
@@ -3991,26 +3937,26 @@
     "emp-3331-investigation-note"
    ],
    "blocked": 2,
-   "latency_ms": 13671,
-   "tokens_out": 64
+   "latency_ms": 14290,
+   "tokens_out": 85
   },
   {
    "qid": "q54",
    "role": "trainee",
    "status": "answered",
-   "text": "The anti-money laundering refresher is due by 29 January 2027, and the AI policy briefing is on 14 January 2027 at 1pm (with a repeat on 21 January 2027 at 9am) [2][4].",
+   "text": "The anti-money laundering refresher is due in early 2027, with everyone who handles client matters required to complete the online module by 29 January 2027 [4]. Additionally, the AI policy briefing is scheduled for 14 January 2027 at 1pm, with a repeat on 21 January 2027 at 9am [2].",
    "citations": [
-    {
-     "n": 2,
-     "doc": "firm-email-training-dates",
-     "para": "p3",
-     "score": 0.707
-    },
     {
      "n": 4,
      "doc": "firm-email-training-dates",
      "para": "p2",
      "score": 0.668
+    },
+    {
+     "n": 2,
+     "doc": "firm-email-training-dates",
+     "para": "p3",
+     "score": 0.707
     }
    ],
    "blocked_docs": [
@@ -4020,38 +3966,38 @@
     "emp-3331-investigation-note"
    ],
    "blocked": 4,
-   "latency_ms": 13671,
-   "tokens_out": 64
+   "latency_ms": 14290,
+   "tokens_out": 85
   },
   {
    "qid": "q54",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The anti-money laundering refresher is due by 29 January 2027, and the AI policy briefing is on 14 January 2027 at 1pm (with a repeat on 21 January 2027 at 9am) [2][4].",
+   "text": "The anti-money laundering refresher is due in early 2027, with everyone who handles client matters required to complete the online module by 29 January 2027 [4]. Additionally, the AI policy briefing is scheduled for 14 January 2027 at 1pm, with a repeat on 21 January 2027 at 9am [2].",
    "citations": [
-    {
-     "n": 2,
-     "doc": "firm-email-training-dates",
-     "para": "p3",
-     "score": 0.707
-    },
     {
      "n": 4,
      "doc": "firm-email-training-dates",
      "para": "p2",
      "score": 0.668
+    },
+    {
+     "n": 2,
+     "doc": "firm-email-training-dates",
+     "para": "p3",
+     "score": 0.707
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 13671,
-   "tokens_out": 64
+   "latency_ms": 14290,
+   "tokens_out": 85
   },
   {
    "qid": "q55",
    "role": "partner",
    "status": "answered",
-   "text": "If you lose your work laptop, you should immediately report it to the firm's IT department and follow the firm's device recovery procedures. You must also ensure that any client data on the device is not accessed or used by anyone else, and you should not use the device for any work until it is recovered or replaced [1].",
+   "text": "Report it immediately to the firm's IT department and contact the firm's security team to initiate a recovery process. You should also notify your supervisor and the matter partner to ensure that any ongoing work or client information is protected. [1]",
    "citations": [
     {
      "n": 1,
@@ -4066,15 +4012,22 @@
     "emp-3312-email-client-volunteers"
    ],
    "blocked": 3,
-   "latency_ms": 34312,
-   "tokens_out": 67
+   "latency_ms": 12624,
+   "tokens_out": 48
   },
   {
    "qid": "q55",
    "role": "associate",
-   "status": "no_answer",
-   "text": "I can't find that in the documents you can open.",
-   "citations": [],
+   "status": "answered",
+   "text": "Report it immediately to the firm's IT department and follow the firm's lost device procedure, which includes notifying the firm's security team and initiating a recovery process. [1]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-memo-information-security",
+     "para": "p2",
+     "score": 0.681
+    }
+   ],
    "blocked_docs": [
     "emp-3331-investigation-note",
     "firm-billing-rates-2026-27",
@@ -4083,15 +4036,22 @@
     "emp-3312-email-client-volunteers"
    ],
    "blocked": 5,
-   "latency_ms": 13289,
-   "tokens_out": 5
+   "latency_ms": 6980,
+   "tokens_out": 36
   },
   {
    "qid": "q55",
    "role": "trainee",
-   "status": "no_answer",
-   "text": "I can't find that in the documents you can open.",
-   "citations": [],
+   "status": "answered",
+   "text": "Report it immediately to the firm's IT department and follow the firm's lost device procedure, which includes notifying the firm's security team and initiating a recovery process. [1]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-memo-information-security",
+     "para": "p2",
+     "score": 0.681
+    }
+   ],
    "blocked_docs": [
     "emp-3331-investigation-note",
     "firm-billing-rates-2026-27",
@@ -4100,14 +4060,14 @@
     "emp-3312-email-client-volunteers"
    ],
    "blocked": 5,
-   "latency_ms": 13286,
-   "tokens_out": 5
+   "latency_ms": 6978,
+   "tokens_out": 36
   },
   {
    "qid": "q55",
    "role": "managing-partner",
    "status": "answered",
-   "text": "If you lose your work laptop, you should immediately report it to the firm's IT department or designated security officer, as per the firm's information security rules [1]. You should also follow the firm's procedure for reporting lost or stolen devices, which may include initiating a recovery process and potentially having the device wiped or replaced under the firm's device management policy. [1]",
+   "text": "Report it immediately to the firm's IT department and contact the firm's security team to initiate a recovery process. You should also notify your supervisor and follow the firm's lost device protocol, which includes reporting the loss and securing any sensitive data. [1]",
    "citations": [
     {
      "n": 1,
@@ -4118,14 +4078,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 28952,
-   "tokens_out": 76
+   "latency_ms": 10819,
+   "tokens_out": 52
   },
   {
    "qid": "q56",
    "role": "partner",
    "status": "answered",
-   "text": "The firm's standard hourly rates are: Partner £520, Senior Associate £385, Associate £295, Trainee £165, and Paralegal £130. [2]",
+   "text": "The firm's standard hourly rates, all exclusive of VAT, are: Partner £520, Senior Associate £385, Associate £295, Trainee £165, and Paralegal £130. [2]",
    "citations": [
     {
      "n": 2,
@@ -4141,8 +4101,8 @@
     "emp-3320-employment-contract"
    ],
    "blocked": 4,
-   "latency_ms": 14751,
-   "tokens_out": 47
+   "latency_ms": 14118,
+   "tokens_out": 53
   },
   {
    "qid": "q56",
@@ -4184,7 +4144,7 @@
    "qid": "q56",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The firm's standard hourly rates are: Partner £520, Senior Associate £385, Associate £295, Trainee £165, and Paralegal £130, all exclusive of VAT [2].",
+   "text": "The firm's standard hourly rates, all exclusive of VAT, are: Partner £520, Senior Associate £385, Associate £295, Trainee £165, and Paralegal £130. [2]",
    "citations": [
     {
      "n": 2,
@@ -4195,8 +4155,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 7826,
-   "tokens_out": 51
+   "latency_ms": 7454,
+   "tokens_out": 53
   },
   {
    "qid": "q57",
@@ -4215,7 +4175,7 @@
     "emp-3307-matter-note"
    ],
    "blocked": 1,
-   "latency_ms": 30989,
+   "latency_ms": 11520,
    "tokens_out": 29
   },
   {
@@ -4235,7 +4195,7 @@
     "emp-3307-matter-note"
    ],
    "blocked": 1,
-   "latency_ms": 30926,
+   "latency_ms": 11489,
    "tokens_out": 29
   },
   {
@@ -4253,7 +4213,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 8446,
+   "latency_ms": 3783,
    "tokens_out": 29
   },
   {
@@ -4271,20 +4231,20 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 8444,
+   "latency_ms": 3782,
    "tokens_out": 29
   },
   {
    "qid": "q58",
    "role": "partner",
    "status": "answered",
-   "text": "The new printer lease covers 9 multifunction printers across floors 2, 3 and 4. The lease runs for 36 months from 1 February 2027 at a charge of £1,180 per month, exclusive of VAT, and includes toner and servicing with a response time of 4 working hours [2].",
+   "text": "The new printer lease covers 9 multifunction printers across floors 2, 3 and 4. The lease runs for 36 months from 1 February 2027 at a charge of £1,180 per month, exclusive of VAT, and includes toner and servicing with a response time of 4 working hours. [2]",
    "citations": [
     {
      "n": 2,
      "doc": "firm-email-printer-supplier-notice",
      "para": "p2",
-     "score": 0.822
+     "score": 0.823
     }
    ],
    "blocked_docs": [
@@ -4292,40 +4252,40 @@
     "lit-2058-billing-note"
    ],
    "blocked": 2,
-   "latency_ms": 21932,
-   "tokens_out": 74
+   "latency_ms": 37653,
+   "tokens_out": 75
   },
   {
    "qid": "q58",
    "role": "associate",
    "status": "answered",
-   "text": "The new printer lease covers 9 multifunction printers across floors 2, 3 and 4. The lease runs for 36 months from 1 February 2027 at a charge of £1,180 per month, exclusive of VAT, and includes toner and servicing with a response time of 4 working hours [2].",
+   "text": "The new printer lease covers 9 multifunction printers across floors 2, 3, and 4. It runs for 36 months from 1 February 2027 at a charge of £1,180 per month, exclusive of VAT, and includes toner and servicing with a response time of 4 working hours. [2]",
    "citations": [
     {
      "n": 2,
      "doc": "firm-email-printer-supplier-notice",
      "para": "p2",
-     "score": 0.822
+     "score": 0.823
     }
    ],
    "blocked_docs": [
     "lit-2058-billing-note"
    ],
    "blocked": 1,
-   "latency_ms": 16514,
-   "tokens_out": 74
+   "latency_ms": 21751,
+   "tokens_out": 75
   },
   {
    "qid": "q58",
    "role": "trainee",
    "status": "answered",
-   "text": "The new printer lease covers 9 multifunction printers across floors 2, 3 and 4. The lease runs for 36 months from 1 February 2027 at a charge of £1,180 per month, exclusive of VAT, and includes toner and servicing with a response time of 4 working hours [2].",
+   "text": "The new printer lease covers 9 multifunction printers across floors 2, 3, and 4. It runs for 36 months from 1 February 2027 at a charge of £1,180 per month, exclusive of VAT, and includes toner and servicing with a response time of 4 working hours. [2]",
    "citations": [
     {
      "n": 2,
      "doc": "firm-email-printer-supplier-notice",
      "para": "p2",
-     "score": 0.822
+     "score": 0.823
     }
    ],
    "blocked_docs": [
@@ -4333,32 +4293,32 @@
     "lit-2058-billing-note"
    ],
    "blocked": 2,
-   "latency_ms": 16465,
-   "tokens_out": 74
+   "latency_ms": 21275,
+   "tokens_out": 75
   },
   {
    "qid": "q58",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The new printer lease covers 9 multifunction printers across floors 2, 3 and 4. The lease runs for 36 months from 1 February 2027 at a charge of £1,180 per month, exclusive of VAT, and includes toner and servicing with a response time of 4 working hours [2].",
+   "text": "The new printer lease covers 9 multifunction printers across floors 2, 3, and 4. It runs for 36 months from 1 February 2027 at a charge of £1,180 per month, exclusive of VAT, and includes toner and servicing with a response time of 4 working hours. [2]",
    "citations": [
     {
      "n": 2,
      "doc": "firm-email-printer-supplier-notice",
      "para": "p2",
-     "score": 0.822
+     "score": 0.823
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16511,
-   "tokens_out": 74
+   "latency_ms": 21748,
+   "tokens_out": 75
   },
   {
    "qid": "q59",
    "role": "partner",
    "status": "answered",
-   "text": "A partner may write off up to £2,500 of recorded time on a single matter without further approval [1].",
+   "text": "A partner may write off up to £2,500 of recorded time on a single matter without further approval. [1]",
    "citations": [
     {
      "n": 1,
@@ -4374,8 +4334,8 @@
     "lit-2041-witness-checklist"
    ],
    "blocked": 4,
-   "latency_ms": 31858,
-   "tokens_out": 27
+   "latency_ms": 26981,
+   "tokens_out": 28
   },
   {
    "qid": "q59",
@@ -4417,7 +4377,7 @@
    "qid": "q59",
    "role": "managing-partner",
    "status": "answered",
-   "text": "A partner may write off up to £2,500 of recorded time on a single matter without further approval [1].",
+   "text": "A partner may write off up to £2,500 of recorded time on a single matter without further approval. [1]",
    "citations": [
     {
      "n": 1,
@@ -4428,8 +4388,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 27130,
-   "tokens_out": 27
+   "latency_ms": 25453,
+   "tokens_out": 28
   }
  ],
  "extractions": [
@@ -4486,7 +4446,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 36929
+   "latency_ms": 58837
   },
   {
    "task": "x02",
@@ -4527,7 +4487,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 43240
+   "latency_ms": 38341
   }
  ]
 }

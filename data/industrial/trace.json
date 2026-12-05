@@ -3,10 +3,10 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T20:14:45Z",
+  "run_at": "2026-12-05T20:51:11Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "7520959336a03d8ef456813a7d53568d4b9af844",
-  "seconds": 781
+  "commit": "61f44ec993da6cc2f8d0a7d4e5fde783bde6475b",
+  "seconds": 908
  },
  "traces": [
   {
@@ -2902,7 +2902,7 @@
      "doc": "com-contract-varnholt-pumps",
      "para": "p3",
      "bm25": 6.92,
-     "dense": 0.734,
+     "dense": 0.735,
      "rrf": 0.0323,
      "allowed": false
     },
@@ -3389,7 +3389,7 @@
      "doc": "maint-log-shot-blast-repairs",
      "para": "p4",
      "bm25": 15.44,
-     "dense": 0.706,
+     "dense": 0.707,
      "rrf": 0.0328,
      "allowed": true
     },
@@ -3735,7 +3735,7 @@
      "doc": "maint-schedule-preventive-maintenance",
      "para": "p5",
      "bm25": 12.02,
-     "dense": 0.739,
+     "dense": 0.738,
      "rrf": 0.0328,
      "allowed": true
     },

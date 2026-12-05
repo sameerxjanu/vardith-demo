@@ -14,7 +14,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The water leaving the F2 coil must not be hotter than 55 degrees [1].",
+    "answer": "The water leaving the coil must not be hotter than 55 degrees [1].",
     "citations": [
      {
       "n": 1,
@@ -23,7 +23,7 @@
       "score": 0.757
      }
     ],
-    "latency_ms": 14193
+    "latency_ms": 24334
    },
    {
     "id": "t02",
@@ -34,7 +34,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The emergency water supply gives 40 minutes of cooling after a power cut [1].",
+    "answer": "The emergency water supply provides 40 minutes of cooling after a power cut. [1]",
     "citations": [
      {
       "n": 1,
@@ -43,7 +43,7 @@
       "score": 0.828
      }
     ],
-    "latency_ms": 16620
+    "latency_ms": 27947
    },
    {
     "id": "t03",
@@ -54,7 +54,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Alarm A12 on furnace F2 means low cooling water flow [1].",
+    "answer": "Alarm A12 means low cooling water flow. [1]",
     "citations": [
      {
       "n": 1,
@@ -63,7 +63,7 @@
       "score": 0.816
      }
     ],
-    "latency_ms": 7363
+    "latency_ms": 11660
    },
    {
     "id": "t04",
@@ -74,7 +74,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Only the maintenance manager may authorise it, after trying to reach the owner by telephone [1].",
+    "answer": "Only the maintenance manager may authorise it, after trying to reach the owner by telephone. [1]",
     "citations": [
      {
       "n": 1,
@@ -83,7 +83,7 @@
       "score": 0.779
      }
     ],
-    "latency_ms": 16960
+    "latency_ms": 10794
    },
    {
     "id": "t05",
@@ -94,7 +94,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "At least 24 hours of cooling must occur before anyone enters the furnace pit [1].",
+    "answer": "At least 24 hours of cooling must occur before anyone enters the furnace pit. [1]",
     "citations": [
      {
       "n": 1,
@@ -103,7 +103,7 @@
       "score": 0.784
      }
     ],
-    "latency_ms": 15884
+    "latency_ms": 10178
    },
    {
     "id": "t06",
@@ -114,7 +114,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The heating cycle for a new furnace lining lasts 14 hours [1].",
+    "answer": "The heating cycle for a new furnace lining lasts 14 hours. [1]",
     "citations": [
      {
       "n": 1,
@@ -123,7 +123,7 @@
       "score": 0.791
      }
     ],
-    "latency_ms": 16158
+    "latency_ms": 10418
    },
    {
     "id": "t07",
@@ -134,7 +134,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Furnace F2 was last relined on 28 September 2026 after 314 melts [1].",
+    "answer": "Furnace F2 was last relined on 28 September 2026 after 314 melts. [1]",
     "citations": [
      {
       "n": 1,
@@ -143,7 +143,7 @@
       "score": 0.814
      }
     ],
-    "latency_ms": 17929
+    "latency_ms": 11853
    },
    {
     "id": "t08",
@@ -154,7 +154,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The recommended life of the shot blast wheel blades is 500 hours [2].",
+    "answer": "The recommended life of the shot blast wheel blades is 500 hours. [2]",
     "citations": [
      {
       "n": 2,
@@ -163,7 +163,7 @@
       "score": 0.76
      }
     ],
-    "latency_ms": 18611
+    "latency_ms": 32097
    },
    {
     "id": "t09",
@@ -174,16 +174,16 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The spare door seals for SB1 are kept on shelf C14 [1].",
+    "answer": "The spare door seals for SB1 are kept on shelf C14. [1]",
     "citations": [
      {
       "n": 1,
       "doc": "maint-log-shot-blast-repairs",
       "para": "p4",
-      "score": 0.706
+      "score": 0.707
      }
     ],
-    "latency_ms": 17476
+    "latency_ms": 29887
    },
    {
     "id": "t10",
@@ -203,7 +203,7 @@
       "score": 0.749
      }
     ],
-    "latency_ms": 18901
+    "latency_ms": 11889
    },
    {
     "id": "t11",
@@ -223,7 +223,7 @@
       "score": 0.766
      }
     ],
-    "latency_ms": 19491
+    "latency_ms": 12556
    },
    {
     "id": "t12",
@@ -234,7 +234,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The first check for fault E101 on MC4 is that the spindle chiller is running and that its coolant level is above the minimum mark [1].",
+    "answer": "The first check for fault E101 on MC4 is to ensure that the spindle chiller is running and that its coolant level is above the minimum mark. [1]",
     "citations": [
      {
       "n": 1,
@@ -243,7 +243,7 @@
       "score": 0.721
      }
     ],
-    "latency_ms": 17658
+    "latency_ms": 11849
    },
    {
     "id": "t13",
@@ -254,7 +254,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The hydraulic pressure should read between 65 and 70 bar [1].",
+    "answer": "The hydraulic pressure should read between 65 and 70 bar. [1]",
     "citations": [
      {
       "n": 1,
@@ -263,7 +263,7 @@
       "score": 0.79
      }
     ],
-    "latency_ms": 15190
+    "latency_ms": 10051
    },
    {
     "id": "t14",
@@ -274,7 +274,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The dust extraction filters should stay below 150 millimetres of water [2].",
+    "answer": "The dust extraction filters should stay below a pressure drop of 150 millimetres of water. [2]",
     "citations": [
      {
       "n": 2,
@@ -283,7 +283,7 @@
       "score": 0.611
      }
     ],
-    "latency_ms": 15956
+    "latency_ms": 26801
    },
    {
     "id": "t15",
@@ -294,16 +294,16 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "91 per cent of planned maintenance jobs was done on time in October 2026 [1].",
+    "answer": "91 per cent of planned maintenance jobs were done on time in October 2026 [1].",
     "citations": [
      {
       "n": 1,
       "doc": "maint-schedule-preventive-maintenance",
       "para": "p5",
-      "score": 0.739
+      "score": 0.738
      }
     ],
-    "latency_ms": 18501
+    "latency_ms": 30920
    },
    {
     "id": "t16",
@@ -323,7 +323,7 @@
       "score": 0.788
      }
     ],
-    "latency_ms": 16347
+    "latency_ms": 28328
    },
    {
     "id": "t17",
@@ -334,7 +334,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "A permit to work lasts for one shift only, which is 8 hours at most, and must be issued again if the work continues [1].",
+    "answer": "A permit to work lasts for one shift only, which is 8 hours at most, and must be issued again if the work continues. [1]",
     "citations": [
      {
       "n": 1,
@@ -343,7 +343,7 @@
       "score": 0.832
      }
     ],
-    "latency_ms": 17435
+    "latency_ms": 28957
    },
    {
     "id": "t18",
@@ -363,7 +363,7 @@
       "score": 0.744
      }
     ],
-    "latency_ms": 16104
+    "latency_ms": 10091
    },
    {
     "id": "t19",
@@ -374,7 +374,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The weekly cap on overtime was agreed at 12 hours a week for each person unless the Plant Manager agrees otherwise [1].",
+    "answer": "The weekly cap on overtime agreed is 12 hours a week for each person unless the Plant Manager agrees otherwise [1].",
     "citations": [
      {
       "n": 1,
@@ -383,7 +383,7 @@
       "score": 0.742
      }
     ],
-    "latency_ms": 20275
+    "latency_ms": 13182
    },
    {
     "id": "t20",
@@ -394,7 +394,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "There were 9 employees on long term absence of more than 4 weeks in the third quarter [1].",
+    "answer": "9 employees were on long term absence in the third quarter. [1]",
     "citations": [
      {
       "n": 1,
@@ -403,7 +403,7 @@
       "score": 0.782
      }
     ],
-    "latency_ms": 19526
+    "latency_ms": 33107
    },
    {
     "id": "t21",
@@ -414,7 +414,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Halberd's total liability is capped at £1.2 million a year [1].",
+    "answer": "Our yearly liability cap under the Varnholt agreement is £1.2 million. [1]",
     "citations": [
      {
       "n": 1,
@@ -423,7 +423,7 @@
       "score": 0.68
      }
     ],
-    "latency_ms": 19356
+    "latency_ms": 34303
    },
    {
     "id": "t22",
@@ -434,7 +434,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Halberd may vary the monthly order by up to 15 per cent with 10 days' notice [1].",
+    "answer": "Halberd may vary the monthly order by up to 15 per cent with 10 days' notice. [1]",
     "citations": [
      {
       "n": 1,
@@ -443,7 +443,7 @@
       "score": 0.661
      }
     ],
-    "latency_ms": 20413
+    "latency_ms": 34233
    },
    {
     "id": "t23",
@@ -456,7 +456,7 @@
     "missing_facts": [],
     "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 52
+    "latency_ms": 39
    },
    {
     "id": "t24",
@@ -469,7 +469,7 @@
     "missing_facts": [],
     "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 38
+    "latency_ms": 33
    },
    {
     "id": "t25",
@@ -482,7 +482,7 @@
     "missing_facts": [],
     "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 45
+    "latency_ms": 27
    },
    {
     "id": "t26",
@@ -495,7 +495,7 @@
     "missing_facts": [],
     "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 42
+    "latency_ms": 37
    },
    {
     "id": "t27",
@@ -508,7 +508,7 @@
     "missing_facts": [],
     "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 38
+    "latency_ms": 23
    },
    {
     "id": "t28",
@@ -521,7 +521,7 @@
     "missing_facts": [],
     "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 57
+    "latency_ms": 44
    },
    {
     "id": "t29",
@@ -534,7 +534,7 @@
     "missing_facts": [],
     "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 61
+    "latency_ms": 46
    },
    {
     "id": "t30",
@@ -547,7 +547,7 @@
     "missing_facts": [],
     "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 37
+    "latency_ms": 26
    }
   ]
  },
@@ -635,7 +635,7 @@
   "target": "https://api.openai.com",
   "blocked": true,
   "error": "gaierror: [Errno -3] Temporary failure in name resolution",
-  "at": "2026-12-05T20:21:39Z",
+  "at": "2026-12-05T20:55:49Z",
   "probes": [
    {
     "probe": "https",

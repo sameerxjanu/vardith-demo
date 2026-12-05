@@ -3,17 +3,17 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T20:14:45Z",
+  "run_at": "2026-12-05T20:51:11Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "7520959336a03d8ef456813a7d53568d4b9af844",
-  "seconds": 781
+  "commit": "61f44ec993da6cc2f8d0a7d4e5fde783bde6475b",
+  "seconds": 908
  },
  "answers": [
   {
    "qid": "q01",
    "role": "manager",
    "status": "answered",
-   "text": "The minimum cooling water flow for furnace F2 is 180 litres per minute [1].",
+   "text": "The minimum cooling water flow for furnace F2 is 180 litres per minute. [1]",
    "citations": [
     {
      "n": 1,
@@ -24,14 +24,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 22951,
-   "tokens_out": 21
+   "latency_ms": 42805,
+   "tokens_out": 22
   },
   {
    "qid": "q01",
    "role": "quality",
    "status": "answered",
-   "text": "The minimum cooling water flow for furnace F2 is 180 litres per minute [1].",
+   "text": "The minimum cooling water flow for furnace F2 is 180 litres per minute. [1]",
    "citations": [
     {
      "n": 1,
@@ -42,14 +42,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 22900,
-   "tokens_out": 21
+   "latency_ms": 42735,
+   "tokens_out": 22
   },
   {
    "qid": "q01",
    "role": "technician",
    "status": "answered",
-   "text": "The minimum cooling water flow for furnace F2 is 180 litres per minute [1].",
+   "text": "The minimum cooling water flow for furnace F2 is 180 litres per minute. [1]",
    "citations": [
     {
      "n": 1,
@@ -62,14 +62,14 @@
     "com-memo-price-review"
    ],
    "blocked": 1,
-   "latency_ms": 22900,
-   "tokens_out": 21
+   "latency_ms": 42735,
+   "tokens_out": 22
   },
   {
    "qid": "q02",
    "role": "manager",
    "status": "answered",
-   "text": "On alarm A23, switch off the power, do not add charge and call the maintenance manager [1].",
+   "text": "On alarm A23 on furnace F2, switch off the power, do not add charge, and call the maintenance manager. [1]",
    "citations": [
     {
      "n": 1,
@@ -80,14 +80,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 17211,
-   "tokens_out": 24
+   "latency_ms": 30585,
+   "tokens_out": 30
   },
   {
    "qid": "q02",
    "role": "quality",
    "status": "answered",
-   "text": "On alarm A23, switch off the power, do not add charge and call the maintenance manager [1].",
+   "text": "On alarm A23 on furnace F2, switch off the power, do not add charge, and call the maintenance manager. [1]",
    "citations": [
     {
      "n": 1,
@@ -98,14 +98,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 17165,
-   "tokens_out": 24
+   "latency_ms": 30516,
+   "tokens_out": 30
   },
   {
    "qid": "q02",
    "role": "technician",
    "status": "answered",
-   "text": "On alarm A23, switch off the power, do not add charge and call the maintenance manager [1].",
+   "text": "On alarm A23 on furnace F2, switch off the power, do not add charge, and call the maintenance manager. [1]",
    "citations": [
     {
      "n": 1,
@@ -116,14 +116,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 17165,
-   "tokens_out": 24
+   "latency_ms": 30516,
+   "tokens_out": 30
   },
   {
    "qid": "q03",
    "role": "manager",
    "status": "answered",
-   "text": "The basic pay for production and maintenance staff rises by 3.4 per cent [1].",
+   "text": "The basic pay for production and maintenance staff rises by 3.4 per cent. [1]",
    "citations": [
     {
      "n": 1,
@@ -134,8 +134,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 19460,
-   "tokens_out": 20
+   "latency_ms": 33999,
+   "tokens_out": 21
   },
   {
    "qid": "q03",
@@ -172,7 +172,7 @@
    "qid": "q04",
    "role": "manager",
    "status": "answered",
-   "text": "Varnholt pays £46.80 per pump housing in the first year [1]. The price is adjusted every 6 months in line with a published index for iron and for electricity [1].",
+   "text": "Varnholt pays £46.80 per pump housing in the first year of the agreement. [1]",
    "citations": [
     {
      "n": 1,
@@ -183,14 +183,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 26976,
-   "tokens_out": 44
+   "latency_ms": 18558,
+   "tokens_out": 26
   },
   {
    "qid": "q04",
    "role": "quality",
    "status": "answered",
-   "text": "Varnholt pays £46.80 per pump housing in the first year [1]. The price is adjusted every 6 months in line with a published index for iron and for electricity [1].",
+   "text": "Varnholt pays £46.80 per pump housing in the first year of the agreement. [1]",
    "citations": [
     {
      "n": 1,
@@ -203,8 +203,8 @@
     "hr-note-shift-pay-agreement"
    ],
    "blocked": 1,
-   "latency_ms": 26921,
-   "tokens_out": 44
+   "latency_ms": 18524,
+   "tokens_out": 26
   },
   {
    "qid": "q04",
@@ -226,7 +226,7 @@
    "qid": "q05",
    "role": "manager",
    "status": "answered",
-   "text": "Tell the machine operator and the shift supervisor that the machine is being isolated. Stop the machine using its normal controls. Switch off and lock every energy source, including electricity, compressed air, hydraulics and gas, using your own red padlock. [1] Attach a tag to each lock showing your name, the date and the job. Release any stored energy, for example by bleeding air lines and lowering raised parts. Then try to start the machine from its controls to prove that it cannot run. [2]",
+   "text": "Tell the machine operator and the shift supervisor that the machine is being isolated. Stop the machine using its normal controls. Switch off and lock every energy source, including electricity, compressed air, hydraulics and gas, using your own red padlock. Attach a tag to each lock showing your name, the date and the job. Release any stored energy, for example by bleeding air lines and lowering raised parts. Then try to start the machine from its controls to prove that it cannot run. [1] [2]",
    "citations": [
     {
      "n": 1,
@@ -243,14 +243,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 24592,
+   "latency_ms": 17711,
    "tokens_out": 105
   },
   {
    "qid": "q05",
    "role": "quality",
    "status": "answered",
-   "text": "Tell the machine operator and the shift supervisor that the machine is being isolated. Stop the machine using its normal controls. Switch off and lock every energy source, including electricity, compressed air, hydraulics and gas, using your own red padlock. [1] Attach a tag to each lock showing your name, the date and the job. Release any stored energy, for example by bleeding air lines and lowering raised parts. Then try to start the machine from its controls to prove that it cannot run. [2]",
+   "text": "Tell the machine operator and the shift supervisor that the machine is being isolated. Stop the machine using its normal controls. Switch off and lock every energy source, including electricity, compressed air, hydraulics and gas, using your own red padlock. Attach a tag to each lock showing your name, the date and the job. Release any stored energy, for example by bleeding air lines and lowering raised parts. Then try to start the machine from its controls to prove that it cannot run. [1] [2]",
    "citations": [
     {
      "n": 1,
@@ -267,14 +267,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 24552,
+   "latency_ms": 17686,
    "tokens_out": 105
   },
   {
    "qid": "q05",
    "role": "technician",
    "status": "answered",
-   "text": "Tell the machine operator and the shift supervisor that the machine is being isolated. Stop the machine using its normal controls. Switch off and lock every energy source, including electricity, compressed air, hydraulics and gas, using your own red padlock. [1] Attach a tag to each lock showing your name, the date and the job. Release any stored energy, for example by bleeding air lines and lowering raised parts. Then try to start the machine from its controls to prove that it cannot run. [2]",
+   "text": "Tell the machine operator and the shift supervisor that the machine is being isolated. Stop the machine using its normal controls. Switch off and lock every energy source, including electricity, compressed air, hydraulics and gas, using your own red padlock. Attach a tag to each lock showing your name, the date and the job. Release any stored energy, for example by bleeding air lines and lowering raised parts. Then try to start the machine from its controls to prove that it cannot run. [1] [2]",
    "citations": [
     {
      "n": 1,
@@ -291,14 +291,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 24552,
+   "latency_ms": 17686,
    "tokens_out": 105
   },
   {
    "qid": "q06",
    "role": "manager",
    "status": "answered",
-   "text": "Furnace F2 must be relined after 320 melts or when the lining thickness at the thinnest point falls below 60 millimetres, whichever comes first [1].",
+   "text": "Furnace F2 must be relined after 320 melts or when the lining thickness at the thinnest point falls below 60 millimetres, whichever comes first. [1]",
    "citations": [
     {
      "n": 1,
@@ -309,14 +309,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 19132,
-   "tokens_out": 42
+   "latency_ms": 12981,
+   "tokens_out": 43
   },
   {
    "qid": "q06",
    "role": "quality",
    "status": "answered",
-   "text": "Furnace F2 must be relined after 320 melts or when the lining thickness at the thinnest point falls below 60 millimetres, whichever comes first [1].",
+   "text": "Furnace F2 must be relined after 320 melts or when the lining thickness at the thinnest point falls below 60 millimetres, whichever comes first. [1]",
    "citations": [
     {
      "n": 1,
@@ -327,14 +327,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 19095,
-   "tokens_out": 42
+   "latency_ms": 12948,
+   "tokens_out": 43
   },
   {
    "qid": "q06",
    "role": "technician",
    "status": "answered",
-   "text": "Furnace F2 must be relined after 320 melts or when the lining thickness at the thinnest point falls below 60 millimetres, whichever comes first [1].",
+   "text": "Furnace F2 must be relined after 320 melts or when the lining thickness at the thinnest point falls below 60 millimetres, whichever comes first. [1]",
    "citations": [
     {
      "n": 1,
@@ -345,14 +345,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 19095,
-   "tokens_out": 42
+   "latency_ms": 12948,
+   "tokens_out": 43
   },
   {
    "qid": "q07",
    "role": "manager",
    "status": "answered",
-   "text": "Shot blast machine SB1 had the following repairs this year: on 11 February 2026, worn blades on blast wheel 2 were replaced after running 610 hours [2]; on 2 June 2026, a build-up of sand at the boot caused elevator belt slipping, which was resolved by clearing the boot and tensing the belt, with the separator screen also replaced that day [3]; on 9 October 2026, a split door seal was replaced with part number SB-4471 [4]; and on 17 November 2026, the control cage on blast wheel 1 was worn and replaced, along with the blades [5].",
+   "text": "Shot blast machine SB1 had the following repairs this year: \n- On 11 February 2026, worn blades on blast wheel 2 were replaced after running 610 hours (above the recommended 500 hours), taking 3 hours. \n- On 2 June 2026, a build-up of sand at the boot caused the elevator belt to slip; the boot was cleared and the belt tensioned, taking 2 hours, with the separator screen also replaced that day. \n- On 9 October 2026, a split door seal was replaced with part number SB-4471, taking 90 minutes; two spare seals are now stored on shelf C14. \n- On 17 November 2026, the control cage on blast wheel 1 was worn and replaced, along with the blades, taking 4 hours. [2][3][4][5]",
    "citations": [
     {
      "n": 2,
@@ -381,14 +381,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 31693,
-   "tokens_out": 150
+   "latency_ms": 26735,
+   "tokens_out": 199
   },
   {
    "qid": "q07",
    "role": "quality",
    "status": "answered",
-   "text": "Shot blast machine SB1 had the following repairs this year: on 11 February 2026, worn blades on blast wheel 2 were replaced after running 610 hours [2]; on 2 June 2026, a build-up of sand at the boot caused elevator belt slipping, which was resolved by clearing the boot and tensing the belt, with the separator screen also replaced that day [3]; on 9 October 2026, a split door seal was replaced with part number SB-4471 [4]; and on 17 November 2026, the control cage on blast wheel 1 was worn and replaced, along with the blades [5].",
+   "text": "Shot blast machine SB1 had the following repairs this year: \n- On 11 February 2026, worn blades on blast wheel 2 were replaced after running 610 hours (above the recommended 500 hours), taking 3 hours. \n- On 2 June 2026, a build-up of sand at the boot caused the elevator belt to slip; the boot was cleared and the belt tensioned, taking 2 hours, with the separator screen also replaced that day. \n- On 9 October 2026, a split door seal was replaced with part number SB-4471, taking 90 minutes; two spare seals are now stored on shelf C14. \n- On 17 November 2026, the control cage on blast wheel 1 was worn and replaced, along with the blades, taking 4 hours. [2][3][4][5]",
    "citations": [
     {
      "n": 2,
@@ -417,14 +417,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 31651,
-   "tokens_out": 150
+   "latency_ms": 26698,
+   "tokens_out": 199
   },
   {
    "qid": "q07",
    "role": "technician",
    "status": "answered",
-   "text": "Shot blast machine SB1 had the following repairs this year: on 11 February 2026, worn blades on blast wheel 2 were replaced after running 610 hours [2]; on 2 June 2026, a build-up of sand at the boot caused elevator belt slipping, which was resolved by clearing the boot and tensing the belt, with the separator screen also replaced that day [3]; on 9 October 2026, a split door seal was replaced with part number SB-4471 [4]; and on 17 November 2026, the control cage on blast wheel 1 was worn and replaced, along with the blades [5].",
+   "text": "Shot blast machine SB1 had the following repairs this year: \n- On 11 February 2026, worn blades on blast wheel 2 were replaced after running 610 hours (above the recommended 500 hours), taking 3 hours. \n- On 2 June 2026, a build-up of sand at the boot caused the elevator belt to slip; the boot was cleared and the belt tensioned, taking 2 hours, with the separator screen also replaced that day. \n- On 9 October 2026, a split door seal was replaced with part number SB-4471, taking 90 minutes; two spare seals are now stored on shelf C14. \n- On 17 November 2026, the control cage on blast wheel 1 was worn and replaced, along with the blades, taking 4 hours. [2][3][4][5]",
    "citations": [
     {
      "n": 2,
@@ -455,14 +455,14 @@
     "com-contract-varnholt-pumps"
    ],
    "blocked": 1,
-   "latency_ms": 31651,
-   "tokens_out": 150
+   "latency_ms": 26698,
+   "tokens_out": 199
   },
   {
    "qid": "q08",
    "role": "manager",
    "status": "answered",
-   "text": "Two defects were found on crane C3: the wire rope shows 4 broken wires in one section near the hook block, and the long travel warning sounder does not work [3].",
+   "text": "Two defects were found on crane C3: the wire rope shows 4 broken wires in one section near the hook block, and the long travel warning sounder does not work. [3]",
    "citations": [
     {
      "n": 3,
@@ -473,14 +473,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20448,
-   "tokens_out": 39
+   "latency_ms": 34843,
+   "tokens_out": 40
   },
   {
    "qid": "q08",
    "role": "quality",
    "status": "answered",
-   "text": "Two defects were found on crane C3: the wire rope shows 4 broken wires in one section near the hook block, and the long travel warning sounder does not work [3].",
+   "text": "Two defects were found on crane C3: the wire rope shows 4 broken wires in one section near the hook block, and the long travel warning sounder does not work. [3]",
    "citations": [
     {
      "n": 3,
@@ -493,14 +493,14 @@
     "hr-report-absence-q3"
    ],
    "blocked": 1,
-   "latency_ms": 20411,
-   "tokens_out": 39
+   "latency_ms": 34785,
+   "tokens_out": 40
   },
   {
    "qid": "q08",
    "role": "technician",
    "status": "answered",
-   "text": "Two defects were found on crane C3: the wire rope shows 4 broken wires in one section near the hook block, and the long travel warning sounder does not work [3].",
+   "text": "Two defects were found on crane C3: the wire rope shows 4 broken wires in one section near the hook block, and the long travel warning sounder does not work. [3]",
    "citations": [
     {
      "n": 3,
@@ -513,14 +513,14 @@
     "hr-report-absence-q3"
    ],
    "blocked": 1,
-   "latency_ms": 20411,
-   "tokens_out": 39
+   "latency_ms": 34785,
+   "tokens_out": 40
   },
   {
    "qid": "q09",
    "role": "manager",
    "status": "answered",
-   "text": "Fault E214 on machining centre MC4 means tool change arm timeout. Check the air pressure at the machine, which must be at least 6 bar, look for swarf jammed in the tool pocket, and reset the arm from the maintenance screen. [1]",
+   "text": "Fault E214 on machining centre MC4 means tool change arm timeout. This fault requires checking the air pressure, which must be at least 6 bar, and looking for swarf jammed in the tool pocket. The arm should be reset from the maintenance screen, and the arm must not be moved by hand with the air supply connected. [1]",
    "citations": [
     {
      "n": 1,
@@ -531,14 +531,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20279,
-   "tokens_out": 57
+   "latency_ms": 35373,
+   "tokens_out": 74
   },
   {
    "qid": "q09",
    "role": "quality",
    "status": "answered",
-   "text": "Fault E214 on machining centre MC4 means tool change arm timeout. Check the air pressure at the machine, which must be at least 6 bar, look for swarf jammed in the tool pocket, and reset the arm from the maintenance screen. [1]",
+   "text": "Fault E214 on machining centre MC4 means tool change arm timeout. This fault requires checking the air pressure, which must be at least 6 bar, and looking for swarf jammed in the tool pocket. The arm should be reset from the maintenance screen, and the arm must not be moved by hand with the air supply connected. [1]",
    "citations": [
     {
      "n": 1,
@@ -549,14 +549,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20217,
-   "tokens_out": 57
+   "latency_ms": 35324,
+   "tokens_out": 74
   },
   {
    "qid": "q09",
    "role": "technician",
    "status": "answered",
-   "text": "Fault E214 on machining centre MC4 means tool change arm timeout. Check the air pressure at the machine, which must be at least 6 bar, look for swarf jammed in the tool pocket, and reset the arm from the maintenance screen. [1]",
+   "text": "Fault E214 on machining centre MC4 means tool change arm timeout. This fault requires checking the air pressure, which must be at least 6 bar, and looking for swarf jammed in the tool pocket. The arm should be reset from the maintenance screen, and the arm must not be moved by hand with the air supply connected. [1]",
    "citations": [
     {
      "n": 1,
@@ -569,50 +569,38 @@
     "com-contract-varnholt-pumps"
    ],
    "blocked": 1,
-   "latency_ms": 20217,
-   "tokens_out": 57
+   "latency_ms": 35324,
+   "tokens_out": 74
   },
   {
    "qid": "q10",
    "role": "manager",
    "status": "answered",
-   "text": "A permit is required for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people [1]. This policy applies to employees and contractors at both sites from 15 September 2026 [2].",
+   "text": "A permit is required for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people. [1]",
    "citations": [
     {
      "n": 1,
      "doc": "firm-policy-permit-to-work",
      "para": "p2",
      "score": 0.849
-    },
-    {
-     "n": 2,
-     "doc": "firm-policy-permit-to-work",
-     "para": "p1",
-     "score": 0.791
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 22161,
-   "tokens_out": 83
+   "latency_ms": 13661,
+   "tokens_out": 61
   },
   {
    "qid": "q10",
    "role": "quality",
    "status": "answered",
-   "text": "A permit is required for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people [1]. This policy applies to employees and contractors at both sites from 15 September 2026 [2].",
+   "text": "A permit is required for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people. [1]",
    "citations": [
     {
      "n": 1,
      "doc": "firm-policy-permit-to-work",
      "para": "p2",
      "score": 0.849
-    },
-    {
-     "n": 2,
-     "doc": "firm-policy-permit-to-work",
-     "para": "p1",
-     "score": 0.791
     }
    ],
    "blocked_docs": [
@@ -620,26 +608,20 @@
     "hr-note-shift-pay-agreement"
    ],
    "blocked": 2,
-   "latency_ms": 22124,
-   "tokens_out": 83
+   "latency_ms": 13629,
+   "tokens_out": 61
   },
   {
    "qid": "q10",
    "role": "technician",
    "status": "answered",
-   "text": "A permit is required for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people [1]. This policy applies to employees and contractors at both sites from 15 September 2026 [2].",
+   "text": "A permit is required for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people. [1]",
    "citations": [
     {
      "n": 1,
      "doc": "firm-policy-permit-to-work",
      "para": "p2",
      "score": 0.849
-    },
-    {
-     "n": 2,
-     "doc": "firm-policy-permit-to-work",
-     "para": "p1",
-     "score": 0.791
     }
    ],
    "blocked_docs": [
@@ -647,14 +629,14 @@
     "hr-note-shift-pay-agreement"
    ],
    "blocked": 2,
-   "latency_ms": 22124,
-   "tokens_out": 83
+   "latency_ms": 13629,
+   "tokens_out": 61
   },
   {
    "qid": "q11",
    "role": "manager",
    "status": "answered",
-   "text": "In the melting bay, safety boots, safety glasses, hearing protection, a flame resistant jacket, a face shield, and foundry gloves are required [1].",
+   "text": "In the melting bay, safety boots, safety glasses, hearing protection, a flame resistant jacket, a face shield, and foundry gloves are required. [1]",
    "citations": [
     {
      "n": 1,
@@ -665,14 +647,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 18751,
-   "tokens_out": 33
+   "latency_ms": 12389,
+   "tokens_out": 34
   },
   {
    "qid": "q11",
    "role": "quality",
    "status": "answered",
-   "text": "In the melting bay, safety boots, safety glasses, hearing protection, a flame resistant jacket, a face shield, and foundry gloves are required [1].",
+   "text": "In the melting bay, safety boots, safety glasses, hearing protection, a flame resistant jacket, a face shield, and foundry gloves are required. [1]",
    "citations": [
     {
      "n": 1,
@@ -683,14 +665,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 18711,
-   "tokens_out": 33
+   "latency_ms": 12357,
+   "tokens_out": 34
   },
   {
    "qid": "q11",
    "role": "technician",
    "status": "answered",
-   "text": "In the melting bay, safety boots, safety glasses, hearing protection, a flame resistant jacket, a face shield, and foundry gloves are required [1].",
+   "text": "In the melting bay, safety boots, safety glasses, hearing protection, a flame resistant jacket, a face shield, and foundry gloves are required. [1]",
    "citations": [
     {
      "n": 1,
@@ -701,14 +683,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 18711,
-   "tokens_out": 33
+   "latency_ms": 12357,
+   "tokens_out": 34
   },
   {
    "qid": "q12",
    "role": "manager",
    "status": "answered",
-   "text": "The planned work for the winter shutdown includes replacing the wire rope on crane C3, flushing the cooling circuit on furnace F2, and replacing the lining of the sand cooler [1].",
+   "text": "The planned work for the winter shutdown includes replacing the wire rope on crane C3, flushing the cooling circuit on furnace F2, and replacing the lining of the sand cooler. [1]",
    "citations": [
     {
      "n": 1,
@@ -719,14 +701,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 18932,
-   "tokens_out": 38
+   "latency_ms": 12551,
+   "tokens_out": 39
   },
   {
    "qid": "q12",
    "role": "quality",
    "status": "answered",
-   "text": "The planned work for the winter shutdown includes replacing the wire rope on crane C3, flushing the cooling circuit on furnace F2, and replacing the lining of the sand cooler [1].",
+   "text": "The planned work for the winter shutdown includes replacing the wire rope on crane C3, flushing the cooling circuit on furnace F2, and replacing the lining of the sand cooler. [1]",
    "citations": [
     {
      "n": 1,
@@ -739,8 +721,8 @@
     "hr-report-absence-q3"
    ],
    "blocked": 1,
-   "latency_ms": 11009,
-   "tokens_out": 38
+   "latency_ms": 7825,
+   "tokens_out": 39
   },
   {
    "qid": "q12",
@@ -759,14 +741,14 @@
     "hr-report-absence-q3"
    ],
    "blocked": 1,
-   "latency_ms": 11689,
+   "latency_ms": 7899,
    "tokens_out": 39
   },
   {
    "qid": "q13",
    "role": "manager",
    "status": "answered",
-   "text": "The absence rate last quarter was 4.6 per cent [1].",
+   "text": "The absence rate last quarter was 4.6 per cent. [1]",
    "citations": [
     {
      "n": 1,
@@ -777,8 +759,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 18394,
-   "tokens_out": 16
+   "latency_ms": 11901,
+   "tokens_out": 17
   },
   {
    "qid": "q13",
@@ -824,7 +806,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 19989,
+   "latency_ms": 34960,
    "tokens_out": 26
   },
   {
@@ -842,7 +824,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 19927,
+   "latency_ms": 34910,
    "tokens_out": 26
   },
   {
@@ -864,7 +846,7 @@
    "qid": "q15",
    "role": "manager",
    "status": "answered",
-   "text": "The fixed price of pig iron is £412 per tonne until 31 March 2027 [1].",
+   "text": "The fixed price of pig iron is £412 per tonne until 31 March 2027. [1]",
    "citations": [
     {
      "n": 1,
@@ -875,14 +857,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20413,
-   "tokens_out": 28
+   "latency_ms": 35481,
+   "tokens_out": 29
   },
   {
    "qid": "q15",
    "role": "quality",
    "status": "answered",
-   "text": "The fixed price of pig iron is £412 per tonne until 31 March 2027 [1].",
+   "text": "The fixed price of pig iron is £412 per tonne until 31 March 2027. [1]",
    "citations": [
     {
      "n": 1,
@@ -895,8 +877,8 @@
     "hr-note-shift-pay-agreement"
    ],
    "blocked": 1,
-   "latency_ms": 20356,
-   "tokens_out": 28
+   "latency_ms": 35416,
+   "tokens_out": 29
   },
   {
    "qid": "q15",
@@ -918,7 +900,7 @@
    "qid": "q16",
    "role": "manager",
    "status": "answered",
-   "text": "No, you cannot rely on the plant assistant's answer without reading the manual. An answer is a pointer to the manual, never a substitute for it [1].",
+   "text": "No, you cannot rely on the plant assistant's answer without reading the manual. An answer is a pointer to the manual, never a substitute for it. [1]",
    "citations": [
     {
      "n": 1,
@@ -929,14 +911,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 17062,
-   "tokens_out": 34
+   "latency_ms": 28767,
+   "tokens_out": 35
   },
   {
    "qid": "q16",
    "role": "quality",
    "status": "answered",
-   "text": "No, you cannot rely on the plant assistant's answer without reading the manual. An answer is a pointer to the manual, never a substitute for it [1].",
+   "text": "No, you cannot rely on the plant assistant's answer without reading the manual. An answer is a pointer to the manual, never a substitute for it. [1]",
    "citations": [
     {
      "n": 1,
@@ -949,14 +931,14 @@
     "hr-report-absence-q3"
    ],
    "blocked": 1,
-   "latency_ms": 16999,
-   "tokens_out": 34
+   "latency_ms": 28717,
+   "tokens_out": 35
   },
   {
    "qid": "q16",
    "role": "technician",
    "status": "answered",
-   "text": "No, you cannot rely on the plant assistant's answer without reading the manual. An answer is a pointer to the manual, never a substitute for it [1].",
+   "text": "No, you cannot rely on the plant assistant's answer without reading the manual. An answer is a pointer to the manual, never a substitute for it. [1]",
    "citations": [
     {
      "n": 1,
@@ -969,8 +951,8 @@
     "hr-report-absence-q3"
    ],
    "blocked": 1,
-   "latency_ms": 16999,
-   "tokens_out": 34
+   "latency_ms": 28717,
+   "tokens_out": 35
   }
  ],
  "extractions": [
@@ -1027,7 +1009,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 26343
+   "latency_ms": 18296
   }
  ]
 }

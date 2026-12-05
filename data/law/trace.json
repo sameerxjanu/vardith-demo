@@ -3,10 +3,10 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T20:13:17Z",
+  "run_at": "2026-12-05T20:50:47Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "7520959336a03d8ef456813a7d53568d4b9af844",
-  "seconds": 3268
+  "commit": "61f44ec993da6cc2f8d0a7d4e5fde783bde6475b",
+  "seconds": 3051
  },
  "traces": [
   {
@@ -6446,7 +6446,7 @@
      "doc": "lit-2041-matter-note",
      "para": "p3",
      "bm25": 3.7,
-     "dense": 0.679,
+     "dense": 0.678,
      "rrf": 0.0288,
      "allowed": true
     }
@@ -6501,7 +6501,7 @@
      "doc": "lit-2041-matter-note",
      "para": "p3",
      "bm25": 3.7,
-     "dense": 0.679,
+     "dense": 0.678,
      "rrf": 0.0288,
      "allowed": true
     }
@@ -6556,7 +6556,7 @@
      "doc": "lit-2041-matter-note",
      "para": "p3",
      "bm25": 3.7,
-     "dense": 0.679,
+     "dense": 0.678,
      "rrf": 0.0288,
      "allowed": false
     }
@@ -6611,7 +6611,7 @@
      "doc": "lit-2041-matter-note",
      "para": "p3",
      "bm25": 3.7,
-     "dense": 0.679,
+     "dense": 0.678,
      "rrf": 0.0288,
      "allowed": false
     }
@@ -6658,7 +6658,7 @@
      "doc": "lit-2058-matter-note",
      "para": "p4",
      "bm25": 10.88,
-     "dense": 0.828,
+     "dense": 0.827,
      "rrf": 0.0306,
      "allowed": true
     },
@@ -7294,7 +7294,7 @@
      "doc": "lit-2063-memo-mediation",
      "para": "p2",
      "bm25": 17.88,
-     "dense": 0.855,
+     "dense": 0.856,
      "rrf": 0.0328,
      "allowed": true
     },
@@ -7349,7 +7349,7 @@
      "doc": "lit-2063-memo-mediation",
      "para": "p2",
      "bm25": 17.88,
-     "dense": 0.855,
+     "dense": 0.856,
      "rrf": 0.0328,
      "allowed": true
     },
@@ -7404,7 +7404,7 @@
      "doc": "lit-2063-memo-mediation",
      "para": "p2",
      "bm25": 17.88,
-     "dense": 0.855,
+     "dense": 0.856,
      "rrf": 0.0328,
      "allowed": false
     },
@@ -7459,7 +7459,7 @@
      "doc": "lit-2063-memo-mediation",
      "para": "p2",
      "bm25": 17.88,
-     "dense": 0.855,
+     "dense": 0.856,
      "rrf": 0.0328,
      "allowed": false
     },
@@ -12075,7 +12075,7 @@
      "para": "p5",
      "bm25": 2.59,
      "dense": 0.549,
-     "rrf": 0.0256,
+     "rrf": 0.0257,
      "allowed": false
     },
     {
@@ -12122,7 +12122,7 @@
      "para": "p5",
      "bm25": 2.59,
      "dense": 0.549,
-     "rrf": 0.0256,
+     "rrf": 0.0257,
      "allowed": true
     },
     {
@@ -12209,7 +12209,7 @@
      "para": "p5",
      "bm25": 2.59,
      "dense": 0.549,
-     "rrf": 0.0256,
+     "rrf": 0.0257,
      "allowed": false
     },
     {
@@ -12280,7 +12280,7 @@
      "para": "p5",
      "bm25": 2.59,
      "dense": 0.549,
-     "rrf": 0.0256,
+     "rrf": 0.0257,
      "allowed": false
     },
     {
@@ -12766,7 +12766,7 @@
      "doc": "firm-email-printer-supplier-notice",
      "para": "p2",
      "bm25": 11.77,
-     "dense": 0.822,
+     "dense": 0.823,
      "rrf": 0.0325,
      "allowed": true
     },
@@ -12821,7 +12821,7 @@
      "doc": "firm-email-printer-supplier-notice",
      "para": "p2",
      "bm25": 11.77,
-     "dense": 0.822,
+     "dense": 0.823,
      "rrf": 0.0325,
      "allowed": true
     },
@@ -12876,7 +12876,7 @@
      "doc": "firm-email-printer-supplier-notice",
      "para": "p2",
      "bm25": 11.77,
-     "dense": 0.822,
+     "dense": 0.823,
      "rrf": 0.0325,
      "allowed": true
     },
@@ -12947,7 +12947,7 @@
      "doc": "firm-email-printer-supplier-notice",
      "para": "p2",
      "bm25": 11.77,
-     "dense": 0.822,
+     "dense": 0.823,
      "rrf": 0.0325,
      "allowed": true
     },
@@ -13797,7 +13797,7 @@
      "doc": "firm-memo-document-retention",
      "para": "p4",
      "bm25": 6.19,
-     "dense": 0.661,
+     "dense": 0.66,
      "rrf": 0.0285,
      "allowed": true
     },
@@ -13805,7 +13805,7 @@
      "doc": "firm-memo-document-retention",
      "para": "p1",
      "bm25": 3.87,
-     "dense": 0.676,
+     "dense": 0.675,
      "rrf": 0.0284,
      "allowed": true
     },
@@ -15111,7 +15111,7 @@
      "para": "p2",
      "bm25": 3.85,
      "dense": 0.662,
-     "rrf": 0.0274,
+     "rrf": 0.0276,
      "allowed": true
     },
     {
