@@ -16,18 +16,11 @@
 <link rel="modulepreload" href="js/store.js">
 <link rel="modulepreload" href="js/acl.js">
 <link rel="modulepreload" href="js/viewer.js">
+<link rel="modulepreload" href="js/main.js">
+<link rel="modulepreload" href="js/scenes/signin.js">
+<link rel="modulepreload" href="js/scenes/ask.js">
 <link rel="modulepreload" href="js/console.js">
 <link rel="modulepreload" href="js/stream.js">
-<link rel="modulepreload" href="js/live.js">
-<link rel="modulepreload" href="js/match.js">
-<link rel="modulepreload" href="js/evidence-render.js">
-<link rel="modulepreload" href="js/scenes/ask.js">
-<link rel="modulepreload" href="js/scenes/audit.js">
-<link rel="modulepreload" href="js/scenes/boundary.js">
-<link rel="modulepreload" href="js/scenes/evidence.js">
-<link rel="modulepreload" href="js/scenes/permission.js">
-<link rel="modulepreload" href="js/scenes/process.js">
-<link rel="modulepreload" href="js/scenes/signin.js">
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/shell.css">
 <link rel="stylesheet" href="css/scenes.css">
@@ -52,10 +45,12 @@
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="wordmark" href="#signin" aria-label="Vardith product demo, start">Vardith</a>
+    <div class="brand">
+      <a class="wordmark" href="#signin" aria-label="Vardith product demo, start">Vardith</a>
+      <span class="synthetic">Synthetic demo data</span>
+    </div>
     <span class="header-context" id="header-context"><span class="mono-label mono-square">Product demo</span></span>
     <div class="header-tools">
-      <span class="synthetic">Synthetic demo data</span>
       <a class="role-chip" id="role-chip" href="#signin">
         <span class="avatar" id="role-avatar" aria-hidden="true">··</span>
         <span class="sr-only">Signed in as </span><span id="role-chip-label">Partner</span><span class="who" id="role-chip-who"></span>
@@ -87,6 +82,56 @@
   <noscript>
     <p class="load-error">This demo replays recorded answers in your browser, so it needs JavaScript switched on.</p>
   </noscript>
+  <!-- First paint: the heading for the scene in the address bar shows before any script module loads. -->
+  <section class="scene early" data-early="signin">
+    <header class="scene-head">
+      <div class="scene-meta"><span class="mono-label mono-square">Scene 01 of 07</span></div>
+      <h1 class="scene-title">Choose who you are</h1>
+      <p class="scene-intro">Each person can open a different share of the documents, and the assistant answers from that share alone.</p>
+    </header>
+  </section>
+  <section class="scene early" data-early="ask">
+    <header class="scene-head">
+      <div class="scene-meta"><span class="mono-label mono-square">Scene 02 of 07</span></div>
+      <h1 class="scene-title">Ask a question and check every source</h1>
+      <p class="scene-intro">Each answer carries numbered sources. Select a number to open the document at the exact paragraph it came from.</p>
+    </header>
+  </section>
+  <section class="scene early" data-early="permission">
+    <header class="scene-head">
+      <div class="scene-meta"><span class="mono-label mono-square">Scene 03 of 07</span></div>
+      <h1 class="scene-title">Someone asks for a document outside their access</h1>
+      <p class="scene-intro">Access is checked before any document reaches the model.</p>
+    </header>
+  </section>
+  <section class="scene early" data-early="process">
+    <header class="scene-head">
+      <div class="scene-meta"><span class="mono-label mono-square">Scene 04 of 07</span></div>
+      <h1 class="scene-title">Turn a document into fields, with a person approving each one</h1>
+      <p class="scene-intro"></p>
+    </header>
+  </section>
+  <section class="scene early" data-early="audit">
+    <header class="scene-head">
+      <div class="scene-meta"><span class="mono-label mono-square">Scene 05 of 07</span></div>
+      <h1 class="scene-title">Every question and every approval leaves a record</h1>
+      <p class="scene-intro">Who asked, when, which documents the answer used, and whether access was allowed or refused. Your own questions and approvals join the log as you make them.</p>
+    </header>
+  </section>
+  <section class="scene early" data-early="boundary">
+    <header class="scene-head">
+      <div class="scene-meta"><span class="mono-label mono-square">Scene 06 of 07</span></div>
+      <h1 class="scene-title">Where your data goes</h1>
+      <p class="scene-intro"></p>
+    </header>
+  </section>
+  <section class="scene early" data-early="evidence">
+    <header class="scene-head">
+      <div class="scene-meta"><span class="mono-label mono-square">Scene 07 of 07</span></div>
+      <h1 class="scene-title">The Evidence Pack: every test result, failures included</h1>
+      <p class="scene-intro"></p>
+    </header>
+  </section>
 </main>
 
 <div class="dock">

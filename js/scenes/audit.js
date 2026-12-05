@@ -1,7 +1,7 @@
 // Scene 04. Audit log: every question asked this session, newest first.
 import { h, status, fmtTime } from '../dom.js';
 import { getState, subscribe, logQuestion } from '../store.js';
-import { answerFor, tourAsk, tourPermission } from '../data.js';
+import { answerFor, blockedCount, tourAsk, tourPermission } from '../data.js';
 
 const SOURCE = { tour: 'Tour', picked: 'Prepared', typed: 'Typed', live: 'Live', approval: 'Approval' };
 
@@ -14,12 +14,12 @@ function seed(data) {
   const ask = tourAsk(data, role);
   if (test && !has(test.question.id, test.refused.id)) {
     const answer = answerFor(data, test.question.id, test.refused.id);
-    logQuestion({ role: test.refused.id, text: test.question.text, qid: test.question.id, source: 'tour', outcome: 'refused', docs: [], blocked: answer.blocked || 0 });
+    logQuestion({ role: test.refused.id, text: test.question.text, qid: test.question.id, source: 'tour', outcome: 'refused', docs: [], blocked: blockedCount(answer) });
   }
   if (ask && !has(ask.id, role)) {
     const answer = answerFor(data, ask.id, role);
     logQuestion({ role, text: ask.text, qid: ask.id, source: 'tour', outcome: 'allowed',
-      docs: [...new Set((answer.citations || []).map((c) => c.doc))], blocked: answer.blocked || 0 });
+      docs: [...new Set((answer.citations || []).map((c) => c.doc))], blocked: blockedCount(answer) });
   }
 }
 

@@ -42,8 +42,14 @@ body::before {
   letter-spacing: -0.02em;
   text-decoration: none;
 }
-.header-context, .header-tools .synthetic { display: none; }
-.header-tools { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+.header-context { display: none; }
+/* The tag sits under the wordmark on a phone and beside it from 720px, so it shows at every width. */
+.brand { display: contents; }
+.header-inner { flex-wrap: wrap; }
+.brand .synthetic { order: 9; flex: 0 0 100%; margin-top: -12px; padding-bottom: 8px; font-size: 9.5px; }
+.header-tools { flex: 1 1 0; min-width: 0; display: flex; align-items: center; justify-content: flex-end; gap: 8px; }
+.role-chip { min-width: 0; }
+#role-chip-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .role-chip {
   display: inline-flex; align-items: center; gap: 10px;
   min-height: 44px; padding: 0 14px 0 6px;
@@ -276,7 +282,8 @@ main { flex: 1; }
 .viewer-denied .redact:nth-child(4n) { width: 64%; }
 
 @media (min-width: 720px) {
-  .header-tools .synthetic { display: inline-flex; }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .brand .synthetic { order: 0; flex: none; margin: 0; padding: 0; font-size: 10px; }
   .tour-word { display: inline; }
   .role-chip .who { display: inline; }
   .ask-field label { display: block; }
@@ -294,6 +301,7 @@ main { flex: 1; }
 
 /* Industry switcher */
 .industries { border-bottom: 1px solid var(--rule); background: var(--surface); }
+.industries .wrap { min-height: 52px; display: grid; align-items: center; } /* holds its height before the list arrives */
 .industries ul {
   display: flex; align-items: center; gap: 6px;
   overflow-x: auto; scrollbar-width: none;
@@ -322,3 +330,16 @@ main { flex: 1; }
   border: 1px solid var(--rule); background: var(--surface);
   font-family: var(--font-mono); font-size: 11.5px; overflow-wrap: anywhere;
 }
+
+/* First-paint headings: theme-init.js names the scene on <html>, and main.js replaces them once the data is in. */
+.early { display: none; animation: none; }
+/* The first scene keeps its heading still and brings in only the body. */
+.scene.is-first { animation: none; }
+.scene.is-first .scene-body { animation: scene-in var(--dur-3) var(--ease-out) both; }
+html[data-scene="signin"] .early[data-early="signin"],
+html[data-scene="ask"] .early[data-early="ask"],
+html[data-scene="permission"] .early[data-early="permission"],
+html[data-scene="process"] .early[data-early="process"],
+html[data-scene="audit"] .early[data-early="audit"],
+html[data-scene="boundary"] .early[data-early="boundary"],
+html[data-scene="evidence"] .early[data-early="evidence"] { display: block; }

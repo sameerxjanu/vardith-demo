@@ -1,7 +1,10 @@
 // The assistant console: question, streamed answer with citation chips, sources and a Pause control.
 import { h, icon, status, synthetic, bookHref, typeLabel } from './dom.js';
-import { streamInto, liveWriter, renderFull } from './stream.js';
-import { liveRefused } from './live.js';
+import { streamInto, liveWriter, renderFull, renumber } from './stream.js';
+import { blockedCount } from './data.js';
+
+/** A live reply is a refusal when its audit result (or status) says so. Same rule as live.js. */
+const liveRefused = (result) => result?.audit?.result === 'refused' || result?.status === 'refused';
 
 export const NO_MATCH = 'This demo answers prepared questions. Book a call to try it on your own documents.';
 const LIVE_NOTE = 'Live demo runs on Cloudflare. In your organisation it runs inside your own systems.';
@@ -69,10 +72,10 @@ export function createConsole({ data, openDoc }) {
   function playRecorded(text, user, answer) {
     const parts = frame(text, user, 'recorded');
     if (answer.status === 'refused') {
-      refusedView(parts, answer.text, answer.blocked || 0);
+      refusedView(parts, answer.text, blockedCount(answer));
       return Promise.resolve();
     }
-    const citations = answer.citations || [];
+    const { text: shownText, citations } = renumber(answer.text, answer.citations || []);
     const openCite = (n) => { const c = citations.find((x) => Number(x.n) === n); if (c) openDoc(c.doc, c.para); };
     const pauseBtn = h('button', { class: 'btn btn-sm', type: 'button', 'aria-pressed': 'false' }, icon('pause'), h('span', { text: 'Pause' }));
     const fullBtn = h('button', { class: 'btn btn-sm btn-quiet', type: 'button', text: 'Show full answer' });
@@ -81,8 +84,8 @@ export function createConsole({ data, openDoc }) {
     const used = new Set(citations.map((c) => c.doc)).size;
     parts.after.replaceChildren(...[
       answer.status === 'no_answer' && status('no_answer', 'No answer found'),
-      sourcesList(citations, user), facts(used, answer.blocked || 0)].filter(Boolean));
-    const controller = streamInto(parts.answer, answer.text, {
+      sourcesList(citations, user), facts(used, blockedCount(answer))].filter(Boolean));
+    const controller = streamInto(parts.answer, shownText, {
       citations, onCite: openCite,
       onState(state) {
         const paused = state === 'paused';
@@ -108,9 +111,10 @@ export function createConsole({ data, openDoc }) {
     const result = await run((chunk) => { if (!cancelled) writer.write(chunk); });
     if (cancelled) return result;
     writer.end();
-    citations = result.citations || [];
-    // The `done` event carries the final text (a refusal has no token events; citation numbers may be remapped).
-    if (result.text) renderFull(parts.answer, result.text, citations, openCite);
+    // The `done` event carries the final text (a refusal has no token events). Citations are numbered from [1] as they appear.
+    const final = renumber(result.text || writer.text(), result.citations || []);
+    citations = final.citations;
+    renderFull(parts.answer, final.text, citations, openCite);
     if (liveRefused(result)) refusedView(parts, result.text || writer.text(), result.audit?.blocked || 0);
     else {
       const used = new Set(citations.map((c) => c.doc)).size;

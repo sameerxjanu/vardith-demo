@@ -19,6 +19,21 @@ function renderToken(token, onCite, citable) {
 }
 
 /**
+ * Number citations from [1] in the order they first appear in the answer.
+ * Each citation keeps the run's own number as `recorded`.
+ * @returns {{text: string, citations: Array}}
+ */
+export function renumber(text, citations = []) {
+  const known = new Set(citations.map((c) => Number(c.n)));
+  const shown = new Map();
+  const place = (n) => { if (!shown.has(n)) shown.set(n, shown.size + 1); return shown.get(n); };
+  const out = String(text).replace(/\[(\d+)\]/g, (marker, digits) => (known.has(Number(digits)) ? `[${place(Number(digits))}]` : marker));
+  citations.forEach((c) => place(Number(c.n))); // sources the text never marks keep their place after the rest
+  const renumbered = citations.map((c) => ({ ...c, n: shown.get(Number(c.n)), recorded: c.n })).sort((a, b) => a.n - b.n);
+  return { text: out, citations: renumbered };
+}
+
+/**
  * @returns controller { pause, resume, finish, cancel, done: Promise, paused }
  * The target gets aria-busy while words arrive, so a screen reader reads the answer once, when it is complete.
  */
@@ -75,6 +90,7 @@ export function streamInto(target, text, { citations = [], onCite = () => {}, on
 /** Append live tokens as they arrive from the backend (same markup as a replay). */
 export function liveWriter(target, onCite) {
   let buffer = '';
+  let raw = '';
   target.replaceChildren();
   target.setAttribute('aria-busy', 'true');
   const all = { has: () => true };
@@ -85,9 +101,9 @@ export function liveWriter(target, onCite) {
     buffer = keep;
   }
   return {
-    write(chunk) { buffer += chunk; flush(false); },
+    write(chunk) { raw += chunk; buffer += chunk; flush(false); },
     end() { flush(true); target.setAttribute('aria-busy', 'false'); },
-    text: () => target.textContent,
+    text: () => raw,
   };
 }
 

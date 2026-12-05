@@ -1,16 +1,26 @@
 // Scene 03. Permission test: one person asks for something outside their access and is refused.
-import { h, status, crosses, prefersReducedMotion, article, lower, boundaryLabel } from '../dom.js';
-import { answerFor, tourPermission } from '../data.js';
-import { allowed } from '../acl.js';
+import { h, status, crosses, prefersReducedMotion, article, lower, capital, classLabel, listOf, boundaryLabel } from '../dom.js';
+import { answerFor, blockedCount, blockedDocIds, tourPermission } from '../data.js';
+import { userClasses } from '../acl.js';
 import { createConsole } from '../console.js';
 import { logQuestion } from '../store.js';
 
 const plural = (n, one, many) => (n === 1 ? one : many);
 const firstName = (user) => user.name.split(/\s+/)[0];
 
+const goldDoc = (data, test) => data.docsById.get(test.question.gold_docs?.[0]);
+
 function testMatter(data, test) {
-  const doc = data.docsById.get(test.question.gold_docs?.[0]);
+  const doc = goldDoc(data, test);
   return doc?.matter ? data.matters.get(doc.matter) : null;
+}
+
+/** The document class behind the refusal, when the person lacks that class (HR documents, billing notes ...). */
+function testClass(data, test) {
+  const name = goldDoc(data, test)?.class;
+  if (!name || userClasses(test.refused).includes(name)) return null;
+  const holders = data.firm.users.filter((user) => userClasses(user).includes(name)).map((user) => `the ${user.role}`);
+  return { label: classLabel(data, name), holders };
 }
 
 export default {
@@ -20,16 +30,21 @@ export default {
     const test = data && tourPermission(data);
     if (!test) return 'Someone asks for a document outside their access';
     const role = lower(test.refused.role);
+    const restricted = testClass(data, test);
+    if (restricted) return `${capital(article(role))} ${role} asks for ${restricted.label} outside their access`;
     const thing = testMatter(data, test) ? `${article(data.labels.matter)} ${lower(data.labels.matter)}` : 'documents';
-    return `${article(role).replace(/^a/, 'A')} ${role} asks about ${thing} outside their access`;
+    return `${capital(article(role))} ${role} asks about ${thing} outside their access`;
   },
   intro: (data) => {
     const test = tourPermission(data);
     if (!test) return 'Access is checked before any document reaches the model.';
     const { refused } = test;
-    const matter = testMatter(data, test);
     const who = `${refused.name} is ${article(refused.role)} ${refused.role}, ${refused.group_label}.`;
-    const where = matter ? ` ${matter.name} belongs to ${data.groups.get(matter.group)?.name || matter.group}.` : '';
+    const restricted = testClass(data, test);
+    const matter = restricted ? null : testMatter(data, test);
+    const rule = restricted && restricted.holders.length
+      ? ` ${capital(restricted.label)} ${/s$/.test(restricted.label) ? 'are' : 'is'} open only to ${listOf(restricted.holders)}.` : '';
+    const where = rule || (matter ? ` ${matter.name} belongs to ${data.groups.get(matter.group)?.name || matter.group}.` : '');
     return `${who}${where} Access is checked before any document reaches the model.`;
   },
   render(ctx, root) {
@@ -42,9 +57,8 @@ export default {
     const { question, refused, granted } = test;
     const refusal = answerFor(data, question.id, refused.id);
     const answer = answerFor(data, question.id, granted.id);
-    const blockedDocs = [...new Set((refusal.retrieval || []).filter((hit) => hit.allowed === false).map((hit) => hit.doc))]
-      .map((id) => data.docsById.get(id)).filter((doc) => doc && !allowed(refused, doc));
-    const blocked = refusal.blocked ?? blockedDocs.length;
+    const blocked = blockedCount(refusal);
+    const blockedDocs = blockedDocIds(refusal);
 
     logQuestion({ role: refused.id, text: question.text, qid: question.id, source: 'tour', outcome: 'refused', docs: [], blocked });
 
@@ -74,7 +88,7 @@ export default {
       h('div', {}, again));
     again.addEventListener('click', () => {
       logQuestion({ role: granted.id, text: question.text, qid: question.id, source: 'tour',
-        outcome: 'allowed', docs: [...new Set((answer.citations || []).map((c) => c.doc))], blocked: answer.blocked || 0 });
+        outcome: 'allowed', docs: [...new Set((answer.citations || []).map((c) => c.doc))], blocked: blockedCount(answer) });
       compare.replaceChildren(h('span', { class: 'mono-label mono-square', text: 'Same question, different person' }), assistant.el);
       assistant.playRecorded(question.text, granted, answer);
       assistant.el.setAttribute('tabindex', '-1');

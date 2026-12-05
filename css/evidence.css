@@ -173,3 +173,4 @@
   .pack-summary .seal { width: 92px; height: 92px; }
   .x-table thead { display: table-header-group !important; }
 }
+.x-table .x-note { display: block; margin-top: 6px; max-width: 34ch; font-size: 13px; color: var(--slate); }

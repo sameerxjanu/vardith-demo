@@ -1,17 +1,22 @@
 // Boot, hash router, guided tour and the free question box.
-import { h, bookHref, withIndustry, monogram } from './dom.js';
+import { h, bookHref, withIndustry, monogram, initials } from './dom.js';
 import { loadData } from './data.js';
 import { init, getState, subscribe, setTour } from './store.js';
 import { openDoc } from './viewer.js';
-import signin from './scenes/signin.js';
-import ask from './scenes/ask.js';
-import permission from './scenes/permission.js';
-import process from './scenes/process.js';
-import audit from './scenes/audit.js';
-import boundary from './scenes/boundary.js';
-import evidence from './scenes/evidence.js';
 
-const SCENES = [signin, ask, permission, process, audit, boundary, evidence];
+// Scene modules load on demand: the one in the address bar first, the rest when the page is idle.
+// The first-paint headings are static HTML in index.html; these modules fill the scene once the data is in.
+const SCENES = [
+  { id: 'signin', nav: 'Sign in', load: () => import('./scenes/signin.js') },
+  { id: 'ask', nav: 'Ask', load: () => import('./scenes/ask.js') },
+  { id: 'permission', nav: 'Permission test', load: () => import('./scenes/permission.js') },
+  { id: 'process', nav: 'Process a document', load: () => import('./scenes/process.js') },
+  { id: 'audit', nav: 'Audit log', load: () => import('./scenes/audit.js') },
+  { id: 'boundary', nav: 'Where your data goes', load: () => import('./scenes/boundary.js') },
+  { id: 'evidence', nav: 'Evidence Pack', load: () => import('./scenes/evidence.js') },
+];
+const modules = new Map(); // scene id -> loaded scene module
+const loadScene = (entry) => entry.load().then((mod) => { modules.set(entry.id, mod.default); return mod.default; });
 const stage = document.getElementById('stage');
 const $ = (id) => document.getElementById(id);
 
@@ -36,33 +41,60 @@ const ctx = {
   takePending() { const text = pendingQuestion; pendingQuestion = null; return text; },
 };
 
-function renderScene(moveFocus = true) {
-  const scene = sceneFromHash();
-  const index = SCENES.indexOf(scene);
-  if (current?.handle?.dispose) current.handle.dispose();
-
-  const title = h('h1', { class: 'scene-title', tabindex: '-1', text: scene.title(data) });
+function sceneFrame(entry, index, titleText, introText) {
   const body = h('div', { class: 'scene-body' });
-  const section = h('section', { class: 'scene', id: `scene-${scene.id}`, 'aria-labelledby': 'scene-title' },
+  // First render: keep the heading that was painted from index.html and add the body under it.
+  const early = stage.querySelector(`.early[data-early="${entry.id}"]`);
+  const title = early?.querySelector('.scene-title') || h('h1', { class: 'scene-title' });
+  const intro = early?.querySelector('.scene-intro') || h('p', { class: 'scene-intro' });
+  if (title.textContent !== titleText) title.textContent = titleText;
+  if (intro.textContent !== introText) intro.textContent = introText;
+  title.id = 'scene-title';
+  title.setAttribute('tabindex', '-1');
+  const section = early || h('section', {},
     h('header', { class: 'scene-head' },
       h('div', { class: 'scene-meta' },
         h('span', { class: 'mono-label mono-square', text: `Scene ${String(index + 1).padStart(2, '0')} of ${String(SCENES.length).padStart(2, '0')}` })),
-      title,
-      h('p', { class: 'scene-intro', text: data ? scene.intro(data) : '' })),
-    body);
-  title.id = 'scene-title';
-  stage.replaceChildren(section);
-  if (!data) return; // first paint: the heading shows while the recorded data loads
-  current = { scene, handle: scene.render(ctx, body) || null };
+      title, intro));
+  section.className = early ? 'scene is-first' : 'scene';
+  section.id = `scene-${entry.id}`;
+  section.setAttribute('aria-labelledby', 'scene-title');
+  section.append(body);
+  // The painted heading stays attached; only its siblings go.
+  if (early) [...stage.children].forEach((child) => { if (child !== section) child.remove(); });
+  else stage.replaceChildren(section);
+  return { title, body };
+}
 
-  document.title = `${scene.nav} · Vardith product demo`;
+function renderScene(moveFocus = true) {
+  const entry = sceneFromHash();
+  const index = SCENES.indexOf(entry);
+  if (current?.handle?.dispose) current.handle.dispose();
+  current = null;
+
+  const scene = modules.get(entry.id);
+  if (!scene) {
+    // A scene still on its way: its name shows now and the scene fills in when ready.
+    sceneFrame(entry, index, entry.nav, '');
+    loadScene(entry).then(() => { if (data && sceneFromHash() === entry) renderScene(moveFocus); }).catch(showLoadError);
+  } else {
+    const { title, body } = sceneFrame(entry, index, scene.title(data), scene.intro(data));
+    current = { id: entry.id, handle: scene.render(ctx, body) || null };
+    if (moveFocus) { window.scrollTo(0, 0); title.focus({ preventScroll: true }); }
+  }
+
+  document.title = `${entry.nav} · Vardith product demo`;
   document.querySelectorAll('#scene-nav a').forEach((link) => {
-    const active = link.getAttribute('href') === `#${scene.id}`;
+    const active = link.getAttribute('href') === `#${entry.id}`;
     if (active) { link.setAttribute('aria-current', 'step'); link.scrollIntoView({ block: 'nearest', inline: 'center' }); }
     else link.removeAttribute('aria-current');
   });
   paintTour();
-  if (moveFocus) { window.scrollTo(0, 0); title.focus({ preventScroll: true }); }
+}
+
+function showLoadError(err) {
+  console.error(err);
+  stage.replaceChildren(h('p', { class: 'load-error', role: 'alert', text: `The demo could not be loaded. ${err.message}` }));
 }
 
 function paintIndustries() {
@@ -77,7 +109,7 @@ function paintChrome() {
   const user = currentUser();
   $('role-chip-label').textContent = user.role;
   $('role-chip-who').textContent = `· ${user.name}`;
-  $('role-avatar').textContent = user.name.split(/\s+/).map((part) => part[0]).slice(0, 2).join('').toUpperCase();
+  $('role-avatar').textContent = initials(user.name);
   $('ask-label').textContent = `Ask as ${user.role}`;
 }
 
@@ -114,7 +146,7 @@ function wireChrome() {
     const text = input.value.trim();
     if (!text) { input.focus(); return; }
     input.value = '';
-    if (current?.scene === ask && current.handle?.ask) {
+    if (current?.id === 'ask' && current.handle?.ask) {
       current.handle.ask(text);
       window.scrollTo({ top: 0 });
       document.getElementById('scene-title').focus({ preventScroll: true });
@@ -142,9 +174,7 @@ function wireChrome() {
   });
 }
 
-renderScene(false);
-
-loadData().then((loaded) => {
+Promise.all([loadData(), loadScene(sceneFromHash())]).then(([loaded]) => {
   data = loaded;
   init(data.firm.users[0].id, data.firm.users.map((user) => user.id));
   $('fixture-banner').hidden = !data.isFixture;
@@ -152,7 +182,7 @@ loadData().then((loaded) => {
   paintChrome();
   wireChrome();
   renderScene(false);
-}).catch((err) => {
-  console.error(err);
-  stage.replaceChildren(h('p', { class: 'load-error', role: 'alert', text: `The demo data could not be loaded. ${err.message}` }));
-});
+  // Fetch the other scenes while the page is idle, so moving between them is instant.
+  const warm = () => SCENES.filter((entry) => !modules.has(entry.id)).forEach((entry) => loadScene(entry).catch(() => {}));
+  if ('requestIdleCallback' in window) window.requestIdleCallback(warm, { timeout: 4000 }); else setTimeout(warm, 1500);
+}).catch(showLoadError);

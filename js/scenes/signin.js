@@ -1,9 +1,7 @@
 // Scene 01. Role switch: the people in data/<industry>/firm.json. These are not logins.
-import { h, icon, lower, monogram, orgDetails } from '../dom.js';
+import { h, icon, capital, classLabel, monogram, orgDetails } from '../dom.js';
 import { countAllowed, userClasses } from '../acl.js';
 import { setRole, getState } from '../store.js';
-
-const title = (word) => String(word).replace(/^./, (c) => c.toUpperCase());
 
 function accessLines(data, user) {
   const lines = [];
@@ -16,7 +14,8 @@ function accessLines(data, user) {
   const classes = [...new Set(data.docs.map((doc) => doc.class).filter(Boolean))];
   classes.forEach((name) => {
     const ok = userClasses(user).includes(name);
-    lines.push({ ok, text: ok ? `${title(name)} documents` : `No ${lower(name)} documents` });
+    const label = classLabel(data, name);
+    lines.push({ ok, text: ok ? capital(label) : `No ${label}` });
   });
   return lines;
 }

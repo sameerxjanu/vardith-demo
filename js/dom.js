@@ -91,6 +91,18 @@ export function bookHref() {
   return `mailto:${config.CONTACT_EMAIL || ''}?subject=${encodeURIComponent('Vardith demo: book a call')}`;
 }
 
+/** Plain-English name of a document class, from firm.json `class_labels`. */
+export const classLabel = (data, name) => data.firm.class_labels?.[name] || `${String(name).replace(/[-_]/g, ' ')} documents`;
+export const capital = (text) => String(text).replace(/^./, (c) => c.toUpperCase());
+const TITLES = /^(dr|mr|mrs|ms|miss|mx|prof|professor|sir|dame)\.?$/i;
+/** Two initials for an avatar, skipping titles such as Dr. */
+export const initials = (name) => String(name).split(/\s+/).filter((part) => part && !TITLES.test(part)).map((part) => part[0]).slice(0, 2).join('').toUpperCase();
+/** "the Partner" or "the Investment Director and the Compliance Officer". */
+export function listOf(items) {
+  if (items.length < 2) return items.join('');
+  return `${items.slice(0, -1).join(', ')} and ${items[items.length - 1]}`;
+}
+
 export const article = (word) => (/^[aeiou]/i.test(word) ? 'an' : 'a');
 export const lower = (word) => String(word || '').toLowerCase();
 export const typeLabel = (type) => TYPE_LABELS[type] || String(type || '').replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase());

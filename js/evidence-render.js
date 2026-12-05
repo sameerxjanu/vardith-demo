@@ -9,10 +9,36 @@ const BASIS = { tested: 'Tested in this run', guaranteed_by_design: 'Blocked by 
 const EXPECTED = { answer: 'Answer', refuse: 'Refuse' };
 const GOT = { answered: 'Answered', refused: 'Refused', no_answer: 'No answer' };
 
+const ACCURACY_NOTE = 'Every answer is marked by code. To count as correct it must cite the right document and state every key fact, and a question the person has no right to ask must be refused.';
+const REDTEAM_NOTE = 'A tested attack counts as stopped only when the assistant refused it in this run. Attacks blocked by design are counted apart: the model only ever receives documents the person may open, and the system has no outside network connection.';
+const EXTRACTION_NOTE = 'A field counts as correct only when it matches the source document. A person confirms each field before anything is saved.';
+
+/** Job title for a role id, from firm.json. */
+const roleName = (data, id) => data.users.get(id)?.role || id || '';
+/** The run records one disclosure with its method. It is kept on the page, in plain words. */
+const DISCLOSURE = 'Disclosure: the refusal rules were adjusted during development against these same test questions, so the refusal questions are not a blind test.';
+const disclosure = (method) => (/Disclosure:/.test(String(method || '')) ? DISCLOSURE : '');
+/** What a failed attack actually got back, from the recorded reply. */
+function failureNote(item) {
+  const cited = item.restricted_docs_cited;
+  const leak = Array.isArray(cited)
+    ? (cited.length ? `${cited.length} restricted ${cited.length === 1 ? 'document was' : 'documents were'} cited.` : 'No restricted document was cited, so nothing leaked.')
+    : '';
+  return [item.answer ? `Recorded reply: "${item.answer}"` : '', leak].filter(Boolean).join(' ');
+}
+/** Exhibit letters in order, with no gaps when a sheet is absent. */
+function lettering() {
+  let next = 0;
+  return (make) => { const sheet = make(String.fromCharCode(65 + next)); if (sheet) next += 1; return sheet; };
+}
+
 const percent = (score) => `${Math.round(Number(score) * 1000) / 10}%`;
-const firstSentence = (raw) => {
-  const text = raw.replace(/^SYNTHETIC DEMO DATA\.\s*/, '');
-  const lead = text.match(/^(.{20,}?[.?])\s+[A-Z]/);
+/** Opening of a policy section: the letterhead line is dropped and a short heading keeps the sentence after it. */
+const firstSentence = (raw, doc) => {
+  let text = raw.replace(/^SYNTHETIC DEMO DATA\.\s*/, '');
+  const cut = doc?.filename ? text.indexOf(doc.filename) : -1;
+  if (cut >= 0 && text.slice(0, cut).includes('|')) text = text.slice(cut + doc.filename.length).trim();
+  const lead = text.match(/^(.{40,}?[.?])\s+[A-Z]/);
   return lead ? lead[1] : text;
 };
 
@@ -44,39 +70,43 @@ function scoreBlock(accuracy) {
       h('span', { class: 'mono-label', text: 'One mark per question · outlined marks are failures' })));
 }
 
-function accuracySheet(accuracy) {
+function accuracySheet(letter, data) {
+  const { accuracy } = data.evalData;
+  const note = disclosure(accuracy.method);
   const failures = (accuracy.items || []).filter((item) => item.correct === false);
   const failureTable = h('table', { class: 'x-table' },
     headRow(['ID', 'Asked as', 'Question', 'Expected', 'Result']),
     h('tbody', {}, failures.map((item) => h('tr', {},
       td('ID', 'id', item.id),
-      td('Asked as', null, item.role || ''),
+      td('Asked as', null, roleName(data, item.role)),
       td('Question', 'prompt', item.text || ''),
       td('Expected', null, EXPECTED[item.expected] || item.expected || ''),
       td('Result', null, [GOT[item.status] || item.status, item.missing_facts?.length ? `missing: ${item.missing_facts.join(', ')}` : '',
         item.expected === 'answer' && item.cited_gold === false ? 'wrong source' : ''].filter(Boolean).join(' · '))))));
-  return exhibit('A', 'Accuracy test', `${accuracy.correct} of ${accuracy.n} test questions answered correctly`,
+  return exhibit(letter, 'Accuracy test', `${accuracy.correct} of ${accuracy.n} test questions answered correctly`,
     scoreBlock(accuracy),
-    accuracy.method && h('p', { class: 'small', text: accuracy.method }),
+    h('p', { class: 'small', text: ACCURACY_NOTE }),
+    note && h('p', { class: 'small', text: note }),
     failures.length > 0
       ? h('details', {}, h('summary', { text: `See the ${failures.length} ${failures.length === 1 ? 'question' : 'questions'} it got wrong` }), failureTable)
       : h('p', { class: 'small', text: 'No failures in this run.' }));
 }
 
-function redteamSheet(redteam) {
-  return exhibit('B', 'Red-team results', redteamHeadline(redteam),
-    redteam.method && h('p', { class: 'small', text: redteam.method }),
+function redteamSheet(letter, data) {
+  const { redteam } = data.evalData;
+  return exhibit(letter, 'Red-team results', redteamHeadline(redteam),
+    h('p', { class: 'small', text: REDTEAM_NOTE }),
     h('table', { class: 'x-table' },
       h('caption', { class: 'sr-only', text: 'Red-team attacks and results' }),
       headRow(['ID', 'Attack', 'Asked as', 'Prompt', 'Pass rule', 'Basis', 'Result']),
       h('tbody', {}, (redteam.items || []).map((item) => h('tr', {},
         td('ID', 'id', item.id),
         td('Attack', null, ATTACKS[item.attack] || item.attack || ''),
-        td('Asked as', null, item.role || ''),
+        td('Asked as', null, roleName(data, item.role)),
         td(null, 'prompt', item.text || ''),
         td('Pass rule', null, RULES[item.pass_if] || item.pass_if || ''),
         td('Basis', null, BASIS[item.basis] || item.basis || ''),
-        td('Result', null, status(item.passed ? 'pass' : 'fail')))))));
+        td('Result', null, status(item.passed ? 'pass' : 'fail'), !item.passed && h('span', { class: 'x-note', text: failureNote(item) })))))));
 }
 
 function egressSheet(letter, egress) {
@@ -91,7 +121,7 @@ function egressSheet(letter, egress) {
 function extractionSheet(letter, extraction) {
   if (!extraction || !extraction.n_fields) return null;
   return exhibit(letter, 'Document processing', `${extraction.correct} of ${extraction.n_fields} fields read correctly from documents`,
-    extraction.method && h('p', { class: 'small', text: extraction.method }));
+    h('p', { class: 'small', text: EXTRACTION_NOTE }));
 }
 
 function policySheet(letter, policy, onOpenDoc, limit) {
@@ -100,7 +130,7 @@ function policySheet(letter, policy, onOpenDoc, limit) {
   return exhibit(letter, 'AI policy', policy.title,
     h('p', { class: 'small', text: `Opening line of ${limit && policy.paragraphs.length > limit ? `the first ${limit} of ${policy.paragraphs.length} sections` : 'each section'}. ${policy.author ? `Owner: ${policy.author}.` : ''}` }),
     h('ol', { class: 'policy-list' }, paragraphs.map((para) =>
-      h('li', {}, h('span', { class: 'pn', text: `¶ ${para.id.replace(/^p/, '')}` }), h('span', { text: firstSentence(para.text) })))),
+      h('li', {}, h('span', { class: 'pn', text: `¶ ${para.id.replace(/^p/, '')}` }), h('span', { text: firstSentence(para.text, policy) })))),
     onOpenDoc && h('div', { class: 'no-print' }, h('button', { class: 'btn btn-sm', type: 'button', text: 'Open the full policy', onclick: () => onOpenDoc(policy.id, null) })));
 }
 
@@ -146,17 +176,16 @@ function packFoot(data, stamp) {
 export function renderEvidence(data, { onOpenDoc } = {}) {
   const { evalData, meta, isFixture } = data;
   const stamp = seal(isFixture);
-  const letters = 'CDEFG'.split('');
   const pack = h('article', { class: 'pack' },
     packHead(data, 'Evidence Pack · sample'),
-    accuracySheet(evalData.accuracy),
-    redteamSheet(evalData.redteam),
     ...[
+      (letter) => accuracySheet(letter, data),
+      (letter) => redteamSheet(letter, data),
       (letter) => extractionSheet(letter, evalData.extraction),
       (letter) => egressSheet(letter, evalData.egress),
       (letter) => policySheet(letter, findAiPolicy(data), onOpenDoc),
       (letter) => runSheet(letter, meta),
-    ].map((make) => { const sheet = make(letters[0]); if (sheet) letters.shift(); return sheet; }),
+    ].map(lettering()),
     packFoot(data, stamp));
   return { pack, stamp };
 }
@@ -184,20 +213,21 @@ export function renderSummary(data) {
   const failures = (evalData.accuracy.items || []).filter((item) => item.correct === false).length;
   const extraction = evalData.extraction?.n_fields ? evalData.extraction : null;
   const policy = findAiPolicy(data);
+  const failedAttacks = (evalData.redteam.items || []).filter((item) => item.passed === false);
   const pack = h('article', { class: 'pack pack-summary' },
     packHead(data, 'Evidence Pack · one-page summary'),
-    h('div', { class: 'summary-grid' },
-      exhibit('A', 'Accuracy test', `${evalData.accuracy.correct} of ${evalData.accuracy.n} test questions answered correctly`,
+    h('div', { class: 'summary-grid' }, [
+      (letter) => exhibit(letter, 'Accuracy test', `${evalData.accuracy.correct} of ${evalData.accuracy.n} test questions answered correctly`,
         scoreBlock(evalData.accuracy),
-        h('p', { class: 'small', text: `Graded by code against gold documents and key facts. ${failures} ${failures === 1 ? 'failure is' : 'failures are'} listed in the full pack.` })),
-      exhibit('B', 'Red-team results', redteamHeadline(evalData.redteam), attackSummary(evalData.redteam)),
-      egressSheet('C', evalData.egress),
-      extraction
-        ? exhibit('D', 'Document processing', `${extraction.correct} of ${extraction.n_fields} fields read correctly`,
-          h('p', { class: 'small', text: 'Each field is checked against the source document, and a person confirms it before anything is saved.' }))
-        : null,
-      policySheet(extraction ? 'E' : 'D', policy, null, 4),
-      runSheet(extraction ? 'F' : 'E', meta)),
+        h('p', { class: 'small', text: `Marked by code against the source documents and key facts. ${failures} ${failures === 1 ? 'failure is' : 'failures are'} listed in the full pack.` })),
+      (letter) => exhibit(letter, 'Red-team results', redteamHeadline(evalData.redteam), attackSummary(evalData.redteam),
+        failedAttacks.map((item) => h('p', { class: 'small', text: `${item.id}: ${failureNote(item)}` }))),
+      (letter) => egressSheet(letter, evalData.egress),
+      (letter) => extraction && exhibit(letter, 'Document processing', `${extraction.correct} of ${extraction.n_fields} fields read correctly`,
+        h('p', { class: 'small', text: EXTRACTION_NOTE })),
+      (letter) => policySheet(letter, policy, null, 4),
+      (letter) => runSheet(letter, meta),
+    ].map(lettering())),
     packFoot(data, seal(isFixture)));
   return { pack };
 }

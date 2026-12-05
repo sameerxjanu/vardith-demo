@@ -1,9 +1,7 @@
 // Scene 02. Ask: recorded answers stream word by word with numbered citations.
 import { h } from '../dom.js';
-import { answerFor, tourAsk, usable } from '../data.js';
+import { answerFor, blockedCount, tourAsk, usable } from '../data.js';
 import { createConsole } from '../console.js';
-import { matchQuestion } from '../match.js';
-import { askLive, liveEnabled, liveRefused } from '../live.js';
 import { logQuestion, getState } from '../store.js';
 
 const OUTCOME = { answered: 'allowed', refused: 'refused', no_answer: 'no_answer' };
@@ -13,7 +11,7 @@ function logRecorded(question, user, answer, source) {
   logQuestion({
     role: user.id, text: question.text, qid: question.id, source,
     outcome: OUTCOME[answer.status] || 'allowed',
-    docs: docsUsed(answer.citations), blocked: answer.blocked || 0,
+    docs: docsUsed(answer.citations), blocked: blockedCount(answer),
   });
 }
 
@@ -51,15 +49,18 @@ export default {
     async function playTyped(text) {
       let match = null;
       try {
+        const { matchQuestion } = await import('../match.js'); // loaded on the first typed question
         match = await matchQuestion(data.questions, text);
       } catch (err) {
         console.warn('Question matching failed', err);
       }
       if (disposed) return;
       if (match && playBank(match, 'typed')) return;
-      if (!liveEnabled()) { noMatch(text); return; }
-      markCurrent(null);
       try {
+        const { askLive, liveEnabled, liveRefused } = await import('../live.js');
+        if (disposed) return;
+        if (!liveEnabled()) { noMatch(text); return; }
+        markCurrent(null);
         const result = await assistant.playLive(text, user, (onToken) =>
           askLive({ question: text, role: user.id, session: getState().sessionId, industry: data.industry.id }, { onToken }));
         const refused = liveRefused(result);

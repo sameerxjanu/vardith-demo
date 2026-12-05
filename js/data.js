@@ -39,13 +39,22 @@ export async function loadIndustries(base = '') {
 
 /** @param {string} base path prefix to the demo root, '' or '../' */
 export async function loadData(base = '') {
+  // Each file is requested once per industry. The industry list and the likely industry's files load together.
+  const fetchSet = (id) => {
+    const set = Promise.all([
+      ...FILES.map((name) => fetchJson(`${base}data/${id}/${name}.json`, `data/${id}/${name}.json`)),
+      fetchJson(`${base}data/${id}/extract.json`, `data/${id}/extract.json`, true),
+    ]);
+    set.catch(() => {}); // a wrong guess is dropped below; a real failure is thrown again when awaited
+    return set;
+  };
+  const wanted = new URLSearchParams(window.location.search).get('industry');
+  const guess = /^[a-z0-9-]+$/.test(wanted || '') ? wanted : DEFAULT_INDUSTRY;
+  const early = fetchSet(guess);
   const industries = await loadIndustries(base);
   const industry = pickIndustry(industries);
   const dir = `data/${industry.id}`;
-  const [firm, corpusRaw, questions, answersFile, evalData, extractRaw] = await Promise.all([
-    ...FILES.map((name) => fetchJson(`${base}${dir}/${name}.json`, `${dir}/${name}.json`)),
-    fetchJson(`${base}${dir}/extract.json`, `${dir}/extract.json`, true),
-  ]);
+  const [firm, corpusRaw, questions, answersFile, evalData, extractRaw] = await (industry.id === guess ? early : fetchSet(industry.id));
   requireShape(Array.isArray(firm.users) && firm.users.length > 0, `${dir}/firm.json has no users.`);
   requireShape(Array.isArray(questions), `${dir}/questions.json must be a list.`);
   requireShape(Array.isArray(answersFile.answers), `${dir}/answers.json has no answers.`);
@@ -68,6 +77,18 @@ export async function loadData(base = '') {
     evalData,
     isFixture: Boolean(answersFile.meta?.fixture || evalData.meta?.fixture),
   });
+}
+
+/** Ids of the documents the access rules kept from an answer: `blocked_docs`, or the older `retrieval` list. */
+export function blockedDocIds(answer) {
+  if (Array.isArray(answer?.blocked_docs)) return [...new Set(answer.blocked_docs.map((item) => (typeof item === 'string' ? item : item?.doc || item?.id)).filter(Boolean))];
+  return [...new Set((answer?.retrieval || []).filter((hit) => hit.allowed === false).map((hit) => hit.doc))];
+}
+/** How many documents the access rules blocked for this answer, as recorded by the run. */
+export function blockedCount(answer) {
+  if (Array.isArray(answer?.blocked_docs)) return blockedDocIds(answer).length;
+  if (Number.isFinite(answer?.blocked_docs)) return answer.blocked_docs;
+  return Number.isFinite(answer?.blocked) ? answer.blocked : blockedDocIds(answer).length;
 }
 
 export const answerFor = (data, qid, roleId) => data.answers.get(`${qid}|${roleId}`) || null;
