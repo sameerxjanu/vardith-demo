@@ -5,10 +5,13 @@ type: matter-note
 group: lit
 matter: LIT-2077
 date: 2026-11-20
-author: Rohan Castellane
+author: Marcus Okafor
+filename: HR-LLP_LIT-2077_Matter-Note_v1.docx
+version: v1
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. Pellham Shipping Ltd and Corvane Commodities SA. This note records the position in the arbitration at 20 November 2026. Our client, Pellham Shipping Ltd, is the claimant and owner of the vessel. The arbitration is seated in London before a tribunal of three arbitrators.
+Hartwell & Rowe LLP | Litigation | LIT-2077 | HR-LLP_LIT-2077_Matter-Note_v1.docx
+Pellham Shipping Ltd and Corvane Commodities SA. This note records the position in the arbitration at 20 November 2026. Our client, Pellham Shipping Ltd, is the claimant and owner of the vessel. The arbitration is seated in London before a tribunal of three arbitrators.
 
 The claim. Pellham chartered a vessel to Corvane for a cargo of grain. Pellham says the vessel was kept waiting at the discharge port for 26 days beyond the time allowed and claims demurrage of £780,000. Corvane says the delay was caused by a breakdown of the vessel's cranes and that time did not run.
 

@@ -5,9 +5,11 @@ type: email
 group: firm
 date: 2026-12-01
 author: Beatrix Lindqvist
+filename: HR-LLP_Email-Training-Dates_2026-12-01.msg
+version: sent 2026-12-01
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. From: Beatrix Lindqvist, Head of People
+From: Beatrix Lindqvist, Head of People
 To: All staff, Hartwell & Rowe LLP
 Date: 1 December 2026
 Subject: Mandatory training for the first quarter of 2027

@@ -1,0 +1,61 @@
+[
+ {
+  "id": "law",
+  "label": "Law",
+  "org": "Hartwell & Rowe LLP",
+  "tagline": "Cited answers from matter files, limited to the matters each lawyer may open.",
+  "use_cases": [
+   "knowledge",
+   "document-processing",
+   "compliance"
+  ]
+ },
+ {
+  "id": "finance",
+  "label": "Financial services",
+  "org": "Calder Ashby Wealth",
+  "tagline": "Policy, research and client questions answered inside the firm, with board papers and client holdings kept to the people cleared for them.",
+  "use_cases": [
+   "knowledge",
+   "document-processing",
+   "analyst",
+   "compliance",
+   "agent-approval"
+  ]
+ },
+ {
+  "id": "healthcare",
+  "label": "Healthcare",
+  "org": "Kestrel Vale Health Partners",
+  "tagline": "Clinicians get cited protocol answers. Reception staff never see a patient's clinical notes.",
+  "use_cases": [
+   "knowledge",
+   "document-processing",
+   "agent-approval"
+  ]
+ },
+ {
+  "id": "software",
+  "label": "Software",
+  "org": "Corvane Systems",
+  "tagline": "Coding questions answered from private repositories, with each person limited to the repositories they can already open.",
+  "use_cases": [
+   "knowledge",
+   "analyst",
+   "agent-approval",
+   "coding"
+  ]
+ },
+ {
+  "id": "industrial",
+  "label": "Industrial and energy",
+  "org": "Halberd Precision Engineering",
+  "tagline": "Technicians get answers from manuals and procedures on the plant floor. HR records and commercial contracts stay closed to them.",
+  "use_cases": [
+   "knowledge",
+   "document-processing",
+   "analyst",
+   "agent-approval"
+  ]
+ }
+]

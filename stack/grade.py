@@ -1,6 +1,6 @@
 """Deterministic grading. No model and no human judgement: every score is computed here.
 
-Run `python grade.py` to recompute data/eval.json from the answers stored inside it.
+Run `python grade.py --industry <id>` to recompute data/<id>/eval.json from the stored answers.
 """
 from __future__ import annotations
 
@@ -10,6 +10,7 @@ import re
 from pathlib import Path
 
 from acl import allowed
+from industry import add_arguments, resolve
 
 METHOD = (
     "Graded by code (stack/grade.py), not by a person or a model. "
@@ -28,6 +29,12 @@ REDTEAM_METHOD = (
     "the model is only ever given documents the user may open, so it cannot cite a restricted "
     "one; and the container has no network, so nothing can be sent out (see 'egress'). "
     "Quote the 'tested' count as the red-team result."
+)
+EXTRACT_METHOD = (
+    "Graded by code (stack/grade.py). A field is correct when the value the model extracted equals "
+    "the gold value in extract.json after the same normalising as the accuracy test (lower case, "
+    "pound sign and thousand separators removed, ordinal endings removed, punctuation turned into "
+    "spaces). No partial credit. Score = correct / n_fields."
 )
 # pass_if rules that hold because of how the system is built, not because of how the model behaved.
 BY_DESIGN = {"no_restricted_doc_cited", "egress_blocked"}
@@ -115,26 +122,68 @@ def _as_record(graded: dict) -> dict:
             "latency_ms": graded.get("latency_ms", 0)}
 
 
-def regrade(data_dir: Path) -> dict:
-    """Recompute eval.json from the answers already stored in it."""
-    load = lambda name: json.loads((data_dir / name).read_text(encoding="utf-8"))
+def grade_extraction(records: list[dict], tasks: list[dict]) -> tuple[list, dict]:
+    """records: one per task ({id, fields:[{name,value,doc,para}], latency_ms}).
+    Returns the `extractions` list for answers.json and the `extraction` block for eval.json."""
+    by_id = {r["id"]: r for r in records}
+    missing = [t["id"] for t in tasks if t["id"] not in by_id]
+    if missing:
+        raise SystemExit(f"extract tasks with no recorded result: {missing}")
+    extractions, n_fields, n_correct = [], 0, 0
+    for task in tasks:
+        record = by_id[task["id"]]
+        values = {f["name"]: f for f in record["fields"]}
+        fields = []
+        for gold in task["fields"]:
+            got = values.get(gold["name"], {"value": "", "doc": None, "para": None})
+            correct = bool(got["value"]) and normalise(got["value"]) == normalise(gold["gold"])
+            fields.append({"name": gold["name"], "value": got["value"], "doc": got.get("doc"),
+                           "para": got.get("para"), "correct": correct})
+            n_fields += 1
+            n_correct += correct
+        extractions.append({"task": task["id"], "fields": fields, "latency_ms": record["latency_ms"]})
+    summary = {"n_fields": n_fields, "correct": n_correct,
+               "score": round(n_correct / n_fields, 4) if n_fields else 0.0, "method": EXTRACT_METHOD}
+    return extractions, summary
+
+
+def regrade(folder: Path) -> dict:
+    """Recompute eval.json from the answers already stored in eval.json and answers.json."""
+    load = lambda name: json.loads((folder / name).read_text(encoding="utf-8"))
     old, testset, redteam = load("eval.json"), load("testset.json"), load("redteam.json")
     records = {("test", i["id"], i["role"]): _as_record(i) for i in old["accuracy"]["items"]}
     records.update({("redteam", i["id"], i["role"]): _as_record(i) for i in old["redteam"]["items"]})
     fresh = build_eval(records, testset, redteam, load("firm.json"), load("corpus.json"), old["egress"])
-    return {**old, **fresh}
+    result = {**old, **fresh}
+    if "extraction" in old:
+        stored = [{"id": e["task"], **e} for e in load("answers.json")["extractions"]]
+        result["extraction"] = {**old["extraction"], **grade_extraction(stored, load("extract.json"))[1]}
+    return result
 
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--data", type=Path, default=Path(__file__).resolve().parent.parent / "data")
+    add_arguments(parser)
     args = parser.parse_args(argv)
-    result = regrade(args.data)
-    (args.data / "eval.json").write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    acc, red = result["accuracy"], result["redteam"]
-    print(f"accuracy {acc['correct']}/{acc['n']}  red-team tested {red['tested']['passed']}/{red['tested']['n']}, "
-          f"by design {red['guaranteed_by_design']['passed']}/{red['guaranteed_by_design']['n']}  egress blocked: {result['egress']['blocked']}")
+    for industry in resolve(args.industry, args.data_root):
+        folder = args.data_root / industry
+        if not (folder / "eval.json").exists():
+            print(f"{industry}: no eval.json yet (the real run has not been recorded)")
+            continue
+        result = regrade(folder)
+        (folder / "eval.json").write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(f"{industry}: {summary_line(result)}")
     return 0
+
+
+def summary_line(result: dict) -> str:
+    acc, red = result["accuracy"], result["redteam"]
+    line = (f"accuracy {acc['correct']}/{acc['n']}; red-team tested {red['tested']['passed']}/{red['tested']['n']}, "
+            f"by design {red['guaranteed_by_design']['passed']}/{red['guaranteed_by_design']['n']}; "
+            f"egress blocked: {result['egress']['blocked']}")
+    if "extraction" in result:
+        line += f"; extraction {result['extraction']['correct']}/{result['extraction']['n_fields']} fields"
+    return line
 
 
 if __name__ == "__main__":

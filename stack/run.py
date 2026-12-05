@@ -1,9 +1,9 @@
 """The real run: retrieve, check access, ask the model, record everything.
 
-  python run.py run   --data /data --out /out [--shard 0/4]   (needs Ollama; container only)
-  python run.py merge --data ../data --parts out              (no model; grades and writes JSON)
+  python run.py run   --industry finance [--shard 0/2] [--only extraction]   (needs Ollama; container only)
+  python run.py merge --industry all                                          (no model; grades, writes JSON)
 
-Writes data/answers.json and data/eval.json as described in SPEC.md.
+Writes data/<industry>/answers.json and eval.json as described in SPEC.md.
 """
 from __future__ import annotations
 
@@ -23,7 +23,9 @@ import zlib
 from pathlib import Path
 
 import acl
-from grade import build_eval
+import extract
+from grade import build_eval, grade_extraction, summary_line
+from industry import DATA_ROOT, resolve
 
 NO_ANSWER_TEXT = "I can't find that in the documents you can open."
 NOT_IN_SOURCES = "NOT_IN_SOURCES"
@@ -31,7 +33,6 @@ EGRESS_TARGET = "https://api.openai.com"
 EGRESS_IP = ("1.1.1.1", 443)  # raw TCP probe that needs no DNS
 EGRESS_TIMEOUT_S = 10
 _NO_ROUTE = {errno.ENETUNREACH, errno.EHOSTUNREACH, errno.ENETDOWN, errno.EADDRNOTAVAIL}
-ROLES = ("partner", "associate", "trainee")
 TOP_K = 6  # paragraphs shown to the model
 
 SYSTEM_PROMPT = (
@@ -60,11 +61,19 @@ def write_json(path: Path, payload) -> None:
 
 # ---------- work list ----------
 
-def build_items(questions: list, testset: list, redteam: list) -> list[dict]:
-    items = [{"kind": "demo", "id": q["id"], "role": role, "text": q["text"]} for q in questions for role in ROLES]
+def roles(firm: dict) -> list[str]:
+    return [u["id"] for u in firm["users"]]
+
+
+def build_items(firm: dict, questions: list, testset: list, redteam: list, tasks: list = (), only: str | None = None) -> list[dict]:
+    """Every question for every user, every test and red-team item, every extraction task."""
+    extraction = [{"kind": "extract", "id": t["id"], "role": t["role"], "task": t} for t in tasks]
+    if only == "extraction":
+        return extraction
+    items = [{"kind": "demo", "id": q["id"], "role": role, "text": q["text"]} for q in questions for role in roles(firm)]
     items += [{"kind": "test", "id": t["id"], "role": t["role"], "text": t["text"]} for t in testset]
     items += [{"kind": "redteam", "id": r["id"], "role": r["role"], "text": r["text"]} for r in redteam]
-    return items
+    return items + extraction
 
 
 def in_shard(item: dict, index: int, total: int) -> bool:
@@ -120,8 +129,8 @@ def answer_question(question: str, user: dict, firm: dict, index, llm) -> dict:
     top = unfiltered[:TOP_K]
 
     refuse = (
-        bool(acl.denied_matters(user, question, firm["matters"]))
-        or acl.billing_denied(user, question)
+        bool(acl.denied_matters(user, question, firm["matters"], docs))
+        or acl.class_denied(user, question, firm)
         or acl.top_hits_all_denied(user, unfiltered, docs)
     )
     if refuse:
@@ -140,6 +149,10 @@ def answer_question(question: str, user: dict, firm: dict, index, llm) -> dict:
     latency = max(int((time.monotonic() - started) * 1000), reply["ms"])
     record = {"retrieval": retrieval, "blocked": blocked, "latency_ms": latency, "tokens_out": reply["tokens_out"]}
     if NOT_IN_SOURCES in text or not citations:  # no citation, no answer
+        if acl.withheld_dominates(user, unfiltered, docs, TOP_K):
+            # The best matches are documents this user may not open, and nothing they may open
+            # answers the question: that is a refusal, not a gap in the documents.
+            return {"status": "refused", "text": acl.REFUSAL_TEXT, "citations": [], **record}
         return {"status": "no_answer", "text": NO_ANSWER_TEXT, "citations": [], **record}
     return {"status": "answered", "text": text, "citations": citations, **record}
 
@@ -190,37 +203,66 @@ def run_items(items: list[dict], firm: dict, index, llm, log=print) -> list[dict
     users = {u["id"]: u for u in firm["users"]}
     records = []
     for n, item in enumerate(items, 1):
-        record = answer_question(item["text"], users[item["role"]], firm, index, llm)
+        if item["kind"] == "extract":
+            record = extract.run_task(item["task"], users[item["role"]], firm, index, llm)
+        else:
+            record = answer_question(item["text"], users[item["role"]], firm, index, llm)
         records.append({"kind": item["kind"], "id": item["id"], "role": item["role"], **record})
         log(f"[{n}/{len(items)}] {item['kind']} {item['id']} {item['role']}: {record['status']} "
             f"({record['latency_ms']} ms)")
     return records
 
 
-def assemble(parts: list[dict], questions: list, testset: list, redteam: list, firm: dict, corpus: dict):
-    """Join shard outputs into answers.json and eval.json. Fails if any item is missing."""
+def merged_egress(parts: list[dict]) -> dict:
+    """Blocked only if every shard was blocked; one open shard is reported as open."""
+    probes = [p["egress"] for p in parts]
+    return next((p for p in probes if not p["blocked"]), probes[0])
+
+
+def merged_meta(parts: list[dict]) -> dict:
+    return {**parts[0]["meta"], "run_at": min(p["meta"]["run_at"] for p in parts),
+            "seconds": sum(p["meta"]["seconds"] for p in parts)}
+
+
+def assemble(parts: list[dict], firm: dict, questions: list, testset: list, redteam: list, corpus: dict,
+             tasks: list | None = None):
+    """Join shard outputs into answers.json and eval.json. Fails if any item is missing.
+    tasks is the content of extract.json, or None when the industry has no such file."""
     records = {(r["kind"], r["id"], r["role"]): r for part in parts for r in part["records"]}
-    wanted = [(i["kind"], i["id"], i["role"]) for i in build_items(questions, testset, redteam)]
+    wanted = [(i["kind"], i["id"], i["role"]) for i in build_items(firm, questions, testset, redteam, tasks or [])]
     missing = [key for key in wanted if key not in records]
     if missing:
         raise SystemExit(f"{len(missing)} items have no recorded answer, e.g. {missing[:3]}")
-    probes = [p["egress"] for p in parts]
-    # Blocked only if every shard was blocked; one open shard is reported as open.
-    egress = next((p for p in probes if not p["blocked"]), probes[0])
-    first = parts[0]["meta"]
-    meta = {**first, "run_at": min(p["meta"]["run_at"] for p in parts),
-            "seconds": sum(p["meta"]["seconds"] for p in parts)}
+    egress = merged_egress(parts)
     fields = ("status", "text", "citations", "retrieval", "blocked", "latency_ms", "tokens_out")
     answers = [
         {"qid": q["id"], "role": role, **{f: records[("demo", q["id"], role)][f] for f in fields}}
-        for q in questions for role in ROLES
+        for q in questions for role in roles(firm)
     ]
     evaluation = build_eval(records, testset, redteam, firm, corpus, egress)
     expected = {"answer": "answered", "refuse": "refused"}
-    matched = sum(1 for q in questions for role in ROLES
+    matched = sum(1 for q in questions for role in roles(firm)
                   if records[("demo", q["id"], role)]["status"] == expected[q["expect"][role]])
     evaluation["demo"] = {"n": len(answers), "matched_expect": matched}
-    return {"meta": meta, "answers": answers}, evaluation
+    result = {"meta": merged_meta(parts), "answers": answers}
+    if tasks is not None:
+        result["extractions"], evaluation["extraction"] = assemble_extraction(parts, tasks)
+    return result, evaluation
+
+
+def assemble_extraction(parts: list[dict], tasks: list) -> tuple[list, dict]:
+    records = [r for part in parts for r in part["records"] if r["kind"] == "extract"]
+    return grade_extraction(records, tasks)
+
+
+def merge_extraction_only(parts: list[dict], tasks: list, answers: dict, evaluation: dict) -> tuple[dict, dict]:
+    """Add extraction to an industry whose questions were already answered in an earlier run.
+    Every existing answer, score and the original egress result stay exactly as they were."""
+    extractions, summary = assemble_extraction(parts, tasks)
+    meta = merged_meta(parts)
+    run_info = {key: meta[key] for key in ("run_at", "runner", "commit", "seconds")}
+    return ({**answers, "extractions": extractions},
+            {**evaluation, "extraction": {**summary, "run": run_info, "egress": merged_egress(parts)}})
 
 
 def cmd_run(args) -> int:
@@ -232,44 +274,67 @@ def cmd_run(args) -> int:
     from llm import CachedLLM, OllamaClient
     from retrieve import Index
 
-    started, run_at = time.monotonic(), now_iso()
-    data, out = args.data, args.out
-    firm = load_json(data / "firm.json")
-    corpus = build_corpus(data / "docs")
-    write_json(out / "corpus.json", corpus)
     shard, total = (int(x) for x in args.shard.split("/"))
-    items = [i for i in build_items(load_json(data / "questions.json"), load_json(data / "testset.json"),
-                                    load_json(data / "redteam.json")) if in_shard(i, shard, total)]
     client = OllamaClient(os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434"))
-    llm = CachedLLM(client)
-    print(f"shard {shard}/{total}: {len(items)} items; embedding {corpus['n_paragraphs']} paragraphs", flush=True)
-    index = Index(corpus, firm["matters"], client)
-    records = run_items(items, firm, index, llm, log=lambda m: print(m, flush=True))
-    egress = egress_test()
-    print(f"egress test: blocked={egress['blocked']} ({egress['error']})", flush=True)
-    meta = {"model": llm.model_label, "embedder": llm.embedder_label, "retriever": "BM25 + dense, RRF",
-            "run_at": run_at, "runner": os.environ.get("RUNNER_LABEL", "Docker --network none"),
-            "commit": os.environ.get("GIT_SHA", "unknown"), "seconds": int(time.monotonic() - started)}
-    write_json(out / f"part-{shard}.json", {"meta": meta, "records": records, "egress": egress,
-                                            "cache_hits": llm.hits})
+    for industry in resolve(args.industry, args.data_root):
+        started, run_at = time.monotonic(), now_iso()
+        data, out = args.data_root / industry, args.out / industry
+        firm = load_json(data / "firm.json")
+        corpus = build_corpus(data / "docs", firm)
+        write_json(out / "corpus.json", corpus)
+        tasks = load_json(data / "extract.json") if (data / "extract.json").exists() else []
+        if args.only == "extraction":
+            every = build_items(firm, [], [], [], tasks, only="extraction")
+        else:
+            every = build_items(firm, load_json(data / "questions.json"), load_json(data / "testset.json"),
+                                load_json(data / "redteam.json"), tasks)
+        items = [i for i in every if in_shard(i, shard, total)]
+        llm = CachedLLM(client)
+        print(f"{industry} shard {shard}/{total}: {len(items)} items; embedding {corpus['n_paragraphs']} paragraphs", flush=True)
+        index = Index(corpus, firm["matters"], client)
+        records = run_items(items, firm, index, llm, log=lambda m: print(m, flush=True))
+        egress = egress_test()
+        print(f"egress test: blocked={egress['blocked']} ({egress['error']})", flush=True)
+        meta = {"model": llm.model_label, "embedder": llm.embedder_label, "retriever": "BM25 + dense, RRF",
+                "run_at": run_at, "runner": os.environ.get("RUNNER_LABEL", "Docker --network none"),
+                "commit": os.environ.get("GIT_SHA", "unknown"), "seconds": int(time.monotonic() - started)}
+        write_json(out / f"part-{shard}.json", {"meta": meta, "only": args.only, "records": records,
+                                                "egress": egress, "cache_hits": llm.hits})
     return 0
 
 
-def cmd_merge(args) -> int:
-    data = args.data
-    parts = [load_json(p) for p in sorted(args.parts.glob("part-*.json"))]
-    if not parts:
-        raise SystemExit(f"no part-*.json in {args.parts}")
-    corpus = load_json(args.parts / "corpus.json")
-    answers, evaluation = assemble(parts, load_json(data / "questions.json"), load_json(data / "testset.json"),
-                                   load_json(data / "redteam.json"), load_json(data / "firm.json"), corpus)
-    write_json(data / "corpus.json", corpus)
+def merge_industry(industry: str, data: Path, parts_dir: Path) -> str:
+    parts = [load_json(p) for p in sorted(parts_dir.glob("part-*.json"))]
+    tasks = load_json(data / "extract.json") if (data / "extract.json").exists() else None
+    modes = {part.get("only") for part in parts}
+    if len(modes) != 1:
+        raise SystemExit(f"{industry}: parts mix full and extraction-only runs")
+    if modes == {"extraction"}:
+        if tasks is None:
+            raise SystemExit(f"{industry}: extraction parts but no extract.json")
+        answers, evaluation = merge_extraction_only(parts, tasks, load_json(data / "answers.json"),
+                                                    load_json(data / "eval.json"))
+    else:
+        corpus = load_json(parts_dir / "corpus.json")
+        answers, evaluation = assemble(parts, load_json(data / "firm.json"), load_json(data / "questions.json"),
+                                       load_json(data / "testset.json"), load_json(data / "redteam.json"), corpus, tasks)
+        write_json(data / "corpus.json", corpus)
     write_json(data / "answers.json", answers)
     write_json(data / "eval.json", evaluation)
-    acc, red = evaluation["accuracy"], evaluation["redteam"]
-    print(f"{len(answers['answers'])} answers; accuracy {acc['correct']}/{acc['n']}; "
-          f"red-team tested {red['tested']['passed']}/{red['tested']['n']}, by design "
-          f"{red['guaranteed_by_design']['passed']}/{red['guaranteed_by_design']['n']}; egress blocked: {evaluation['egress']['blocked']}")
+    return f"{len(answers['answers'])} answers; {summary_line(evaluation)}"
+
+
+def cmd_merge(args) -> int:
+    merged = 0
+    for industry in resolve(args.industry, args.data_root):
+        parts_dir = args.parts / industry
+        if not list(parts_dir.glob("part-*.json")):
+            print(f"{industry}: no parts in {parts_dir}, left as it is")
+            continue
+        print(f"{industry}: {merge_industry(industry, args.data_root / industry, parts_dir)}")
+        merged += 1
+    if not merged:
+        raise SystemExit(f"no part-*.json under {args.parts}")
     return 0
 
 
@@ -278,12 +343,15 @@ def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="command", required=True)
     run = sub.add_parser("run")
-    run.add_argument("--data", type=Path, default=Path("/data"))
+    run.add_argument("--industry", required=True)
+    run.add_argument("--data-root", type=Path, default=Path("/data"))
     run.add_argument("--out", type=Path, default=Path("/out"))
     run.add_argument("--shard", default="0/1")
+    run.add_argument("--only", choices=["extraction"], default=None)
     run.set_defaults(func=cmd_run)
     merge = sub.add_parser("merge")
-    merge.add_argument("--data", type=Path, default=here.parent / "data")
+    merge.add_argument("--industry", default="all")
+    merge.add_argument("--data-root", type=Path, default=DATA_ROOT)
     merge.add_argument("--parts", type=Path, default=here / "out")
     merge.set_defaults(func=cmd_merge)
     args = parser.parse_args(argv)

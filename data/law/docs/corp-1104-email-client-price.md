@@ -6,13 +6,15 @@ group: corp
 matter: CORP-1104
 date: 2026-11-12
 author: Evander Larchmere
+filename: HR-LLP_CORP-1104_Email-Client-Price_2026-11-12.msg
+version: sent 2026-11-12
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. From: Evander Larchmere, Chief Executive, Larchmere Holdings Ltd
-To: Imogen Thackeray, Partner, Hartwell & Rowe LLP
+From: Evander Larchmere, Chief Executive, Larchmere Holdings Ltd
+To: Eleanor Hartwell, Partner, Hartwell & Rowe LLP
 Date: 12 November 2026
 Subject: Project Larch, board decision on price
-Imogen, thank you for the call on Tuesday. I took your due diligence points to the board last night and want to confirm in writing where we landed.
+Eleanor, thank you for the call on Tuesday. I took your due diligence points to the board last night and want to confirm in writing where we landed.
 
 The board has approved a maximum total price of £49 million, including any earn-out. We are content with the structure in your draft at £48.5 million, and we do not want the earn-out to rise above £3 million in any circumstances. Please hold the remaining £500,000 in reserve as the last concession if the sellers push back on warranties.
 

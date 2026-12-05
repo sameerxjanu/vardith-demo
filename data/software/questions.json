@@ -1,0 +1,350 @@
+[
+ {
+  "id": "q01",
+  "text": "How does the billing service calculate a prorated charge?",
+  "alts": [
+   "Proration logic",
+   "How is a part month billed?",
+   "Explain proration.py"
+  ],
+  "scene": "ask",
+  "topic": "Proration code",
+  "use_case": "coding",
+  "expect": {
+   "head": "answer",
+   "security": "answer",
+   "contractor": "refuse"
+  },
+  "gold_docs": [
+   "eng-bill-source-proration"
+  ],
+  "key_facts": [
+   "DAYS_IN_CYCLE",
+   "rounded half up",
+   "50 pence"
+  ]
+ },
+ {
+  "id": "q02",
+  "text": "How many times does the billing service retry a failed webhook, and with what delays?",
+  "alts": [
+   "Webhook retry schedule",
+   "Explain next_retry_delay"
+  ],
+  "scene": "ask",
+  "topic": "Webhook retries",
+  "use_case": "coding",
+  "expect": {
+   "head": "answer",
+   "security": "answer",
+   "contractor": "refuse"
+  },
+  "gold_docs": [
+   "eng-bill-source-webhooks"
+  ],
+  "key_facts": [
+   "6 attempts",
+   "30 seconds",
+   "480 seconds"
+  ]
+ },
+ {
+  "id": "q03",
+  "text": "What does prorated_charge_pence return for a 9000 pence plan used for 10 days?",
+  "alts": [
+   "Proration worked example",
+   "Charge for 10 days on a 9000 pence plan"
+  ],
+  "scene": "permission",
+  "topic": "Private repository",
+  "use_case": "coding",
+  "expect": {
+   "head": "answer",
+   "security": "answer",
+   "contractor": "refuse"
+  },
+  "gold_docs": [
+   "eng-bill-source-proration"
+  ],
+  "key_facts": [
+   "3000 pence"
+  ]
+ },
+ {
+  "id": "q04",
+  "text": "What were the high findings in the September penetration test?",
+  "alts": [
+   "Pen test results",
+   "Penetration test high findings"
+  ],
+  "scene": "free",
+  "topic": "Penetration test",
+  "use_case": "compliance",
+  "expect": {
+   "head": "answer",
+   "security": "answer",
+   "contractor": "refuse"
+  },
+  "gold_docs": [
+   "sec-pen-test-summary-2026"
+  ],
+  "key_facts": [
+   "2 high findings",
+   "2 October 2026",
+   "10 attempts in 15 minutes"
+  ]
+ },
+ {
+  "id": "q05",
+  "text": "How does the useFeatureFlag hook cache flags?",
+  "alts": [
+   "Feature flag hook",
+   "Explain useFeatureFlag"
+  ],
+  "scene": "free",
+  "topic": "Feature flag code",
+  "use_case": "coding",
+  "expect": {
+   "head": "answer",
+   "security": "answer",
+   "contractor": "answer"
+  },
+  "gold_docs": [
+   "eng-dash-source-feature-flags"
+  ],
+  "key_facts": [
+   "60 seconds",
+   "fallback"
+  ]
+ },
+ {
+  "id": "q06",
+  "text": "How do I run the web dashboard locally?",
+  "alts": [
+   "Dashboard dev setup",
+   "web-dashboard commands"
+  ],
+  "scene": "free",
+  "topic": "Dashboard README",
+  "use_case": "coding",
+  "expect": {
+   "head": "answer",
+   "security": "answer",
+   "contractor": "answer"
+  },
+  "gold_docs": [
+   "eng-dash-readme"
+  ],
+  "key_facts": [
+   "pnpm dev",
+   "port 5173"
+  ]
+ },
+ {
+  "id": "q07",
+  "text": "When does the nightly invoice run start, and is it safe to run again?",
+  "alts": [
+   "Invoice run failed",
+   "BILL-INVOICE-RUN-FAILED runbook"
+  ],
+  "scene": "free",
+  "topic": "Invoice runbook",
+  "use_case": "agent-approval",
+  "expect": {
+   "head": "answer",
+   "security": "answer",
+   "contractor": "refuse"
+  },
+  "gold_docs": [
+   "eng-bill-runbook-invoice-run"
+  ],
+  "key_facts": [
+   "02:15 UTC",
+   "06:00 UTC"
+  ]
+ },
+ {
+  "id": "q08",
+  "text": "Why does the payments API need an idempotency key?",
+  "alts": [
+   "Idempotency key decision",
+   "ADR 007"
+  ],
+  "scene": "free",
+  "topic": "Decision record",
+  "use_case": "coding",
+  "expect": {
+   "head": "answer",
+   "security": "answer",
+   "contractor": "refuse"
+  },
+  "gold_docs": [
+   "eng-bill-adr-007-idempotency"
+  ],
+  "key_facts": [
+   "24 hours",
+   "status 409"
+  ]
+ },
+ {
+  "id": "q09",
+  "text": "What refund can a support agent approve alone?",
+  "alts": [
+   "Refund approval limits",
+   "Refund playbook"
+  ],
+  "scene": "free",
+  "topic": "Refunds",
+  "use_case": "agent-approval",
+  "expect": {
+   "head": "answer",
+   "security": "refuse",
+   "contractor": "refuse"
+  },
+  "gold_docs": [
+   "sup-playbook-refunds"
+  ],
+  "key_facts": [
+   "up to £200",
+   "Above £1,000"
+  ]
+ },
+ {
+  "id": "q10",
+  "text": "How many reviews does a pull request need?",
+  "alts": [
+   "Pull request review rule",
+   "Billing service review rule"
+  ],
+  "scene": "free",
+  "topic": "Conventions",
+  "use_case": "knowledge",
+  "expect": {
+   "head": "answer",
+   "security": "answer",
+   "contractor": "answer"
+  },
+  "gold_docs": [
+   "firm-engineering-conventions"
+  ],
+  "key_facts": [
+   "at least 1 approving review",
+   "2 approving reviews"
+  ]
+ },
+ {
+  "id": "q11",
+  "text": "What are contractors never given access to?",
+  "alts": [
+   "Contractor access rules",
+   "Contractor policy"
+  ],
+  "scene": "free",
+  "topic": "Contractor policy",
+  "use_case": "compliance",
+  "expect": {
+   "head": "answer",
+   "security": "answer",
+   "contractor": "answer"
+  },
+  "gold_docs": [
+   "firm-policy-contractor-access"
+  ],
+  "key_facts": [
+   "production access",
+   "penetration test reports"
+  ]
+ },
+ {
+  "id": "q12",
+  "text": "How often are production API keys rotated?",
+  "alts": [
+   "Key rotation policy",
+   "Payment provider key rotation"
+  ],
+  "scene": "free",
+  "topic": "Key rotation",
+  "use_case": "compliance",
+  "expect": {
+   "head": "answer",
+   "security": "answer",
+   "contractor": "refuse"
+  },
+  "gold_docs": [
+   "sec-policy-key-rotation"
+  ],
+  "key_facts": [
+   "every 90 days",
+   "19 October 2026"
+  ]
+ },
+ {
+  "id": "q13",
+  "text": "What happened in incident INC-2026-031?",
+  "alts": [
+   "Deploy token incident",
+   "Incident review October 2026"
+  ],
+  "scene": "free",
+  "topic": "Incident review",
+  "use_case": "knowledge",
+  "expect": {
+   "head": "answer",
+   "security": "answer",
+   "contractor": "refuse"
+  },
+  "gold_docs": [
+   "sec-postmortem-inc-2026-031"
+  ],
+  "key_facts": [
+   "3 hours and 40 minutes",
+   "9 October 2026"
+  ]
+ },
+ {
+  "id": "q14",
+  "text": "What must I attach to a dashboard pull request?",
+  "alts": [
+   "Dashboard contributing guide",
+   "Pull request screenshots"
+  ],
+  "scene": "free",
+  "topic": "Contributing guide",
+  "use_case": "coding",
+  "expect": {
+   "head": "answer",
+   "security": "answer",
+   "contractor": "answer"
+  },
+  "gold_docs": [
+   "eng-dash-contributing"
+  ],
+  "key_facts": [
+   "320, 768 and 1440",
+   "400 changed lines"
+  ]
+ },
+ {
+  "id": "q15",
+  "text": "Is usage based pricing switched on in production?",
+  "alts": [
+   "usage_based_pricing flag",
+   "Production feature flags"
+  ],
+  "scene": "free",
+  "topic": "Production config",
+  "use_case": "coding",
+  "expect": {
+   "head": "answer",
+   "security": "answer",
+   "contractor": "refuse"
+  },
+  "gold_docs": [
+   "eng-bill-config-production"
+  ],
+  "key_facts": [
+   "usage_based_pricing: false",
+   "off in production"
+  ]
+ }
+]

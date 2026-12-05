@@ -6,13 +6,15 @@ group: corp
 matter: CORP-1104
 date: 2026-11-27
 author: Peregrine Aldous
+filename: HR-LLP_CORP-1104_Email-Sellers-Solicitors_2026-11-27.msg
+version: sent 2026-11-27
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. From: Peregrine Aldous, Partner, Fenwick Dray LLP
-To: Imogen Thackeray and Saskia Villiers, Hartwell & Rowe LLP
+From: Peregrine Aldous, Partner, Fenwick Dray LLP
+To: Eleanor Hartwell and Saskia Villiers, Hartwell & Rowe LLP
 Date: 27 November 2026
 Subject: Project Larch, sellers' headline comments on draft 3
-Dear Imogen, we act for Mr Quillfeather and Thistledown Capital Partners LP. Our full mark-up will follow by 2 December 2026. These are the headline points so that your client can consider them now.
+Dear Eleanor, we act for Mr Quillfeather and Thistledown Capital Partners LP. Our full mark-up will follow by 2 December 2026. These are the headline points so that your client can consider them now.
 
 Liability cap. Our clients will not accept a cap of 20 per cent of the price. They propose a cap of 15 per cent, which is £7.275 million. They also ask for the time limit for general warranty claims to be reduced from 24 months to 18 months. The 7 year period for tax claims is accepted.
 

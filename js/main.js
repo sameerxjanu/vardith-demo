@@ -1,16 +1,17 @@
 // Boot, hash router, guided tour and the free question box.
-import { h, synthetic, bookHref } from './dom.js';
+import { h, bookHref, withIndustry, monogram } from './dom.js';
 import { loadData } from './data.js';
 import { init, getState, subscribe, setTour } from './store.js';
 import { openDoc } from './viewer.js';
 import signin from './scenes/signin.js';
 import ask from './scenes/ask.js';
 import permission from './scenes/permission.js';
+import process from './scenes/process.js';
 import audit from './scenes/audit.js';
 import boundary from './scenes/boundary.js';
 import evidence from './scenes/evidence.js';
 
-const SCENES = [signin, ask, permission, audit, boundary, evidence];
+const SCENES = [signin, ask, permission, process, audit, boundary, evidence];
 const stage = document.getElementById('stage');
 const $ = (id) => document.getElementById(id);
 
@@ -40,13 +41,12 @@ function renderScene(moveFocus = true) {
   const index = SCENES.indexOf(scene);
   if (current?.handle?.dispose) current.handle.dispose();
 
-  const title = h('h1', { class: 'scene-title', tabindex: '-1', text: scene.title() });
+  const title = h('h1', { class: 'scene-title', tabindex: '-1', text: scene.title(data) });
   const body = h('div', { class: 'scene-body' });
   const section = h('section', { class: 'scene', id: `scene-${scene.id}`, 'aria-labelledby': 'scene-title' },
     h('header', { class: 'scene-head' },
       h('div', { class: 'scene-meta' },
-        h('span', { class: 'mono-label mono-square', text: `Scene ${String(index + 1).padStart(2, '0')} of ${String(SCENES.length).padStart(2, '0')}` }),
-        synthetic()),
+        h('span', { class: 'mono-label mono-square', text: `Scene ${String(index + 1).padStart(2, '0')} of ${String(SCENES.length).padStart(2, '0')}` })),
       title,
       h('p', { class: 'scene-intro', text: data ? scene.intro(data) : '' })),
     body);
@@ -63,6 +63,14 @@ function renderScene(moveFocus = true) {
   });
   paintTour();
   if (moveFocus) { window.scrollTo(0, 0); title.focus({ preventScroll: true }); }
+}
+
+function paintIndustries() {
+  const list = $('industries');
+  list.replaceChildren(list.firstElementChild, ...data.industries.map((item) => h('li', {},
+    h('a', { href: `${withIndustry('index.html', item.id)}#signin`, 'aria-current': item.id === data.industry.id ? 'true' : null, text: item.label || item.id }))));
+  $('header-context').replaceChildren(monogram(data), h('span', { text: data.org }));
+  $('print-link').href = withIndustry('evidence/index.html', data.industry.id);
 }
 
 function paintChrome() {
@@ -140,6 +148,7 @@ loadData().then((loaded) => {
   data = loaded;
   init(data.firm.users[0].id, data.firm.users.map((user) => user.id));
   $('fixture-banner').hidden = !data.isFixture;
+  paintIndustries();
   paintChrome();
   wireChrome();
   renderScene(false);

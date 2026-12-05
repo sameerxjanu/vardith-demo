@@ -6,9 +6,12 @@ group: lit
 matter: LIT-2041
 date: 2026-11-19
 author: Gideon Farrowby
+filename: HR-LLP_LIT-2041_Memo-Merits_v1.docx
+version: v1
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. Calderbrook Mills Ltd v Vantry Freight Systems Ltd. This memo gives the firm's assessment of the claim for the client's board meeting on 23 November 2026. It was written before counsel's advice on the liability cap and should be read with that advice once received.
+Hartwell & Rowe LLP | Litigation | LIT-2041 | HR-LLP_LIT-2041_Memo-Merits_v1.docx
+Calderbrook Mills Ltd v Vantry Freight Systems Ltd. This memo gives the firm's assessment of the claim for the client's board meeting on 23 November 2026. It was written before counsel's advice on the liability cap and should be read with that advice once received.
 
 Liability. We put the claimant's chance of proving breach of contract at 70 per cent. The acceptance test report of 28 August 2025 recorded 41 failed test cases, of which 9 were rated critical. Vantry nevertheless recommended go-live. Its argument that Calderbrook's stock data was to blame is weakened by its own data audit, which passed the data on 30 July 2025.
 
@@ -18,4 +21,4 @@ The cap. The main risk is clause 18.2. If the cap applies, recovery is limited h
 
 Costs. Our costs budget to trial is £420,000. If the claim succeeds, the client might expect to recover around 65 per cent of its costs from Vantry. If the claim fails, the client would face its own costs and a large part of Vantry's, which we estimate at a similar level.
 
-Recommendation. We recommend rejecting the offer of £900,000, making a claimant's Part 36 offer of £1.95 million and proposing mediation after disclosure. The board accepted this recommendation on 23 November 2026 and gave settlement authority in a separate email from the chief operating officer.
+Recommendation. We recommend rejecting the offer of £900,000, making a claimant's Part 36 offer of £1.95 million and proposing mediation after disclosure. The board accepted this recommendation on 23 November 2026 and gave settlement authority in a separate email from the chief operating officer. Related file: HR-LLP_LIT-2041_Supply-Agreement_v1.docx.

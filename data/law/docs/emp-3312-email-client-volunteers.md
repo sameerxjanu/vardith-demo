@@ -6,9 +6,11 @@ group: emp
 matter: EMP-3312
 date: 2026-12-02
 author: Lucian Farraday
+filename: HR-LLP_EMP-3312_Email-Client-Volunteers_2026-12-02.msg
+version: sent 2026-12-02
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. From: Lucian Farraday, Head of People, Stannard Clinics Ltd
+From: Lucian Farraday, Head of People, Stannard Clinics Ltd
 To: Jonty Breakspear, Associate, Hartwell & Rowe LLP
 Date: 2 December 2026
 Subject: Voluntary redundancy and the election

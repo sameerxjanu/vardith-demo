@@ -1,7 +1,7 @@
 // POST /api/ask: validate, rate limit, access check, topic gate, then a grounded answer as server-sent events.
 import {
   AI_START_TIMEOUT_MS, GLOBAL_PER_DAY, GLOBAL_PER_MINUTE, MAX_OUTPUT_TOKENS, NO_ANSWER_TEXT, NOT_IN_SOURCES,
-  OFF_TOPIC_TEXT, REFUSAL_TEXT, TEMPERATURE, gateOptions, modelFor,
+  REFUSAL_TEXT, TEMPERATURE, gateOptions, modelFor, offTopicText,
 } from './config.js';
 import { loadData } from './data.js';
 import { decide } from './pipeline.js';
@@ -10,7 +10,9 @@ import { createLimiter, maskIp, rateKey } from './ratelimit.js';
 import { SSE_HEADERS, modelDeltas, sseFrame } from './sse.js';
 import { isJson, parseBody, readCapped, sameOrigin, validateAsk } from './validate.js';
 
-const FIXED_TEXT = { refused: REFUSAL_TEXT, off_topic: OFF_TOPIC_TEXT, no_answer: NO_ANSWER_TEXT };
+const fixedText = (run) => ({
+  refused: REFUSAL_TEXT, off_topic: offTopicText(run.firm.firm.name), no_answer: NO_ANSWER_TEXT,
+}[run.status]);
 const UNAVAILABLE = { code: 'unavailable', message: 'Live answers are unavailable right now.' };
 const JSON_HEADERS = { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' };
 
@@ -55,7 +57,7 @@ function closingEvents(run, status, text, citations) {
   return [
     ['citations', { citations, sources }],
     ['audit', {
-      time: new Date(run.started).toISOString(), role: run.user.id, question: run.question,
+      time: new Date(run.started).toISOString(), industry: run.industry, role: run.user.id, question: run.question,
       docs: distinctDocs(run.sources), result, blocked: run.blocked, mode: 'LIVE',
     }],
     ['done', { status, text, latency_ms: run.deps.now() - run.started, model: run.model }],
@@ -69,8 +71,8 @@ export async function* askEvents(run) {
   try {
     if (run.status !== 'answer') {
       outcome = run.status;
-      yield ['token', { text: FIXED_TEXT[run.status] }];
-      yield* closingEvents(run, run.status, FIXED_TEXT[run.status], []);
+      yield ['token', { text: fixedText(run) }];
+      yield* closingEvents(run, run.status, fixedText(run), []);
       return;
     }
     let full = '';
@@ -125,7 +127,7 @@ export async function* askEvents(run) {
     yield* closingEvents(run, 'answered', mapped.text, mapped.citations);
   } finally {
     run.deps.log({
-      time: new Date(run.started).toISOString(), evt: 'ask', role: run.user.id, session: run.session,
+      time: new Date(run.started).toISOString(), evt: 'ask', industry: run.industry, role: run.user.id, session: run.session,
       result: outcome === 'refused' ? 'refused' : 'allowed', status: outcome,
       docs: distinctDocs(run.sources), blocked: run.blocked, model: run.status === 'answer' ? run.model : null,
       latency_ms: run.deps.now() - run.started, ip: run.ip, ...(failure ? { error: failure } : {}),
@@ -173,11 +175,12 @@ export async function handleAsk({ request, env }, overrides = {}) {
 
   let data;
   try {
-    data = await deps.loadData(env, request);
+    data = await deps.loadData(env, request, body.value.industry);
   } catch (error) {
     deps.log({ time: new Date(started).toISOString(), evt: 'ask', result: 'unavailable', error: String(error.message).slice(0, 200), ip });
     return errorResponse(503, UNAVAILABLE.code, UNAVAILABLE.message);
   }
+  if (!data) return reject(400, 'bad_request', 'Choose one of the demo industries.');
   const valid = validateAsk(body.value, data.firm.users);
   if (!valid.ok) return reject(400, 'bad_request', valid.message);
 
@@ -189,7 +192,7 @@ export async function handleAsk({ request, env }, overrides = {}) {
   }
   return sseResponse(askEvents({
     ...decision, question, user, session, ip, started, env, deps,
-    firm: data.firm, index: data.index, model: modelFor(env),
+    firm: data.firm, index: data.index, industry: data.id, model: modelFor(env),
   }));
 }
 

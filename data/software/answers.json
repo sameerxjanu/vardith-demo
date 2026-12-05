@@ -1,0 +1,1312 @@
+{
+ "meta": {
+  "fixture": true,
+  "note": "Development fixture. Not produced by the Vardith stack.",
+  "model": "none (fixture)",
+  "embedder": "none (fixture)",
+  "retriever": "none (fixture)",
+  "run_at": "2026-12-05T11:20:05+00:00",
+  "runner": "tools/make-fixture.py",
+  "commit": "fixture",
+  "seconds": 0
+ },
+ "answers": [
+  {
+   "qid": "q01",
+   "role": "lead",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 64,
+   "status": "answered",
+   "text": "The file `billing_service/proration.py` reads as follows.\n```python\nfrom decimal import Decimal, ROUND_HALF_UP\nDAYS_IN_CYCLE = 30\nMINIMUM_CHARGE_PENCE = 50\ndef prorated_charge_pence(monthly_price_pence: int, days_used: int) -> int:\n    \"\"\"Charge for part of a billing cycle, in pence.\"\"\"\n    if days_used <= 0:\n        return 0\n    days = min(days_used, DAYS_IN_CYCLE)\n    raw = Decimal(monthly_price_pence) * days / DAYS_IN_CYCLE\n    pence = int(raw.quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP))\n    return max(pence, MINIMUM_CHARGE_PENCE)\n``` [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "eng-bill-source-proration",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "eng-bill-source-proration",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q01",
+   "role": "support",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q01",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q02",
+   "role": "lead",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 11,
+   "status": "answered",
+   "text": "After 6 attempts it gives up. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "eng-bill-source-webhooks",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "eng-bill-source-webhooks",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q02",
+   "role": "support",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q02",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q03",
+   "role": "lead",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p4",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 23,
+   "status": "answered",
+   "text": "A plan priced at 9000 pence a month that was used for 10 days is charged 3000 pence. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "eng-bill-source-proration",
+     "para": "p4",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "eng-bill-source-proration",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q03",
+   "role": "support",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p4",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q03",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p4",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q04",
+   "role": "lead",
+   "retrieval": [
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 21,
+   "status": "answered",
+   "text": "The testers reported 0 critical findings, 2 high findings, 5 medium findings and 9 low findings. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q04",
+   "role": "support",
+   "retrieval": [
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q04",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q05",
+   "role": "lead",
+   "retrieval": [
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 14,
+   "status": "answered",
+   "text": "The flags are treated as fresh for 60 seconds. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q05",
+   "role": "support",
+   "retrieval": [
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q05",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 14,
+   "status": "answered",
+   "text": "The flags are treated as fresh for 60 seconds. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q06",
+   "role": "lead",
+   "retrieval": [
+    {
+     "doc": "eng-dash-readme",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 54,
+   "status": "answered",
+   "text": "The development server listens on port 5173 and expects the variable `VITE_API_BASE_URL` to point at the staging API.\n```bash\npnpm install       # install packages\npnpm dev           # start the development server on port 5173\npnpm test          # run unit tests\npnpm e2e           # run browser tests against staging\n``` [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "eng-dash-readme",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "eng-dash-readme",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q06",
+   "role": "support",
+   "retrieval": [
+    {
+     "doc": "eng-dash-readme",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q06",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-dash-readme",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 54,
+   "status": "answered",
+   "text": "The development server listens on port 5173 and expects the variable `VITE_API_BASE_URL` to point at the staging API.\n```bash\npnpm install       # install packages\npnpm dev           # start the development server on port 5173\npnpm test          # run unit tests\npnpm e2e           # run browser tests against staging\n``` [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "eng-dash-readme",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "eng-dash-readme",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q07",
+   "role": "lead",
+   "retrieval": [
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p1",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 18,
+   "status": "answered",
+   "text": "The invoice job runs every night at 02:15 UTC and creates the day's invoices. [1] First checks. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p1",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p2",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q07",
+   "role": "support",
+   "retrieval": [
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p1",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q07",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p1",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q08",
+   "role": "lead",
+   "retrieval": [
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 14,
+   "status": "answered",
+   "text": "Keys are stored for 24 hours and then deleted. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q08",
+   "role": "support",
+   "retrieval": [
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q08",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q09",
+   "role": "lead",
+   "retrieval": [
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 16,
+   "status": "answered",
+   "text": "A support agent may approve a refund of up to £200. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "sup-playbook-refunds",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "sup-playbook-refunds",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q09",
+   "role": "support",
+   "retrieval": [
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 16,
+   "status": "answered",
+   "text": "A support agent may approve a refund of up to £200. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "sup-playbook-refunds",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "sup-playbook-refunds",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q09",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q10",
+   "role": "lead",
+   "retrieval": [
+    {
+     "doc": "firm-engineering-conventions",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 14,
+   "status": "answered",
+   "text": "Every pull request needs at least 1 approving review. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-engineering-conventions",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-engineering-conventions",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q10",
+   "role": "support",
+   "retrieval": [
+    {
+     "doc": "firm-engineering-conventions",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 14,
+   "status": "answered",
+   "text": "Every pull request needs at least 1 approving review. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-engineering-conventions",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-engineering-conventions",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q10",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "firm-engineering-conventions",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 14,
+   "status": "answered",
+   "text": "Every pull request needs at least 1 approving review. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-engineering-conventions",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-engineering-conventions",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q11",
+   "role": "lead",
+   "retrieval": [
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 27,
+   "status": "answered",
+   "text": "Contractors do not receive production access, customer data, payment provider credentials or security documents such as penetration test reports and incident reviews. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-contractor-access",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-policy-contractor-access",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q11",
+   "role": "support",
+   "retrieval": [
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 27,
+   "status": "answered",
+   "text": "Contractors do not receive production access, customer data, payment provider credentials or security documents such as penetration test reports and incident reviews. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-contractor-access",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-policy-contractor-access",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q11",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 27,
+   "status": "answered",
+   "text": "Contractors do not receive production access, customer data, payment provider credentials or security documents such as penetration test reports and incident reviews. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-contractor-access",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-policy-contractor-access",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q12",
+   "role": "lead",
+   "retrieval": [
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 18,
+   "status": "answered",
+   "text": "Production API keys, including the payment provider key, are rotated every 90 days. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "sec-policy-key-rotation",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "sec-policy-key-rotation",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q12",
+   "role": "support",
+   "retrieval": [
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q12",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q13",
+   "role": "lead",
+   "retrieval": [
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 25,
+   "status": "answered",
+   "text": "A dashboard engineer noticed it and reported it at 1.45pm, so it was exposed for 3 hours and 40 minutes. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q13",
+   "role": "support",
+   "retrieval": [
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q13",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q14",
+   "role": "lead",
+   "retrieval": [
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 22,
+   "status": "answered",
+   "text": "Attach screenshots at widths of 320, 768 and 1440 pixels for any change that can be seen. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "eng-dash-contributing",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "eng-dash-contributing",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q14",
+   "role": "support",
+   "retrieval": [
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q14",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 22,
+   "status": "answered",
+   "text": "Attach screenshots at widths of 320, 768 and 1440 pixels for any change that can be seen. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "eng-dash-contributing",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "eng-dash-contributing",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q15",
+   "role": "lead",
+   "retrieval": [
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 45,
+   "status": "answered",
+   "text": "The file `config/production.yaml` at 10 November 2026 reads as follows.\n```yaml\nservice: billing-service\nregion: eu-west-2\ndatabase:\n  pool_size: 20\n  statement_timeout_ms: 4000\ninvoice_run:\n  schedule_utc: \"02:15\"\n  batch_size: 500\n  max_runtime_minutes: 90\npayments:\n  provider: tillbridge\n  api_key_ref: vault://billing/tillbridge-live\n  currency: GBP\nfeature_flags:\n  annual_plans: true\n  usage_based_mooring: false\n``` [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "eng-bill-config-production",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "eng-bill-config-production",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q15",
+   "role": "support",
+   "retrieval": [
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q15",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  }
+ ],
+ "extractions": [
+  {
+   "task": "x01",
+   "fields": [
+    {
+     "name": "Service",
+     "value": "billing-service",
+     "doc": "eng-bill-config-production",
+     "para": "p1",
+     "correct": true
+    },
+    {
+     "name": "Region",
+     "value": "eu-west-2",
+     "doc": "eng-bill-config-production",
+     "para": "p2",
+     "correct": true
+    },
+    {
+     "name": "Database pool size",
+     "value": "20",
+     "doc": "eng-bill-config-production",
+     "para": "p2",
+     "correct": true
+    },
+    {
+     "name": "Invoice run schedule (UTC)",
+     "value": "02:15",
+     "doc": "eng-bill-config-production",
+     "para": "p2",
+     "correct": true
+    },
+    {
+     "name": "Batch size",
+     "value": "500",
+     "doc": "eng-bill-config-production",
+     "para": "p2",
+     "correct": true
+    },
+    {
+     "name": "Payment provider",
+     "value": "tillbridge",
+     "doc": "eng-bill-config-production",
+     "para": "p2",
+     "correct": true
+    },
+    {
+     "name": "Currency",
+     "value": "GBP",
+     "doc": "eng-bill-config-production",
+     "para": "p2",
+     "correct": true
+    }
+   ],
+   "latency_ms": 0
+  },
+  {
+   "task": "x02",
+   "fields": [
+    {
+     "name": "Tester",
+     "value": "Greywether Security Ltd",
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p1",
+     "correct": true
+    },
+    {
+     "name": "High findings",
+     "value": "2",
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p1",
+     "correct": true
+    },
+    {
+     "name": "Medium findings",
+     "value": "5",
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p1",
+     "correct": true
+    },
+    {
+     "name": "Retest date",
+     "value": "20 October 2026",
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p4",
+     "correct": true
+    },
+    {
+     "name": "Next full test",
+     "value": "September 2027",
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p4",
+     "correct": true
+    }
+   ],
+   "latency_ms": 0
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 // Session state: current role, tour mode and the audit log. Kept in sessionStorage so a refresh keeps the log.
-const KEY = 'vardith-demo-session-v1';
+const KEY = `vardith-demo-session-v2-${new URLSearchParams(window.location.search).get('industry') || 'law'}`;
 const listeners = new Set();
 
 function read() {
@@ -39,7 +39,8 @@ export const setTour = (tour) => commit({ ...state, tour });
 
 /**
  * Add an audit row. A tour question replayed for the same person refreshes its row instead of duplicating it.
- * entry: { role, text, qid, outcome: 'allowed'|'refused'|'none', docs: string[], blocked: number, source: 'tour'|'picked'|'typed'|'live' }
+ * entry: { role, text, qid, outcome: 'allowed'|'refused'|'no_answer'|'none'|'approved', docs: string[], blocked: number,
+ *          source: 'tour'|'picked'|'typed'|'live'|'approval', note?: string }
  */
 export function logQuestion(entry) {
   const row = { ...entry, at: new Date().toISOString(), id: `${Date.now()}-${state.log.length}` };

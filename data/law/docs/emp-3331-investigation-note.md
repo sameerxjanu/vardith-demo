@@ -6,9 +6,12 @@ group: emp
 matter: EMP-3331
 date: 2026-11-16
 author: Marguerite Elsworth
+filename: HR-LLP_EMP-3331_Investigation-Note_v1.docx
+version: v1
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. Bellweather Academy Trust. This note sets out the plan for an independent investigation that the trust has asked the firm to carry out. A teacher, referred to here as Employee A, raised a grievance on 2 November 2026 alleging that the trust's bursar, Leander Froggatt, ignored repeated reports about fire door defects.
+Hartwell & Rowe LLP | Employment | EMP-3331 | HR-LLP_EMP-3331_Investigation-Note_v1.docx
+Bellweather Academy Trust. This note sets out the plan for an independent investigation that the trust has asked the firm to carry out. A teacher, referred to here as Employee A, raised a grievance on 2 November 2026 alleging that the trust's bursar, Leander Froggatt, ignored repeated reports about fire door defects.
 
 Scope. The terms of reference were agreed with the chair of trustees, Rosamund Bellweather, on 13 November 2026. We are asked to find the facts on 5 allegations and to say whether each is upheld. We are not asked to recommend disciplinary action. Employee A's grievance may also be a protected disclosure.
 

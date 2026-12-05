@@ -6,9 +6,11 @@ group: lit
 matter: LIT-2041
 date: 2026-11-23
 author: Henrietta Calderbrook
+filename: HR-LLP_LIT-2041_Email-Client-Settlement-Authority_2026-11-23.msg
+version: sent 2026-11-23
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. From: Henrietta Calderbrook, Chief Operating Officer, Calderbrook Mills Ltd
+From: Henrietta Calderbrook, Chief Operating Officer, Calderbrook Mills Ltd
 To: Gideon Farrowby, Partner, Hartwell & Rowe LLP
 Date: 23 November 2026
 Subject: Vantry claim, board decision and settlement authority

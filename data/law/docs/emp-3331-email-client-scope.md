@@ -6,9 +6,11 @@ group: emp
 matter: EMP-3331
 date: 2026-11-13
 author: Marguerite Elsworth
+filename: HR-LLP_EMP-3331_Email-Client-Scope_2026-11-13.msg
+version: sent 2026-11-13
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. From: Marguerite Elsworth, Partner, Hartwell & Rowe LLP
+From: Marguerite Elsworth, Partner, Hartwell & Rowe LLP
 To: Rosamund Bellweather, Chair of Trustees, Bellweather Academy Trust
 Date: 13 November 2026
 Subject: Independent investigation, scope and fee

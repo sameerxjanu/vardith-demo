@@ -1,0 +1,39 @@
+[
+ {
+  "id": "x01",
+  "doc": "maint-inspection-report-crane-c3",
+  "role": "technician",
+  "title": "Read the key fields from the crane inspection report",
+  "use_case": "document-processing",
+  "fields": [
+   {
+    "name": "Equipment",
+    "gold": "overhead crane C3"
+   },
+   {
+    "name": "Inspector",
+    "gold": "Hester Lockwood"
+   },
+   {
+    "name": "Date of inspection",
+    "gold": "12 November 2026"
+   },
+   {
+    "name": "Safe working load",
+    "gold": "10 tonnes"
+   },
+   {
+    "name": "Report number",
+    "gold": "PLI-2026-0884"
+   },
+   {
+    "name": "Rope replacement deadline",
+    "gold": "12 February 2027"
+   },
+   {
+    "name": "Next examination due",
+    "gold": "12 May 2027"
+   }
+  ]
+ }
+]

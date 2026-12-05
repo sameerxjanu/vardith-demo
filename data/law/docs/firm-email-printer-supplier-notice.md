@@ -5,9 +5,11 @@ type: email
 group: firm
 date: 2026-11-23
 author: Kasimir Dovedale
+filename: HR-LLP_Email-Printer-Supplier-Notice_2026-11-23.msg
+version: sent 2026-11-23
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. From: Kasimir Dovedale, Head of IT
+From: Kasimir Dovedale, Head of IT
 To: All staff, Hartwell & Rowe LLP
 Date: 23 November 2026
 Subject: Forwarded notice from Quillon Print Services Ltd about the new printer lease

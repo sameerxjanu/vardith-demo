@@ -271,3 +271,61 @@
   .perm { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 40px; align-items: start; }
   .role-card { padding: 32px; gap: 28px; }
 }
+
+/* 04 Process a document */
+.process { display: grid; gap: 24px; align-items: start; }
+.process-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.process-tabs .btn[aria-pressed="true"] { border-color: var(--accent); background: var(--wash); }
+.process-empty { padding: 24px; border: 1px dashed var(--rule-strong); border-radius: var(--radius-m); color: var(--slate); }
+.sheet {
+  padding: clamp(18px, 3vw, 36px);
+  border: 1px solid var(--ink);
+  background: var(--sheet);
+  box-shadow: var(--shadow);
+}
+.sheet-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
+.sheet-title { margin-block: 14px 8px; font-size: clamp(1.375rem, 1.2rem + 0.8vw, 1.875rem); font-weight: 450; font-stretch: 96%; letter-spacing: -0.025em; line-height: 1.15; }
+.sheet-paras { margin-top: 18px; border-top: 1px solid var(--ink); }
+.sheet-paras .viewer-para:focus { outline: none; }
+.fields { display: grid; gap: 16px; }
+.fields-head { display: grid; gap: 10px; }
+.fields-head h2 { font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem); font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; }
+.field-list { display: grid; gap: 10px; }
+.field {
+  display: grid; gap: 10px;
+  padding: 16px;
+  border: 1px solid var(--rule-strong); border-radius: var(--radius-s);
+  background: var(--sheet);
+}
+.field.is-done { border-color: var(--ok); }
+.field-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.field-value { font-size: 1.125rem; font-weight: 500; letter-spacing: -0.01em; line-height: 1.35; overflow-wrap: anywhere; }
+.field-value .cite { margin-left: 8px; }
+.field-input {
+  width: 100%; min-height: 44px; padding: 0 12px;
+  border: 1px solid var(--accent); border-radius: 8px;
+  background: var(--bg); font-size: 16px;
+}
+.field-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.field-actions .btn { min-height: 40px; }
+.fields-foot { display: grid; gap: 12px; justify-items: start; padding-top: 8px; }
+.process-saved { font-size: 15px; }
+
+@media (min-width: 720px) {
+  .roles-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .roles-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
+  .process { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 40px; }
+  .sheet { position: sticky; top: 132px; max-height: calc(100dvh - 250px); overflow-y: auto; }
+  .roles-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* Long names and identifiers must wrap on a phone */
+.verdict-q, .q-text, .answer, .bank-q, .compare h2, .sheet-title, .fields-head h2, .scene-title, .scene-intro { overflow-wrap: anywhere; }
+.compare .btn, .process-tabs .btn { white-space: normal; text-align: left; min-height: 44px; padding-block: 10px; border-radius: 22px; }
+.verdict-who .mono-label, .fields-head .mono-label { min-width: 0; overflow-wrap: anywhere; }
+
+.org-card { display: flex; gap: 16px; align-items: flex-start; max-width: 72ch; margin-bottom: 28px; padding-bottom: 24px; border-bottom: 1px solid var(--rule); font-size: 15.5px; color: var(--slate); }
+.org-card .monogram { width: 44px; height: 44px; }
+.org-card p + p { margin-top: 6px; }

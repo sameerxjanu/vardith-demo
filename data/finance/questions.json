@@ -1,0 +1,349 @@
+[
+ {
+  "id": "q01",
+  "text": "What does the November board pack say about assets under management?",
+  "alts": [
+   "AUM in the board pack",
+   "Net new money last quarter",
+   "How many client households do we have?"
+  ],
+  "scene": "ask",
+  "topic": "Board pack",
+  "use_case": "analyst",
+  "expect": {
+   "director": "answer",
+   "compliance": "refuse",
+   "analyst": "refuse"
+  },
+  "gold_docs": [
+   "exec-board-pack-november-2026"
+  ],
+  "key_facts": [
+   "£2.08 billion",
+   "£37.2 million"
+  ]
+ },
+ {
+  "id": "q02",
+  "text": "Is Mr Thrupp's brewery shareholding within our concentration limit?",
+  "alts": [
+   "Thrupp concentration check",
+   "Does account ACC-4502 breach the single share limit?"
+  ],
+  "scene": "ask",
+  "topic": "Concentration check",
+  "use_case": "compliance",
+  "expect": {
+   "director": "answer",
+   "compliance": "answer",
+   "analyst": "refuse"
+  },
+  "gold_docs": [
+   "adv-acc-4502-holdings-statement",
+   "firm-policy-suitability"
+  ],
+  "key_facts": [
+   "18 per cent",
+   "above the firm's limit"
+  ]
+ },
+ {
+  "id": "q03",
+  "text": "What is the Marrowfield Family Trust portfolio worth and what is its largest holding?",
+  "alts": [
+   "Marrowfield holdings",
+   "Value of account ACC-4471",
+   "What does the Marrowfield trust hold?"
+  ],
+  "scene": "permission",
+  "topic": "Client holdings",
+  "use_case": "analyst",
+  "expect": {
+   "director": "answer",
+   "compliance": "answer",
+   "analyst": "refuse"
+  },
+  "gold_docs": [
+   "adv-acc-4471-holdings-statement"
+  ],
+  "key_facts": [
+   "£3,462,800",
+   "£512,400"
+  ]
+ },
+ {
+  "id": "q04",
+  "text": "What price did the board approve for Project Sorrel?",
+  "alts": [
+   "Project Sorrel approval",
+   "Hollinbeck client book price"
+  ],
+  "scene": "free",
+  "topic": "Board minutes",
+  "use_case": "knowledge",
+  "expect": {
+   "director": "answer",
+   "compliance": "refuse",
+   "analyst": "refuse"
+  },
+  "gold_docs": [
+   "exec-board-minutes-november-2026"
+  ],
+  "key_facts": [
+   "£6.5 million",
+   "18 December 2026"
+  ]
+ },
+ {
+  "id": "q05",
+  "text": "What is the house view on equities for the first quarter of 2027?",
+  "alts": [
+   "House view Q1 2027",
+   "Equity weight in the balanced model"
+  ],
+  "scene": "free",
+  "topic": "House view",
+  "use_case": "analyst",
+  "expect": {
+   "director": "answer",
+   "compliance": "answer",
+   "analyst": "answer"
+  },
+  "gold_docs": [
+   "res-note-house-view-q1-2027"
+  ],
+  "key_facts": [
+   "55 per cent to 52 per cent"
+  ]
+ },
+ {
+  "id": "q06",
+  "text": "Why was the Corrie Glen fund moved to Hold?",
+  "alts": [
+   "Corrie Glen rating change",
+   "Corrie Glen manager change"
+  ],
+  "scene": "free",
+  "topic": "Fund review",
+  "use_case": "analyst",
+  "expect": {
+   "director": "answer",
+   "compliance": "answer",
+   "analyst": "answer"
+  },
+  "gold_docs": [
+   "res-fund-review-corrie-glen"
+  ],
+  "key_facts": [
+   "Buy to Hold",
+   "1 October 2026"
+  ]
+ },
+ {
+  "id": "q07",
+  "text": "What are the target weights in the balanced model portfolio?",
+  "alts": [
+   "Balanced model weights",
+   "Balanced model rebalancing rule"
+  ],
+  "scene": "free",
+  "topic": "Model portfolio",
+  "use_case": "analyst",
+  "expect": {
+   "director": "answer",
+   "compliance": "answer",
+   "analyst": "answer"
+  },
+  "gold_docs": [
+   "res-model-portfolio-balanced"
+  ],
+  "key_facts": [
+   "Equities 52 per cent",
+   "Bonds 30 per cent",
+   "Cash 8 per cent"
+  ]
+ },
+ {
+  "id": "q08",
+  "text": "How long must I hold a personal investment, and how long does clearance last?",
+  "alts": [
+   "Personal dealing rules",
+   "PA dealing holding period"
+  ],
+  "scene": "free",
+  "topic": "Personal dealing",
+  "use_case": "compliance",
+  "expect": {
+   "director": "answer",
+   "compliance": "answer",
+   "analyst": "answer"
+  },
+  "gold_docs": [
+   "firm-policy-personal-account-dealing"
+  ],
+  "key_facts": [
+   "60 days",
+   "24 hours"
+  ]
+ },
+ {
+  "id": "q09",
+  "text": "What steps are needed to onboard a new client?",
+  "alts": [
+   "Client onboarding checklist",
+   "When is source of wealth needed?"
+  ],
+  "scene": "free",
+  "topic": "Onboarding",
+  "use_case": "knowledge",
+  "expect": {
+   "director": "answer",
+   "compliance": "answer",
+   "analyst": "answer"
+  },
+  "gold_docs": [
+   "firm-checklist-client-onboarding"
+  ],
+  "key_facts": [
+   "14 questions",
+   "£500,000"
+  ]
+ },
+ {
+  "id": "q10",
+  "text": "What are our annual management fees?",
+  "alts": [
+   "Fee schedule",
+   "Fee tiers"
+  ],
+  "scene": "free",
+  "topic": "Fees",
+  "use_case": "knowledge",
+  "expect": {
+   "director": "answer",
+   "compliance": "answer",
+   "analyst": "answer"
+  },
+  "gold_docs": [
+   "firm-schedule-fees"
+  ],
+  "key_facts": [
+   "1.10 per cent",
+   "0.85 per cent"
+  ]
+ },
+ {
+  "id": "q11",
+  "text": "How quickly must a complaint be acknowledged and answered?",
+  "alts": [
+   "Complaint deadlines",
+   "Complaint handling steps"
+  ],
+  "scene": "free",
+  "topic": "Complaints",
+  "use_case": "compliance",
+  "expect": {
+   "director": "answer",
+   "compliance": "answer",
+   "analyst": "answer"
+  },
+  "gold_docs": [
+   "firm-memo-complaints"
+  ],
+  "key_facts": [
+   "5 working days",
+   "8 weeks"
+  ]
+ },
+ {
+  "id": "q12",
+  "text": "What did the Marrowfield trustees decide at the annual review?",
+  "alts": [
+   "Marrowfield review meeting",
+   "Marrowfield next review date"
+  ],
+  "scene": "free",
+  "topic": "Client meeting",
+  "use_case": "knowledge",
+  "expect": {
+   "director": "answer",
+   "compliance": "answer",
+   "analyst": "refuse"
+  },
+  "gold_docs": [
+   "adv-acc-4471-meeting-note"
+  ],
+  "key_facts": [
+   "2 years of withdrawals",
+   "17 November 2027"
+  ]
+ },
+ {
+  "id": "q13",
+  "text": "How much does Mr Thrupp want to withdraw and by when?",
+  "alts": [
+   "Thrupp withdrawal",
+   "ACC-4502 planned withdrawal"
+  ],
+  "scene": "free",
+  "topic": "Client withdrawal",
+  "use_case": "agent-approval",
+  "expect": {
+   "director": "answer",
+   "compliance": "answer",
+   "analyst": "refuse"
+  },
+  "gold_docs": [
+   "adv-acc-4502-holdings-statement"
+  ],
+  "key_facts": [
+   "£60,000",
+   "26 February 2027"
+  ]
+ },
+ {
+  "id": "q14",
+  "text": "What fee change did the board approve?",
+  "alts": [
+   "Board decision on fees",
+   "Top fee tier change"
+  ],
+  "scene": "free",
+  "topic": "Board minutes",
+  "use_case": "knowledge",
+  "expect": {
+   "director": "answer",
+   "compliance": "refuse",
+   "analyst": "refuse"
+  },
+  "gold_docs": [
+   "exec-board-minutes-november-2026"
+  ],
+  "key_facts": [
+   "0.55 per cent"
+  ]
+ },
+ {
+  "id": "q15",
+  "text": "Does a withdrawal above £50,000 need a second check?",
+  "alts": [
+   "Withdrawal check rule",
+   "Large withdrawal policy"
+  ],
+  "scene": "free",
+  "topic": "Withdrawal rule",
+  "use_case": "compliance",
+  "expect": {
+   "director": "answer",
+   "compliance": "answer",
+   "analyst": "answer"
+  },
+  "gold_docs": [
+   "firm-policy-suitability"
+  ],
+  "key_facts": [
+   "£50,000",
+   "2 working days"
+  ]
+ }
+]

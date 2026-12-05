@@ -1,6 +1,6 @@
 # The one real run. Start it by hand: Actions -> Real run -> Run workflow.
-# Four free CPU runners each answer a quarter of the questions inside Docker with the network
-# switched off, then one job grades everything and commits the result files.
+# Every industry is answered on free CPU runners inside Docker with the network switched off
+# (law in 4 parts, the others in 2), then one job grades everything and commits the result files.
 name: Real run
 
 on:
@@ -15,13 +15,25 @@ concurrency:
 
 jobs:
   answer:
-    name: Answer (part ${{ matrix.shard }} of 4)
+    name: ${{ matrix.industry }} (part ${{ matrix.shard }} of ${{ matrix.shards }})
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 120
     strategy:
       fail-fast: true
       matrix:
-        shard: [0, 1, 2, 3]
+        include:
+          - { industry: law, shard: 0, shards: 4 }
+          - { industry: law, shard: 1, shards: 4 }
+          - { industry: law, shard: 2, shards: 4 }
+          - { industry: law, shard: 3, shards: 4 }
+          - { industry: finance, shard: 0, shards: 2 }
+          - { industry: finance, shard: 1, shards: 2 }
+          - { industry: healthcare, shard: 0, shards: 2 }
+          - { industry: healthcare, shard: 1, shards: 2 }
+          - { industry: software, shard: 0, shards: 2 }
+          - { industry: software, shard: 1, shards: 2 }
+          - { industry: industrial, shard: 0, shards: 2 }
+          - { industry: industrial, shard: 1, shards: 2 }
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Free disk space (image is about 3.5 GB, models about 2.8 GB)
@@ -31,14 +43,15 @@ jobs:
           df -h /
       - name: Build image, then run with --network none
         env:
-          SHARD: ${{ matrix.shard }}/4
+          INDUSTRY: ${{ matrix.industry }}
+          SHARD: ${{ matrix.shard }}/${{ matrix.shards }}
           SKIP_MERGE: "1"
           GIT_SHA: ${{ github.sha }}
           RUNNER_LABEL: GitHub Actions ubuntu-latest, Docker --network none
         run: stack/run-in-docker.sh
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
-          name: part-${{ matrix.shard }}
+          name: part-${{ matrix.industry }}-${{ matrix.shard }}
           path: stack/out/
           if-no-files-found: error
 
@@ -54,12 +67,12 @@ jobs:
           pattern: part-*
           path: stack/out
           merge-multiple: true
-      - name: Grade and write data/answers.json, data/eval.json
-        run: python3 stack/run.py merge --data data --parts stack/out
+      - name: Grade and write data/<industry>/answers.json and eval.json
+        run: python3 stack/run.py merge --industry all --data-root data --parts stack/out
       - name: Commit the results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/corpus.json data/answers.json data/eval.json
+          git add data/*/corpus.json data/*/answers.json data/*/eval.json
           git commit -m "chore: record real run ${GITHUB_SHA::7} (run ${GITHUB_RUN_ID})"
           git push

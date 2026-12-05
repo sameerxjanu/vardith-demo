@@ -1,0 +1,39 @@
+[
+ {
+  "id": "x01",
+  "doc": "adv-acc-4471-holdings-statement",
+  "role": "compliance",
+  "title": "Read the key fields from the Marrowfield holdings statement",
+  "use_case": "document-processing",
+  "fields": [
+   {
+    "name": "Client",
+    "gold": "Marrowfield Family Trust"
+   },
+   {
+    "name": "Account",
+    "gold": "ACC-4471"
+   },
+   {
+    "name": "Valuation date",
+    "gold": "30 November 2026"
+   },
+   {
+    "name": "Total portfolio value",
+    "gold": "£3,462,800"
+   },
+   {
+    "name": "Risk profile",
+    "gold": "5 of 7"
+   },
+   {
+    "name": "Largest holding",
+    "gold": "Corrie Glen Global Equity Fund"
+   },
+   {
+    "name": "Annual withdrawal",
+    "gold": "£96,000"
+   }
+  ]
+ }
+]

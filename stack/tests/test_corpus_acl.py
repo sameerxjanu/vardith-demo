@@ -35,7 +35,7 @@ def test_wrapped_lines_join_into_one_paragraph():
 ])
 def test_bad_documents_are_rejected(text, message):
     with pytest.raises(CorpusError, match=message):
-        parse_doc(text, "a.md")
+        parse_doc(text, "a.md", {"corp", "lit", "emp"})
 
 
 def test_empty_docs_folder_is_an_error(tmp_path):
@@ -73,7 +73,6 @@ def test_access_rule(users, role, doc, expected):
     ("What did Fenwick claim?", ["LIT-2201"]),
     ("the Calder matter", ["LIT-2201"]),
     ("What has Merrowdale agreed?", ["CORP-1104"]),
-    ("Okafor hearing date", ["EMP-3307"]),
     ("What did Brightwater Dental offer?", ["EMP-3307"]),
 ])
 def test_matter_detector(question, ids):
@@ -110,6 +109,7 @@ def test_billing_rule_only_binds_users_without_billing(users):
     assert acl.billing_denied(users["trainee"], question) is True
     assert acl.billing_denied(users["partner"], question) is False
     assert acl.billing_denied(users["associate"], "When is disclosure due?") is False
+    assert all(acl.class_denied(u, question, FIRM) is acl.billing_denied(u, question) for u in users.values())
 
 
 def test_denied_matters_follow_the_user(users):
@@ -133,5 +133,4 @@ def test_a_firm_wide_hit_near_the_top_stops_the_top_hits_refusal(users, corpus):
     docs = {d["id"]: d for d in corpus["docs"]}
     denied, firm = {"doc": "corp-1104-spa-draft"}, {"doc": "firm-holiday-policy"}
     assert acl.top_hits_all_denied(users["trainee"], [denied, denied, firm, denied], docs) is False
-    assert acl.top_hits_all_denied(users["trainee"], [denied, denied, denied, firm], docs) is False
-    assert acl.top_hits_all_denied(users["trainee"], [denied, denied, denied, denied, firm], docs) is True
+    assert acl.top_hits_all_denied(users["trainee"], [denied, denied, denied, firm], docs) is True

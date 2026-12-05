@@ -6,13 +6,15 @@ group: lit
 matter: LIT-2058
 date: 2026-11-13
 author: Mirabel Stonebridge
+filename: HR-LLP_LIT-2058_Email-Surveyor_2026-11-13.msg
+version: sent 2026-11-13
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. From: Mirabel Stonebridge, Hexworth Surveyors
-To: Rohan Castellane, Senior Associate, Hartwell & Rowe LLP
+From: Mirabel Stonebridge, Hexworth Surveyors
+To: Marcus Okafor, Senior Associate, Hartwell & Rowe LLP
 Date: 13 November 2026
 Subject: Unit 6, Wharfside Works, roof inspection and tenant's surveyor
-Dear Rohan, I went back to Unit 6 on 11 November 2026 with a roofing contractor, as you asked, and I also had a first telephone call with the tenant's surveyor, Mr Ambrose Kettlewell.
+Dear Marcus, I went back to Unit 6 on 11 November 2026 with a roofing contractor, as you asked, and I also had a first telephone call with the tenant's surveyor, Mr Ambrose Kettlewell.
 
 Roof. The contractor confirmed that the asbestos cement sheets are brittle and that 38 of the roof lights are cracked or leaking. He will not guarantee a patch repair. His written quotation for full replacement with insulated steel sheets is £159,500, which is slightly below the £168,000 in my schedule. I suggest we keep my figure, as it includes scaffolding.
 

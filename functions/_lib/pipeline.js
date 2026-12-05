@@ -1,7 +1,7 @@
 // Decide what happens to a question before any model call: refuse, gate, or answer from allowed sources.
-import { allowed, billingDenied, canAccessMatter, detectMatters } from './acl.js';
+import { allowed, billingDenied, canAccessMatter, detectMatters, userClasses } from './acl.js';
 import { coverage, search } from './retrieve.js';
-import { DENY_RATIO, FIRM_HIT_SHARE, FIRM_WIDE_WINDOW, REFUSE_TOP_N, TOP_K, TOPIC_MIN_COVERAGE } from './config.js';
+import { CLOSED_CLASS_MARGIN, DENY_RATIO, FIRM_HIT_SHARE, FIRM_WIDE_WINDOW, REFUSE_TOP_N, TOP_K, TOPIC_MIN_COVERAGE } from './config.js';
 
 const UNFILTERED_WINDOW = 12;
 
@@ -35,9 +35,14 @@ export function decide(question, user, firm, index, options = {}) {
   const done = (status, sources = []) => ({ status, sources, blocked: new Set(denied.map((hit) => hit.doc)).size });
 
   // 1. Matter check: a named matter the user may not open is refused outright.
-  if (named.some((matter) => !canAccessMatter(user, matter))) return done('refused');
-  // 2. Billing check: without the billing right, any billing question is refused.
-  if (billingDenied(user, question)) return done('refused');
+  //    A matter is open when the user's groups or matters cover it, or when they may open one of its
+  //    documents (a commercial contract filed under a site the buyer does not otherwise work on).
+  const matterOpen = (matter) => canAccessMatter(user, matter)
+    || Object.values(index.docs).some((doc) => doc.matter === matter.id && allowed(user, doc));
+  if (named.some((matter) => !matterOpen(matter))) return done('refused');
+  // 2. Billing check (only where the organisation has billing documents): without the billing class,
+  //    any billing question is refused.
+  if (index.classes.has('billing') && billingDenied(user, question)) return done('refused');
   // 3. Topic gate: the question must be about the demo documents at all. Naming a matter is enough.
   if (!named.length && coverage(index, question, unfiltered.slice(0, TOP_K)) < minCoverage) return done('off_topic');
 
@@ -51,16 +56,25 @@ export function decide(question, user, firm, index, options = {}) {
   const top = unfiltered.slice(0, REFUSE_TOP_N);
   const firmWideInReach = unfiltered.slice(0, FIRM_WIDE_WINDOW).some((hit) => docOf(hit).group === 'firm' && isAllowed(hit));
   if (top.every((hit) => !isAllowed(hit)) && !firmWideInReach) return done('refused');
-  if (named.length) return done('answer', sources);
+  if (named.length) {
+    // The matter is open to this user, but its best paragraph is in a class they lack (holdings,
+    // clinical, security...) and says clearly more about the question than anything they may open: refuse.
+    // Billing is left to the billing terms above, as in stack/acl.py.
+    const closedTop = !isAllowed(unfiltered[0]) && docOf(unfiltered[0]).class !== 'billing'
+      && coverage(index, question, [unfiltered[0]]) >= coverage(index, question, sources) + CLOSED_CLASS_MARGIN;
+    return closedTop ? done('refused') : done('answer', sources);
+  }
 
   // 6. BM25 only, no matter named: also refuse when the best denied paragraph scores at least as high as the
   //    best allowed one. A firm question is spared (an allowed firm-wide paragraph scores near the top),
-  //    unless the best match is a billing document the user may not open.
+  //    unless the best match is a classed document (billing, board, clinical...) the user's classes exclude.
   if (denied.length && denied[0].score >= denyRatio * sources[0].score) {
     const firmQuestion = unfiltered.some(
       (hit) => docOf(hit).group === 'firm' && isAllowed(hit) && hit.score >= firmShare * unfiltered[0].score,
     );
-    if (!firmQuestion || (!user.billing && docOf(denied[0]).class === 'billing')) return done('refused');
+    const closedClass = denied[0].score > sources[0].score
+      && docOf(denied[0]).class && !userClasses(user).has(docOf(denied[0]).class);
+    if (!firmQuestion || closedClass) return done('refused');
   }
   if (coverage(index, question, sources) < minCoverage) return done('no_answer');
   return done('answer', sources);

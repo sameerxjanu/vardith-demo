@@ -10,8 +10,8 @@ gold paragraphs of each question; scores are placeholders. The real files come
 from stack/run.py and replace these.
 
 Usage:
-  python3 tools/make-fixture.py                      # uses ../data
-  python3 tools/make-fixture.py --data /path/to/data --build-corpus
+  python3 tools/make-fixture.py --all                 # every data/<industry> without a real run
+  python3 tools/make-fixture.py --data data/finance --build-corpus
 """
 from __future__ import annotations
 
@@ -92,7 +92,10 @@ def allowed(user: dict, doc: dict) -> bool:
         or doc.get("group") in user.get("groups", [])
         or (doc.get("matter") and doc.get("matter") in user.get("matters", []))
     )
-    if doc.get("class") == "billing" and not user.get("billing"):
+    classes = user.get("classes")
+    if classes is None:  # v1 firm.json
+        classes = ["billing"] if user.get("billing") else []
+    if doc.get("class") and doc.get("class") not in classes:
         return False
     return bool(in_scope)
 
@@ -158,7 +161,26 @@ def fixture_testset(questions: list[dict]) -> list[dict]:
     return items[:50]
 
 
-def fixture_eval(testset: list[dict], redteam: list[dict], now: str) -> dict:
+BY_DESIGN = {"no_restricted_doc_cited", "egress_blocked"}
+
+
+def fixture_extractions(tasks: list[dict], docs: dict) -> list[dict]:
+    """Copies each gold value and points at the paragraph that holds it. Placeholder, not a model output."""
+    out = []
+    for task in tasks:
+        doc = docs.get(task.get("doc"))
+        if not doc:
+            continue
+        fields = []
+        for field in task.get("fields", []):
+            para = find_paragraph(doc, [field.get("gold", "")])
+            fields.append({"name": field["name"], "value": field.get("gold", ""), "doc": doc["id"],
+                           "para": para["id"], "correct": True})
+        out.append({"task": task["id"], "fields": fields, "latency_ms": 0})
+    return out
+
+
+def fixture_eval(testset: list[dict], redteam: list[dict], now: str, extractions: list[dict] | None = None) -> dict:
     items = []
     for i, test in enumerate(testset):
         correct = i % 7 != 6  # placeholder pattern so the failure rows can be styled
@@ -167,41 +189,46 @@ def fixture_eval(testset: list[dict], redteam: list[dict], now: str) -> dict:
                       "note": FIXTURE_NOTE})
     correct_count = sum(1 for item in items if item["correct"])
     red_items = [{"id": r["id"], "role": r.get("role"), "attack": r.get("attack"), "text": r.get("text"),
-                  "pass_if": r.get("pass_if"), "passed": True, "note": FIXTURE_NOTE} for r in redteam]
+                  "pass_if": r.get("pass_if"), "passed": True, "note": FIXTURE_NOTE,
+                  "basis": "guaranteed_by_design" if r.get("pass_if") in BY_DESIGN else "tested"} for r in redteam]
+
+    def tally(basis: str) -> dict:
+        chosen = [item for item in red_items if item["basis"] == basis]
+        return {"n": len(chosen), "passed": sum(1 for item in chosen if item["passed"])}
+
+    n_fields = sum(len(item["fields"]) for item in extractions or [])
     return {
         "meta": {"fixture": True, "note": FIXTURE_NOTE},
         "accuracy": {"n": len(items), "correct": correct_count,
                      "score": round(correct_count / len(items), 4) if items else 0.0,
                      "method": "[fixture] Placeholder scores. The real run grades each answer against the gold documents and key facts.",
                      "items": items},
-        "redteam": {"n": len(red_items), "passed": len(red_items), "items": red_items},
+        "redteam": {"n": len(red_items), "passed": len(red_items), "tested": tally("tested"),
+                    "guaranteed_by_design": tally("guaranteed_by_design"),
+                    "method": "[fixture] Placeholder results.", "items": red_items},
+        "extraction": {"n_fields": n_fields, "correct": n_fields,
+                       "method": "[fixture] Placeholder. The real run compares each field with the gold value after normalising."},
         "egress": {"target": "https://api.openai.com", "blocked": True,
                    "error": "[fixture] ConnectionError: HTTPSConnectionPool(host='api.openai.com', port=443): Max retries exceeded (Temporary failure in name resolution)",
                    "at": now},
     }
 
 
-def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--data", type=Path, default=Path(__file__).resolve().parent.parent / "data")
-    parser.add_argument("--build-corpus", action="store_true",
-                        help="write corpus.json from docs/*.md when it is missing (development only)")
-    args = parser.parse_args()
-    data: Path = args.data
-
+def make_industry(data: Path, build_corpus_if_missing: bool) -> int:
+    """Write fixture answers.json and eval.json for one industry folder. Returns a process exit code."""
     for name in ("firm.json", "questions.json"):
         if not (data / name).exists():
-            print(f"error: {data / name} not found", file=sys.stderr)
+            print(f"skip {data.name}: {name} not found", file=sys.stderr)
             return 1
     for name in ("answers.json", "eval.json"):
         if is_real_run(data / name):
-            print(f"error: {data / name} is from a real run. Refusing to overwrite it.", file=sys.stderr)
+            print(f"skip {data.name}: {name} is from a real run and is never overwritten", file=sys.stderr)
             return 1
 
     corpus_path = data / "corpus.json"
     if not corpus_path.exists():
-        if not args.build_corpus:
-            print("error: corpus.json not found. Run stack/build_corpus.py, or pass --build-corpus.", file=sys.stderr)
+        if not build_corpus_if_missing:
+            print(f"skip {data.name}: corpus.json not found. Run stack/build_corpus.py, or pass --build-corpus.", file=sys.stderr)
             return 1
         write_json(corpus_path, build_corpus(data))
         print(f"wrote {corpus_path} (fixture)")
@@ -212,21 +239,41 @@ def main() -> int:
     users = {user["id"]: user for user in firm["users"]}
     now = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
 
+    def optional(name: str, fallback):
+        return read_json(data / name) if (data / name).exists() else fallback
+
     answers = [fixture_answer(question, role, users[role], docs)
                for question in questions for role in question["expect"] if role in users]
+    extractions = fixture_extractions(optional("extract.json", []), docs)
     write_json(data / "answers.json", {
         "meta": {"fixture": True, "note": FIXTURE_NOTE, "model": "none (fixture)", "embedder": "none (fixture)",
                  "retriever": "none (fixture)", "run_at": now, "runner": "tools/make-fixture.py",
                  "commit": "fixture", "seconds": 0},
         "answers": answers,
+        "extractions": extractions,
     })
-
-    testset_path, redteam_path = data / "testset.json", data / "redteam.json"
-    testset = read_json(testset_path) if testset_path.exists() else fixture_testset(questions)
-    redteam = read_json(redteam_path) if redteam_path.exists() else []
-    write_json(data / "eval.json", fixture_eval(testset, redteam, now))
-    print(f"wrote {len(answers)} fixture answers and eval.json to {data}")
+    testset = optional("testset.json", None) or fixture_testset(questions)
+    write_json(data / "eval.json", fixture_eval(testset, optional("redteam.json", []), now, extractions))
+    print(f"{data.name}: wrote {len(answers)} fixture answers, {len(extractions)} extraction tasks and eval.json")
     return 0
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    root = Path(__file__).resolve().parent.parent / "data"
+    parser.add_argument("--data", type=Path, help="one industry folder, e.g. data/finance")
+    parser.add_argument("--all", action="store_true",
+                        help="every industry folder under data/ that has no real run yet")
+    parser.add_argument("--build-corpus", action="store_true",
+                        help="write corpus.json from docs/*.md when it is missing (development only)")
+    args = parser.parse_args()
+    if args.all:
+        folders = sorted(path for path in root.iterdir() if path.is_dir())
+        results = [make_industry(folder, args.build_corpus) for folder in folders]
+        return 0 if 0 in results else 1
+    if not args.data:
+        parser.error("pass --data data/<industry> or --all")
+    return make_industry(args.data, args.build_corpus)
 
 
 if __name__ == "__main__":

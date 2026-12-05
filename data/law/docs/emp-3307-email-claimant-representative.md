@@ -6,9 +6,11 @@ group: emp
 matter: EMP-3307
 date: 2026-11-26
 author: Jonty Breakspear
+filename: HR-LLP_EMP-3307_Email-Claimant-Representative_2026-11-26.msg
+version: sent 2026-11-26
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. From: Jonty Breakspear, Associate, Hartwell & Rowe LLP
+From: Jonty Breakspear, Associate, Hartwell & Rowe LLP
 To: Ignatius Fell, Fell & Marrow Employment Advisers
 Date: 26 November 2026
 Subject: Baskerville v Wren & Pike Bakeries Ltd, without prejudice offer

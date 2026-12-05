@@ -16,6 +16,9 @@ export const FIRM_WIDE_WINDOW = 4;
 // least DENY_RATIO times the best allowed one, unless an allowed firm-wide paragraph scores at least
 // FIRM_HIT_SHARE of the best hit.
 export const DENY_RATIO = 1;
+// Named, open matter: refuse when a closed-class top paragraph covers this much more of the question
+// (share of idf weight, 0 to 1) than the best paragraphs the user may open.
+export const CLOSED_CLASS_MARGIN = 0.2;
 export const FIRM_HIT_SHARE = 0.5;
 
 export const QUESTION_MIN = 3;
@@ -32,8 +35,8 @@ export const GLOBAL_PER_DAY = 1500;
 
 export const REFUSAL_TEXT = "You don't have access to that matter.";
 export const NO_ANSWER_TEXT = "I can't find that in the documents you can open.";
-export const OFF_TOPIC_TEXT =
-  'This demo only covers the synthetic documents of Hartwell & Rowe LLP. Ask about its matters, policies or billing.';
+export const offTopicText = (org) => `This demo only covers the synthetic documents of ${org}. Ask about those.`;
+export const INDUSTRY_PATTERN = /^[a-z][a-z0-9-]{1,23}$/;
 export const NOT_IN_SOURCES = 'NOT_IN_SOURCES';
 
 export function modelFor(env) {

@@ -5,10 +5,13 @@ type: memo
 group: res
 matter: RES-FUNDS
 date: 2026-11-12
-author: Nell Farthingale
+author: Tom Reyes
+filename: CAW_RES-FUNDS_Fund-Review-Corrie-Glen_v1.docx
+version: v1
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. This is the research team's review of the Corrie Glen Global Equity Fund, a fictional fund on the firm's approved list. The review was prompted by a change of manager. It was prepared by Nell Farthingale and approved by Evander Skelwith on 12 November 2026.
+Calder Ashby Wealth | Research | RES-FUNDS | CAW_RES-FUNDS_Fund-Review-Corrie-Glen_v1.docx
+This is the research team's review of the Corrie Glen Global Equity Fund, a fund on the firm's approved list. The review was prompted by a change of manager. It was prepared by Tom Reyes and approved by Evander Skelwith on 12 November 2026.
 
 Facts. The fund has assets of £2.3 billion and an ongoing charge of 0.68 per cent a year. It holds 47 companies. The lead manager for 9 years, Isadora Wrenthorpe, stepped down on 1 October 2026 and was replaced by her deputy, Lucan Abberley.
 

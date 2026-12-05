@@ -1,18 +1,19 @@
 // The assistant console: question, streamed answer with citation chips, sources and a Pause control.
-import { h, icon, status, synthetic, bookHref, TYPE_LABELS } from './dom.js';
+import { h, icon, status, synthetic, bookHref, typeLabel } from './dom.js';
 import { streamInto, liveWriter, renderFull } from './stream.js';
 import { liveRefused } from './live.js';
 
 export const NO_MATCH = 'This demo answers prepared questions. Book a call to try it on your own documents.';
-const LIVE_NOTE = 'Live demo runs on Cloudflare. In your firm it runs inside your own systems.';
+const LIVE_NOTE = 'Live demo runs on Cloudflare. In your organisation it runs inside your own systems.';
 
 function plural(n, one, many) { return `${n} ${n === 1 ? one : many}`; }
 
-export function createConsole({ data, openDoc, firmName }) {
+export function createConsole({ data, openDoc }) {
+  const scope = (doc) => doc.matter || data.groups.get(doc.group)?.name || doc.group;
   let active = null; // current stream controller
   const body = h('div', { class: 'console-body' }, h('p', { class: 'console-empty', text: 'Choose a prepared question, or type your own below.' }));
   const el = h('section', { class: 'console', 'aria-label': 'Assistant' },
-    h('div', { class: 'console-bar' }, h('span', { class: 'mono-label mono-square', text: `Assistant · ${firmName}` }), synthetic()),
+    h('div', { class: 'console-bar' }, h('span', { class: 'mono-label mono-square', text: `Assistant · ${data.org}` }), synthetic()),
     body);
 
   function stop() {
@@ -43,7 +44,7 @@ export function createConsole({ data, openDoc, firmName }) {
       h('span', { class: 'mono-label', text: 'Sources' }),
       known.map((c) => {
         const doc = data.docsById.get(c.doc);
-        const meta = [TYPE_LABELS[doc.type] || doc.type, doc.matter || 'Firm-wide', `paragraph ${String(c.para).replace(/^p/, '')}`].join(' · ');
+        const meta = [typeLabel(doc.type), scope(doc), `paragraph ${String(c.para).replace(/^p/, '')}`].join(' · ');
         return h('button', { class: 'source', type: 'button', onclick: () => openDoc(c.doc, c.para) },
           h('span', { class: 'n', text: `[${c.n}]` }),
           h('span', {}, h('span', { class: 't', text: doc.title }), h('span', { class: 'm mono muted', text: meta })),
@@ -76,17 +77,18 @@ export function createConsole({ data, openDoc, firmName }) {
     const pauseBtn = h('button', { class: 'btn btn-sm', type: 'button', 'aria-pressed': 'false' }, icon('pause'), h('span', { text: 'Pause' }));
     const fullBtn = h('button', { class: 'btn btn-sm btn-quiet', type: 'button', text: 'Show full answer' });
     parts.tools.append(pauseBtn, fullBtn);
+    // Sources are on screen from the start, so the page does not jump when the answer finishes.
+    const used = new Set(citations.map((c) => c.doc)).size;
+    parts.after.replaceChildren(...[
+      answer.status === 'no_answer' && status('no_answer', 'No answer found'),
+      sourcesList(citations, user), facts(used, answer.blocked || 0)].filter(Boolean));
     const controller = streamInto(parts.answer, answer.text, {
       citations, onCite: openCite,
       onState(state) {
         const paused = state === 'paused';
         pauseBtn.replaceChildren(icon(paused ? 'play' : 'pause'), h('span', { text: paused ? 'Resume' : 'Pause' }));
         pauseBtn.setAttribute('aria-pressed', String(paused));
-        if (state === 'done') {
-          parts.tools.replaceChildren();
-          const used = new Set(citations.map((c) => c.doc)).size;
-          parts.after.replaceChildren(...[sourcesList(citations, user), facts(used, answer.blocked || 0)].filter(Boolean));
-        }
+        if (state === 'done') parts.tools.replaceChildren();
       },
     });
     pauseBtn.addEventListener('click', () => (controller.paused ? controller.resume() : controller.pause()));
@@ -113,7 +115,7 @@ export function createConsole({ data, openDoc, firmName }) {
     else {
       const used = new Set(citations.map((c) => c.doc)).size;
       parts.after.replaceChildren(...[
-        result.status === 'no_answer' && status('none', 'No answer found'),
+        result.status === 'no_answer' && status('no_answer', 'No answer found'),
         sourcesList(citations, user), facts(used, result.audit?.blocked || 0)].filter(Boolean));
     }
     return result;

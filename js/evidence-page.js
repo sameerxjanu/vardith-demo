@@ -1,16 +1,16 @@
-// Print page for the Evidence Pack (evidence/index.html). Same data, same renderer as scene 06.
-import { h } from './dom.js';
+// Print page for the Evidence Pack (evidence/index.html?industry=<id>): the one-page summary exhibit.
+import { h, withIndustry } from './dom.js';
 import { loadData } from './data.js';
-import { renderEvidence } from './evidence-render.js';
+import { renderSummary } from './evidence-render.js';
 
 const root = document.getElementById('pack-root');
 document.getElementById('print-btn').addEventListener('click', () => window.print());
 
 loadData('../').then((data) => {
   document.getElementById('fixture-banner').hidden = !data.isFixture;
-  const { pack } = renderEvidence(data);
-  pack.querySelectorAll('details').forEach((details) => { details.open = true; });
-  root.replaceChildren(pack);
+  document.getElementById('back-link').href = `${withIndustry('../index.html', data.industry.id)}#evidence`;
+  document.title = `Vardith Evidence Pack, sample: ${data.org}`;
+  root.replaceChildren(renderSummary(data).pack);
   document.documentElement.dataset.ready = 'true';
 }).catch((err) => {
   console.error(err);

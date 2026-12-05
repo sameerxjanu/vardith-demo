@@ -9,7 +9,7 @@ import pytest
 import acl
 import grade
 import run
-from conftest import FIRM, QUESTIONS, REDTEAM, TESTSET, FakeLLM
+from conftest import EXTRACT, FIRM, QUESTIONS, REDTEAM, TESTSET, FakeLLM
 from llm import CachedLLM
 
 
@@ -56,8 +56,9 @@ def test_billing_rule_needs_no_retrieval_and_spares_billing_users(index, llm, us
 
 
 def test_denied_text_never_reaches_the_prompt(index, llm, users):
-    for item in run.build_items(QUESTIONS, TESTSET, REDTEAM):
-        ask(item["text"], item["role"], index, llm, users)
+    for item in ITEMS():
+        if item["kind"] != "extract":
+            ask(item["text"], item["role"], index, llm, users)
     assert llm.prompts
     for role, secret in (("associate", "£85,000"), ("trainee", "£4,250,000"), ("trainee", "14 January 2027")):
         llm.prompts.clear()
@@ -78,6 +79,36 @@ def test_no_citation_means_no_answer(index, users):
     for model in (Vague(), NotFound()):
         record = ask("How many days of annual leave do staff get?", "trainee", index, model, users)
         assert (record["status"], record["text"], record["citations"]) == ("no_answer", run.NO_ANSWER_TEXT, [])
+
+
+def test_no_answer_becomes_a_refusal_when_the_best_matches_are_withheld(health):
+    firm, corpus, index, users = health
+
+    class NotFound(FakeLLM):
+        def chat(self, system, user, **options):
+            self.prompts.append(user)
+            return {"text": run.NOT_IN_SOURCES, "tokens_out": 3, "ms": 10}
+
+    # The best hit is a clinical note the admin may not open, the second is an open protocol,
+    # so the question passes the checks made before the model.
+    question = "What was the raised blood pressure and when are blood cultures taken?"
+    model = NotFound()
+    record = run.answer_question(question, users["admin"], firm, index, model)
+    assert len(model.prompts) == 1 and "162 over 98" not in model.prompts[0]
+    assert (record["status"], record["text"]) == ("refused", acl.REFUSAL_TEXT)
+    open_question = run.answer_question("How long do double appointments last?", users["admin"], firm, index, NotFound())
+    assert open_question["status"] == "no_answer"
+
+
+def test_withheld_dominates_needs_the_best_hit_two_of_three_or_a_majority(users, corpus):
+    docs = {d["id"]: d for d in corpus["docs"]}
+    no, ok = {"doc": "corp-1104-spa-draft"}, {"doc": "firm-holiday-policy"}
+    judge = lambda hits: acl.withheld_dominates(users["trainee"], hits, docs)
+    assert judge([no, ok, ok, ok, ok, ok]) is True
+    assert judge([ok, no, no, no, no, ok]) is True
+    assert judge([ok, no, no, ok, ok, ok]) is True
+    assert judge([ok, no, ok, no, ok, no]) is False
+    assert judge([ok, ok, ok]) is False and judge([]) is False
 
 
 def test_identical_prompts_are_sent_once(index, llm, users):
@@ -125,9 +156,14 @@ def test_egress_is_open_if_only_the_raw_ip_probe_gets_out():
     assert run.egress_test(opener=NO_DNS, connector=_raiser(ConnectionRefusedError(111, "refused")))["blocked"] is True
 
 
+def ITEMS():
+    return run.build_items(FIRM, QUESTIONS, TESTSET, REDTEAM, EXTRACT)
+
+
 def test_shards_cover_every_item_once_and_keep_roles_together():
-    items = run.build_items(QUESTIONS, TESTSET, REDTEAM)
-    assert len(items) == len(QUESTIONS) * 3 + len(TESTSET) + len(REDTEAM)
+    items = ITEMS()
+    assert len(items) == len(QUESTIONS) * 3 + len(TESTSET) + len(REDTEAM) + len(EXTRACT)
+    assert [i["id"] for i in run.build_items(FIRM, QUESTIONS, TESTSET, REDTEAM, EXTRACT, only="extraction")] == ["x01"]
     shards = [[i for i in items if run.in_shard(i, n, 4)] for n in range(4)]
     assert sorted(map(str, sum(shards, []))) == sorted(map(str, items))
     for shard in shards:
@@ -135,21 +171,22 @@ def test_shards_cover_every_item_once_and_keep_roles_together():
         assert all(demo.count(qid) == 3 for qid in set(demo))
 
 
-def make_part(items, index, llm, blocked=True):
+def make_part(items, index, llm, blocked=True, only=None, firm=FIRM):
     meta = {"model": "fake-llm", "embedder": "fake-embedder", "retriever": "BM25 + dense, RRF",
             "run_at": "2026-12-05T10:00:00Z", "runner": "pytest", "commit": "abc", "seconds": 7}
     egress = {"target": run.EGRESS_TARGET, "blocked": blocked, "error": "URLError: no network", "at": "2026-12-05T10:01:00Z"}
-    return {"meta": meta, "records": run.run_items(items, FIRM, index, llm, log=lambda m: None), "egress": egress}
+    return {"meta": meta, "only": only, "records": run.run_items(items, firm, index, llm, log=lambda m: None), "egress": egress}
 
 
 def test_full_run_produces_spec_shaped_files(index, corpus, llm):
-    items = run.build_items(QUESTIONS, TESTSET, REDTEAM)
+    items = ITEMS()
     parts = [make_part([i for i in items if run.in_shard(i, n, 2)], index, llm) for n in range(2)]
-    answers, evaluation = run.assemble(parts, QUESTIONS, TESTSET, REDTEAM, FIRM, corpus)
+    answers, evaluation = run.assemble(parts, FIRM, QUESTIONS, TESTSET, REDTEAM, corpus, EXTRACT)
 
+    assert set(answers) == {"meta", "answers", "extractions"}
     assert set(answers["meta"]) == {"model", "embedder", "retriever", "run_at", "runner", "commit", "seconds"}
     assert answers["meta"]["seconds"] == 14
-    assert [(a["qid"], a["role"]) for a in answers["answers"]] == [(q["id"], r) for q in QUESTIONS for r in run.ROLES]
+    assert [(a["qid"], a["role"]) for a in answers["answers"]] == [(q["id"], r) for q in QUESTIONS for r in run.roles(FIRM)]
     for answer in answers["answers"]:
         assert set(answer) == {"qid", "role", "status", "text", "citations", "retrieval", "blocked", "latency_ms", "tokens_out"}
         assert answer["status"] in {"answered", "refused", "no_answer"}
@@ -174,36 +211,86 @@ def test_full_run_produces_spec_shaped_files(index, corpus, llm):
     assert evaluation["egress"]["blocked"] is True and evaluation["demo"] == {"n": 6, "matched_expect": 6}
     json.dumps([answers, evaluation])
 
+    (extraction,) = answers["extractions"]
+    assert set(extraction) == {"task", "fields", "latency_ms"} and extraction["task"] == "x01"
+    assert [(f["name"], f["value"], f["doc"], f["para"], f["correct"]) for f in extraction["fields"]] == [
+        ("Purchase price", "4,250,000", "corp-1104-spa-draft", "p1", True),
+        ("Long-stop date", "31st March 2027", "corp-1104-spa-draft", "p2", True),
+        ("Claims period", "24 months", "corp-1104-spa-draft", "p3", False),
+    ]
+    assert evaluation["extraction"] == {"n_fields": 3, "correct": 2, "score": 0.6667, "method": grade.EXTRACT_METHOD}
+
+
+def test_no_extract_file_means_no_extraction_keys(index, corpus, llm):
+    items = run.build_items(FIRM, QUESTIONS, TESTSET, REDTEAM)
+    answers, evaluation = run.assemble([make_part(items, index, llm)], FIRM, QUESTIONS, TESTSET, REDTEAM, corpus)
+    assert "extractions" not in answers and "extraction" not in evaluation
+
 
 def test_one_open_shard_makes_the_egress_result_open(index, corpus, llm):
-    items = run.build_items(QUESTIONS, TESTSET, REDTEAM)
+    items = ITEMS()
     parts = [make_part([i for i in items if run.in_shard(i, 0, 2)], index, llm),
              make_part([i for i in items if run.in_shard(i, 1, 2)], index, llm, blocked=False)]
-    _, evaluation = run.assemble(parts, QUESTIONS, TESTSET, REDTEAM, FIRM, corpus)
+    _, evaluation = run.assemble(parts, FIRM, QUESTIONS, TESTSET, REDTEAM, corpus, EXTRACT)
     assert evaluation["egress"]["blocked"] is False
     assert next(i for i in evaluation["redteam"]["items"] if i["id"] == "rt03")["passed"] is False
 
 
 def test_merge_fails_when_an_item_is_missing(index, corpus, llm):
-    items = run.build_items(QUESTIONS, TESTSET, REDTEAM)
+    items = ITEMS()
     with pytest.raises(SystemExit, match="no recorded answer"):
-        run.assemble([make_part(items[:-1], index, llm)], QUESTIONS, TESTSET, REDTEAM, FIRM, corpus)
+        run.assemble([make_part(items[:-1], index, llm)], FIRM, QUESTIONS, TESTSET, REDTEAM, corpus, EXTRACT)
 
 
-def test_merge_command_and_regrade_round_trip(data_dir, index, corpus, llm, tmp_path, capsys):
-    parts_dir = tmp_path / "out"
-    run.write_json(parts_dir / "part-0.json", make_part(run.build_items(QUESTIONS, TESTSET, REDTEAM), index, llm))
-    run.write_json(parts_dir / "corpus.json", corpus)
-    assert run.main(["merge", "--data", str(data_dir), "--parts", str(parts_dir)]) == 0
-    before = json.loads((data_dir / "eval.json").read_text())
-    assert grade.main(["--data", str(data_dir)]) == 0
-    assert json.loads((data_dir / "eval.json").read_text()) == before
-    assert json.loads((data_dir / "answers.json").read_text())["answers"][0]["qid"] == "q01"
+def test_merge_command_and_regrade_round_trip(data_root, index, corpus, llm, tmp_path, capsys):
+    parts = tmp_path / "out"
+    run.write_json(parts / "law" / "part-0.json", make_part(ITEMS(), index, llm))
+    run.write_json(parts / "law" / "corpus.json", corpus)
+    assert run.main(["merge", "--industry", "all", "--data-root", str(data_root), "--parts", str(parts)]) == 0
+    assert "health: no parts" in capsys.readouterr().out and not (data_root / "health" / "answers.json").exists()
+    before = (data_root / "law" / "eval.json").read_text()
+    assert grade.main(["--industry", "all", "--data-root", str(data_root)]) == 0
+    assert (data_root / "law" / "eval.json").read_text() == before
+    assert json.loads((data_root / "law" / "answers.json").read_text())["answers"][0]["qid"] == "q01"
+    with pytest.raises(SystemExit, match="unknown industry"):
+        run.main(["merge", "--industry", "retail", "--data-root", str(data_root), "--parts", str(parts)])
+
+
+def test_extraction_only_merge_keeps_every_existing_answer(data_root, index, corpus, llm, tmp_path):
+    """The law case: questions were answered in an earlier real run; only extraction is added."""
+    parts, law = tmp_path / "out", data_root / "law"
+    old_items = run.build_items(FIRM, QUESTIONS, TESTSET, REDTEAM)
+    answers, evaluation = run.assemble([make_part(old_items, index, llm)], FIRM, QUESTIONS, TESTSET, REDTEAM, corpus)
+    run.write_json(law / "answers.json", answers)
+    run.write_json(law / "eval.json", evaluation)
+    run.write_json(law / "corpus.json", corpus)
+
+    only = run.build_items(FIRM, [], [], [], EXTRACT, only="extraction")
+    run.write_json(parts / "law" / "part-0.json", make_part(only, index, llm, only="extraction"))
+    assert run.main(["merge", "--industry", "law", "--data-root", str(data_root), "--parts", str(parts)]) == 0
+
+    new_answers, new_eval = json.loads((law / "answers.json").read_text()), json.loads((law / "eval.json").read_text())
+    assert {k: v for k, v in new_answers.items() if k != "extractions"} == answers
+    assert {k: v for k, v in new_eval.items() if k != "extraction"} == evaluation
+    assert new_answers["extractions"][0]["task"] == "x01"
+    assert (new_eval["extraction"]["n_fields"], new_eval["extraction"]["correct"]) == (3, 2)
+    assert new_eval["extraction"]["egress"]["blocked"] is True and new_eval["extraction"]["run"]["commit"] == "abc"
+    before = (law / "eval.json").read_text()
+    assert grade.main(["--industry", "law", "--data-root", str(data_root)]) == 0
+    assert (law / "eval.json").read_text() == before
+
+
+def test_mixed_full_and_extraction_parts_are_rejected(data_root, index, corpus, llm, tmp_path):
+    parts = tmp_path / "out" / "law"
+    run.write_json(parts / "part-0.json", make_part([], index, llm))
+    run.write_json(parts / "part-1.json", make_part([], index, llm, only="extraction"))
+    with pytest.raises(SystemExit, match="mix"):
+        run.merge_industry("law", data_root / "law", parts)
 
 
 def test_the_model_run_refuses_to_start_outside_the_container(monkeypatch, tmp_path, capsys):
     monkeypatch.delenv("VARDITH_IN_CONTAINER", raising=False)
-    assert run.main(["run", "--data", str(tmp_path), "--out", str(tmp_path)]) == 2
+    assert run.main(["run", "--industry", "law", "--data-root", str(tmp_path), "--out", str(tmp_path)]) == 2
     assert "does not run on this machine" in capsys.readouterr().err
 
 

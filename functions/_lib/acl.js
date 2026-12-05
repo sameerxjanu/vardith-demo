@@ -1,8 +1,19 @@
-// Access rule: the client's own js/acl.js, so the live endpoint and the app can never disagree.
-// Matter detection follows stack/acl.py: id, project name, each side of "X v Y", client and leading words.
-import { allowed } from '../../js/acl.js';
+// Access rule. The group and matter part is the client's own js/acl.js, so the live endpoint and the app
+// cannot disagree; the SPEC v2 class rule is applied on top. Matter detection follows stack/acl.py:
+// id, name, each side of "X v Y", client and leading words, all derived from the industry's firm.json.
+import { allowed as inScope } from '../../js/acl.js';
 
-export { allowed };
+/** Classes a user may open. Law's older `billing: true` counts as the "billing" class. */
+export function userClasses(user) {
+  return new Set([...(user.classes || []), ...(user.billing ? ['billing'] : [])]);
+}
+
+/** allowed(user, doc): the group or matter rule passes, and a classed doc needs its class in user.classes. */
+export function allowed(user, doc) {
+  if (!user || !doc) return false;
+  if (doc.class && !userClasses(user).has(doc.class)) return false;
+  return inScope({ ...user, billing: userClasses(user).has('billing') }, doc);
+}
 
 const MIN_ALIAS = 4;
 const COMPANY_SUFFIX = /\s+(ltd|limited|plc|llp|llc|inc|group|holdings|co|company|gmbh|sa|bv)\.?$/i;
@@ -50,10 +61,16 @@ export function matterAliases(matter) {
   return [...aliases].filter((alias) => alias.length >= MIN_ALIAS).sort();
 }
 
-/** Matters the question names by id, project name or client (whole words). */
+/**
+ * Matters the question names by id, name or client (whole words). An alias that fits more than one
+ * matter ("internal", "demo patient") names none of them.
+ */
 export function detectMatters(question, matters) {
   const padded = ` ${norm(question)} `;
-  return matters.filter((matter) => matterAliases(matter).some((alias) => padded.includes(` ${alias} `)));
+  const owners = new Map();
+  matters.forEach((matter) => matterAliases(matter).forEach((alias) => owners.set(alias, (owners.get(alias) || 0) + 1)));
+  return matters.filter((matter) =>
+    matterAliases(matter).some((alias) => owners.get(alias) === 1 && padded.includes(` ${alias} `)));
 }
 
 export function deniedMatters(user, question, matters) {
@@ -65,7 +82,7 @@ export function asksAboutBilling(question) {
   return BILLING_TERMS.some((term) => padded.includes(` ${term} `));
 }
 
-/** Billing rule: a user without the billing right is refused any question that uses a billing term. */
+/** Billing rule: a user without the billing class is refused any question that uses a billing term. */
 export function billingDenied(user, question) {
-  return !user.billing && asksAboutBilling(question);
+  return !userClasses(user).has('billing') && asksAboutBilling(question);
 }

@@ -6,9 +6,12 @@ group: emp
 matter: EMP-3312
 date: 2026-11-30
 author: Marguerite Elsworth
+filename: HR-LLP_EMP-3312_Memo-Consultation-Timeline_v1.docx
+version: v1
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. Stannard Clinics Ltd. This memo sets out the timetable for the proposed redundancies at the client's two outpatient clinics. The client proposes to remove 34 roles out of a workforce of 310. The two clinics share one management team and one staff rota, so they count as one establishment. Because 20 or more redundancies are proposed at one establishment within 90 days, collective consultation duties apply.
+Hartwell & Rowe LLP | Employment | EMP-3312 | HR-LLP_EMP-3312_Memo-Consultation-Timeline_v1.docx
+Stannard Clinics Ltd. This memo sets out the timetable for the proposed redundancies at the client's two outpatient clinics. The client proposes to remove 34 roles out of a workforce of 310. The two clinics share one management team and one staff rota, so they count as one establishment. Because 20 or more redundancies are proposed at one establishment within 90 days, collective consultation duties apply.
 
 Minimum period. Where between 20 and 99 redundancies are proposed, consultation must begin at least 30 days before the first dismissal takes effect. The client must also notify the government on form HR1 at least 30 days before the first dismissal. Failure to notify is a criminal offence.
 
@@ -18,4 +21,4 @@ Representatives. There is no recognised trade union. The client must therefore a
 
 Selection and pay. The 34 roles come from a pool of 52 administrative and reception staff. The selection matrix scores skills, qualifications, disciplinary record and attendance, with absences linked to disability or pregnancy left out. The client will pay enhanced redundancy pay of 1.5 times the statutory amount in return for a signed settlement agreement.
 
-Risk. If the client fails to consult properly, a tribunal can make a protective award of up to 90 days' gross pay for each affected employee. On an average salary of £24,500, the maximum exposure across 34 employees is about £205,000.
+Risk. If the client fails to consult properly, a tribunal can make a protective award of up to 90 days' gross pay for each affected employee. On an average salary of £24,500, the maximum exposure across 34 employees is about £205,000. Related file: HR-LLP_EMP-3312_Matter-Note_v1.docx.

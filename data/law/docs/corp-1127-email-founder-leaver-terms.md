@@ -6,13 +6,15 @@ group: corp
 matter: CORP-1127
 date: 2026-11-16
 author: Isolde Fennimore
+filename: HR-LLP_CORP-1127_Email-Founder-Leaver-Terms_2026-11-16.msg
+version: sent 2026-11-16
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. From: Dr Isolde Fennimore, Chief Executive, Fennimore Robotics Ltd
-To: Imogen Thackeray, Partner, Hartwell & Rowe LLP
+From: Dr Isolde Fennimore, Chief Executive, Fennimore Robotics Ltd
+To: Eleanor Hartwell, Partner, Hartwell & Rowe LLP
 Date: 16 November 2026
 Subject: Project Juniper, the leaver terms worry me
-Imogen, I have read the investors' draft articles twice and I am uneasy about what happens to my shares if I leave. Can we talk before Wednesday's call?
+Eleanor, I have read the investors' draft articles twice and I am uneasy about what happens to my shares if I leave. Can we talk before Wednesday's call?
 
 As I read article 14, a founder who resigns for any reason within 4 years is a bad leaver and must offer unvested shares back at nominal value. That seems harsh. If I became seriously ill, or the board removed me without cause, I would be treated the same as someone who walked out to join a competitor.
 

@@ -1,0 +1,1362 @@
+{
+ "meta": {
+  "fixture": true,
+  "note": "Development fixture. Not produced by the Vardith stack.",
+  "model": "none (fixture)",
+  "embedder": "none (fixture)",
+  "retriever": "none (fixture)",
+  "run_at": "2026-12-05T11:20:05+00:00",
+  "runner": "tools/make-fixture.py",
+  "commit": "fixture",
+  "seconds": 0
+ },
+ "answers": [
+  {
+   "qid": "q01",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 18,
+   "status": "answered",
+   "text": "The flow through the coil must be at least 180 litres per minute. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q01",
+   "role": "buyer",
+   "retrieval": [
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q01",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 18,
+   "status": "answered",
+   "text": "The flow through the coil must be at least 180 litres per minute. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q02",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 25,
+   "status": "answered",
+   "text": "Alarm A23 is the earth leakage detector and means that metal may be getting through the lining towards the coil. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q02",
+   "role": "buyer",
+   "retrieval": [
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q02",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 25,
+   "status": "answered",
+   "text": "Alarm A23 is the earth leakage detector and means that metal may be getting through the lining towards the coil. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q03",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 17,
+   "status": "answered",
+   "text": "Basic pay for production and maintenance staff rises by 3.4 per cent. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q03",
+   "role": "buyer",
+   "retrieval": [
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q03",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q04",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 15,
+   "status": "answered",
+   "text": "The price is £46.80 per housing in the first year. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q04",
+   "role": "buyer",
+   "retrieval": [
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 15,
+   "status": "answered",
+   "text": "The price is £46.80 per housing in the first year. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q04",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q05",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 24,
+   "status": "answered",
+   "text": "Switch off and lock every energy source, including electricity, compressed air, hydraulics and gas, using your own red padlock. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q05",
+   "role": "buyer",
+   "retrieval": [
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q05",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 24,
+   "status": "answered",
+   "text": "Switch off and lock every energy source, including electricity, compressed air, hydraulics and gas, using your own red padlock. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q06",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 28,
+   "status": "answered",
+   "text": "Furnace F2 is relined after 320 melts or when the lining thickness at the thinnest point falls below 60 millimetres, whichever comes first. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "maint-sop-furnace-relining",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q06",
+   "role": "buyer",
+   "retrieval": [
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q06",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 28,
+   "status": "answered",
+   "text": "Furnace F2 is relined after 320 melts or when the lining thickness at the thinnest point falls below 60 millimetres, whichever comes first. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "maint-sop-furnace-relining",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q07",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p4",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 12,
+   "status": "answered",
+   "text": "Repair: seal replaced with part number SB-4471. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p4",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q07",
+   "role": "buyer",
+   "retrieval": [
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p4",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q07",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p4",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 12,
+   "status": "answered",
+   "text": "Repair: seal replaced with part number SB-4471. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p4",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q08",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 19,
+   "status": "answered",
+   "text": "The wire rope shows 4 broken wires in one section near the hook block. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q08",
+   "role": "buyer",
+   "retrieval": [
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q08",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 19,
+   "status": "answered",
+   "text": "The wire rope shows 4 broken wires in one section near the hook block. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q09",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 11,
+   "status": "answered",
+   "text": "Fault E214, tool change arm timeout. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q09",
+   "role": "buyer",
+   "retrieval": [
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q09",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 11,
+   "status": "answered",
+   "text": "Fault E214, tool change arm timeout. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q10",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 55,
+   "status": "answered",
+   "text": "A permit is required for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-permit-to-work",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-policy-permit-to-work",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q10",
+   "role": "buyer",
+   "retrieval": [
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 55,
+   "status": "answered",
+   "text": "A permit is required for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-permit-to-work",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-policy-permit-to-work",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q10",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 55,
+   "status": "answered",
+   "text": "A permit is required for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-permit-to-work",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-policy-permit-to-work",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q11",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "firm-site-safety-rules",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 23,
+   "status": "answered",
+   "text": "In the melting bay you must also wear a flame resistant jacket, a face shield and foundry gloves. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-site-safety-rules",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-site-safety-rules",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q11",
+   "role": "buyer",
+   "retrieval": [
+    {
+     "doc": "firm-site-safety-rules",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 23,
+   "status": "answered",
+   "text": "In the melting bay you must also wear a flame resistant jacket, a face shield and foundry gloves. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-site-safety-rules",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-site-safety-rules",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q11",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "firm-site-safety-rules",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 23,
+   "status": "answered",
+   "text": "In the melting bay you must also wear a flame resistant jacket, a face shield and foundry gloves. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-site-safety-rules",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-site-safety-rules",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q12",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p4",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 17,
+   "status": "answered",
+   "text": "The winter shutdown runs from 24 December 2026 to 3 January 2027. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p4",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q12",
+   "role": "buyer",
+   "retrieval": [
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p4",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q12",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p4",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 17,
+   "status": "answered",
+   "text": "The winter shutdown runs from 24 December 2026 to 3 January 2027. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p4",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q13",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 22,
+   "status": "answered",
+   "text": "The absence rate across both sites was 4.6 per cent, against a target of 3.5 per cent. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "hr-report-absence-q3",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "hr-report-absence-q3",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q13",
+   "role": "buyer",
+   "retrieval": [
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q13",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q14",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "com-memo-price-review",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 21,
+   "status": "answered",
+   "text": "The gross margin on the Varnholt pump housings is 19 per cent at the agreed price. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "com-memo-price-review",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "com-memo-price-review",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q14",
+   "role": "buyer",
+   "retrieval": [
+    {
+     "doc": "com-memo-price-review",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 21,
+   "status": "answered",
+   "text": "The gross margin on the Varnholt pump housings is 19 per cent at the agreed price. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "com-memo-price-review",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "com-memo-price-review",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q14",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "com-memo-price-review",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q15",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 17,
+   "status": "answered",
+   "text": "Pig iron is fixed at £412 per tonne until 31 March 2027. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q15",
+   "role": "buyer",
+   "retrieval": [
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 17,
+   "status": "answered",
+   "text": "Pig iron is fixed at £412 per tonne until 31 March 2027. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q15",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  }
+ ],
+ "extractions": [
+  {
+   "task": "x01",
+   "fields": [
+    {
+     "name": "Equipment",
+     "value": "overhead crane C3",
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p1",
+     "correct": true
+    },
+    {
+     "name": "Inspector",
+     "value": "Hester Lockwood",
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p1",
+     "correct": true
+    },
+    {
+     "name": "Date of inspection",
+     "value": "12 November 2026",
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p1",
+     "correct": true
+    },
+    {
+     "name": "Safe working load",
+     "value": "10 tonnes",
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p1",
+     "correct": true
+    },
+    {
+     "name": "Report number",
+     "value": "PLI-2026-0884",
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p1",
+     "correct": true
+    },
+    {
+     "name": "Rope replacement deadline",
+     "value": "12 February 2027",
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p3",
+     "correct": true
+    },
+    {
+     "name": "Next examination due",
+     "value": "12 May 2027",
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p4",
+     "correct": true
+    }
+   ],
+   "latency_ms": 0
+  }
+ ]
+}

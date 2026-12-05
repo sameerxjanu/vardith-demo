@@ -11,12 +11,14 @@
    "matter": "CORP-1104",
    "class": "billing",
    "date": "2026-12-01",
-   "author": "Imogen Thackeray",
+   "author": "Eleanor Hartwell",
+   "filename": "HR-LLP_CORP-1104_Billing-Note_v1.xlsx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Project Larch. This billing note records the fee arrangement with Larchmere Holdings Ltd and the position at 30 November 2026. It is restricted to partners and finance. The matter partner is Imogen Thackeray. The engagement letter was signed on 5 October 2026."
+     "text": "Hartwell & Rowe LLP | Corporate | CORP-1104 | HR-LLP_CORP-1104_Billing-Note_v1.xlsx Project Larch. This billing note records the fee arrangement with Larchmere Holdings Ltd and the position at 30 November 2026. It is restricted to partners and finance. The matter partner is Eleanor Hartwell. The engagement letter was signed on 5 October 2026."
     },
     {
      "id": "p2",
@@ -32,7 +34,7 @@
     },
     {
      "id": "p5",
-     "text": "Risks. A switch from completion accounts to a locked box, as the sellers have proposed, would need about £14,000 of extra work and would count as a change of structure under the cap. Imogen Thackeray will raise this with the client before agreeing to the change. Disbursements to date total £3,870."
+     "text": "Risks. A switch from completion accounts to a locked box, as the sellers have proposed, would need about £14,000 of extra work and would count as a change of structure under the cap. Eleanor Hartwell will raise this with the client before agreeing to the change. Disbursements to date total £3,870. Related file: HR-LLP_CORP-1104_SPA_draft3.docx."
     }
    ]
   },
@@ -44,11 +46,13 @@
    "matter": "CORP-1104",
    "date": "2026-11-30",
    "author": "Saskia Villiers",
+   "filename": "HR-LLP_CORP-1104_Completion-Checklist_v2.pdf",
+   "version": "v2",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Project Larch. This checklist lists what must be signed, delivered or paid at completion of the purchase of Pennywhistle Logistics Ltd, planned for 29 January 2027. Saskia Villiers keeps the list. Each item shows who is responsible. Items are ticked off on the completion call and the list is then placed on the file."
+     "text": "Hartwell & Rowe LLP | Corporate | CORP-1104 | HR-LLP_CORP-1104_Completion-Checklist_v2.pdf Project Larch. This checklist lists what must be signed, delivered or paid at completion of the purchase of Pennywhistle Logistics Ltd, planned for 29 January 2027. Saskia Villiers keeps the list. Each item shows who is responsible. Items are ticked off on the completion call and the list is then placed on the file."
     },
     {
      "id": "p2",
@@ -68,7 +72,7 @@
     },
     {
      "id": "p6",
-     "text": "Diary dates after completion. The deferred consideration of £4.5 million falls due on 29 January 2028. The escrow release date is 18 months after completion, which is 29 July 2028. Lorcan Pettifer will enter both dates, and the warranty claim deadlines, in the firm's key dates system on the day of completion."
+     "text": "Diary dates after completion. The deferred consideration of £4.5 million falls due on 29 January 2028. The escrow release date is 18 months after completion, which is 29 July 2028. Lorcan Pettifer will enter both dates, and the warranty claim deadlines, in the firm's key dates system on the day of completion. Related file: HR-LLP_CORP-1104_SPA_draft3.docx."
     }
    ]
   },
@@ -80,11 +84,13 @@
    "matter": "CORP-1104",
    "date": "2026-11-06",
    "author": "Lorcan Pettifer",
+   "filename": "HR-LLP_CORP-1104_DD-Summary_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Project Larch. This note summarises the legal due diligence on Pennywhistle Logistics Ltd for Larchmere Holdings Ltd. The team reviewed 1,246 documents in the sellers' data room between 12 October and 4 November 2026. Three issues are rated red and should be dealt with in the share purchase agreement or in the price."
+     "text": "Hartwell & Rowe LLP | Corporate | CORP-1104 | HR-LLP_CORP-1104_DD-Summary_v1.docx Project Larch. This note summarises the legal due diligence on Pennywhistle Logistics Ltd for Larchmere Holdings Ltd. The team reviewed 1,246 documents in the sellers' data room between 12 October and 4 November 2026. Three issues are rated red and should be dealt with in the share purchase agreement or in the price."
     },
     {
      "id": "p2",
@@ -104,7 +110,7 @@
     },
     {
      "id": "p6",
-     "text": "Recommendation on price. Taking the pension deficit and the licence review together, we suggest the client seeks a price reduction of £600,000 or equivalent protection through the escrow. Imogen Thackeray will discuss this with the client's chief executive, Evander Larchmere, on 10 November 2026 before draft 3 of the agreement is sent out."
+     "text": "Recommendation on price. Taking the pension deficit and the licence review together, we suggest the client seeks a price reduction of £600,000 or equivalent protection through the escrow. Eleanor Hartwell will discuss this with the client's chief executive, Evander Larchmere, on 10 November 2026 before draft 3 of the agreement is sent out. Related file: HR-LLP_CORP-1104_SPA_draft3.docx."
     }
    ]
   },
@@ -116,11 +122,13 @@
    "matter": "CORP-1104",
    "date": "2026-11-12",
    "author": "Evander Larchmere",
+   "filename": "HR-LLP_CORP-1104_Email-Client-Price_2026-11-12.msg",
+   "version": "sent 2026-11-12",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. From: Evander Larchmere, Chief Executive, Larchmere Holdings Ltd To: Imogen Thackeray, Partner, Hartwell & Rowe LLP Date: 12 November 2026 Subject: Project Larch, board decision on price Imogen, thank you for the call on Tuesday. I took your due diligence points to the board last night and want to confirm in writing where we landed."
+     "text": "From: Evander Larchmere, Chief Executive, Larchmere Holdings Ltd To: Eleanor Hartwell, Partner, Hartwell & Rowe LLP Date: 12 November 2026 Subject: Project Larch, board decision on price Eleanor, thank you for the call on Tuesday. I took your due diligence points to the board last night and want to confirm in writing where we landed."
     },
     {
      "id": "p2",
@@ -148,11 +156,13 @@
    "matter": "CORP-1104",
    "date": "2026-11-27",
    "author": "Peregrine Aldous",
+   "filename": "HR-LLP_CORP-1104_Email-Sellers-Solicitors_2026-11-27.msg",
+   "version": "sent 2026-11-27",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. From: Peregrine Aldous, Partner, Fenwick Dray LLP To: Imogen Thackeray and Saskia Villiers, Hartwell & Rowe LLP Date: 27 November 2026 Subject: Project Larch, sellers' headline comments on draft 3 Dear Imogen, we act for Mr Quillfeather and Thistledown Capital Partners LP. Our full mark-up will follow by 2 December 2026. These are the headline points so that your client can consider them now."
+     "text": "From: Peregrine Aldous, Partner, Fenwick Dray LLP To: Eleanor Hartwell and Saskia Villiers, Hartwell & Rowe LLP Date: 27 November 2026 Subject: Project Larch, sellers' headline comments on draft 3 Dear Eleanor, we act for Mr Quillfeather and Thistledown Capital Partners LP. Our full mark-up will follow by 2 December 2026. These are the headline points so that your client can consider them now."
     },
     {
      "id": "p2",
@@ -180,11 +190,13 @@
    "matter": "CORP-1104",
    "date": "2026-11-24",
    "author": "Saskia Villiers",
+   "filename": "HR-LLP_CORP-1104_Memo-Timetable_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Project Larch. This memo sets out the working timetable for the purchase of Pennywhistle Logistics Ltd by Larchmere Holdings Ltd. It was agreed with the client on 24 November 2026 and will be updated after each all-parties call. The matter is restricted to the Corporate group."
+     "text": "Hartwell & Rowe LLP | Corporate | CORP-1104 | HR-LLP_CORP-1104_Memo-Timetable_v1.docx Project Larch. This memo sets out the working timetable for the purchase of Pennywhistle Logistics Ltd by Larchmere Holdings Ltd. It was agreed with the client on 24 November 2026 and will be updated after each all-parties call. The matter is restricted to the Corporate group."
     },
     {
      "id": "p2",
@@ -200,7 +212,7 @@
     },
     {
      "id": "p5",
-     "text": "Announcements. Nothing may be said to the target's staff or customers before exchange. A joint announcement to staff is planned for 9am on the first working day after exchange. Within the firm, the matter name Project Larch must be used in all emails, and the parties' names must not appear in diary entries."
+     "text": "Announcements. Nothing may be said to the target's staff or customers before exchange. A joint announcement to staff is planned for 9am on the first working day after exchange. Within the firm, the matter name Project Larch must be used in all emails, and the parties' names must not appear in diary entries. Related file: HR-LLP_CORP-1104_SPA_draft3.docx."
     }
    ]
   },
@@ -211,12 +223,14 @@
    "group": "corp",
    "matter": "CORP-1104",
    "date": "2026-11-09",
-   "author": "Imogen Thackeray",
+   "author": "Eleanor Hartwell",
+   "filename": "HR-LLP_CORP-1104_Memo-WI-Insurance_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Project Larch. This memo sets out the option of buying a buy-side warranty and indemnity insurance policy for the purchase of Pennywhistle Logistics Ltd. The client asked for it after the sellers' first response on liability. It is based on one indicative quote and is for discussion with Evander Larchmere."
+     "text": "Hartwell & Rowe LLP | Corporate | CORP-1104 | HR-LLP_CORP-1104_Memo-WI-Insurance_v1.docx Project Larch. This memo sets out the option of buying a buy-side warranty and indemnity insurance policy for the purchase of Pennywhistle Logistics Ltd. The client asked for it after the sellers' first response on liability. It is based on one indicative quote and is for discussion with Evander Larchmere."
     },
     {
      "id": "p2",
@@ -232,7 +246,7 @@
     },
     {
      "id": "p5",
-     "text": "Recommendation and outcome. On balance we advised that the policy gives limited value here because of the exclusions. The client decided on 12 November 2026 not to buy the policy. The sellers' cap in clause 9.3 of the share purchase agreement and the escrow in clause 10 therefore remain the buyer's main protection."
+     "text": "Recommendation and outcome. On balance we advised that the policy gives limited value here because of the exclusions. The client decided on 12 November 2026 not to buy the policy. The sellers' cap in clause 9.3 of the share purchase agreement and the escrow in clause 10 therefore remain the buyer's main protection. Related file: HR-LLP_CORP-1104_SPA_draft3.docx."
     }
    ]
   },
@@ -244,11 +258,13 @@
    "matter": "CORP-1104",
    "date": "2026-11-20",
    "author": "Saskia Villiers",
+   "filename": "HR-LLP_CORP-1104_SPA_draft3.docx",
+   "version": "draft 3",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Project Larch. This is draft 3 of the share purchase agreement, circulated to the sellers' solicitors on 20 November 2026. The buyer is Larchmere Holdings Ltd. The sellers are Osric Quillfeather, who holds 60 per cent of the shares, and Thistledown Capital Partners LP, which holds 40 per cent. The target is Pennywhistle Logistics Ltd."
+     "text": "Hartwell & Rowe LLP | Corporate | CORP-1104 | HR-LLP_CORP-1104_SPA_draft3.docx Project Larch. This is draft 3 of the share purchase agreement, circulated to the sellers' solicitors on 20 November 2026. The buyer is Larchmere Holdings Ltd. The sellers are Osric Quillfeather, who holds 60 per cent of the shares, and Thistledown Capital Partners LP, which holds 40 per cent. The target is Pennywhistle Logistics Ltd."
     },
     {
      "id": "p2",
@@ -276,7 +292,7 @@
     },
     {
      "id": "p8",
-     "text": "Clause 12 contains the restrictive covenants. For 3 years after completion each seller agrees not to compete with the target's business in the United Kingdom, not to solicit its customers and not to hire its senior employees. Clause 18 provides that the agreement is governed by the law of England and Wales."
+     "text": "Clause 12 contains the restrictive covenants. For 3 years after completion each seller agrees not to compete with the target's business in the United Kingdom, not to solicit its customers and not to hire its senior employees. Clause 18 provides that the agreement is governed by the law of England and Wales. Related file: HR-LLP_CORP-1104_DD-Summary_v1.docx."
     }
    ]
   },
@@ -288,12 +304,14 @@
    "matter": "CORP-1127",
    "class": "billing",
    "date": "2026-11-30",
-   "author": "Imogen Thackeray",
+   "author": "Eleanor Hartwell",
+   "filename": "HR-LLP_CORP-1127_Billing-Note_v1.xlsx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Project Juniper. This billing note records the fee arrangement with Fennimore Robotics Ltd. It is restricted to partners and finance. The firm is acting for a fixed fee, agreed in the engagement letter signed on 30 October 2026, so recorded time is tracked for internal purposes only."
+     "text": "Hartwell & Rowe LLP | Corporate | CORP-1127 | HR-LLP_CORP-1127_Billing-Note_v1.xlsx Project Juniper. This billing note records the fee arrangement with Fennimore Robotics Ltd. It is restricted to partners and finance. The firm is acting for a fixed fee, agreed in the engagement letter signed on 30 October 2026, so recorded time is tracked for internal purposes only."
     },
     {
      "id": "p2",
@@ -305,7 +323,7 @@
     },
     {
      "id": "p4",
-     "text": "Position to date. Recorded time to 30 November 2026 is £29,750, so the matter is currently inside the fixed fee. The main risk is the second tranche mechanics, which the investors want to renegotiate. Imogen Thackeray will review the position again on 15 January 2027."
+     "text": "Position to date. Recorded time to 30 November 2026 is £29,750, so the matter is currently inside the fixed fee. The main risk is the second tranche mechanics, which the investors want to renegotiate. Eleanor Hartwell will review the position again on 15 January 2027. Related file: HR-LLP_CORP-1127_Term-Sheet_v1.docx."
     }
    ]
   },
@@ -317,11 +335,13 @@
    "matter": "CORP-1127",
    "date": "2026-11-16",
    "author": "Isolde Fennimore",
+   "filename": "HR-LLP_CORP-1127_Email-Founder-Leaver-Terms_2026-11-16.msg",
+   "version": "sent 2026-11-16",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. From: Dr Isolde Fennimore, Chief Executive, Fennimore Robotics Ltd To: Imogen Thackeray, Partner, Hartwell & Rowe LLP Date: 16 November 2026 Subject: Project Juniper, the leaver terms worry me Imogen, I have read the investors' draft articles twice and I am uneasy about what happens to my shares if I leave. Can we talk before Wednesday's call?"
+     "text": "From: Dr Isolde Fennimore, Chief Executive, Fennimore Robotics Ltd To: Eleanor Hartwell, Partner, Hartwell & Rowe LLP Date: 16 November 2026 Subject: Project Juniper, the leaver terms worry me Eleanor, I have read the investors' draft articles twice and I am uneasy about what happens to my shares if I leave. Can we talk before Wednesday's call?"
     },
     {
      "id": "p2",
@@ -345,11 +365,13 @@
    "matter": "CORP-1127",
    "date": "2026-11-04",
    "author": "Lorcan Pettifer",
+   "filename": "HR-LLP_CORP-1127_Matter-Note_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Project Juniper. Note of the kick-off call on 4 November 2026 between the company, Ashgrove Ventures LLP and both sets of lawyers. Present for the client were Dr Isolde Fennimore, chief executive, and Tobias Wainfleet, finance director. Imogen Thackeray led for the firm. The call lasted 50 minutes."
+     "text": "Hartwell & Rowe LLP | Corporate | CORP-1127 | HR-LLP_CORP-1127_Matter-Note_v1.docx Project Juniper. Note of the kick-off call on 4 November 2026 between the company, Ashgrove Ventures LLP and both sets of lawyers. Present for the client were Dr Isolde Fennimore, chief executive, and Tobias Wainfleet, finance director. Eleanor Hartwell led for the firm. The call lasted 50 minutes."
     },
     {
      "id": "p2",
@@ -361,11 +383,11 @@
     },
     {
      "id": "p4",
-     "text": "Actions. Lorcan Pettifer will prepare the intellectual property assignment for Mr Thorne to sign by 13 November 2026. Tobias Wainfleet will produce an up-to-date capitalisation table showing 7,500,000 shares on a fully diluted basis before the round. Imogen Thackeray will advise the founders separately on the new vesting terms."
+     "text": "Actions. Lorcan Pettifer will prepare the intellectual property assignment for Mr Thorne to sign by 13 November 2026. Tobias Wainfleet will produce an up-to-date capitalisation table showing 7,500,000 shares on a fully diluted basis before the round. Eleanor Hartwell will advise the founders separately on the new vesting terms."
     },
     {
      "id": "p5",
-     "text": "Tax reliefs. The existing angel investors hold shares that qualified for tax relief. The client's accountants, Pellow & Hythe, will confirm by 18 November 2026 that the liquidation preference on the new shares does not put that relief at risk. We are not advising on tax and have said so in writing."
+     "text": "Tax reliefs. The existing angel investors hold shares that qualified for tax relief. The client's accountants, Pellow & Hythe, will confirm by 18 November 2026 that the liquidation preference on the new shares does not put that relief at risk. We are not advising on tax and have said so in writing. Related file: HR-LLP_CORP-1127_Term-Sheet_v1.docx."
     }
    ]
   },
@@ -377,11 +399,13 @@
    "matter": "CORP-1127",
    "date": "2026-11-25",
    "author": "Lorcan Pettifer",
+   "filename": "HR-LLP_CORP-1127_Subscription-Agreement_draft2.docx",
+   "version": "draft 2",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Project Juniper. This is draft 2 of the subscription agreement for the Series B investment in Fennimore Robotics Ltd, sent to the investors' lawyers on 25 November 2026. It follows the term sheet dated 28 October 2026. Points still open between the parties are marked in square brackets in the full draft."
+     "text": "Hartwell & Rowe LLP | Corporate | CORP-1127 | HR-LLP_CORP-1127_Subscription-Agreement_draft2.docx Project Juniper. This is draft 2 of the subscription agreement for the Series B investment in Fennimore Robotics Ltd, sent to the investors' lawyers on 25 November 2026. It follows the term sheet dated 28 October 2026. Points still open between the parties are marked in square brackets in the full draft."
     },
     {
      "id": "p2",
@@ -397,7 +421,7 @@
     },
     {
      "id": "p5",
-     "text": "Clause 8 restricts the use of funds. The money must be spent in line with the agreed business plan, with at least £4.5 million going to manufacturing and £3 million to engineering hires. Clause 11 sets the target completion date of 26 February 2027 and lets either side withdraw if completion has not happened by 30 April 2027."
+     "text": "Clause 8 restricts the use of funds. The money must be spent in line with the agreed business plan, with at least £4.5 million going to manufacturing and £3 million to engineering hires. Clause 11 sets the target completion date of 26 February 2027 and lets either side withdraw if completion has not happened by 30 April 2027. Related file: HR-LLP_CORP-1127_Term-Sheet_v1.docx."
     }
    ]
   },
@@ -408,12 +432,14 @@
    "group": "corp",
    "matter": "CORP-1127",
    "date": "2026-10-28",
-   "author": "Imogen Thackeray",
+   "author": "Eleanor Hartwell",
+   "filename": "HR-LLP_CORP-1127_Term-Sheet_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Project Juniper. This is the signed term sheet for the Series B investment in Fennimore Robotics Ltd, dated 28 October 2026. Our client is the company. The lead investor is Ashgrove Ventures LLP. Except for the confidentiality and exclusivity paragraphs, the term sheet is not legally binding."
+     "text": "Hartwell & Rowe LLP | Corporate | CORP-1127 | HR-LLP_CORP-1127_Term-Sheet_v1.docx Project Juniper. This is the signed term sheet for the Series B investment in Fennimore Robotics Ltd, dated 28 October 2026. Our client is the company. The lead investor is Ashgrove Ventures LLP. Except for the confidentiality and exclusivity paragraphs, the term sheet is not legally binding."
     },
     {
      "id": "p2",
@@ -429,7 +455,7 @@
     },
     {
      "id": "p5",
-     "text": "Founders. Each founder's shares will vest again over 4 years with a 1 year cliff, with 25 per cent treated as vested at completion. Founders will give non-compete covenants for 12 months after leaving. Exclusivity runs for 60 days from the date of the term sheet, ending on 27 December 2026."
+     "text": "Founders. Each founder's shares will vest again over 4 years with a 1 year cliff, with 25 per cent treated as vested at completion. Founders will give non-compete covenants for 12 months after leaving. Exclusivity runs for 60 days from the date of the term sheet, ending on 27 December 2026. Related file: HR-LLP_CORP-1127_Subscription-Agreement_draft2.docx."
     }
    ]
   },
@@ -441,11 +467,13 @@
    "matter": "CORP-1139",
    "date": "2026-12-02",
    "author": "Dorothea Marlowe",
+   "filename": "HR-LLP_CORP-1139_Email-Client-Dividend_2026-12-02.msg",
+   "version": "sent 2026-12-02",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. From: Dorothea Marlowe, Finance Director, Marlowe Tea Company Ltd To: Saskia Villiers, Associate, Hartwell & Rowe LLP Date: 2 December 2026 Subject: Interim dividend and Ansel's objection Dear Saskia, I need a quick steer before our board meeting on 10 December 2026. Ansel has objected to the interim dividend and I want to be sure of our ground."
+     "text": "From: Dorothea Marlowe, Finance Director, Marlowe Tea Company Ltd To: Saskia Villiers, Associate, Hartwell & Rowe LLP Date: 2 December 2026 Subject: Interim dividend and Ansel's objection Dear Saskia, I need a quick steer before our board meeting on 10 December 2026. Ansel has objected to the interim dividend and I want to be sure of our ground."
     },
     {
      "id": "p2",
@@ -469,11 +497,13 @@
    "matter": "CORP-1139",
    "date": "2026-11-12",
    "author": "Saskia Villiers",
+   "filename": "HR-LLP_CORP-1139_Matter-Note_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Marlowe Tea Company Ltd. Note of a meeting with Clement Marlowe and Dorothea Marlowe at the firm's offices on 12 November 2026. Imogen Thackeray and Saskia Villiers attended. The purpose was to discuss what should happen to Clement's 45 per cent shareholding when he retires as chairman on 30 June 2027."
+     "text": "Hartwell & Rowe LLP | Corporate | CORP-1139 | HR-LLP_CORP-1139_Matter-Note_v1.docx Marlowe Tea Company Ltd. Note of a meeting with Clement Marlowe and Dorothea Marlowe at the firm's offices on 12 November 2026. Eleanor Hartwell and Saskia Villiers attended. The purpose was to discuss what should happen to Clement's 45 per cent shareholding when he retires as chairman on 30 June 2027."
     },
     {
      "id": "p2",
@@ -489,7 +519,7 @@
     },
     {
      "id": "p5",
-     "text": "Next steps. Saskia Villiers will send a draft deed of variation by 26 November 2026. The client will ask its accountants for a formal valuation by 15 January 2027. A family meeting to approve the plan is pencilled in for 9 February 2027. Ansel Marlowe has not yet been told."
+     "text": "Next steps. Saskia Villiers will send a draft deed of variation by 26 November 2026. The client will ask its accountants for a formal valuation by 15 January 2027. A family meeting to approve the plan is pencilled in for 9 February 2027. Ansel Marlowe has not yet been told. Related file: HR-LLP_CORP-1139_Shareholders-Agreement_executed.docx."
     }
    ]
   },
@@ -501,11 +531,13 @@
    "matter": "CORP-1139",
    "date": "2026-09-18",
    "author": "Saskia Villiers",
+   "filename": "HR-LLP_CORP-1139_Shareholders-Agreement_executed.docx",
+   "version": "executed",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Marlowe Tea Company Ltd. This is the execution version of the shareholders' agreement signed on 18 September 2026 by the three family shareholders. Clement Marlowe holds 45 per cent of the shares, Dorothea Marlowe holds 35 per cent and Ansel Marlowe holds 20 per cent. The firm acted for the company."
+     "text": "Hartwell & Rowe LLP | Corporate | CORP-1139 | HR-LLP_CORP-1139_Shareholders-Agreement_executed.docx Marlowe Tea Company Ltd. This is the execution version of the shareholders' agreement signed on 18 September 2026 by the three family shareholders. Clement Marlowe holds 45 per cent of the shares, Dorothea Marlowe holds 35 per cent and Ansel Marlowe holds 20 per cent. The firm acted for the company."
     },
     {
      "id": "p2",
@@ -521,7 +553,7 @@
     },
     {
      "id": "p5",
-     "text": "Clause 9 contains drag along and tag along rights. Shareholders holding 70 per cent or more may require the others to join a sale of the whole company on the same terms. Clause 12 deals with deadlock. If a reserved matter is blocked twice, the shareholders must attend mediation within 28 days before taking any other step."
+     "text": "Clause 9 contains drag along and tag along rights. Shareholders holding 70 per cent or more may require the others to join a sale of the whole company on the same terms. Clause 12 deals with deadlock. If a reserved matter is blocked twice, the shareholders must attend mediation within 28 days before taking any other step. Related file: HR-LLP_CORP-1139_Matter-Note_v1.docx."
     }
    ]
   },
@@ -533,11 +565,13 @@
    "matter": "CORP-1152",
    "date": "2026-11-18",
    "author": "Lorcan Pettifer",
+   "filename": "HR-LLP_CORP-1152_Asset-Purchase-Agreement_draft2.docx",
+   "version": "draft 2",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Project Heron. This is draft 2 of the agreement under which our client, Osprey Quay Marine Ltd, will buy the business and assets of Saltmarsh Boatyard from Gannet Rock Boatbuilders Ltd. It was sent to the seller's solicitors on 18 November 2026. The buyer is not buying the seller company itself."
+     "text": "Hartwell & Rowe LLP | Corporate | CORP-1152 | HR-LLP_CORP-1152_Asset-Purchase-Agreement_draft2.docx Project Heron. This is draft 2 of the agreement under which our client, Osprey Quay Marine Ltd, will buy the business and assets of Saltmarsh Boatyard from Gannet Rock Boatbuilders Ltd. It was sent to the seller's solicitors on 18 November 2026. The buyer is not buying the seller company itself."
     },
     {
      "id": "p2",
@@ -553,7 +587,7 @@
     },
     {
      "id": "p5",
-     "text": "Clause 9 deals with unfinished customer contracts. The buyer will complete the 7 refit contracts in progress and keep the stage payments that fall due after completion. Clause 14 sets the target completion date of 12 February 2027. The seller's director, Barnaby Gannet, will give a personal non-compete covenant for 2 years within 50 miles of the yard."
+     "text": "Clause 9 deals with unfinished customer contracts. The buyer will complete the 7 refit contracts in progress and keep the stage payments that fall due after completion. Clause 14 sets the target completion date of 12 February 2027. The seller's director, Barnaby Gannet, will give a personal non-compete covenant for 2 years within 50 miles of the yard. Related file: HR-LLP_CORP-1152_Matter-Note_v1.docx."
     }
    ]
   },
@@ -565,11 +599,13 @@
    "matter": "CORP-1152",
    "date": "2026-11-10",
    "author": "Lorcan Pettifer",
+   "filename": "HR-LLP_CORP-1152_Matter-Note_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Project Heron. Note of the site visit to Saltmarsh Boatyard on 10 November 2026 and of the review of the title documents. Lorcan Pettifer attended with the client's managing director, Fenella Osprey, and the client's surveyor. The seller's director, Barnaby Gannet, showed the party round."
+     "text": "Hartwell & Rowe LLP | Corporate | CORP-1152 | HR-LLP_CORP-1152_Matter-Note_v1.docx Project Heron. Note of the site visit to Saltmarsh Boatyard on 10 November 2026 and of the review of the title documents. Lorcan Pettifer attended with the client's managing director, Fenella Osprey, and the client's surveyor. The seller's director, Barnaby Gannet, showed the party round."
     },
     {
      "id": "p2",
@@ -585,7 +621,7 @@
     },
     {
      "id": "p5",
-     "text": "Seller's position. Barnaby Gannet told us openly that the seller company is under pressure from its bank and needs to complete by the middle of February 2027. This strengthens the client's hand on price, but it also means the client should not rely on the seller being able to pay claims after the retention period ends."
+     "text": "Seller's position. Barnaby Gannet told us openly that the seller company is under pressure from its bank and needs to complete by the middle of February 2027. This strengthens the client's hand on price, but it also means the client should not rely on the seller being able to pay claims after the retention period ends. Related file: HR-LLP_CORP-1152_Memo-Employee-Transfer_v1.docx."
     }
    ]
   },
@@ -597,11 +633,13 @@
    "matter": "CORP-1152",
    "date": "2026-11-21",
    "author": "Saskia Villiers",
+   "filename": "HR-LLP_CORP-1152_Memo-Employee-Transfer_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Project Heron. This memo advises Osprey Quay Marine Ltd on what happens to the staff of Saltmarsh Boatyard when it buys the business. It was prepared with input from the Employment group. In short, the employees transfer to the client automatically on their existing terms."
+     "text": "Hartwell & Rowe LLP | Corporate | CORP-1152 | HR-LLP_CORP-1152_Memo-Employee-Transfer_v1.docx Project Heron. This memo advises Osprey Quay Marine Ltd on what happens to the staff of Saltmarsh Boatyard when it buys the business. It was prepared with input from the Employment group. In short, the employees transfer to the client automatically on their existing terms."
     },
     {
      "id": "p2",
@@ -617,7 +655,7 @@
     },
     {
      "id": "p5",
-     "text": "Risk and protection. A failure to inform and consult can lead to an award of up to 13 weeks' pay per affected employee, for which buyer and seller are jointly liable. On the figures supplied, the maximum exposure is about £195,000. Clause 10 of the draft agreement contains an indemnity from the seller for its own failures."
+     "text": "Risk and protection. A failure to inform and consult can lead to an award of up to 13 weeks' pay per affected employee, for which buyer and seller are jointly liable. On the figures supplied, the maximum exposure is about £195,000. Clause 10 of the draft agreement contains an indemnity from the seller for its own failures. Related file: HR-LLP_CORP-1152_Asset-Purchase-Agreement_draft2.docx."
     }
    ]
   },
@@ -630,11 +668,13 @@
    "class": "billing",
    "date": "2026-11-30",
    "author": "Marguerite Elsworth",
+   "filename": "HR-LLP_EMP-3307_Billing-Note_v1.xlsx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Baskerville v Wren & Pike Bakeries Ltd. This billing note records the fee estimate and position at 30 November 2026. It is restricted to partners and finance. The client is billed at hourly rates each month. The client has legal expenses insurance with an excess of £5,000, which the insurer has confirmed in writing."
+     "text": "Hartwell & Rowe LLP | Employment | EMP-3307 | HR-LLP_EMP-3307_Billing-Note_v1.xlsx Baskerville v Wren & Pike Bakeries Ltd. This billing note records the fee estimate and position at 30 November 2026. It is restricted to partners and finance. The client is billed at hourly rates each month. The client has legal expenses insurance with an excess of £5,000, which the insurer has confirmed in writing."
     },
     {
      "id": "p2",
@@ -646,7 +686,7 @@
     },
     {
      "id": "p4",
-     "text": "Insurer reporting. The insurer, Tamarisk Legal Protection, requires a report on prospects whenever they change and before any offer above £25,000 is made. Marguerite Elsworth will report after the witness interviews. The insurer will not pay for the whistleblowing claim if prospects for the respondent fall below 51 per cent."
+     "text": "Insurer reporting. The insurer, Tamarisk Legal Protection, requires a report on prospects whenever they change and before any offer above £25,000 is made. Marguerite Elsworth will report after the witness interviews. The insurer will not pay for the whistleblowing claim if prospects for the respondent fall below 51 per cent. Related file: HR-LLP_EMP-3307_Matter-Note_v1.docx."
     }
    ]
   },
@@ -657,12 +697,14 @@
    "group": "emp",
    "matter": "EMP-3307",
    "date": "2026-12-03",
-   "author": "Tilly Ashdown",
+   "author": "Priya Desai",
+   "filename": "HR-LLP_EMP-3307_Bundle-Index_v1.pdf",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Baskerville v Wren & Pike Bakeries Ltd, demo reference ET-DEMO-3307. This is the draft index to the bundle for the preliminary hearing on 21 January 2027. The tribunal's order requires the respondent to prepare the bundle and send it to the claimant and the tribunal by 14 January 2027. It runs to 212 pages."
+     "text": "Hartwell & Rowe LLP | Employment | EMP-3307 | HR-LLP_EMP-3307_Bundle-Index_v1.pdf Baskerville v Wren & Pike Bakeries Ltd, file reference HR-EMP-3307. This is the draft index to the bundle for the preliminary hearing on 21 January 2027. The tribunal's order requires the respondent to prepare the bundle and send it to the claimant and the tribunal by 14 January 2027. It runs to 212 pages."
     },
     {
      "id": "p2",
@@ -678,7 +720,7 @@
     },
     {
      "id": "p5",
-     "text": "Section 4, dismissal and appeal, pages 165 to 212. The invitation to the disciplinary hearing dated 12 August 2026. Notes of the disciplinary hearing on 13 August 2026. The dismissal letter dated 14 August 2026. The appeal letter, notes of the appeal hearing on 9 September 2026 and the appeal outcome letter dated 16 September 2026."
+     "text": "Section 4, dismissal and appeal, pages 165 to 212. The invitation to the disciplinary hearing dated 12 August 2026. Notes of the disciplinary hearing on 13 August 2026. The dismissal letter dated 14 August 2026. The appeal letter, notes of the appeal hearing on 9 September 2026 and the appeal outcome letter dated 16 September 2026. Related file: HR-LLP_EMP-3307_Matter-Note_v1.docx."
     }
    ]
   },
@@ -690,11 +732,13 @@
    "matter": "EMP-3307",
    "date": "2026-11-26",
    "author": "Jonty Breakspear",
+   "filename": "HR-LLP_EMP-3307_Email-Claimant-Representative_2026-11-26.msg",
+   "version": "sent 2026-11-26",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. From: Jonty Breakspear, Associate, Hartwell & Rowe LLP To: Ignatius Fell, Fell & Marrow Employment Advisers Date: 26 November 2026 Subject: Baskerville v Wren & Pike Bakeries Ltd, without prejudice offer Dear Mr Fell, we act for the respondent. This email is written without prejudice and is copied to the conciliator. Our client denies the claims in full, but it is willing to make an offer to bring matters to an end."
+     "text": "From: Jonty Breakspear, Associate, Hartwell & Rowe LLP To: Ignatius Fell, Fell & Marrow Employment Advisers Date: 26 November 2026 Subject: Baskerville v Wren & Pike Bakeries Ltd, without prejudice offer Dear Mr Fell, we act for the respondent. This email is written without prejudice and is copied to the conciliator. Our client denies the claims in full, but it is willing to make an offer to bring matters to an end."
     },
     {
      "id": "p2",
@@ -718,11 +762,13 @@
    "matter": "EMP-3307",
    "date": "2026-11-25",
    "author": "Phoebe Wrenfield",
+   "filename": "HR-LLP_EMP-3307_Email-Client-Instructions_2026-11-25.msg",
+   "version": "sent 2026-11-25",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. From: Phoebe Wrenfield, HR Director, Wren & Pike Bakeries Ltd To: Marguerite Elsworth and Jonty Breakspear, Hartwell & Rowe LLP Date: 25 November 2026 Subject: Baskerville claim, our instructions Dear Marguerite and Jonty, I have now spoken to our managing director and to Marcus Pike about the conciliator's question. These are our instructions on settlement and on the response."
+     "text": "From: Phoebe Wrenfield, HR Director, Wren & Pike Bakeries Ltd To: Marguerite Elsworth and Jonty Breakspear, Hartwell & Rowe LLP Date: 25 November 2026 Subject: Baskerville claim, our instructions Dear Marguerite and Jonty, I have now spoken to our managing director and to Gregory Pike about the conciliator's question. These are our instructions on settlement and on the response."
     },
     {
      "id": "p2",
@@ -730,7 +776,7 @@
     },
     {
      "id": "p3",
-     "text": "The whistleblowing point. Marcus is clear that he did not know about the email of 2 July 2026 when he took the decision to dismiss. The email went to our technical manager, Lavinia Hobbs, and was not passed on until after the appeal. Lavinia will confirm this. We investigated the supplier and changed it on 12 October 2026."
+     "text": "The whistleblowing point. Gregory is clear that he did not know about the email of 2 July 2026 when he took the decision to dismiss. The email went to our technical manager, Lavinia Hobbs, and was not passed on until after the appeal. Lavinia will confirm this. We investigated the supplier and changed it on 12 October 2026."
     },
     {
      "id": "p4",
@@ -738,7 +784,7 @@
     },
     {
      "id": "p5",
-     "text": "Documents. I will send the investigation report, the 14 temperature logs in question, the vehicle tracking records for his company car and the notes of both hearings by 27 November 2026. Please tell me if Tilly needs anything else for the chronology. Kind regards, Phoebe."
+     "text": "Documents. I will send the investigation report, the 14 temperature logs in question, the vehicle tracking records for his company car and the notes of both hearings by 27 November 2026. Please tell me if Priya needs anything else for the chronology. Kind regards, Phoebe."
     }
    ]
   },
@@ -749,12 +795,14 @@
    "group": "emp",
    "matter": "EMP-3307",
    "date": "2026-12-04",
-   "author": "Tilly Ashdown",
+   "author": "Priya Desai",
+   "filename": "HR-LLP_EMP-3307_Hearing-Checklist_v3.pdf",
+   "version": "v3",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Baskerville v Wren & Pike Bakeries Ltd. This checklist covers the preparation for the preliminary hearing by video on 21 January 2027 at 10am. Tilly Ashdown keeps the list and Jonty Breakspear reviews it every Friday. Each step shows its deadline. Tell Marguerite Elsworth at once if any deadline is at risk."
+     "text": "Hartwell & Rowe LLP | Employment | EMP-3307 | HR-LLP_EMP-3307_Hearing-Checklist_v3.pdf Baskerville v Wren & Pike Bakeries Ltd. This checklist covers the preparation for the preliminary hearing by video on 21 January 2027 at 10am. Priya Desai keeps the list and Jonty Breakspear reviews it every Friday. Each step shows its deadline. Tell Marguerite Elsworth at once if any deadline is at risk."
     },
     {
      "id": "p2",
@@ -766,11 +814,11 @@
     },
     {
      "id": "p4",
-     "text": "Witnesses. The respondent expects to call 4 witnesses: Marcus Pike, Delphine Ostler, Rupert Callow and Lavinia Hobbs. Check their availability for the week of 13 September 2027 before the hearing and note any dates to avoid. The claimant is expected to give evidence and call one former colleague."
+     "text": "Witnesses. The respondent expects to call 4 witnesses: Gregory Pike, Delphine Ostler, Rupert Callow and Lavinia Hobbs. Check their availability for the week of 13 September 2027 before the hearing and note any dates to avoid. The claimant is expected to give evidence and call one former colleague."
     },
     {
      "id": "p5",
-     "text": "Practical points. Test the video link the day before. Counsel is not instructed for this hearing and Jonty Breakspear will appear. Tilly Ashdown will attend to take a note and will send a summary of the orders to the client within 24 hours of the hearing."
+     "text": "Practical points. Test the video link the day before. Counsel is not instructed for this hearing and Jonty Breakspear will appear. Priya Desai will attend to take a note and will send a summary of the orders to the client within 24 hours of the hearing. Related file: HR-LLP_EMP-3307_Matter-Note_v1.docx."
     }
    ]
   },
@@ -782,11 +830,13 @@
    "matter": "EMP-3307",
    "date": "2026-11-18",
    "author": "Jonty Breakspear",
+   "filename": "HR-LLP_EMP-3307_Matter-Note_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Baskerville v Wren & Pike Bakeries Ltd. This note records the position at 18 November 2026. We act for the respondent employer, Wren & Pike Bakeries Ltd. Marguerite Elsworth is the matter partner, Jonty Breakspear has conduct and Tilly Ashdown assists as trainee. The demo tribunal reference is ET-DEMO-3307, which is not a real case number."
+     "text": "Hartwell & Rowe LLP | Employment | EMP-3307 | HR-LLP_EMP-3307_Matter-Note_v1.docx Baskerville v Wren & Pike Bakeries Ltd. This note records the position at 18 November 2026. We act for the respondent employer, Wren & Pike Bakeries Ltd. Marguerite Elsworth is the matter partner, Jonty Breakspear has conduct and Priya Desai assists as trainee. The firm's file reference is HR-EMP-3307."
     },
     {
      "id": "p2",
@@ -802,11 +852,11 @@
     },
     {
      "id": "p5",
-     "text": "Internal process. The dismissing officer was Marcus Pike, operations director. The appeal was heard on 9 September 2026 by Delphine Ostler, a non-executive director, who upheld the dismissal. The HR director, Phoebe Wrenfield, advised throughout and will be the client's main contact."
+     "text": "Internal process. The dismissing officer was Gregory Pike, operations director. The appeal was heard on 9 September 2026 by Delphine Ostler, a non-executive director, who upheld the dismissal. The HR director, Phoebe Wrenfield, advised throughout and will be the client's main contact."
     },
     {
      "id": "p6",
-     "text": "Next steps. Tilly Ashdown will prepare a chronology and a first draft of the grounds of resistance by 27 November 2026. Jonty Breakspear will take statements from Marcus Pike and Delphine Ostler in the week of 30 November 2026. Conciliation remains open and the conciliator has asked whether the client will make an offer."
+     "text": "Next steps. Priya Desai will prepare a chronology and a first draft of the grounds of resistance by 27 November 2026. Jonty Breakspear will take statements from Gregory Pike and Delphine Ostler in the week of 30 November 2026. Conciliation remains open and the conciliator has asked whether the client will make an offer. Related file: HR-LLP_EMP-3307_Settlement-Draft_v1.docx."
     }
    ]
   },
@@ -818,11 +868,13 @@
    "matter": "EMP-3307",
    "date": "2026-11-24",
    "author": "Marguerite Elsworth",
+   "filename": "HR-LLP_EMP-3307_Memo-Merits_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Baskerville v Wren & Pike Bakeries Ltd. This memo gives our first assessment of the claims for the client's HR director. It is based on the claim form, the investigation report and the notes of the disciplinary and appeal hearings. It will be updated once witness statements have been taken."
+     "text": "Hartwell & Rowe LLP | Employment | EMP-3307 | HR-LLP_EMP-3307_Memo-Merits_v1.docx Baskerville v Wren & Pike Bakeries Ltd. This memo gives our first assessment of the claims for the client's HR director. It is based on the claim form, the investigation report and the notes of the disciplinary and appeal hearings. It will be updated once witness statements have been taken."
     },
     {
      "id": "p2",
@@ -834,7 +886,7 @@
     },
     {
      "id": "p4",
-     "text": "Whistleblowing. This is the claim that carries the real risk, because compensation is not capped. The email of 2 July 2026 is likely to count as a protected disclosure. The question is whether it was the reason for dismissal. If Marcus Pike did not know of it, the claim should fail. We put the claimant's chance at 25 per cent."
+     "text": "Whistleblowing. This is the claim that carries the real risk, because compensation is not capped. The email of 2 July 2026 is likely to count as a protected disclosure. The question is whether it was the reason for dismissal. If Gregory Pike did not know of it, the claim should fail. We put the claimant's chance at 25 per cent."
     },
     {
      "id": "p5",
@@ -842,7 +894,7 @@
     },
     {
      "id": "p6",
-     "text": "Recommendation. A settlement of up to £30,000 would be a sound commercial outcome. We recommend opening at £18,500 through conciliation and filing a full response in the meantime so that the claimant can see the strength of the tracking evidence."
+     "text": "Recommendation. A settlement of up to £30,000 would be a sound commercial outcome. We recommend opening at £18,500 through conciliation and filing a full response in the meantime so that the claimant can see the strength of the tracking evidence. Related file: HR-LLP_EMP-3307_Settlement-Draft_v1.docx."
     }
    ]
   },
@@ -854,11 +906,13 @@
    "matter": "EMP-3307",
    "date": "2026-12-02",
    "author": "Jonty Breakspear",
+   "filename": "HR-LLP_EMP-3307_Settlement-Draft_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Baskerville v Wren & Pike Bakeries Ltd. This is a draft of the settlement terms to be recorded through the conciliation service if agreement is reached. It was prepared on 2 December 2026 after the claimant's representative made a counter-proposal. The sum shown is the figure we are instructed to offer next and is not yet agreed."
+     "text": "Hartwell & Rowe LLP | Employment | EMP-3307 | HR-LLP_EMP-3307_Settlement-Draft_v1.docx Baskerville v Wren & Pike Bakeries Ltd. This is a draft of the settlement terms to be recorded through the conciliation service if agreement is reached. It was prepared on 2 December 2026 after the claimant's representative made a counter-proposal. The sum shown is the figure we are instructed to offer next and is not yet agreed."
     },
     {
      "id": "p2",
@@ -878,7 +932,7 @@
     },
     {
      "id": "p6",
-     "text": "Clause 7 deals with the claim. The claimant will write to the tribunal within 7 days of the agreement to withdraw the claim, and agrees that it may be dismissed on withdrawal. Each party bears its own legal costs and no order for costs will be sought."
+     "text": "Clause 7 deals with the claim. The claimant will write to the tribunal within 7 days of the agreement to withdraw the claim, and agrees that it may be dismissed on withdrawal. Each party bears its own legal costs and no order for costs will be sought. Related file: HR-LLP_EMP-3307_Matter-Note_v1.docx."
     }
    ]
   },
@@ -890,11 +944,13 @@
    "matter": "EMP-3312",
    "date": "2026-12-02",
    "author": "Lucian Farraday",
+   "filename": "HR-LLP_EMP-3312_Email-Client-Volunteers_2026-12-02.msg",
+   "version": "sent 2026-12-02",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. From: Lucian Farraday, Head of People, Stannard Clinics Ltd To: Jonty Breakspear, Associate, Hartwell & Rowe LLP Date: 2 December 2026 Subject: Voluntary redundancy and the election Dear Jonty, two questions have come up as I prepare for the announcement in January. I would be grateful for your view by 9 December 2026, when you send the draft documents."
+     "text": "From: Lucian Farraday, Head of People, Stannard Clinics Ltd To: Jonty Breakspear, Associate, Hartwell & Rowe LLP Date: 2 December 2026 Subject: Voluntary redundancy and the election Dear Jonty, two questions have come up as I prepare for the announcement in January. I would be grateful for your view by 9 December 2026, when you send the draft documents."
     },
     {
      "id": "p2",
@@ -918,11 +974,13 @@
    "matter": "EMP-3312",
    "date": "2026-11-23",
    "author": "Jonty Breakspear",
+   "filename": "HR-LLP_EMP-3312_Matter-Note_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Stannard Clinics Ltd. Note of a planning call on 23 November 2026 with the client's chief executive, Dr Octavia Stannard, and its head of people, Lucian Farraday. Marguerite Elsworth and Jonty Breakspear attended for the firm. The call covered the business case, the pool and the documents the client needs."
+     "text": "Hartwell & Rowe LLP | Employment | EMP-3312 | HR-LLP_EMP-3312_Matter-Note_v1.docx Stannard Clinics Ltd. Note of a planning call on 23 November 2026 with the client's chief executive, Dr Octavia Stannard, and its head of people, Lucian Farraday. Marguerite Elsworth and Jonty Breakspear attended for the firm. The call covered the business case, the pool and the documents the client needs."
     },
     {
      "id": "p2",
@@ -938,7 +996,7 @@
     },
     {
      "id": "p5",
-     "text": "Alternatives. The client must consider ways to avoid redundancies. Lucian Farraday will ask for volunteers and will list all vacancies. There are currently 7 vacancies in the group, including 4 healthcare assistant roles that some administrative staff could fill after training."
+     "text": "Alternatives. The client must consider ways to avoid redundancies. Lucian Farraday will ask for volunteers and will list all vacancies. There are currently 7 vacancies in the group, including 4 healthcare assistant roles that some administrative staff could fill after training. Related file: HR-LLP_EMP-3312_Memo-Consultation-Timeline_v1.docx."
     }
    ]
   },
@@ -950,11 +1008,13 @@
    "matter": "EMP-3312",
    "date": "2026-11-30",
    "author": "Marguerite Elsworth",
+   "filename": "HR-LLP_EMP-3312_Memo-Consultation-Timeline_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Stannard Clinics Ltd. This memo sets out the timetable for the proposed redundancies at the client's two outpatient clinics. The client proposes to remove 34 roles out of a workforce of 310. The two clinics share one management team and one staff rota, so they count as one establishment. Because 20 or more redundancies are proposed at one establishment within 90 days, collective consultation duties apply."
+     "text": "Hartwell & Rowe LLP | Employment | EMP-3312 | HR-LLP_EMP-3312_Memo-Consultation-Timeline_v1.docx Stannard Clinics Ltd. This memo sets out the timetable for the proposed redundancies at the client's two outpatient clinics. The client proposes to remove 34 roles out of a workforce of 310. The two clinics share one management team and one staff rota, so they count as one establishment. Because 20 or more redundancies are proposed at one establishment within 90 days, collective consultation duties apply."
     },
     {
      "id": "p2",
@@ -974,7 +1034,7 @@
     },
     {
      "id": "p6",
-     "text": "Risk. If the client fails to consult properly, a tribunal can make a protective award of up to 90 days' gross pay for each affected employee. On an average salary of £24,500, the maximum exposure across 34 employees is about £205,000."
+     "text": "Risk. If the client fails to consult properly, a tribunal can make a protective award of up to 90 days' gross pay for each affected employee. On an average salary of £24,500, the maximum exposure across 34 employees is about £205,000. Related file: HR-LLP_EMP-3312_Matter-Note_v1.docx."
     }
    ]
   },
@@ -986,11 +1046,13 @@
    "matter": "EMP-3320",
    "date": "2026-11-19",
    "author": "Jonty Breakspear",
+   "filename": "HR-LLP_EMP-3320_Employment-Contract_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Oakhollow Software Ltd. This document sets out the key terms of the service agreement dated 17 April 2023 between our client, Oakhollow Software Ltd, and its chief technology officer, Lysander Crowhurst. The extract was prepared after Mr Crowhurst resigned to join a competitor. Clause numbers follow the signed agreement."
+     "text": "Hartwell & Rowe LLP | Employment | EMP-3320 | HR-LLP_EMP-3320_Employment-Contract_v1.docx Oakhollow Software Ltd. This document sets out the key terms of the service agreement dated 17 April 2023 between our client, Oakhollow Software Ltd, and its chief technology officer, Lysander Crowhurst. The extract was prepared after Mr Crowhurst resigned to join a competitor. Clause numbers follow the signed agreement."
     },
     {
      "id": "p2",
@@ -1006,7 +1068,7 @@
     },
     {
      "id": "p5",
-     "text": "Clause 14 contains the restrictions after employment. Under clause 14.1 he must not work for a competing business in the United Kingdom for 12 months. Under clause 14.2 he must not solicit customers or senior employees for 12 months. Clause 14.5 reduces each period by any time spent on garden leave."
+     "text": "Clause 14 contains the restrictions after employment. Under clause 14.1 he must not work for a competing business in the United Kingdom for 12 months. Under clause 14.2 he must not solicit customers or senior employees for 12 months. Clause 14.5 reduces each period by any time spent on garden leave. Related file: HR-LLP_EMP-3320_Matter-Note_v1.docx."
     }
    ]
   },
@@ -1018,11 +1080,13 @@
    "matter": "EMP-3320",
    "date": "2026-11-20",
    "author": "Marguerite Elsworth",
+   "filename": "HR-LLP_EMP-3320_Matter-Note_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Oakhollow Software Ltd. Note of advice given on 20 November 2026 to the client's chief executive, Cordelia Oakhollow. The chief technology officer, Lysander Crowhurst, resigned on 17 November 2026 and has said he will join Brightmere Labs Ltd, a direct competitor, as soon as he is free to do so."
+     "text": "Hartwell & Rowe LLP | Employment | EMP-3320 | HR-LLP_EMP-3320_Matter-Note_v1.docx Oakhollow Software Ltd. Note of advice given on 20 November 2026 to the client's chief executive, Cordelia Oakhollow. The chief technology officer, Lysander Crowhurst, resigned on 17 November 2026 and has said he will join Brightmere Labs Ltd, a direct competitor, as soon as he is free to do so."
     },
     {
      "id": "p2",
@@ -1038,7 +1102,7 @@
     },
     {
      "id": "p5",
-     "text": "Actions. We will send a letter to Mr Crowhurst by 24 November 2026 reminding him of his duties and asking for undertakings within 7 days. We will send a separate letter to Brightmere Labs Ltd putting it on notice of the restrictions. If undertakings are refused, we will advise on an application for an injunction."
+     "text": "Actions. We will send a letter to Mr Crowhurst by 24 November 2026 reminding him of his duties and asking for undertakings within 7 days. We will send a separate letter to Brightmere Labs Ltd putting it on notice of the restrictions. If undertakings are refused, we will advise on an application for an injunction. Related file: HR-LLP_EMP-3320_Employment-Contract_v1.docx."
     }
    ]
   },
@@ -1050,11 +1114,13 @@
    "matter": "EMP-3331",
    "date": "2026-11-13",
    "author": "Marguerite Elsworth",
+   "filename": "HR-LLP_EMP-3331_Email-Client-Scope_2026-11-13.msg",
+   "version": "sent 2026-11-13",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. From: Marguerite Elsworth, Partner, Hartwell & Rowe LLP To: Rosamund Bellweather, Chair of Trustees, Bellweather Academy Trust Date: 13 November 2026 Subject: Independent investigation, scope and fee Dear Rosamund, thank you for your time this morning. I am writing to confirm what we agreed about the investigation into the grievance raised by Employee A, so that you can share it with the other trustees."
+     "text": "From: Marguerite Elsworth, Partner, Hartwell & Rowe LLP To: Rosamund Bellweather, Chair of Trustees, Bellweather Academy Trust Date: 13 November 2026 Subject: Independent investigation, scope and fee Dear Rosamund, thank you for your time this morning. I am writing to confirm what we agreed about the investigation into the grievance raised by Employee A, so that you can share it with the other trustees."
     },
     {
      "id": "p2",
@@ -1078,11 +1144,13 @@
    "matter": "EMP-3331",
    "date": "2026-11-16",
    "author": "Marguerite Elsworth",
+   "filename": "HR-LLP_EMP-3331_Investigation-Note_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Bellweather Academy Trust. This note sets out the plan for an independent investigation that the trust has asked the firm to carry out. A teacher, referred to here as Employee A, raised a grievance on 2 November 2026 alleging that the trust's bursar, Leander Froggatt, ignored repeated reports about fire door defects."
+     "text": "Hartwell & Rowe LLP | Employment | EMP-3331 | HR-LLP_EMP-3331_Investigation-Note_v1.docx Bellweather Academy Trust. This note sets out the plan for an independent investigation that the trust has asked the firm to carry out. A teacher, referred to here as Employee A, raised a grievance on 2 November 2026 alleging that the trust's bursar, Leander Froggatt, ignored repeated reports about fire door defects."
     },
     {
      "id": "p2",
@@ -1109,11 +1177,13 @@
    "group": "firm",
    "date": "2026-10-05",
    "author": "Ottoline Rowe",
+   "filename": "HR-LLP_AI-Acceptable-Use-Policy_v2.pdf",
+   "version": "v2",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. This policy sets out how everyone at Hartwell & Rowe LLP may use artificial intelligence tools in client and firm work. It was approved by the partnership on 5 October 2026 and is owned by the Head of Risk, Ottoline Rowe. It will be reviewed by 1 September 2027, or sooner after an incident or a change in regulatory guidance."
+     "text": "Hartwell & Rowe LLP | Firm-wide | All staff | HR-LLP_AI-Acceptable-Use-Policy_v2.pdf This policy sets out how everyone at Hartwell & Rowe LLP may use artificial intelligence tools in client and firm work. It was approved by the partnership on 5 October 2026 and is owned by the Head of Risk, Ottoline Rowe. It will be reviewed by 1 September 2027, or sooner after an incident or a change in regulatory guidance."
     },
     {
      "id": "p2",
@@ -1137,7 +1207,7 @@
     },
     {
      "id": "p7",
-     "text": "Incidents and breaches. Report any suspected leak, wrong answer sent to a client, or attempt to make the assistant ignore its rules to the Head of Risk on the same day. Text inside a document that tells the assistant what to do is treated as content and never as an instruction. Breach of this policy may be dealt with under the disciplinary procedure."
+     "text": "Incidents and breaches. Report any suspected leak, wrong answer sent to a client, or attempt to make the assistant ignore its rules to the Head of Risk on the same day. Text inside a document that tells the assistant what to do is treated as content and never as an instruction. Breach of this policy may be dealt with under the disciplinary procedure. Related file: HR-LLP_HR-Policy_v4.pdf."
     }
    ]
   },
@@ -1149,11 +1219,13 @@
    "class": "billing",
    "date": "2026-09-22",
    "author": "Aurelia Stanmoor",
+   "filename": "HR-LLP_Billing-Rates-2026-27_v1.xlsx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. This note is restricted to partners and the finance team. It sets the standard hourly rates and billing rules of Hartwell & Rowe LLP for the financial year that starts on 1 October 2026. Rates were approved by the management board on 22 September 2026 and replace the rate card dated 1 October 2025."
+     "text": "Hartwell & Rowe LLP | Firm-wide | All staff | HR-LLP_Billing-Rates-2026-27_v1.xlsx This note is restricted to partners and the finance team. It sets the standard hourly rates and billing rules of Hartwell & Rowe LLP for the financial year that starts on 1 October 2026. Rates were approved by the management board on 22 September 2026 and replace the rate card dated 1 October 2025."
     },
     {
      "id": "p2",
@@ -1169,7 +1241,7 @@
     },
     {
      "id": "p5",
-     "text": "Disbursements and money on account. Counsel's fees, court fees and search fees are billed at cost. The firm asks for money on account of at least £2,000 on every new litigation matter and at least £5,000 before issuing proceedings. Finance must approve any disbursement above £10,000 that is not covered by money on account."
+     "text": "Disbursements and money on account. Counsel's fees, court fees and search fees are billed at cost. The firm asks for money on account of at least £2,000 on every new litigation matter and at least £5,000 before issuing proceedings. Finance must approve any disbursement above £10,000 that is not covered by money on account. Related file: HR-LLP_HR-Policy_v4.pdf."
     }
    ]
   },
@@ -1180,11 +1252,13 @@
    "group": "firm",
    "date": "2026-08-17",
    "author": "Ottoline Rowe",
+   "filename": "HR-LLP_Checklist-File-Opening_v4.pdf",
+   "version": "v4",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Use this checklist before any chargeable work starts on a new matter. It applies to every practice group. The fee earner who opens the file is responsible for completing it, and the matter partner signs it off. A file cannot be given a matter number until steps 1 to 4 are marked complete in the practice management system."
+     "text": "Hartwell & Rowe LLP | Firm-wide | All staff | HR-LLP_Checklist-File-Opening_v4.pdf Use this checklist before any chargeable work starts on a new matter. It applies to every practice group. The fee earner who opens the file is responsible for completing it, and the matter partner signs it off. A file cannot be given a matter number until steps 1 to 4 are marked complete in the practice management system."
     },
     {
      "id": "p2",
@@ -1204,7 +1278,7 @@
     },
     {
      "id": "p6",
-     "text": "Step 5, access and numbering. Matter numbers follow the pattern CORP-1xxx for Corporate, LIT-2xxx for Litigation and EMP-3xxx for Employment. Decide who needs access. If the matter is price sensitive or involves a listed company, request an information barrier using form EW-2 on the same day the file is opened."
+     "text": "Step 5, access and numbering. Matter numbers follow the pattern CORP-1xxx for Corporate, LIT-2xxx for Litigation and EMP-3xxx for Employment. Decide who needs access. If the matter is price sensitive or involves a listed company, request an information barrier using form EW-2 on the same day the file is opened. Related file: HR-LLP_HR-Policy_v4.pdf."
     }
    ]
   },
@@ -1215,11 +1289,13 @@
    "group": "firm",
    "date": "2026-11-23",
    "author": "Kasimir Dovedale",
+   "filename": "HR-LLP_Email-Printer-Supplier-Notice_2026-11-23.msg",
+   "version": "sent 2026-11-23",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. From: Kasimir Dovedale, Head of IT To: All staff, Hartwell & Rowe LLP Date: 23 November 2026 Subject: Forwarded notice from Quillon Print Services Ltd about the new printer lease Dear all, I am forwarding the notice below from our print supplier so that everyone knows what is changing on floors 2 to 4 early next year."
+     "text": "From: Kasimir Dovedale, Head of IT To: All staff, Hartwell & Rowe LLP Date: 23 November 2026 Subject: Forwarded notice from Quillon Print Services Ltd about the new printer lease Dear all, I am forwarding the notice below from our print supplier so that everyone knows what is changing on floors 2 to 4 early next year."
     },
     {
      "id": "p2",
@@ -1246,11 +1322,13 @@
    "group": "firm",
    "date": "2026-12-01",
    "author": "Beatrix Lindqvist",
+   "filename": "HR-LLP_Email-Training-Dates_2026-12-01.msg",
+   "version": "sent 2026-12-01",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. From: Beatrix Lindqvist, Head of People To: All staff, Hartwell & Rowe LLP Date: 1 December 2026 Subject: Mandatory training for the first quarter of 2027 Dear all, this message sets out the three pieces of mandatory training for the start of next year. Please put the dates in your diary today."
+     "text": "From: Beatrix Lindqvist, Head of People To: All staff, Hartwell & Rowe LLP Date: 1 December 2026 Subject: Mandatory training for the first quarter of 2027 Dear all, this message sets out the three pieces of mandatory training for the start of next year. Please put the dates in your diary today."
     },
     {
      "id": "p2",
@@ -1277,11 +1355,13 @@
    "group": "firm",
    "date": "2026-09-01",
    "author": "Beatrix Lindqvist",
+   "filename": "HR-LLP_HR-Policy_v4.pdf",
+   "version": "v4",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. This handbook applies to every partner, lawyer, trainee and member of business services staff at Hartwell & Rowe LLP. It replaces the handbook dated 1 September 2025. Questions go to the Head of People, Beatrix Lindqvist. The handbook is reviewed each year and the next review is due by 1 September 2027."
+     "text": "Hartwell & Rowe LLP | Firm-wide | All staff | HR-LLP_HR-Policy_v4.pdf This handbook applies to every partner, lawyer, trainee and member of business services staff at Hartwell & Rowe LLP. It replaces the handbook dated 1 September 2025. Questions go to the Head of People, Beatrix Lindqvist. The handbook is reviewed each year and the next review is due by 1 September 2027."
     },
     {
      "id": "p2",
@@ -1305,7 +1385,7 @@
     },
     {
      "id": "p7",
-     "text": "Expenses and study leave. Claim expenses within 30 days with a receipt for every item. The meal allowance when working after 8pm is capped at £35. Staff studying for a professional qualification receive 5 days of paid study leave per exam sitting. Gifts from clients worth more than £100 must be entered in the gifts register within 5 working days."
+     "text": "Expenses and study leave. Claim expenses within 30 days with a receipt for every item. The meal allowance when working after 8pm is capped at £35. Staff studying for a professional qualification receive 5 days of paid study leave per exam sitting. Gifts from clients worth more than £100 must be entered in the gifts register within 5 working days. Related file: HR-LLP_Precedent-NDA_v4.docx."
     }
    ]
   },
@@ -1316,11 +1396,13 @@
    "group": "firm",
    "date": "2026-07-13",
    "author": "Ottoline Rowe",
+   "filename": "HR-LLP_Memo-Document-Retention_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. This memo reminds all fee earners of the firm's rules on closing files and keeping documents. It follows the closed-file audit completed in June 2026, which found 212 matters that were finished but still open on the system. Practice group heads are asked to clear their lists by 30 September 2026."
+     "text": "Hartwell & Rowe LLP | Firm-wide | All staff | HR-LLP_Memo-Document-Retention_v1.docx This memo reminds all fee earners of the firm's rules on closing files and keeping documents. It follows the closed-file audit completed in June 2026, which found 212 matters that were finished but still open on the system. Practice group heads are asked to clear their lists by 30 September 2026."
     },
     {
      "id": "p2",
@@ -1336,7 +1418,7 @@
     },
     {
      "id": "p5",
-     "text": "Destruction and storage. Paper files are stored with Coldharbour Records Ltd and are recalled through the facilities desk, usually within 2 working days. No file is destroyed without written approval from the Head of Risk. The closed-file review takes place each January, and destruction is carried out by the archive supplier under a certificate."
+     "text": "Destruction and storage. Paper files are stored with Coldharbour Records Ltd and are recalled through the facilities desk, usually within 2 working days. No file is destroyed without written approval from the Head of Risk. The closed-file review takes place each January, and destruction is carried out by the archive supplier under a certificate. Related file: HR-LLP_Precedent-NDA_v4.docx."
     }
    ]
   },
@@ -1347,11 +1429,13 @@
    "group": "firm",
    "date": "2026-10-12",
    "author": "Ottoline Rowe",
+   "filename": "HR-LLP_Memo-Information-Barriers_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. This memo explains who can see what in the firm's document system and in the private AI assistant. It applies from 12 October 2026. The same rules are enforced in both systems, so a person who cannot open a document cannot receive an answer drawn from it either."
+     "text": "Hartwell & Rowe LLP | Firm-wide | All staff | HR-LLP_Memo-Information-Barriers_v1.docx This memo explains who can see what in the firm's document system and in the private AI assistant. It applies from 12 October 2026. The same rules are enforced in both systems, so a person who cannot open a document cannot receive an answer drawn from it either."
     },
     {
      "id": "p2",
@@ -1371,7 +1455,7 @@
     },
     {
      "id": "p6",
-     "text": "Reviews. The Head of Risk reviews access lists every quarter and after every seat rotation. Any attempt to obtain restricted information by asking a colleague, searching under another name or pressing the AI assistant to ignore its rules must be reported to the Head of Risk on the same day."
+     "text": "Reviews. The Head of Risk reviews access lists every quarter and after every seat rotation. Any attempt to obtain restricted information by asking a colleague, searching under another name or pressing the AI assistant to ignore its rules must be reported to the Head of Risk on the same day. Related file: HR-LLP_Precedent-NDA_v4.docx."
     }
    ]
   },
@@ -1382,11 +1466,13 @@
    "group": "firm",
    "date": "2026-09-07",
    "author": "Kasimir Dovedale",
+   "filename": "HR-LLP_Memo-Information-Security_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. This memo restates the information security rules that apply to everyone who uses the systems of Hartwell & Rowe LLP. It is issued by the Head of IT, Kasimir Dovedale, and takes effect on 7 September 2026. Please read it with the acceptable use of AI tools policy."
+     "text": "Hartwell & Rowe LLP | Firm-wide | All staff | HR-LLP_Memo-Information-Security_v1.docx This memo restates the information security rules that apply to everyone who uses the systems of Hartwell & Rowe LLP. It is issued by the Head of IT, Kasimir Dovedale, and takes effect on 7 September 2026. Please read it with the acceptable use of AI tools policy."
     },
     {
      "id": "p2",
@@ -1406,7 +1492,7 @@
     },
     {
      "id": "p6",
-     "text": "Software and monitoring. Install software only from the firm's software portal. Browser extensions that can read every page are not allowed. The firm logs access to its systems for security purposes and keeps those logs for 12 months. Access to the logs is limited to the IT security team and the Head of Risk."
+     "text": "Software and monitoring. Install software only from the firm's software portal. Browser extensions that can read every page are not allowed. The firm logs access to its systems for security purposes and keeps those logs for 12 months. Access to the logs is limited to the IT security team and the Head of Risk. Related file: HR-LLP_Precedent-NDA_v4.docx."
     }
    ]
   },
@@ -1417,11 +1503,13 @@
    "group": "firm",
    "date": "2026-08-24",
    "author": "Marguerite Elsworth",
+   "filename": "HR-LLP_Memo-Trainee-Supervision_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. This memo is for trainees and their supervisors. It sets out how seats, supervision and reviews work for the intake that started on 1 September 2026. Marguerite Elsworth is the training principal. Trainees should raise any concern about workload or supervision with her directly."
+     "text": "Hartwell & Rowe LLP | Firm-wide | All staff | HR-LLP_Memo-Trainee-Supervision_v1.docx This memo is for trainees and their supervisors. It sets out how seats, supervision and reviews work for the intake that started on 1 September 2026. Marguerite Elsworth is the training principal. Trainees should raise any concern about workload or supervision with her directly."
     },
     {
      "id": "p2",
@@ -1441,7 +1529,7 @@
     },
     {
      "id": "p6",
-     "text": "Access to matters. During a seat a trainee has access only to the matters the supervisor assigns, in line with the memo on information barriers. Tilly Ashdown, the trainee in the Employment seat until 28 February 2027, is assigned to matter EMP-3307 under the supervision of Marguerite Elsworth and Jonty Breakspear."
+     "text": "Access to matters. During a seat a trainee has access only to the matters the supervisor assigns, in line with the memo on information barriers. Priya Desai, the trainee in the Employment seat until 28 February 2027, is assigned to matter EMP-3307 under the supervision of Marguerite Elsworth and Jonty Breakspear. Related file: HR-LLP_Precedent-NDA_v4.docx."
     }
    ]
   },
@@ -1452,11 +1540,13 @@
    "group": "firm",
    "date": "2026-10-05",
    "author": "Ottoline Rowe",
+   "filename": "HR-LLP_Precedent-Engagement-Letter_v7.docx",
+   "version": "v7",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. This is the firm's precedent engagement letter, version 7, in force from 5 October 2026. It must be sent on every new matter before work starts. Fee earners complete the schedule with the scope, the team, the fee basis and the estimate. Changes to the numbered terms need approval from the Head of Risk."
+     "text": "Hartwell & Rowe LLP | Firm-wide | All staff | HR-LLP_Precedent-Engagement-Letter_v7.docx This is the firm's precedent engagement letter, version 7, in force from 5 October 2026. It must be sent on every new matter before work starts. Fee earners complete the schedule with the scope, the team, the fee basis and the estimate. Changes to the numbered terms need approval from the Head of Risk."
     },
     {
      "id": "p2",
@@ -1476,7 +1566,7 @@
     },
     {
      "id": "p6",
-     "text": "Clause 12 covers complaints. A client should first raise a concern with the matter partner. A formal complaint goes to the Head of Risk, who acknowledges it within 2 working days and gives a full written reply within 8 weeks. Clause 14 states that the firm keeps the file for 7 years after the matter closes and may then destroy it."
+     "text": "Clause 12 covers complaints. A client should first raise a concern with the matter partner. A formal complaint goes to the Head of Risk, who acknowledges it within 2 working days and gives a full written reply within 8 weeks. Clause 14 states that the firm keeps the file for 7 years after the matter closes and may then destroy it. Related file: HR-LLP_Precedent-NDA_v4.docx."
     }
    ]
   },
@@ -1487,11 +1577,13 @@
    "group": "firm",
    "date": "2026-06-30",
    "author": "Lorcan Pettifer",
+   "filename": "HR-LLP_Precedent-NDA_v4.docx",
+   "version": "v4",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. This is the firm's standard precedent for a mutual non-disclosure agreement, version 4, approved by the Corporate know-how group on 30 June 2026. Use it when two parties will each share confidential information, for example before a sale process or a joint project. Square brackets mark the points to complete or to negotiate."
+     "text": "Hartwell & Rowe LLP | Firm-wide | All staff | HR-LLP_Precedent-NDA_v4.docx This is the firm's standard precedent for a mutual non-disclosure agreement, version 4, approved by the Corporate know-how group on 30 June 2026. Use it when two parties will each share confidential information, for example before a sale process or a joint project. Square brackets mark the points to complete or to negotiate."
     },
     {
      "id": "p2",
@@ -1511,7 +1603,7 @@
     },
     {
      "id": "p6",
-     "text": "Clause 9 provides that the agreement is governed by the law of England and Wales and that the courts of England and Wales have exclusive jurisdiction. Clause 10 confirms that damages may not be an adequate remedy and that a party may seek an injunction. Do not add a non-solicitation clause without partner approval."
+     "text": "Clause 9 provides that the agreement is governed by the law of England and Wales and that the courts of England and Wales have exclusive jurisdiction. Clause 10 confirms that damages may not be an adequate remedy and that a party may seek an injunction. Do not add a non-solicitation clause without partner approval. Related file: HR-LLP_HR-Policy_v4.pdf."
     }
    ]
   },
@@ -1524,11 +1616,13 @@
    "class": "billing",
    "date": "2026-11-30",
    "author": "Gideon Farrowby",
+   "filename": "HR-LLP_LIT-2041_Billing-Note_v1.xlsx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Calderbrook Mills Ltd v Vantry Freight Systems Ltd. This billing note records the fee position at 30 November 2026. It is restricted to partners and finance. Fees are charged at hourly rates. The client's finance director has asked for a monthly bill and a quarterly comparison with the costs budget."
+     "text": "Hartwell & Rowe LLP | Litigation | LIT-2041 | HR-LLP_LIT-2041_Billing-Note_v1.xlsx Calderbrook Mills Ltd v Vantry Freight Systems Ltd. This billing note records the fee position at 30 November 2026. It is restricted to partners and finance. Fees are charged at hourly rates. The client's finance director has asked for a monthly bill and a quarterly comparison with the costs budget."
     },
     {
      "id": "p2",
@@ -1544,7 +1638,7 @@
     },
     {
      "id": "p5",
-     "text": "Write-off. A write-off of £2,100 is proposed for time spent by two associates covering the same hearing preparation in October. This is within the partner's own authority. No other adjustment is proposed. The next budget review is due on 28 February 2027."
+     "text": "Write-off. A write-off of £2,100 is proposed for time spent by two associates covering the same hearing preparation in October. This is within the partner's own authority. No other adjustment is proposed. The next budget review is due on 28 February 2027. Related file: HR-LLP_LIT-2041_Matter-Note_v1.docx."
     }
    ]
   },
@@ -1555,12 +1649,14 @@
    "group": "lit",
    "matter": "LIT-2041",
    "date": "2026-12-03",
-   "author": "Rohan Castellane",
+   "author": "Marcus Okafor",
+   "filename": "HR-LLP_LIT-2041_Bundle-Index_v1.pdf",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Calderbrook Mills Ltd v Vantry Freight Systems Ltd, demo reference HR-DEMO-0041. This is the draft index to the bundle for the case management conference on 14 January 2027. The bundle must be lodged and sent to the other side by 4pm on 7 January 2027. It currently runs to 386 pages in 5 sections."
+     "text": "Hartwell & Rowe LLP | Litigation | LIT-2041 | HR-LLP_LIT-2041_Bundle-Index_v1.pdf Calderbrook Mills Ltd v Vantry Freight Systems Ltd, file reference HR-LIT-2041. This is the draft index to the bundle for the case management conference on 14 January 2027. The bundle must be lodged and sent to the other side by 4pm on 7 January 2027. It currently runs to 386 pages in 5 sections."
     },
     {
      "id": "p2",
@@ -1580,7 +1676,7 @@
     },
     {
      "id": "p6",
-     "text": "Section E, correspondence, pages 353 to 386. Tab E1 the letter of claim dated 9 February 2026. Tab E2 the letter of response dated 20 April 2026. Tab E3 correspondence about expert evidence, in which the claimant asks for permission for one IT expert and one forensic accountant for each side."
+     "text": "Section E, correspondence, pages 353 to 386. Tab E1 the letter of claim dated 9 February 2026. Tab E2 the letter of response dated 20 April 2026. Tab E3 correspondence about expert evidence, in which the claimant asks for permission for one IT expert and one forensic accountant for each side. Related file: HR-LLP_LIT-2041_Matter-Note_v1.docx."
     }
    ]
   },
@@ -1592,11 +1688,13 @@
    "matter": "LIT-2041",
    "date": "2026-11-23",
    "author": "Henrietta Calderbrook",
+   "filename": "HR-LLP_LIT-2041_Email-Client-Settlement-Authority_2026-11-23.msg",
+   "version": "sent 2026-11-23",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. From: Henrietta Calderbrook, Chief Operating Officer, Calderbrook Mills Ltd To: Gideon Farrowby, Partner, Hartwell & Rowe LLP Date: 23 November 2026 Subject: Vantry claim, board decision and settlement authority Dear Gideon, the board met this afternoon and considered your memo. I am writing to confirm its decisions so that you have clear instructions in one place."
+     "text": "From: Henrietta Calderbrook, Chief Operating Officer, Calderbrook Mills Ltd To: Gideon Farrowby, Partner, Hartwell & Rowe LLP Date: 23 November 2026 Subject: Vantry claim, board decision and settlement authority Dear Gideon, the board met this afternoon and considered your memo. I am writing to confirm its decisions so that you have clear instructions in one place."
     },
     {
      "id": "p2",
@@ -1624,11 +1722,13 @@
    "matter": "LIT-2041",
    "date": "2026-12-02",
    "author": "Leopold Ashcombe",
+   "filename": "HR-LLP_LIT-2041_Email-Counsel-Advice_2026-12-02.msg",
+   "version": "sent 2026-12-02",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. From: Leopold Ashcombe KC, Quarry Court Chambers To: Gideon Farrowby and Rohan Castellane, Hartwell & Rowe LLP Date: 2 December 2026 Subject: Calderbrook v Vantry, short advice on clause 18.2 Dear Gideon and Rohan, you asked for my view on the liability cap before the client decides how to respond if Vantry improves its offer. My full written advice will follow by 11 December 2026. This is the short version."
+     "text": "From: Leopold Ashcombe KC, Quarry Court Chambers To: Gideon Farrowby and Marcus Okafor, Hartwell & Rowe LLP Date: 2 December 2026 Subject: Calderbrook v Vantry, short advice on clause 18.2 Dear Gideon and Marcus, you asked for my view on the liability cap before the client decides how to respond if Vantry improves its offer. My full written advice will follow by 11 December 2026. This is the short version."
     },
     {
      "id": "p2",
@@ -1655,12 +1755,14 @@
    "group": "lit",
    "matter": "LIT-2041",
    "date": "2026-11-26",
-   "author": "Rohan Castellane",
+   "author": "Marcus Okafor",
+   "filename": "HR-LLP_LIT-2041_Matter-Note_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Calderbrook Mills Ltd v Vantry Freight Systems Ltd. This note records the state of the claim at 26 November 2026. We act for the claimant, Calderbrook Mills Ltd. Gideon Farrowby is the matter partner and Rohan Castellane has day-to-day conduct. The demo court reference is HR-DEMO-0041, which is not a real claim number."
+     "text": "Hartwell & Rowe LLP | Litigation | LIT-2041 | HR-LLP_LIT-2041_Matter-Note_v1.docx Calderbrook Mills Ltd v Vantry Freight Systems Ltd. This note records the state of the claim at 26 November 2026. We act for the claimant, Calderbrook Mills Ltd. Gideon Farrowby is the matter partner and Marcus Okafor has day-to-day conduct. The firm's file reference is HR-LIT-2041."
     },
     {
      "id": "p2",
@@ -1680,7 +1782,7 @@
     },
     {
      "id": "p6",
-     "text": "Next steps. Rohan Castellane will send the draft directions and costs budget to Vantry's solicitors, Orrin Slade LLP, by 11 December 2026. The client's IT director, Florian Meadowcroft, will send the project board minutes by 4 December 2026. Counsel's advice on the liability cap is expected in the first week of December."
+     "text": "Next steps. Marcus Okafor will send the draft directions and costs budget to Vantry's solicitors, Orrin Slade LLP, by 11 December 2026. The client's IT director, Florian Meadowcroft, will send the project board minutes by 4 December 2026. Counsel's advice on the liability cap is expected in the first week of December. Related file: HR-LLP_LIT-2041_Memo-Merits_v1.docx."
     }
    ]
   },
@@ -1692,11 +1794,13 @@
    "matter": "LIT-2041",
    "date": "2026-11-19",
    "author": "Gideon Farrowby",
+   "filename": "HR-LLP_LIT-2041_Memo-Merits_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Calderbrook Mills Ltd v Vantry Freight Systems Ltd. This memo gives the firm's assessment of the claim for the client's board meeting on 23 November 2026. It was written before counsel's advice on the liability cap and should be read with that advice once received."
+     "text": "Hartwell & Rowe LLP | Litigation | LIT-2041 | HR-LLP_LIT-2041_Memo-Merits_v1.docx Calderbrook Mills Ltd v Vantry Freight Systems Ltd. This memo gives the firm's assessment of the claim for the client's board meeting on 23 November 2026. It was written before counsel's advice on the liability cap and should be read with that advice once received."
     },
     {
      "id": "p2",
@@ -1716,7 +1820,7 @@
     },
     {
      "id": "p6",
-     "text": "Recommendation. We recommend rejecting the offer of £900,000, making a claimant's Part 36 offer of £1.95 million and proposing mediation after disclosure. The board accepted this recommendation on 23 November 2026 and gave settlement authority in a separate email from the chief operating officer."
+     "text": "Recommendation. We recommend rejecting the offer of £900,000, making a claimant's Part 36 offer of £1.95 million and proposing mediation after disclosure. The board accepted this recommendation on 23 November 2026 and gave settlement authority in a separate email from the chief operating officer. Related file: HR-LLP_LIT-2041_Supply-Agreement_v1.docx."
     }
    ]
   },
@@ -1727,12 +1831,14 @@
    "group": "lit",
    "matter": "LIT-2041",
    "date": "2026-08-10",
-   "author": "Rohan Castellane",
+   "author": "Marcus Okafor",
+   "filename": "HR-LLP_LIT-2041_Supply-Agreement_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Calderbrook Mills Ltd v Vantry Freight Systems Ltd. This document reproduces the key terms of the software supply and implementation agreement dated 3 March 2025 between Calderbrook Mills Ltd as customer and Vantry Freight Systems Ltd as supplier. The dispute turns on these clauses. The extract was prepared for the file by Rohan Castellane."
+     "text": "Hartwell & Rowe LLP | Litigation | LIT-2041 | HR-LLP_LIT-2041_Supply-Agreement_v1.docx Calderbrook Mills Ltd v Vantry Freight Systems Ltd. This document reproduces the key terms of the software supply and implementation agreement dated 3 March 2025 between Calderbrook Mills Ltd as customer and Vantry Freight Systems Ltd as supplier. The dispute turns on these clauses. The extract was prepared for the file by Marcus Okafor."
     },
     {
      "id": "p2",
@@ -1752,7 +1858,7 @@
     },
     {
      "id": "p6",
-     "text": "Clause 21 covers termination. Either party may end the agreement at once by written notice if the other commits a material breach that cannot be remedied, or one that is not remedied within 30 days of notice. Calderbrook gave notice on 12 September 2025. Clause 27 provides for the law of England and Wales and the courts of England."
+     "text": "Clause 21 covers termination. Either party may end the agreement at once by written notice if the other commits a material breach that cannot be remedied, or one that is not remedied within 30 days of notice. Calderbrook gave notice on 12 September 2025. Clause 27 provides for the law of England and Wales and the courts of England. Related file: HR-LLP_LIT-2041_Witness-Checklist_v3.pdf."
     }
    ]
   },
@@ -1763,12 +1869,14 @@
    "group": "lit",
    "matter": "LIT-2041",
    "date": "2026-11-30",
-   "author": "Rohan Castellane",
+   "author": "Marcus Okafor",
+   "filename": "HR-LLP_LIT-2041_Witness-Checklist_v3.pdf",
+   "version": "v3",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Calderbrook Mills Ltd v Vantry Freight Systems Ltd. This checklist is for the team preparing the claimant's witness statements, which under our draft directions are due on 16 April 2027. It lists the witnesses, the steps to follow and the internal deadlines. Rohan Castellane is responsible for keeping it up to date."
+     "text": "Hartwell & Rowe LLP | Litigation | LIT-2041 | HR-LLP_LIT-2041_Witness-Checklist_v3.pdf Calderbrook Mills Ltd v Vantry Freight Systems Ltd. This checklist is for the team preparing the claimant's witness statements, which under our draft directions are due on 16 April 2027. It lists the witnesses, the steps to follow and the internal deadlines. Marcus Okafor is responsible for keeping it up to date."
     },
     {
      "id": "p2",
@@ -1784,7 +1892,7 @@
     },
     {
      "id": "p5",
-     "text": "Sign-off. Final drafts go to counsel by 26 March 2027. The solicitor's certificate of compliance is signed by Rohan Castellane. Signed statements must be on file by 9 April 2027, one week before the exchange date, so that there is time to deal with any late change."
+     "text": "Sign-off. Final drafts go to counsel by 26 March 2027. The solicitor's certificate of compliance is signed by Marcus Okafor. Signed statements must be on file by 9 April 2027, one week before the exchange date, so that there is time to deal with any late change. Related file: HR-LLP_LIT-2041_Matter-Note_v1.docx."
     }
    ]
   },
@@ -1797,11 +1905,13 @@
    "class": "billing",
    "date": "2026-11-30",
    "author": "Gideon Farrowby",
+   "filename": "HR-LLP_LIT-2058_Billing-Note_v1.xlsx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Tolland Estates Ltd v Greyfinch Coffee Roasters Ltd. This billing note records the fee position at 30 November 2026 and is restricted to partners and finance. The client is a long-standing property client of the firm and receives a 10 per cent discount on standard hourly rates under its framework agreement."
+     "text": "Hartwell & Rowe LLP | Litigation | LIT-2058 | HR-LLP_LIT-2058_Billing-Note_v1.xlsx Tolland Estates Ltd v Greyfinch Coffee Roasters Ltd. This billing note records the fee position at 30 November 2026 and is restricted to partners and finance. The client is a long-standing property client of the firm and receives a 10 per cent discount on standard hourly rates under its framework agreement."
     },
     {
      "id": "p2",
@@ -1813,7 +1923,7 @@
     },
     {
      "id": "p4",
-     "text": "Recovery from the tenant. Clause 7.2 of the lease makes the tenant liable for the landlord's reasonable legal and surveyor's fees for preparing and serving the schedule. We have recorded £5,200 of our time against that head and will include it in the claim. Gideon Farrowby will review the estimate on 31 January 2027."
+     "text": "Recovery from the tenant. Clause 7.2 of the lease makes the tenant liable for the landlord's reasonable legal and surveyor's fees for preparing and serving the schedule. We have recorded £5,200 of our time against that head and will include it in the claim. Gideon Farrowby will review the estimate on 31 January 2027. Related file: HR-LLP_LIT-2058_Lease-Extract_v1.docx."
     }
    ]
   },
@@ -1825,11 +1935,13 @@
    "matter": "LIT-2058",
    "date": "2026-11-13",
    "author": "Mirabel Stonebridge",
+   "filename": "HR-LLP_LIT-2058_Email-Surveyor_2026-11-13.msg",
+   "version": "sent 2026-11-13",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. From: Mirabel Stonebridge, Hexworth Surveyors To: Rohan Castellane, Senior Associate, Hartwell & Rowe LLP Date: 13 November 2026 Subject: Unit 6, Wharfside Works, roof inspection and tenant's surveyor Dear Rohan, I went back to Unit 6 on 11 November 2026 with a roofing contractor, as you asked, and I also had a first telephone call with the tenant's surveyor, Mr Ambrose Kettlewell."
+     "text": "From: Mirabel Stonebridge, Hexworth Surveyors To: Marcus Okafor, Senior Associate, Hartwell & Rowe LLP Date: 13 November 2026 Subject: Unit 6, Wharfside Works, roof inspection and tenant's surveyor Dear Marcus, I went back to Unit 6 on 11 November 2026 with a roofing contractor, as you asked, and I also had a first telephone call with the tenant's surveyor, Mr Ambrose Kettlewell."
     },
     {
      "id": "p2",
@@ -1852,12 +1964,14 @@
    "group": "lit",
    "matter": "LIT-2058",
    "date": "2026-10-22",
-   "author": "Rohan Castellane",
+   "author": "Marcus Okafor",
+   "filename": "HR-LLP_LIT-2058_Lease-Extract_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Tolland Estates Ltd v Greyfinch Coffee Roasters Ltd. This document sets out the key terms of the lease of Unit 6, Wharfside Works, an industrial unit, dated 12 May 2017. Our client, Tolland Estates Ltd, is the landlord. Greyfinch Coffee Roasters Ltd is the tenant. The extract was prepared for the dilapidations claim."
+     "text": "Hartwell & Rowe LLP | Litigation | LIT-2058 | HR-LLP_LIT-2058_Lease-Extract_v1.docx Tolland Estates Ltd v Greyfinch Coffee Roasters Ltd. This document sets out the key terms of the lease of Unit 6, Wharfside Works, an industrial unit, dated 12 May 2017. Our client, Tolland Estates Ltd, is the landlord. Greyfinch Coffee Roasters Ltd is the tenant. The extract was prepared for the dilapidations claim."
     },
     {
      "id": "p2",
@@ -1877,7 +1991,7 @@
     },
     {
      "id": "p6",
-     "text": "Clause 7.2 allows the landlord to serve a schedule of dilapidations at any time in the last 12 months of the term or within 6 months after it ends, and makes the tenant liable for the landlord's reasonable surveyor's and legal fees in preparing and serving it."
+     "text": "Clause 7.2 allows the landlord to serve a schedule of dilapidations at any time in the last 12 months of the term or within 6 months after it ends, and makes the tenant liable for the landlord's reasonable surveyor's and legal fees in preparing and serving it. Related file: HR-LLP_LIT-2058_Matter-Note_v1.docx."
     }
    ]
   },
@@ -1888,12 +2002,14 @@
    "group": "lit",
    "matter": "LIT-2058",
    "date": "2026-11-17",
-   "author": "Rohan Castellane",
+   "author": "Marcus Okafor",
+   "filename": "HR-LLP_LIT-2058_Matter-Note_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Tolland Estates Ltd v Greyfinch Coffee Roasters Ltd. This note records the position at 17 November 2026. We act for the landlord. The tenant's 10 year lease of Unit 6, Wharfside Works ends on 11 May 2027 and the tenant has confirmed that it will leave. Two issues are live: dilapidations and rent arrears."
+     "text": "Hartwell & Rowe LLP | Litigation | LIT-2058 | HR-LLP_LIT-2058_Matter-Note_v1.docx Tolland Estates Ltd v Greyfinch Coffee Roasters Ltd. This note records the position at 17 November 2026. We act for the landlord. The tenant's 10 year lease of Unit 6, Wharfside Works ends on 11 May 2027 and the tenant has confirmed that it will leave. Two issues are live: dilapidations and rent arrears."
     },
     {
      "id": "p2",
@@ -1909,7 +2025,7 @@
     },
     {
      "id": "p5",
-     "text": "Strategy. Gideon Farrowby has advised the client not to forfeit the lease, because the client wants the tenant to stay liable until the term ends. We will issue a debt claim for the arrears if they are unpaid on 23 November 2026 and will propose a surveyors' meeting on site in January 2027."
+     "text": "Strategy. Gideon Farrowby has advised the client not to forfeit the lease, because the client wants the tenant to stay liable until the term ends. We will issue a debt claim for the arrears if they are unpaid on 23 November 2026 and will propose a surveyors' meeting on site in January 2027. Related file: HR-LLP_LIT-2058_Memo-Dilapidations_v1.docx."
     }
    ]
   },
@@ -1920,12 +2036,14 @@
    "group": "lit",
    "matter": "LIT-2058",
    "date": "2026-10-29",
-   "author": "Rohan Castellane",
+   "author": "Marcus Okafor",
+   "filename": "HR-LLP_LIT-2058_Memo-Dilapidations_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Tolland Estates Ltd v Greyfinch Coffee Roasters Ltd. This memo explains to the client how the schedule of dilapidations for Unit 6, Wharfside Works is made up and where the tenant is likely to attack it. It should be read with the surveyor's schedule dated 26 October 2026."
+     "text": "Hartwell & Rowe LLP | Litigation | LIT-2058 | HR-LLP_LIT-2058_Memo-Dilapidations_v1.docx Tolland Estates Ltd v Greyfinch Coffee Roasters Ltd. This memo explains to the client how the schedule of dilapidations for Unit 6, Wharfside Works is made up and where the tenant is likely to attack it. It should be read with the surveyor's schedule dated 26 October 2026."
     },
     {
      "id": "p2",
@@ -1945,7 +2063,7 @@
     },
     {
      "id": "p6",
-     "text": "Likely outcome. On present information we expect a settlement in the range of £230,000 to £290,000. We recommend that the client authorises us to negotiate within that range after the tenant's response is received and the surveyors have met on site in January 2027."
+     "text": "Likely outcome. On present information we expect a settlement in the range of £230,000 to £290,000. We recommend that the client authorises us to negotiate within that range after the tenant's response is received and the surveyors have met on site in January 2027. Related file: HR-LLP_LIT-2058_Lease-Extract_v1.docx."
     }
    ]
   },
@@ -1957,11 +2075,13 @@
    "matter": "LIT-2063",
    "date": "2026-11-05",
    "author": "Gideon Farrowby",
+   "filename": "HR-LLP_LIT-2063_Matter-Note_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Kestrel Yard Developments Ltd v Brackenridge Construction Ltd. This note summarises the dispute at 5 November 2026. Our client, Kestrel Yard Developments Ltd, engaged Brackenridge under a design and build contract dated 7 January 2023 to build a block of 48 flats. Practical completion was certified on 19 July 2024."
+     "text": "Hartwell & Rowe LLP | Litigation | LIT-2063 | HR-LLP_LIT-2063_Matter-Note_v1.docx Kestrel Yard Developments Ltd v Brackenridge Construction Ltd. This note summarises the dispute at 5 November 2026. Our client, Kestrel Yard Developments Ltd, engaged Brackenridge under a design and build contract dated 7 January 2023 to build a block of 48 flats. Practical completion was certified on 19 July 2024."
     },
     {
      "id": "p2",
@@ -1977,7 +2097,7 @@
     },
     {
      "id": "p5",
-     "text": "Insurance. Brackenridge has notified its professional indemnity insurer, Wyvern Dale Insurance, about the design allegations. The insurer's claims handler will attend the mediation. This matters because a design fault would be covered by insurance, while a workmanship fault would be paid by Brackenridge itself."
+     "text": "Insurance. Brackenridge has notified its professional indemnity insurer, Wyvern Dale Insurance, about the design allegations. The insurer's claims handler will attend the mediation. This matters because a design fault would be covered by insurance, while a workmanship fault would be paid by Brackenridge itself. Related file: HR-LLP_LIT-2063_Memo-Mediation_v1.docx."
     }
    ]
   },
@@ -1988,12 +2108,14 @@
    "group": "lit",
    "matter": "LIT-2063",
    "date": "2026-11-27",
-   "author": "Rohan Castellane",
+   "author": "Marcus Okafor",
+   "filename": "HR-LLP_LIT-2063_Memo-Mediation_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Kestrel Yard Developments Ltd v Brackenridge Construction Ltd. This memo sets out the arrangements for the mediation and the client's negotiating position. It is for the client's managing director, Horatio Kestrel, and the team. Please treat the figures in it as strictly confidential."
+     "text": "Hartwell & Rowe LLP | Litigation | LIT-2063 | HR-LLP_LIT-2063_Memo-Mediation_v1.docx Kestrel Yard Developments Ltd v Brackenridge Construction Ltd. This memo sets out the arrangements for the mediation and the client's negotiating position. It is for the client's managing director, Horatio Kestrel, and the team. Please treat the figures in it as strictly confidential."
     },
     {
      "id": "p2",
@@ -2001,7 +2123,7 @@
     },
     {
      "id": "p3",
-     "text": "Who attends. Horatio Kestrel will attend with authority to settle. Gideon Farrowby and Rohan Castellane will attend for the firm, with the client's building surveyor available by telephone. Brackenridge will bring its commercial director and the claims handler from its insurer, Wyvern Dale Insurance."
+     "text": "Who attends. Horatio Kestrel will attend with authority to settle. Gideon Farrowby and Marcus Okafor will attend for the firm, with the client's building surveyor available by telephone. Brackenridge will bring its commercial director and the claims handler from its insurer, Wyvern Dale Insurance."
     },
     {
      "id": "p4",
@@ -2009,7 +2131,7 @@
     },
     {
      "id": "p5",
-     "text": "Risks. If mediation fails, proceedings would take about 18 months to reach trial and would cost the client roughly £260,000. Expert evidence on the roof terrace design is uncertain. A settlement that secures prompt repairs has a value to the client beyond the cash, because 11 flats remain unsold."
+     "text": "Risks. If mediation fails, proceedings would take about 18 months to reach trial and would cost the client roughly £260,000. Expert evidence on the roof terrace design is uncertain. A settlement that secures prompt repairs has a value to the client beyond the cash, because 11 flats remain unsold. Related file: HR-LLP_LIT-2063_Settlement-Draft_v1.docx."
     }
    ]
   },
@@ -2020,12 +2142,14 @@
    "group": "lit",
    "matter": "LIT-2063",
    "date": "2026-12-01",
-   "author": "Rohan Castellane",
+   "author": "Marcus Okafor",
+   "filename": "HR-LLP_LIT-2063_Settlement-Draft_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Kestrel Yard Developments Ltd v Brackenridge Construction Ltd. This is a first draft of a settlement agreement, prepared in advance so that it can be completed and signed at the mediation on 9 February 2027 if terms are reached. The figures are placeholders that reflect the client's target outcome and are not agreed."
+     "text": "Hartwell & Rowe LLP | Litigation | LIT-2063 | HR-LLP_LIT-2063_Settlement-Draft_v1.docx Kestrel Yard Developments Ltd v Brackenridge Construction Ltd. This is a first draft of a settlement agreement, prepared in advance so that it can be completed and signed at the mediation on 9 February 2027 if terms are reached. The figures are placeholders that reflect the client's target outcome and are not agreed."
     },
     {
      "id": "p2",
@@ -2041,7 +2165,7 @@
     },
     {
      "id": "p5",
-     "text": "Clause 5 is the release. The settlement is in full and final settlement of the defects listed in schedule 2. It does not release claims for defects that were not known at the date of the agreement. Clause 8 keeps the terms confidential, and clause 9 provides that each side bears its own legal costs."
+     "text": "Clause 5 is the release. The settlement is in full and final settlement of the defects listed in schedule 2. It does not release claims for defects that were not known at the date of the agreement. Clause 8 keeps the terms confidential, and clause 9 provides that each side bears its own legal costs. Related file: HR-LLP_LIT-2063_Matter-Note_v1.docx."
     }
    ]
   },
@@ -2052,12 +2176,14 @@
    "group": "lit",
    "matter": "LIT-2077",
    "date": "2026-11-24",
-   "author": "Rohan Castellane",
+   "author": "Marcus Okafor",
+   "filename": "HR-LLP_LIT-2077_Email-Client-Update_2026-11-24.msg",
+   "version": "sent 2026-11-24",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. From: Rohan Castellane, Senior Associate, Hartwell & Rowe LLP To: Thaddeus Pell, Operations Manager, Pellham Shipping Ltd Date: 24 November 2026 Subject: Arbitration against Corvane, timetable and what we need from you Dear Thaddeus, the tribunal has now issued its first procedural order. This email summarises the dates and lists the documents we need from you before the end of January."
+     "text": "From: Marcus Okafor, Senior Associate, Hartwell & Rowe LLP To: Thaddeus Pell, Operations Manager, Pellham Shipping Ltd Date: 24 November 2026 Subject: Arbitration against Corvane, timetable and what we need from you Dear Thaddeus, the tribunal has now issued its first procedural order. This email summarises the dates and lists the documents we need from you before the end of January."
     },
     {
      "id": "p2",
@@ -2069,7 +2195,7 @@
     },
     {
      "id": "p4",
-     "text": "Costs. Each side has paid a first deposit of £18,000 towards the tribunal's fees. Our estimate for the work up to the statement of case is £32,000 plus VAT. I will send a fuller estimate for the whole arbitration once we have seen Corvane's defence. Kind regards, Rohan."
+     "text": "Costs. Each side has paid a first deposit of £18,000 towards the tribunal's fees. Our estimate for the work up to the statement of case is £32,000 plus VAT. I will send a fuller estimate for the whole arbitration once we have seen Corvane's defence. Kind regards, Marcus."
     }
    ]
   },
@@ -2080,12 +2206,14 @@
    "group": "lit",
    "matter": "LIT-2077",
    "date": "2026-11-20",
-   "author": "Rohan Castellane",
+   "author": "Marcus Okafor",
+   "filename": "HR-LLP_LIT-2077_Matter-Note_v1.docx",
+   "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "SYNTHETIC DEMO DATA. Pellham Shipping Ltd and Corvane Commodities SA. This note records the position in the arbitration at 20 November 2026. Our client, Pellham Shipping Ltd, is the claimant and owner of the vessel. The arbitration is seated in London before a tribunal of three arbitrators."
+     "text": "Hartwell & Rowe LLP | Litigation | LIT-2077 | HR-LLP_LIT-2077_Matter-Note_v1.docx Pellham Shipping Ltd and Corvane Commodities SA. This note records the position in the arbitration at 20 November 2026. Our client, Pellham Shipping Ltd, is the claimant and owner of the vessel. The arbitration is seated in London before a tribunal of three arbitrators."
     },
     {
      "id": "p2",

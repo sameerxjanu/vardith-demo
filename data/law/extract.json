@@ -1,0 +1,68 @@
+[
+ {
+  "id": "x01",
+  "doc": "corp-1104-spa-draft",
+  "role": "partner",
+  "title": "Read the key fields from the Project Larch share purchase agreement",
+  "use_case": "document-processing",
+  "fields": [
+   {
+    "name": "Buyer",
+    "gold": "Larchmere Holdings Ltd"
+   },
+   {
+    "name": "Target",
+    "gold": "Pennywhistle Logistics Ltd"
+   },
+   {
+    "name": "Purchase price",
+    "gold": "£48.5 million"
+   },
+   {
+    "name": "Long-stop date",
+    "gold": "31 March 2027"
+   },
+   {
+    "name": "Warranty cap",
+    "gold": "£9.7 million"
+   },
+   {
+    "name": "Escrow agent",
+    "gold": "Marlpit Escrow Services Ltd"
+   },
+   {
+    "name": "Governing law",
+    "gold": "England and Wales"
+   }
+  ]
+ },
+ {
+  "id": "x02",
+  "doc": "lit-2058-lease-extract",
+  "role": "associate",
+  "title": "Read the key fields from the Unit 6 lease",
+  "use_case": "document-processing",
+  "fields": [
+   {
+    "name": "Landlord",
+    "gold": "Tolland Estates Ltd"
+   },
+   {
+    "name": "Tenant",
+    "gold": "Greyfinch Coffee Roasters Ltd"
+   },
+   {
+    "name": "Lease date",
+    "gold": "12 May 2017"
+   },
+   {
+    "name": "Term ends",
+    "gold": "11 May 2027"
+   },
+   {
+    "name": "Annual rent",
+    "gold": "£86,000"
+   }
+  ]
+ }
+]

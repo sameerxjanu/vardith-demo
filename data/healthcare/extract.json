@@ -1,0 +1,68 @@
+[
+ {
+  "id": "x01",
+  "doc": "clin-pat-00412-referral-letter",
+  "role": "consultant",
+  "title": "Read the key fields from the referral letter",
+  "use_case": "document-processing",
+  "fields": [
+   {
+    "name": "Patient",
+    "gold": "Mr Orrin Tasker"
+   },
+   {
+    "name": "Date of birth",
+    "gold": "4 May 1968"
+   },
+   {
+    "name": "Patient ID",
+    "gold": "KV-PT-00412"
+   },
+   {
+    "name": "Reason for referral",
+    "gold": "right knee pain for 7 months with moderate wear on X-ray"
+   },
+   {
+    "name": "Urgency",
+    "gold": "routine"
+   },
+   {
+    "name": "Referred to",
+    "gold": "Joint Replacement Service, Wexmoor General Hospital"
+   },
+   {
+    "name": "Referrer",
+    "gold": "Mr Edmund Varley"
+   }
+  ]
+ },
+ {
+  "id": "x02",
+  "doc": "clin-pat-00388-discharge-summary",
+  "role": "consultant",
+  "title": "Read the key fields from the hospital discharge summary",
+  "use_case": "document-processing",
+  "fields": [
+   {
+    "name": "Patient",
+    "gold": "Mrs Philippa Underhay"
+   },
+   {
+    "name": "Admitted",
+    "gold": "12 November 2026"
+   },
+   {
+    "name": "Discharged",
+    "gold": "21 November 2026"
+   },
+   {
+    "name": "Clip removal date",
+    "gold": "25 November 2026"
+   },
+   {
+    "name": "Fracture clinic date",
+    "gold": "5 January 2027"
+   }
+  ]
+ }
+]

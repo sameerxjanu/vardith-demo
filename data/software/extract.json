@@ -1,0 +1,68 @@
+[
+ {
+  "id": "x01",
+  "doc": "eng-bill-config-production",
+  "role": "head",
+  "title": "Read the key settings from the billing production config",
+  "use_case": "document-processing",
+  "fields": [
+   {
+    "name": "Service",
+    "gold": "billing-service"
+   },
+   {
+    "name": "Region",
+    "gold": "eu-west-2"
+   },
+   {
+    "name": "Database pool size",
+    "gold": "20"
+   },
+   {
+    "name": "Invoice run schedule (UTC)",
+    "gold": "02:15"
+   },
+   {
+    "name": "Batch size",
+    "gold": "500"
+   },
+   {
+    "name": "Payment provider",
+    "gold": "tillbridge"
+   },
+   {
+    "name": "Currency",
+    "gold": "GBP"
+   }
+  ]
+ },
+ {
+  "id": "x02",
+  "doc": "sec-pen-test-summary-2026",
+  "role": "head",
+  "title": "Read the key fields from the penetration test summary",
+  "use_case": "document-processing",
+  "fields": [
+   {
+    "name": "Tester",
+    "gold": "Greywether Security Ltd"
+   },
+   {
+    "name": "High findings",
+    "gold": "2"
+   },
+   {
+    "name": "Medium findings",
+    "gold": "5"
+   },
+   {
+    "name": "Retest date",
+    "gold": "20 October 2026"
+   },
+   {
+    "name": "Next full test",
+    "gold": "September 2027"
+   }
+  ]
+ }
+]

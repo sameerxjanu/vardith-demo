@@ -43,7 +43,11 @@ export function buildIndex(corpus, matters) {
     searchOptions: { combineWith: 'OR', prefix: false, fuzzy: false },
   });
   engine.addAll(units.map((unit, id) => ({ id, indexText: `${unit.header}. ${unit.text}` })));
-  return { docs, units, engine, terms, docFrequency, entities: matterEntities(docs, units) };
+  return {
+    docs, units, engine, terms, docFrequency,
+    entities: matterEntities(docs, units),
+    classes: new Set(corpus.docs.map((doc) => doc.class).filter(Boolean)),
+  };
 }
 
 /** Best paragraphs among documents where keep(doc) is true (all when keep is null). */

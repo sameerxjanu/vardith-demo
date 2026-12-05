@@ -8,7 +8,8 @@ import { createLimiter, maskIp, rateKey } from '../_lib/ratelimit.js';
 import { buildIndex, coverage, search, stem, tokenize } from '../_lib/retrieve.js';
 import { modelDeltas, sseFrame } from '../_lib/sse.js';
 import { isJson, parseBody, readCapped, sameOrigin, validateAsk } from '../_lib/validate.js';
-import { aiStream, corpus, firm } from './fixture.js';
+import { loadData } from '../_lib/data.js';
+import { aiStream, corpus, financeCorpus, financeFirm, firm } from './fixture.js';
 
 const user = (id) => firm.users.find((candidate) => candidate.id === id);
 const index = buildIndex(corpus, firm.matters);
@@ -96,6 +97,9 @@ test('matter aliases cover id, project name, each side of "X v Y", client and le
   assert.deepEqual(ids('What is the Vantry defence?'), ['LIT-2041']);
   assert.deepEqual(ids('What did Wren & Pike say?'), ['EMP-3307']);
   assert.deepEqual(ids('I like larches and starch'), []); // whole words only
+  const internal = [{ id: 'A-1', name: 'alpha-service', client: 'Internal', group: 'eng' }, { id: 'B-2', name: 'beta-service', client: 'Internal', group: 'ops' }];
+  assert.deepEqual(detectMatters('Is this for internal use?', internal), []); // an alias two matters share names neither
+  assert.deepEqual(detectMatters('Who owns alpha-service?', internal).map((matter) => matter.id), ['A-1']);
   assert.equal(canAccessMatter(user('trainee'), firm.matters[2]), true);
   assert.equal(canAccessMatter(user('trainee'), firm.matters[0]), false);
   assert.equal(deniedMatters(user('associate'), 'Larch price?', firm.matters).length, 1);
@@ -119,6 +123,51 @@ test('billing terms are refused for users without the billing right, with or wit
   assert.equal(billingDenied(user('trainee'), 'What is our hourly rate?'), true);
   assert.equal(billingDenied(user('partner'), 'What is our hourly rate?'), false);
   assert.equal(decide('What is the charge-out rate?', user('associate'), firm, index).status, 'refused'); // no matter named
+});
+
+test('the class rule: a classed document needs its class in user.classes, on top of group or matter', () => {
+  const index2 = buildIndex(financeCorpus, financeFirm.matters);
+  const [director, analyst] = financeFirm.users;
+  const open = (who) => financeCorpus.docs.filter((doc) => allowed(who, doc)).map((doc) => doc.id).sort();
+  assert.deepEqual(open(director), ['acc-4101-holdings', 'acc-4101-suitability-note', 'firm-board-pack-q3', 'firm-research-policy']);
+  assert.deepEqual(open(analyst), ['acc-4101-suitability-note', 'firm-research-policy']);
+  assert.equal(allowed({ groups: [], matters: [], classes: ['board'] }, financeCorpus.docs[1]), false); // class alone is not enough
+  assert.equal(allowed({ groups: ['corp'], matters: [], classes: ['billing'] }, corpus.docs[1]), true); // v2 law user, no billing flag
+  assert.equal(allowed({ groups: ['corp'], matters: [], classes: [] }, corpus.docs[1]), false);
+
+  const status = (question, who) => decide(question, who, financeFirm, index2).status;
+  assert.equal(status('What dividend did the board approve?', analyst), 'refused');
+  assert.equal(status('What dividend did the board approve?', director), 'answer');
+  assert.equal(status('How much does the Thistlewood portfolio hold in gilts?', analyst), 'refused');
+  assert.equal(status('When is the Thistlewood review meeting due?', analyst), 'answer');
+  assert.equal(status('Who signs off a research note?', analyst), 'answer');
+  assert.equal(status('What is the hourly rate?', analyst), 'off_topic'); // law's billing terms do not apply here
+});
+
+test('loadData reads one industry at a time, validates the id and caches', async () => {
+  const files = {
+    '/data/industries.json': [{ id: 'law' }, { id: 'finance' }],
+    '/data/law/firm.json': firm, '/data/law/corpus.json': corpus,
+    '/data/finance/firm.json': financeFirm, '/data/finance/corpus.json': financeCorpus,
+  };
+  const fetched = [];
+  const env = { ASSETS: { fetch: async (url) => {
+    fetched.push(url.pathname);
+    return url.pathname in files
+      ? new Response(JSON.stringify(files[url.pathname]), { headers: { 'content-type': 'application/json' } })
+      : new Response('<!doctype html>', { headers: { 'content-type': 'text/html' } }); // the site's page fallback
+  } } };
+  const request = new Request('https://demo.test/api/ask');
+  const law = await loadData(env, request, undefined); // no industry means the first one
+  assert.deepEqual([law.id, law.firm.firm.name], ['law', 'Hartwell & Rowe LLP']);
+  assert.ok(!fetched.some((path) => path.includes('finance')));
+  assert.equal((await loadData(env, request, 'finance')).firm.firm.name, 'Quillmere Wealth Partners');
+  for (const bad of ['retail', '../law', 'LAW', '', 7, {}]) assert.equal(await loadData(env, request, bad), null, String(bad));
+  const count = fetched.length;
+  await loadData(env, request, 'law'); await loadData(env, request, 'finance');
+  assert.equal(fetched.length, count); // cached
+  delete files['/data/finance/corpus.json'];
+  assert.equal((await loadData(env, request, 'finance')).id, 'finance'); // still cached
 });
 
 // ---------- BM25 ----------

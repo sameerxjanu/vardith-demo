@@ -6,9 +6,11 @@ group: corp
 matter: CORP-1139
 date: 2026-12-02
 author: Dorothea Marlowe
+filename: HR-LLP_CORP-1139_Email-Client-Dividend_2026-12-02.msg
+version: sent 2026-12-02
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. From: Dorothea Marlowe, Finance Director, Marlowe Tea Company Ltd
+From: Dorothea Marlowe, Finance Director, Marlowe Tea Company Ltd
 To: Saskia Villiers, Associate, Hartwell & Rowe LLP
 Date: 2 December 2026
 Subject: Interim dividend and Ansel's objection

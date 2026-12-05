@@ -6,9 +6,12 @@ group: maint
 matter: SITE-ROWN
 date: 2026-09-29
 author: Ivo Tranter
+filename: Halberd_SITE-ROWN_Fault-Codes-Machining-Centre_v2.pdf
+version: v2
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. Fault code guide for machining centre MC4 at the Rownham machining works. It is a synthetic guide written for a product demonstration. MC4 is a horizontal machining centre used to machine pump housings. The guide lists the faults seen most often and the first checks a technician should make.
+Halberd Precision Engineering | Maintenance | SITE-ROWN | Halberd_SITE-ROWN_Fault-Codes-Machining-Centre_v2.pdf
+Fault code guide for machining centre MC4 at the Rownham machining works. MC4 is a horizontal machining centre used to machine pump housings. The guide lists the faults seen most often and the first checks a technician should make.
 
 Fault E101, spindle overheating. Check that the spindle chiller is running and that its coolant level is above the minimum mark. Clean the chiller filter. If the fault returns within 1 hour, stop the machine and call the maintenance manager, because the spindle bearings may be failing.
 

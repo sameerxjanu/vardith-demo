@@ -10,9 +10,15 @@ served=(index.html css js fonts assets evidence data)
 for path in "${served[@]}"; do
   [ -e "$root/$path" ] || { echo "build-public: missing $path" >&2; exit 1; }
 done
-for file in data/firm.json data/corpus.json; do
-  [ -f "$root/$file" ] || { echo "build-public: missing $file (run stack/build_corpus.py)" >&2; exit 1; }
-done
+[ -f "$root/data/industries.json" ] || { echo "build-public: missing data/industries.json" >&2; exit 1; }
+# Every industry listed must have the two files the live endpoint reads.
+node -e '
+  const fs = require("fs"); const root = process.argv[1];
+  const ids = JSON.parse(fs.readFileSync(root + "/data/industries.json", "utf8")).map((entry) => entry.id);
+  const missing = ids.flatMap((id) => ["firm.json", "corpus.json"].map((name) => `data/${id}/${name}`))
+    .filter((file) => !fs.existsSync(`${root}/${file}`));
+  if (!ids.length || missing.length) { console.error("build-public: missing " + (missing.join(", ") || "industries")); process.exit(1); }
+' "$root"
 
 rm -rf "$out"
 mkdir -p "$out"

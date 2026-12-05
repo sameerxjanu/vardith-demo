@@ -1,6 +1,6 @@
-// Scene 05. The Perimeter diagram: documents, model and assistant inside the firm boundary.
+// Scene 06. The Perimeter diagram: documents, model and assistant inside the firm boundary.
 // A request to the public internet stops at the line and the recorded egress test result is logged.
-import { h, s, icon, status, synthetic, fmtDateTime, prefersReducedMotion } from '../dom.js';
+import { h, s, icon, status, fmtDateTime, prefersReducedMotion, boundaryLabel } from '../dom.js';
 
 const LAYOUTS = {
   wide: {
@@ -54,7 +54,7 @@ function crossMarks([x, y, w, hgt]) {
     s('path', { class: 'bd-cross', d: `M${cx - 8} ${cy}H${cx + 8}M${cx} ${cy - 8}V${cy + 8}` }));
 }
 
-function draw(layout, host) {
+function draw(layout, host, label) {
   const L = LAYOUTS[layout];
   const [x, y, w, hgt] = L.wall;
   const stop = L.paths.egress[L.paths.egress.length - 1];
@@ -62,18 +62,18 @@ function draw(layout, host) {
   const parts = { flow: packet('is-flow'), egress: packet('is-egress'), ring: s('circle', { class: 'bd-ring', cx: stop[0], cy: stop[1], r: 9 }) };
   const svg = s('svg', {
     viewBox: `0 0 ${L.view[0]} ${L.view[1]}`, width: L.view[0], height: L.view[1], class: layout === 'tall' ? 'bd-svg is-tall' : 'bd-svg', role: 'img',
-    'aria-label': `Diagram. Documents, model and assistant sit inside the firm boundary. A request to ${host} on the public internet stops at the boundary line and is denied.`,
+    'aria-label': `Diagram. Documents, model and assistant sit inside the boundary. A request to ${host} on the public internet stops at the boundary line and is denied.`,
   },
   s('rect', { class: 'bd-wall', x, y, width: w, height: hgt }),
   crossMarks(L.wall),
-  s('rect', { class: 'bd-label-bg', x: x + 22, y: y - 9, width: 256, height: 18 }),
-  s('text', { class: 'bd-label', x: x + 32, y: y + 4 }, 'FIRM BOUNDARY · YOUR TENANT'),
+  s('rect', { class: 'bd-label-bg', x: x + 22, y: y - 9, width: Math.round(label.length * 8.3) + 22, height: 18 }),
+  s('text', { class: 'bd-label', x: x + 32, y: y + 4 }, label.toUpperCase()),
   ['toDocs', 'toModel', 'toAssistant'].map((key) => s('path', { class: 'bd-path', d: d(L.paths[key]) })),
   s('path', { class: 'bd-path is-egress', d: d(L.paths.egress) }),
   s('path', { class: 'bd-path is-egress', d: d(L.paths.beyond) }),
   node('assistant', L.nodes.assistant, 'ASSISTANT', 'Cited answers'),
-  node('documents', L.nodes.documents, 'DOCUMENTS', 'Matters, policies'),
-  node('model', L.nodes.model, 'MODEL', 'On firm servers'),
+  node('documents', L.nodes.documents, 'DOCUMENTS', 'Files and policies'),
+  node('model', L.nodes.model, 'MODEL', 'On your servers'),
   node('outside', L.nodes.outside, 'PUBLIC INTERNET', host),
   s('path', { class: 'bd-stop', d: `M${stop[0] - 7} ${stop[1] - 7}l14 14M${stop[0] + 7} ${stop[1] - 7}l-14 14` }),
   parts.ring,
@@ -98,7 +98,7 @@ export default {
   id: 'boundary',
   nav: 'Where your data goes',
   title: () => 'Where your data goes',
-  intro: () => 'Documents, model and assistant run inside the firm boundary. A request to the public internet stops at the line, and the attempt is logged.',
+  intro: () => 'Documents, model and assistant run inside your boundary. A request to the public internet stops at the line, and the attempt is logged.',
   render(ctx, root) {
     const egress = ctx.data.evalData.egress;
     const host = String(egress.target || '').replace(/^https?:\/\//, '');
@@ -147,7 +147,7 @@ export default {
     function start() {
       abort.abort();
       abort = new AbortController();
-      const view = draw(media.matches ? 'wide' : 'tall', host);
+      const view = draw(media.matches ? 'wide' : 'tall', host, boundaryLabel(ctx.data));
       figureBody.replaceChildren(view.svg);
       if (playing) loop(view, abort.signal);
       else {
@@ -167,7 +167,7 @@ export default {
 
     root.append(h('div', { class: 'boundary' },
       h('figure', { class: 'boundary-fig' }, figureBody,
-        h('figcaption', {}, h('span', { class: 'mono-label', text: 'Fig. 05 · Firm boundary' }), synthetic(), toggle)),
+        h('figcaption', {}, h('span', { class: 'mono-label', text: 'Fig. 06 · The boundary' }), toggle)),
       h('section', { class: 'egress-log', 'aria-label': 'Egress log' },
         h('div', { class: 'egress-log-head' },
           h('span', { class: 'mono-label mono-square', text: 'Egress log · recorded during the run' }),

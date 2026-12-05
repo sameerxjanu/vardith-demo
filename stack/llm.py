@@ -39,12 +39,17 @@ class OllamaClient:
             raise RuntimeError(f"embedder returned {len(vectors)} vectors for {len(texts)} texts")
         return vectors
 
-    def chat(self, system: str, user: str) -> dict:
+    def chat(self, system: str, user: str, schema: dict | None = None, max_tokens: int | None = None) -> dict:
+        """schema: a JSON schema the reply must follow (Ollama structured output)."""
         started = time.monotonic()
-        reply = self._post("/api/chat", {
-            "model": CHAT_MODEL, "stream": False, "keep_alive": -1, "options": CHAT_OPTIONS,
+        options = {**CHAT_OPTIONS, **({"num_predict": max_tokens} if max_tokens else {})}
+        payload = {
+            "model": CHAT_MODEL, "stream": False, "keep_alive": -1, "options": options,
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
-        })
+        }
+        if schema:
+            payload["format"] = schema
+        reply = self._post("/api/chat", payload)
         text = re.sub(r"<think>.*?</think>", "", reply["message"]["content"], flags=re.S).strip()
         return {"text": text, "tokens_out": int(reply.get("eval_count", 0)),
                 "ms": int((time.monotonic() - started) * 1000)}
@@ -60,10 +65,10 @@ class CachedLLM:
         self.store: dict = {}
         self.hits = 0
 
-    def chat(self, system: str, user: str) -> dict:
-        key = hashlib.sha256(f"{system}\x00{user}".encode()).hexdigest()
+    def chat(self, system: str, user: str, **options) -> dict:
+        key = hashlib.sha256(json.dumps([system, user, options], sort_keys=True).encode()).hexdigest()
         if key in self.store:
             self.hits += 1
         else:
-            self.store[key] = self.llm.chat(system, user)
+            self.store[key] = self.llm.chat(system, user, **options)
         return dict(self.store[key])

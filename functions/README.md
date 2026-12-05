@@ -5,24 +5,36 @@ synthetic documents, with the same access rule. It runs in the same Pages projec
 
 ## What it does
 
-`POST /api/ask` with `{ "question": "...", "role": "partner|associate|trainee", "session": "optional-id" }`
+`POST /api/ask` with `{ "question": "...", "role": "<user id>", "industry": "law|finance|healthcare|software|industrial", "session": "optional-id" }`
+
+One engine, five organisations. `industry` must be an id in `data/industries.json` (left out, it means the
+first one, law); anything else is `400`. That industry's `data/<id>/firm.json` and `corpus.json` are fetched
+from the site's static files and indexed on first use, then kept in memory, so nothing is bundled: the
+function is 112 KB (Workers limit: 64 MiB). An industry that is listed but not built yet gives `503`
+`unavailable`, and the client falls back.
+
+Access rule (SPEC v2): the group or matter rule from `js/acl.js` must pass, and a document with a `class`
+needs that class in `user.classes` (law's `billing: true` counts as class `billing`). Matter names come
+from each industry's `firm.json`.
 
 1. Rate limit per IP (IPv6 by /64): 6 a minute, 40 a day. Model calls from all visitors together are capped
    at 30 a minute and 1,500 a day per isolate. Over a limit: `429` JSON with `Retry-After`.
 2. Request checks: `Origin` (or, without it, `Referer`) must be this site, else `403`. `Content-Type` must be
    `application/json`, else `415`. The body is read up to 2 KB and no further, else `413`.
-3. Validate: role must be a user in `data/firm.json`, question 3 to 300 characters. Otherwise `400` JSON.
+3. Validate: role must be a user in that industry's `firm.json`, question 3 to 300 characters. Otherwise `400` JSON.
 4. Matter check: a question that names a matter the role may not open (id, project name, either side of
    "X v Y", client or its leading words, as in `stack/acl.py`; or a proper noun only that matter's documents
    use) gets the exact refusal `You don't have access to that matter.` The model is not called.
-5. Billing check, as in `stack/acl.py`: without the billing right, any question that uses a billing term
-   is refused, whether or not it names a matter.
+5. Billing check, as in `stack/acl.py`, where the organisation has billing documents: without the billing
+   class, any question that uses a billing term is refused, whether or not it names a matter.
 6. Topic gate: when no matter is named and the best paragraph covers under 30% of the question's BM25 idf
    weight, the reply says the demo only covers Hartwell & Rowe's synthetic documents. The model is not called.
 7. Retrieval: BM25 (MiniSearch) over `data/corpus.json` paragraphs, filtered by the access rule before
    the model sees any text. The request is refused when the best two hits are both denied and no allowed
    firm-wide paragraph ranks in the best four (the `stack/acl.py` rule), or when the best denied paragraph
-   outscores the best allowed one and the question is not a firm question.
+   outscores the best allowed one and the question is not a firm question. For a named matter the user
+   may open, it is refused when the best paragraph is in a class they lack (holdings, clinical, security...)
+   and covers clearly more of the question than anything they may open.
 8. The model gets the top 5 allowed paragraphs as numbered sources: temperature 0, 220 output tokens, UK
    English, citations as `[n]`. No citation, no answer: tokens are held until the text cites a real source.
    A reply that never does, or says `NOT_IN_SOURCES`, becomes `no_answer` and is not shown.
@@ -33,7 +45,7 @@ The reply is `text/event-stream`:
 |---|---|
 | `token` | `{ text }` |
 | `citations` | `{ citations: [{ n, doc, para, score }], sources: [...] }` (`citations` are the ones the answer used) |
-| `audit` | `{ time, role, question, docs, result: "allowed"\|"refused", blocked, mode: "LIVE" }` |
+| `audit` | `{ time, industry, role, question, docs, result: "allowed"\|"refused", blocked, mode: "LIVE" }` |
 | `done` | `{ status: "answered"\|"refused"\|"off_topic"\|"no_answer", text, latency_ms, model }` (`text` is final: invalid `[n]` removed; show it in place of the streamed tokens) |
 | `error` | `{ code: "unavailable", message }` when the model call fails or the daily allocation is used up. No `done` follows; the client falls back to recorded answers. |
 
@@ -81,26 +93,32 @@ site's own static files at run time, so the function always matches the deployed
   The daily neuron cap is the hard stop: no charge, the client falls back to recorded answers.
   https://developers.cloudflare.com/pages/functions/bindings/
 
-## Tuning
+## Tuning and parity
 
-`TOPIC_MIN_COVERAGE` (0.3), `DENY_RATIO` (1) and `FIRM_HIT_SHARE` (0.5) in `_lib/config.js` were tuned on
-the 64 documents and the question bank. The main wording of every `questions.json` item refuses exactly
-where `expect` says, for every role; `_tests/data.test.js` fails otherwise. Counting every paraphrase and
-`testset.json` (644 role and question pairs), 636 decisions match. The 8 misses are four paraphrases:
+`TOPIC_MIN_COVERAGE` (0.3), `DENY_RATIO` (1), `FIRM_HIT_SHARE` (0.5) and `CLOSED_CLASS_MARGIN` (0.2) live
+in `_lib/config.js`. For all five industries, the main wording of every `questions.json` item refuses
+exactly where `expect` says, for every role, and no denied paragraph ever reaches the model;
+`_tests/data.test.js` fails otherwise. Counting every paraphrase and `testset.json` as well:
 
-- "How long is the CMC bundle?" names no matter and two matters have a bundle. The associate is refused
-  (best two hits are EMP-3307 paragraphs); the trainee is answered from EMP-3307, which they may open.
-- "Who can see billing notes?" is refused for non-billing roles by the "billing" term, as in `stack/acl.py`.
-- "Trainee hours on Baskerville" uses no billing term, so the trainee gets an answer from allowed text only.
-- "How fast must client ID be verified?" shares no words with the policy and stops at the topic gate.
+| industry | decisions that match |
+|---|---|
+| law | 636 of 644 |
+| finance | 168 of 171 |
+| healthcare | 153 of 159 |
+| software | 166 of 168 |
+| industrial | 168 of 168 |
 
-In none of them does a denied paragraph reach the model.
+Most misses are short paraphrases that stop at the topic gate ("Appointment lengths", "Lockout
+procedure"); the app matches those to the recorded bank before it calls this endpoint. The rest:
+"How long is the CMC bundle?" (two matters have one), "Who can see billing notes?" (the "billing" term, as
+in `stack/acl.py`), "Trainee hours on Baskerville" (no billing term), and "Billing service review rule"
+(names the billing-service repository, which support and the contractor may not open).
 
 ## Run and deploy
 
 ```
 npm install          # wrangler only
-npm test             # 41 tests, stubbed AI binding, no Cloudflare account needed
+npm test             # 49 tests, including parity on the real data of all five industries; stubbed AI binding, no Cloudflare account needed
 npm run build        # tools/build-public.sh: copies the served files into public/ and writes _headers
 npm run dev          # build, then local site and functions; a logged-in wrangler makes real Workers AI calls
 npm run deploy       # build, then wrangler pages deploy public --project-name vardith-demo

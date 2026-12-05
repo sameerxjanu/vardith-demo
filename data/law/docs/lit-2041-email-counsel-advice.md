@@ -6,13 +6,15 @@ group: lit
 matter: LIT-2041
 date: 2026-12-02
 author: Leopold Ashcombe
+filename: HR-LLP_LIT-2041_Email-Counsel-Advice_2026-12-02.msg
+version: sent 2026-12-02
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. From: Leopold Ashcombe KC, Quarry Court Chambers
-To: Gideon Farrowby and Rohan Castellane, Hartwell & Rowe LLP
+From: Leopold Ashcombe KC, Quarry Court Chambers
+To: Gideon Farrowby and Marcus Okafor, Hartwell & Rowe LLP
 Date: 2 December 2026
 Subject: Calderbrook v Vantry, short advice on clause 18.2
-Dear Gideon and Rohan, you asked for my view on the liability cap before the client decides how to respond if Vantry improves its offer. My full written advice will follow by 11 December 2026. This is the short version.
+Dear Gideon and Marcus, you asked for my view on the liability cap before the client decides how to respond if Vantry improves its offer. My full written advice will follow by 11 December 2026. This is the short version.
 
 The cap. Clause 18.2 limits Vantry's liability to 125 per cent of the charges paid. Calderbrook paid £980,000, so the cap would be £1.225 million. On the wording alone, the cap covers the claim for lost profit and remedial costs as well as the refund of charges.
 

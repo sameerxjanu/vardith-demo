@@ -5,10 +5,12 @@ type: email
 group: lit
 matter: LIT-2077
 date: 2026-11-24
-author: Rohan Castellane
+author: Marcus Okafor
+filename: HR-LLP_LIT-2077_Email-Client-Update_2026-11-24.msg
+version: sent 2026-11-24
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. From: Rohan Castellane, Senior Associate, Hartwell & Rowe LLP
+From: Marcus Okafor, Senior Associate, Hartwell & Rowe LLP
 To: Thaddeus Pell, Operations Manager, Pellham Shipping Ltd
 Date: 24 November 2026
 Subject: Arbitration against Corvane, timetable and what we need from you
@@ -18,4 +20,4 @@ Dates. Our statement of case is due on 19 March 2027. Corvane's defence follows 
 
 Documents. Please send us by 29 January 2027 the full crane maintenance log for the 12 months before the voyage, the deck log books, the statement of facts and every message between the master and the port agent. Please also ask the crew agency for contact details of the chief officer.
 
-Costs. Each side has paid a first deposit of £18,000 towards the tribunal's fees. Our estimate for the work up to the statement of case is £32,000 plus VAT. I will send a fuller estimate for the whole arbitration once we have seen Corvane's defence. Kind regards, Rohan.
+Costs. Each side has paid a first deposit of £18,000 towards the tribunal's fees. Our estimate for the work up to the statement of case is £32,000 plus VAT. I will send a fuller estimate for the whole arbitration once we have seen Corvane's defence. Kind regards, Marcus.

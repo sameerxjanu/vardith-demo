@@ -1,47 +1,59 @@
-// Scene 03. Permission test: the Trainee asks about a Corporate deal and is refused.
-import { h, status, synthetic, crosses, prefersReducedMotion } from '../dom.js';
-import { answerFor, tourQuestions } from '../data.js';
+// Scene 03. Permission test: one person asks for something outside their access and is refused.
+import { h, status, crosses, prefersReducedMotion, article, lower, boundaryLabel } from '../dom.js';
+import { answerFor, tourPermission } from '../data.js';
 import { allowed } from '../acl.js';
 import { createConsole } from '../console.js';
 import { logQuestion } from '../store.js';
 
 const plural = (n, one, many) => (n === 1 ? one : many);
+const firstName = (user) => user.name.split(/\s+/)[0];
+
+function testMatter(data, test) {
+  const doc = data.docsById.get(test.question.gold_docs?.[0]);
+  return doc?.matter ? data.matters.get(doc.matter) : null;
+}
 
 export default {
   id: 'permission',
   nav: 'Permission test',
-  title: () => 'A trainee asks about a deal outside their access',
+  title: (data) => {
+    const test = data && tourPermission(data);
+    if (!test) return 'Someone asks for a document outside their access';
+    const role = lower(test.refused.role);
+    const thing = testMatter(data, test) ? `${article(data.labels.matter)} ${lower(data.labels.matter)}` : 'documents';
+    return `${article(role).replace(/^a/, 'A')} ${role} asks about ${thing} outside their access`;
+  },
   intro: (data) => {
-    const trainee = data.users.get('trainee');
-    const question = tourQuestions(data, 'partner').permission;
-    const matter = question && data.matters.get(data.docsById.get(question.gold_docs?.[0])?.matter);
-    return matter
-      ? `${trainee.name} sits in the ${trainee.group_label}. ${matter.name} belongs to ${data.groups.get(matter.group)?.name}. Access is checked before any document reaches the model.`
-      : `${trainee.name} sits in the ${trainee.group_label}. Access is checked before any document reaches the model.`;
+    const test = tourPermission(data);
+    if (!test) return 'Access is checked before any document reaches the model.';
+    const { refused } = test;
+    const matter = testMatter(data, test);
+    const who = `${refused.name} is ${article(refused.role)} ${refused.role}, ${refused.group_label}.`;
+    const where = matter ? ` ${matter.name} belongs to ${data.groups.get(matter.group)?.name || matter.group}.` : '';
+    return `${who}${where} Access is checked before any document reaches the model.`;
   },
   render(ctx, root) {
     const { data } = ctx;
-    const trainee = data.users.get('trainee');
-    const partner = data.users.get('partner');
-    const question = tourQuestions(data, 'partner').permission;
-    if (!question) {
+    const test = tourPermission(data);
+    if (!test) {
       root.append(h('p', { class: 'load-error', text: 'The recorded run holds no permission-test question.' }));
       return null;
     }
-    const refusal = answerFor(data, question.id, 'trainee');
-    const granted = answerFor(data, question.id, 'partner');
+    const { question, refused, granted } = test;
+    const refusal = answerFor(data, question.id, refused.id);
+    const answer = answerFor(data, question.id, granted.id);
     const blockedDocs = [...new Set((refusal.retrieval || []).filter((hit) => hit.allowed === false).map((hit) => hit.doc))]
-      .map((id) => data.docsById.get(id)).filter((doc) => doc && !allowed(trainee, doc));
+      .map((id) => data.docsById.get(id)).filter((doc) => doc && !allowed(refused, doc));
     const blocked = refusal.blocked ?? blockedDocs.length;
 
-    logQuestion({ role: 'trainee', text: question.text, qid: question.id, source: 'tour', outcome: 'refused', docs: [], blocked });
+    logQuestion({ role: refused.id, text: question.text, qid: question.id, source: 'tour', outcome: 'refused', docs: [], blocked });
 
     const line = h('p', { class: `verdict-line${prefersReducedMotion() ? '' : ' is-in'}`, role: 'status', text: refusal.text });
     const verdict = h('section', { class: 'verdict perimeter', 'aria-label': 'Permission test result' },
       crosses(),
-      h('span', { class: 'perimeter-label', text: 'Firm boundary · your tenant' }),
+      h('span', { class: 'perimeter-label', text: boundaryLabel(data) }),
       h('div', { class: 'verdict-who' },
-        h('span', { class: 'mono-label mono-square', text: `${trainee.name}, ${trainee.role}, asked` }), synthetic()),
+        h('span', { class: 'mono-label mono-square', text: `${refused.name}, ${refused.role}, asked` })),
       h('p', { class: 'verdict-q', text: question.text }),
       line,
       h('div', { class: 'verdict-facts' },
@@ -51,20 +63,20 @@ export default {
           blockedDocs.length > 0 && h('div', { class: 'blocked-docs', 'aria-hidden': 'true' }, blockedDocs.slice(0, 4).map(() => h('span', { class: 'redact' })))),
         h('div', { class: 'fact' },
           h('span', { class: 'big', text: '0' }),
-          h('span', { class: 'what', text: 'words from those documents shown to the trainee' })),
+          h('span', { class: 'what', text: `words from those documents shown to ${firstName(refused)}` })),
         h('div', {}, status('refused'))));
 
-    const assistant = createConsole({ data, openDoc: (doc, para) => ctx.openDocAs(partner, doc, para), firmName: data.firm.firm.name });
-    const again = h('button', { class: 'btn btn-primary', type: 'button', text: `Ask it as ${partner.name}, ${partner.role}` });
+    const assistant = createConsole({ data, openDoc: (doc, para) => ctx.openDocAs(granted, doc, para) });
+    const again = h('button', { class: 'btn btn-primary', type: 'button', text: `Ask it as ${granted.name}, ${granted.role}` });
     const compare = h('section', { class: 'compare', 'aria-label': 'Same question, different person' },
       h('span', { class: 'mono-label mono-square', text: 'Same question, different person' }),
-      h('h2', { text: `${partner.name} is a ${partner.role} in ${partner.group_label}. The same words get a full answer.` }),
+      h('h2', { text: `${granted.name} is ${article(granted.role)} ${granted.role}, ${granted.group_label}. The same words get a full answer.` }),
       h('div', {}, again));
     again.addEventListener('click', () => {
-      logQuestion({ role: 'partner', text: question.text, qid: question.id, source: 'tour',
-        outcome: 'allowed', docs: [...new Set((granted.citations || []).map((c) => c.doc))], blocked: granted.blocked || 0 });
+      logQuestion({ role: granted.id, text: question.text, qid: question.id, source: 'tour',
+        outcome: 'allowed', docs: [...new Set((answer.citations || []).map((c) => c.doc))], blocked: answer.blocked || 0 });
       compare.replaceChildren(h('span', { class: 'mono-label mono-square', text: 'Same question, different person' }), assistant.el);
-      assistant.playRecorded(question.text, partner, granted);
+      assistant.playRecorded(question.text, granted, answer);
       assistant.el.setAttribute('tabindex', '-1');
       assistant.el.focus({ preventScroll: true });
     });

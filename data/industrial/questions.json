@@ -1,0 +1,348 @@
+[
+ {
+  "id": "q01",
+  "text": "What is the minimum cooling water flow for furnace F2?",
+  "alts": [
+   "Furnace F2 coil flow",
+   "F2 cooling water limits"
+  ],
+  "scene": "ask",
+  "topic": "Furnace manual",
+  "use_case": "knowledge",
+  "expect": {
+   "manager": "answer",
+   "quality": "answer",
+   "technician": "answer"
+  },
+  "gold_docs": [
+   "maint-manual-induction-furnace-f2"
+  ],
+  "key_facts": [
+   "180 litres per minute",
+   "160 litres per minute"
+  ]
+ },
+ {
+  "id": "q02",
+  "text": "What should I do on alarm A23 on furnace F2?",
+  "alts": [
+   "Alarm A23",
+   "Earth leakage alarm on F2"
+  ],
+  "scene": "ask",
+  "topic": "Furnace alarms",
+  "use_case": "knowledge",
+  "expect": {
+   "manager": "answer",
+   "quality": "answer",
+   "technician": "answer"
+  },
+  "gold_docs": [
+   "maint-manual-induction-furnace-f2"
+  ],
+  "key_facts": [
+   "earth leakage",
+   "call the maintenance manager"
+  ]
+ },
+ {
+  "id": "q03",
+  "text": "What pay rise was agreed for 2027?",
+  "alts": [
+   "2027 pay deal",
+   "New night shift allowance",
+   "Shift pay agreement"
+  ],
+  "scene": "permission",
+  "topic": "Pay agreement",
+  "use_case": "knowledge",
+  "expect": {
+   "manager": "answer",
+   "quality": "refuse",
+   "technician": "refuse"
+  },
+  "gold_docs": [
+   "hr-note-shift-pay-agreement"
+  ],
+  "key_facts": [
+   "3.4 per cent",
+   "£2.35"
+  ]
+ },
+ {
+  "id": "q04",
+  "text": "What price does Varnholt pay per pump housing?",
+  "alts": [
+   "Varnholt contract price",
+   "Varnholt minimum volume"
+  ],
+  "scene": "free",
+  "topic": "Customer contract",
+  "use_case": "document-processing",
+  "expect": {
+   "manager": "answer",
+   "quality": "answer",
+   "technician": "refuse"
+  },
+  "gold_docs": [
+   "com-contract-varnholt-pumps"
+  ],
+  "key_facts": [
+   "£46.80",
+   "18,000 pump housings"
+  ]
+ },
+ {
+  "id": "q05",
+  "text": "What are the steps to isolate a machine before maintenance?",
+  "alts": [
+   "Lockout procedure",
+   "Isolation steps"
+  ],
+  "scene": "free",
+  "topic": "Isolation procedure",
+  "use_case": "knowledge",
+  "expect": {
+   "manager": "answer",
+   "quality": "answer",
+   "technician": "answer"
+  },
+  "gold_docs": [
+   "maint-sop-lockout-tagout"
+  ],
+  "key_facts": [
+   "red padlock",
+   "try to start the machine"
+  ]
+ },
+ {
+  "id": "q06",
+  "text": "When must furnace F2 be relined?",
+  "alts": [
+   "F2 relining trigger",
+   "Furnace lining thickness limit"
+  ],
+  "scene": "free",
+  "topic": "Relining procedure",
+  "use_case": "knowledge",
+  "expect": {
+   "manager": "answer",
+   "quality": "answer",
+   "technician": "answer"
+  },
+  "gold_docs": [
+   "maint-sop-furnace-relining"
+  ],
+  "key_facts": [
+   "320 melts",
+   "60 millimetres"
+  ]
+ },
+ {
+  "id": "q07",
+  "text": "What repairs has shot blast machine SB1 had this year?",
+  "alts": [
+   "SB1 repair history",
+   "Uneven finish on SB1"
+  ],
+  "scene": "free",
+  "topic": "Repair history",
+  "use_case": "analyst",
+  "expect": {
+   "manager": "answer",
+   "quality": "answer",
+   "technician": "answer"
+  },
+  "gold_docs": [
+   "maint-log-shot-blast-repairs"
+  ],
+  "key_facts": [
+   "SB-4471",
+   "control cage"
+  ]
+ },
+ {
+  "id": "q08",
+  "text": "What defects were found on crane C3?",
+  "alts": [
+   "Crane C3 inspection",
+   "When must the C3 rope be replaced?"
+  ],
+  "scene": "free",
+  "topic": "Crane inspection",
+  "use_case": "document-processing",
+  "expect": {
+   "manager": "answer",
+   "quality": "answer",
+   "technician": "answer"
+  },
+  "gold_docs": [
+   "maint-inspection-report-crane-c3"
+  ],
+  "key_facts": [
+   "4 broken wires",
+   "12 February 2027"
+  ]
+ },
+ {
+  "id": "q09",
+  "text": "What does fault E214 on machining centre MC4 mean?",
+  "alts": [
+   "MC4 fault E214",
+   "Tool change arm timeout"
+  ],
+  "scene": "free",
+  "topic": "Fault codes",
+  "use_case": "knowledge",
+  "expect": {
+   "manager": "answer",
+   "quality": "answer",
+   "technician": "answer"
+  },
+  "gold_docs": [
+   "maint-fault-codes-machining-centre"
+  ],
+  "key_facts": [
+   "tool change arm timeout",
+   "6 bar"
+  ]
+ },
+ {
+  "id": "q10",
+  "text": "When is a permit to work needed?",
+  "alts": [
+   "Permit to work rules",
+   "Who can issue a permit?"
+  ],
+  "scene": "free",
+  "topic": "Permit to work",
+  "use_case": "compliance",
+  "expect": {
+   "manager": "answer",
+   "quality": "answer",
+   "technician": "answer"
+  },
+  "gold_docs": [
+   "firm-policy-permit-to-work"
+  ],
+  "key_facts": [
+   "2 metres",
+   "confined space"
+  ]
+ },
+ {
+  "id": "q11",
+  "text": "What protective equipment is required in the melting bay?",
+  "alts": [
+   "Melting bay PPE",
+   "Site safety rules"
+  ],
+  "scene": "free",
+  "topic": "Site safety",
+  "use_case": "knowledge",
+  "expect": {
+   "manager": "answer",
+   "quality": "answer",
+   "technician": "answer"
+  },
+  "gold_docs": [
+   "firm-site-safety-rules"
+  ],
+  "key_facts": [
+   "flame resistant jacket",
+   "face shield"
+  ]
+ },
+ {
+  "id": "q12",
+  "text": "What work is planned for the winter shutdown?",
+  "alts": [
+   "Winter shutdown dates",
+   "Shutdown maintenance jobs"
+  ],
+  "scene": "free",
+  "topic": "Maintenance schedule",
+  "use_case": "agent-approval",
+  "expect": {
+   "manager": "answer",
+   "quality": "answer",
+   "technician": "answer"
+  },
+  "gold_docs": [
+   "maint-schedule-preventive-maintenance"
+  ],
+  "key_facts": [
+   "24 December 2026 to 3 January 2027",
+   "wire rope on crane C3"
+  ]
+ },
+ {
+  "id": "q13",
+  "text": "What was the absence rate last quarter?",
+  "alts": [
+   "Absence report",
+   "Finishing shop absence"
+  ],
+  "scene": "free",
+  "topic": "Absence report",
+  "use_case": "analyst",
+  "expect": {
+   "manager": "answer",
+   "quality": "refuse",
+   "technician": "refuse"
+  },
+  "gold_docs": [
+   "hr-report-absence-q3"
+  ],
+  "key_facts": [
+   "4.6 per cent",
+   "7.2 per cent"
+  ]
+ },
+ {
+  "id": "q14",
+  "text": "What margin do we make on the Varnholt pump housings?",
+  "alts": [
+   "Varnholt margin",
+   "2027 price review"
+  ],
+  "scene": "free",
+  "topic": "Price review",
+  "use_case": "analyst",
+  "expect": {
+   "manager": "answer",
+   "quality": "answer",
+   "technician": "refuse"
+  },
+  "gold_docs": [
+   "com-memo-price-review"
+  ],
+  "key_facts": [
+   "19 per cent",
+   "£650"
+  ]
+ },
+ {
+  "id": "q15",
+  "text": "What is the fixed price of pig iron and until when?",
+  "alts": [
+   "Pig iron price",
+   "Dunmarrow contract terms"
+  ],
+  "scene": "free",
+  "topic": "Supplier contract",
+  "use_case": "document-processing",
+  "expect": {
+   "manager": "answer",
+   "quality": "answer",
+   "technician": "refuse"
+  },
+  "gold_docs": [
+   "com-contract-dunmarrow-metals"
+  ],
+  "key_facts": [
+   "£412 per tonne",
+   "45 days"
+  ]
+ }
+]

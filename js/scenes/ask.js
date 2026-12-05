@@ -1,17 +1,18 @@
 // Scene 02. Ask: recorded answers stream word by word with numbered citations.
 import { h } from '../dom.js';
-import { answerFor, tourQuestions } from '../data.js';
+import { answerFor, tourAsk, usable } from '../data.js';
 import { createConsole } from '../console.js';
 import { matchQuestion } from '../match.js';
 import { askLive, liveEnabled, liveRefused } from '../live.js';
 import { logQuestion, getState } from '../store.js';
 
+const OUTCOME = { answered: 'allowed', refused: 'refused', no_answer: 'no_answer' };
 const docsUsed = (citations) => [...new Set((citations || []).map((c) => c.doc))];
 
 function logRecorded(question, user, answer, source) {
   logQuestion({
     role: user.id, text: question.text, qid: question.id, source,
-    outcome: answer.status === 'refused' ? 'refused' : 'allowed',
+    outcome: OUTCOME[answer.status] || 'allowed',
     docs: docsUsed(answer.citations), blocked: answer.blocked || 0,
   });
 }
@@ -24,7 +25,7 @@ export default {
   render(ctx, root) {
     const { data } = ctx;
     const user = ctx.user();
-    const assistant = createConsole({ data, openDoc: ctx.openDoc, firmName: data.firm.firm.name });
+    const assistant = createConsole({ data, openDoc: ctx.openDoc });
     const bankButtons = new Map();
     let disposed = false;
 
@@ -60,17 +61,19 @@ export default {
       markCurrent(null);
       try {
         const result = await assistant.playLive(text, user, (onToken) =>
-          askLive({ question: text, role: user.id, session: getState().sessionId }, { onToken }));
+          askLive({ question: text, role: user.id, session: getState().sessionId, industry: data.industry.id }, { onToken }));
         const refused = liveRefused(result);
-        logQuestion({ role: user.id, text, qid: null, source: 'live', outcome: refused ? 'refused' : 'allowed',
+        const outcome = refused ? 'refused' : result.status === 'no_answer' ? 'no_answer' : 'allowed';
+        logQuestion({ role: user.id, text, qid: null, source: 'live', outcome,
           docs: docsUsed(result.citations), blocked: result.audit?.blocked || 0 });
       } catch (err) {
         if (!disposed) noMatch(text); // backend off, asleep, rate limited or failed: fall back honestly
       }
     }
 
-    const bank = data.questions.filter((q) => answerFor(data, q.id, user.id));
-    const shown = [...bank.filter((q) => q.expect?.[user.id] === 'answer').slice(0, 6), ...bank.filter((q) => q.expect?.[user.id] === 'refuse').slice(0, 2)];
+    // Prepared list: questions this person gets a real answer to, then two they are refused. No-answer items stay out.
+    const shown = [...data.questions.filter((q) => usable(data, q, user.id, 'answer')).slice(0, 6),
+      ...data.questions.filter((q) => usable(data, q, user.id, 'refuse')).slice(0, 2)];
     const list = h('ul', { class: 'bank-list' }, shown.map((question) => {
       const button = h('button', { class: 'bank-q', type: 'button', onclick: () => playBank(question, 'picked') },
         question.topic && h('span', { class: 'mono-label', text: question.topic }),
@@ -89,7 +92,7 @@ export default {
     const pending = ctx.takePending();
     if (pending) playTyped(pending);
     else {
-      const first = tourQuestions(data, user.id).ask;
+      const first = tourAsk(data, user.id);
       if (first) playBank(first, 'tour');
     }
 

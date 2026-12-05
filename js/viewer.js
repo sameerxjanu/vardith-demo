@@ -1,9 +1,9 @@
 // Document viewer: opens a document as an Exhibit sheet at the cited paragraph.
 // A reader without access sees redaction bars, the same rule the assistant follows.
-import { h, status, fmtDate, TYPE_LABELS } from './dom.js';
+import { h, status, fmtDate, typeLabel, fileLine } from './dom.js';
 import { allowed } from './acl.js';
 
-const REFUSAL = "You don't have access to that matter.";
+const REFUSAL = "You don't have access to this document.";
 let dialog = null;
 let body = null;
 let opener = null;
@@ -19,10 +19,11 @@ function setup() {
 function docHeader(data, doc) {
   const matter = doc.matter ? data.matters.get(doc.matter) : null;
   const group = data.groups.get(doc.group);
-  const label = ['Exhibit', TYPE_LABELS[doc.type] || doc.type, doc.matter || 'Firm-wide'].join(' · ');
+  const label = ['Exhibit', typeLabel(doc.type), doc.matter || group?.name || doc.group].join(' · ');
   return [
     h('p', { class: 'mono-label mono-square', text: label }),
     h('h2', { class: 'viewer-title', id: 'viewer-title', tabindex: '-1', text: doc.title }),
+    fileLine(doc),
     h('div', { class: 'viewer-facts mono muted' },
       matter && h('span', { text: matter.name }),
       group && h('span', { text: group.name }),
@@ -37,7 +38,7 @@ function deniedBody(user) {
   return h('div', { class: 'viewer-denied' },
     status('refused'),
     h('p', { class: 'verdict-line', text: REFUSAL }),
-    h('p', { class: 'muted', text: `${user.name}, ${user.role}, is outside this document's practice group and matter team, so its text stays hidden.` }),
+    h('p', { class: 'muted', text: `${user.name}, ${user.role}, is not cleared for this document, so its text stays hidden.` }),
     h('div', {}, bars));
 }
 

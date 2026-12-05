@@ -6,9 +6,12 @@ group: corp
 matter: CORP-1104
 date: 2026-11-20
 author: Saskia Villiers
+filename: HR-LLP_CORP-1104_SPA_draft3.docx
+version: draft 3
 label: SYNTHETIC DEMO DATA
 ---
-SYNTHETIC DEMO DATA. Project Larch. This is draft 3 of the share purchase agreement, circulated to the sellers' solicitors on 20 November 2026. The buyer is Larchmere Holdings Ltd. The sellers are Osric Quillfeather, who holds 60 per cent of the shares, and Thistledown Capital Partners LP, which holds 40 per cent. The target is Pennywhistle Logistics Ltd.
+Hartwell & Rowe LLP | Corporate | CORP-1104 | HR-LLP_CORP-1104_SPA_draft3.docx
+Project Larch. This is draft 3 of the share purchase agreement, circulated to the sellers' solicitors on 20 November 2026. The buyer is Larchmere Holdings Ltd. The sellers are Osric Quillfeather, who holds 60 per cent of the shares, and Thistledown Capital Partners LP, which holds 40 per cent. The target is Pennywhistle Logistics Ltd.
 
 Clause 2 provides for the sale of the entire issued share capital of Pennywhistle Logistics Ltd, free from all encumbrances, with full title guarantee. Clause 2.3 states that the buyer is not obliged to complete the purchase of any of the shares unless the purchase of all of the shares is completed at the same time.
 
@@ -22,4 +25,4 @@ Clause 7 and schedule 4 contain the sellers' warranties, given at exchange and r
 
 Clause 9.6 sets the time limits. The buyer must give notice of a general warranty claim within 24 months of completion and of a tax claim within 7 years of completion. Clause 10 requires £2 million of the completion payment to be held in escrow with Marlpit Escrow Services Ltd for 18 months as security for claims.
 
-Clause 12 contains the restrictive covenants. For 3 years after completion each seller agrees not to compete with the target's business in the United Kingdom, not to solicit its customers and not to hire its senior employees. Clause 18 provides that the agreement is governed by the law of England and Wales.
+Clause 12 contains the restrictive covenants. For 3 years after completion each seller agrees not to compete with the target's business in the United Kingdom, not to solicit its customers and not to hire its senior employees. Clause 18 provides that the agreement is governed by the law of England and Wales. Related file: HR-LLP_CORP-1104_DD-Summary_v1.docx.

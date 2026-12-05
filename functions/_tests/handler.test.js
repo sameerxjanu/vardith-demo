@@ -6,12 +6,16 @@ import { DEFAULT_MODEL, NO_ANSWER_TEXT, REFUSAL_TEXT } from '../_lib/config.js';
 import { handleAsk } from '../_lib/handler.js';
 import { createLimiter } from '../_lib/ratelimit.js';
 import { buildIndex } from '../_lib/retrieve.js';
-import { aiStream, corpus, firm, parseSse } from './fixture.js';
+import { aiStream, corpus, financeCorpus, financeFirm, firm, parseSse } from './fixture.js';
 
 const IP = '203.0.113.77';
-const data = { firm, index: buildIndex(corpus, firm.matters) };
+const industries = {
+  law: { id: 'law', firm, index: buildIndex(corpus, firm.matters) },
+  finance: { id: 'finance', firm: financeFirm, index: buildIndex(financeCorpus, financeFirm.matters) },
+};
+const data = async (env, request, industry = 'law') => industries[industry] || null;
 
-function setup({ ai, env = {}, loadData = async () => data, globalLimiter } = {}) {
+function setup({ ai, env = {}, loadData = data, globalLimiter } = {}) {
   const logs = [];
   const calls = [];
   const binding = ai === null ? undefined : {
@@ -156,6 +160,33 @@ test('the prompt never holds text from a document the role may not open', async 
   const prompt = calls[0].input.messages[1].content;
   assert.match(prompt, /9 February 2027/);
   for (const secret of ['4,250,000', '612,000', '38,400', 'GBP 520', '18,500']) assert.ok(!prompt.includes(secret), secret);
+});
+
+test('the industry picks the organisation: its roles, its documents, its class rule', async () => {
+  const { ask, calls } = setup();
+  const board = 'What dividend did the board approve?';
+  const refused = await events(await ask({ question: board, role: 'analyst', industry: 'finance' }));
+  assert.equal(refused[0].data.text, REFUSAL_TEXT);
+  assert.equal(refused.find((item) => item.event === 'audit').data.industry, 'finance');
+  assert.equal(calls.length, 0);
+
+  const answered = await events(await ask({ question: board, role: 'director', industry: 'finance' }));
+  assert.equal(answered.at(-1).data.status, 'answered');
+  assert.match(calls[0].input.messages[0].content, /Quillmere Wealth Partners/);
+  assert.match(calls[0].input.messages[1].content, /GBP 1\.2 million/);
+
+  const analystAsk = await events(await ask({ question: 'When is the Thistlewood review meeting due?', role: 'analyst', industry: 'finance' }));
+  assert.equal(analystAsk.at(-1).data.status, 'answered');
+  assert.ok(!calls[1].input.messages[1].content.includes('3,100,000')); // the holdings statement stays closed
+
+  const offTopic = await events(await ask({ question: 'What is the weather in Paris today?', role: 'analyst', industry: 'finance' }));
+  assert.match(offTopic[0].data.text, /synthetic documents of Quillmere Wealth Partners/);
+
+  // Unknown industry, or a role from another industry: 400.
+  const other = setup();
+  assert.equal((await other.ask({ question: board, role: 'director', industry: 'retail' })).status, 400);
+  assert.equal((await other.ask({ question: board, role: 'partner', industry: 'finance' })).status, 400);
+  assert.equal((await other.ask({ question: board, role: 'director' })).status, 400); // no industry means law
 });
 
 test('the AI_MODEL variable overrides the default model', async () => {

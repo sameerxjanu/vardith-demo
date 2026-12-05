@@ -1,0 +1,1475 @@
+{
+ "meta": {
+  "fixture": true,
+  "note": "Development fixture. Not produced by the Vardith stack.",
+  "model": "none (fixture)",
+  "embedder": "none (fixture)",
+  "retriever": "none (fixture)",
+  "run_at": "2026-12-05T11:20:05+00:00",
+  "runner": "tools/make-fixture.py",
+  "commit": "fixture",
+  "seconds": 0
+ },
+ "answers": [
+  {
+   "qid": "q01",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 22,
+   "status": "answered",
+   "text": "Assets under management were £1.84 billion at 31 October 2026, up from £1.71 billion a year earlier. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "exec-board-pack-november-2026",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "exec-board-pack-november-2026",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q01",
+   "role": "adviser",
+   "retrieval": [
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q01",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q02",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p1",
+     "bm25": 6.0,
+     "dense": 0.4,
+     "rrf": 0.0161,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 26,
+   "status": "answered",
+   "text": "The holding is valued at £141,150, which is 18 per cent of the portfolio. [1] SYNTHETIC DEMO DATA. [2] SYNTHETIC DEMO DATA. [3] Suitability reports. [4]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p1",
+     "score": 0.6
+    },
+    {
+     "n": 3,
+     "doc": "firm-policy-suitability",
+     "para": "p1",
+     "score": 0.8
+    },
+    {
+     "n": 4,
+     "doc": "firm-policy-suitability",
+     "para": "p2",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q02",
+   "role": "adviser",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p1",
+     "bm25": 6.0,
+     "dense": 0.4,
+     "rrf": 0.0161,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 26,
+   "status": "answered",
+   "text": "The holding is valued at £141,150, which is 18 per cent of the portfolio. [1] SYNTHETIC DEMO DATA. [2] SYNTHETIC DEMO DATA. [3] Suitability reports. [4]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p1",
+     "score": 0.6
+    },
+    {
+     "n": 3,
+     "doc": "firm-policy-suitability",
+     "para": "p1",
+     "score": 0.8
+    },
+    {
+     "n": 4,
+     "doc": "firm-policy-suitability",
+     "para": "p2",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q02",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p1",
+     "bm25": 6.0,
+     "dense": 0.4,
+     "rrf": 0.0161,
+     "allowed": true
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q03",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 8,
+   "status": "answered",
+   "text": "Total portfolio value: £3,462,800. [1] Asset allocation. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p2",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q03",
+   "role": "adviser",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 8,
+   "status": "answered",
+   "text": "Total portfolio value: £3,462,800. [1] Asset allocation. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p2",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q03",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q04",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 30,
+   "status": "answered",
+   "text": "The board approved the purchase of the Hollinbeck client book at a price of up to £6.5 million, subject to due diligence on client files. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q04",
+   "role": "adviser",
+   "retrieval": [
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q04",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q05",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 24,
+   "status": "answered",
+   "text": "The committee has reduced the equity weight in the balanced model from 55 per cent to 52 per cent. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q05",
+   "role": "adviser",
+   "retrieval": [
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 24,
+   "status": "answered",
+   "text": "The committee has reduced the equity weight in the balanced model from 55 per cent to 52 per cent. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q05",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 24,
+   "status": "answered",
+   "text": "The committee has reduced the equity weight in the balanced model from 55 per cent to 52 per cent. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q06",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p4",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 13,
+   "status": "answered",
+   "text": "The rating is changed from Buy to Hold. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p4",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q06",
+   "role": "adviser",
+   "retrieval": [
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p4",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 13,
+   "status": "answered",
+   "text": "The rating is changed from Buy to Hold. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p4",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q06",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p4",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 13,
+   "status": "answered",
+   "text": "The rating is changed from Buy to Hold. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p4",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q07",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 9,
+   "status": "answered",
+   "text": "Equities 52 per cent. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "res-model-portfolio-balanced",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "res-model-portfolio-balanced",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q07",
+   "role": "adviser",
+   "retrieval": [
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 9,
+   "status": "answered",
+   "text": "Equities 52 per cent. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "res-model-portfolio-balanced",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "res-model-portfolio-balanced",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q07",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 9,
+   "status": "answered",
+   "text": "Equities 52 per cent. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "res-model-portfolio-balanced",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "res-model-portfolio-balanced",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q08",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 19,
+   "status": "answered",
+   "text": "Any investment bought under this policy must be held for at least 60 days. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q08",
+   "role": "adviser",
+   "retrieval": [
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 19,
+   "status": "answered",
+   "text": "Any investment bought under this policy must be held for at least 60 days. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q08",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 19,
+   "status": "answered",
+   "text": "Any investment bought under this policy must be held for at least 60 days. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q09",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 26,
+   "status": "answered",
+   "text": "The client completes the risk questionnaire, which has 14 questions, and the adviser discusses the result in person or by video. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q09",
+   "role": "adviser",
+   "retrieval": [
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 26,
+   "status": "answered",
+   "text": "The client completes the risk questionnaire, which has 14 questions, and the adviser discusses the result in person or by video. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q09",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 26,
+   "status": "answered",
+   "text": "The client completes the risk questionnaire, which has 14 questions, and the adviser discusses the result in person or by video. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q10",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 41,
+   "status": "answered",
+   "text": "The fee is 1.10 per cent a year on the first £500,000 of a portfolio, 0.85 per cent on the part between £500,000 and £2 million, and 0.60 per cent on the part above £2 million. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-schedule-fees",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-schedule-fees",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q10",
+   "role": "adviser",
+   "retrieval": [
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 41,
+   "status": "answered",
+   "text": "The fee is 1.10 per cent a year on the first £500,000 of a portfolio, 0.85 per cent on the part between £500,000 and £2 million, and 0.60 per cent on the part above £2 million. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-schedule-fees",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-schedule-fees",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q10",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 41,
+   "status": "answered",
+   "text": "The fee is 1.10 per cent a year on the first £500,000 of a portfolio, 0.85 per cent on the part between £500,000 and £2 million, and 0.60 per cent on the part above £2 million. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-schedule-fees",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-schedule-fees",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q11",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 21,
+   "status": "answered",
+   "text": "Compliance sends a written acknowledgement within 5 working days and names the person who will investigate. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-memo-complaints",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-memo-complaints",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q11",
+   "role": "adviser",
+   "retrieval": [
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 21,
+   "status": "answered",
+   "text": "Compliance sends a written acknowledgement within 5 working days and names the person who will investigate. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-memo-complaints",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-memo-complaints",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q11",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 21,
+   "status": "answered",
+   "text": "Compliance sends a written acknowledgement within 5 working days and names the person who will investigate. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-memo-complaints",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-memo-complaints",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q12",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 25,
+   "status": "answered",
+   "text": "The trustees decided to keep the present profile but to raise the cash held to cover 2 years of withdrawals. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q12",
+   "role": "adviser",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 25,
+   "status": "answered",
+   "text": "The trustees decided to keep the present profile but to raise the cash held to cover 2 years of withdrawals. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p2",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q12",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p2",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q13",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p4",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 24,
+   "status": "answered",
+   "text": "The client has asked to withdraw £60,000 from the savings account to help his daughter with a house deposit. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p4",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q13",
+   "role": "adviser",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p4",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 24,
+   "status": "answered",
+   "text": "The client has asked to withdraw £60,000 from the savings account to help his daughter with a house deposit. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p4",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q13",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p4",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q14",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 23,
+   "status": "answered",
+   "text": "The board approved the reduction of the top fee tier to 0.55 per cent from 1 April 2027. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p3",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q14",
+   "role": "adviser",
+   "retrieval": [
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q14",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p3",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": false
+    }
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0,
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": []
+  },
+  {
+   "qid": "q15",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p4",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 36,
+   "status": "answered",
+   "text": "A withdrawal of more than £50,000 from an advised account needs a second adviser to check the tax position and the effect on the client's plan before the instruction is placed. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-suitability",
+     "para": "p4",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-policy-suitability",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q15",
+   "role": "adviser",
+   "retrieval": [
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p4",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 36,
+   "status": "answered",
+   "text": "A withdrawal of more than £50,000 from an advised account needs a second adviser to check the tax position and the effect on the client's plan before the instruction is placed. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-suitability",
+     "para": "p4",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-policy-suitability",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "qid": "q15",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p4",
+     "bm25": 12.0,
+     "dense": 0.8,
+     "rrf": 0.0164,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 0,
+   "tokens_out": 36,
+   "status": "answered",
+   "text": "A withdrawal of more than £50,000 from an advised account needs a second adviser to check the tax position and the effect on the client's plan before the instruction is placed. [1] SYNTHETIC DEMO DATA. [2]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-suitability",
+     "para": "p4",
+     "score": 0.8
+    },
+    {
+     "n": 2,
+     "doc": "firm-policy-suitability",
+     "para": "p1",
+     "score": 0.6
+    }
+   ]
+  }
+ ],
+ "extractions": [
+  {
+   "task": "x01",
+   "fields": [
+    {
+     "name": "Client",
+     "value": "Marrowfield Family Trust",
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "correct": true
+    },
+    {
+     "name": "Account",
+     "value": "ACC-4471",
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "correct": true
+    },
+    {
+     "name": "Valuation date",
+     "value": "30 November 2026",
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "correct": true
+    },
+    {
+     "name": "Total portfolio value",
+     "value": "£3,462,800",
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "correct": true
+    },
+    {
+     "name": "Risk profile",
+     "value": "5 of 7",
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "correct": true
+    },
+    {
+     "name": "Largest holding",
+     "value": "Corrie Glen Global Equity Fund",
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p3",
+     "correct": true
+    },
+    {
+     "name": "Annual withdrawal",
+     "value": "£96,000",
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p4",
+     "correct": true
+    }
+   ],
+   "latency_ms": 0
+  }
+ ]
+}

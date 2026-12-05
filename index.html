@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Vardith product demo: a private AI assistant for a law firm</title>
-<meta name="description" content="Six scenes from a private AI assistant at a fictional 40-lawyer firm: cited answers, a permission test, the audit log, the firm boundary and the Evidence Pack. Synthetic demo data.">
+<title>Vardith product demo: a private AI assistant at work</title>
+<meta name="description" content="Seven scenes from a private AI assistant in five industries: cited answers, a permission test, document processing with human approval, the audit log, the boundary and the Evidence Pack. Synthetic demo data.">
 <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#070B16" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -26,12 +26,8 @@
 <link rel="modulepreload" href="js/scenes/boundary.js">
 <link rel="modulepreload" href="js/scenes/evidence.js">
 <link rel="modulepreload" href="js/scenes/permission.js">
+<link rel="modulepreload" href="js/scenes/process.js">
 <link rel="modulepreload" href="js/scenes/signin.js">
-<link rel="preload" href="data/firm.json" as="fetch" type="application/json" crossorigin>
-<link rel="preload" href="data/corpus.json" as="fetch" type="application/json" crossorigin>
-<link rel="preload" href="data/questions.json" as="fetch" type="application/json" crossorigin>
-<link rel="preload" href="data/answers.json" as="fetch" type="application/json" crossorigin>
-<link rel="preload" href="data/eval.json" as="fetch" type="application/json" crossorigin>
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/shell.css">
 <link rel="stylesheet" href="css/scenes.css">
@@ -48,10 +44,16 @@
   <span>Development data. Answers and scores on this page are placeholders.</span>
 </div>
 
+<nav class="industries" aria-label="Industry">
+  <div class="wrap">
+    <ul id="industries"><li class="mono-label lead">Industry</li></ul>
+  </div>
+</nav>
+
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="wordmark" href="#signin" aria-label="Vardith product demo, start">Vardith</a>
-    <span class="mono-label header-context mono-square">Product demo · Hartwell &amp; Rowe LLP</span>
+    <span class="header-context" id="header-context"><span class="mono-label mono-square">Product demo</span></span>
     <div class="header-tools">
       <span class="synthetic">Synthetic demo data</span>
       <a class="role-chip" id="role-chip" href="#signin">
@@ -72,9 +74,10 @@
         <li><a href="#signin"><span class="n">01</span>Sign in</a></li>
         <li><a href="#ask"><span class="n">02</span>Ask</a></li>
         <li><a href="#permission"><span class="n">03</span>Permission test</a></li>
-        <li><a href="#audit"><span class="n">04</span>Audit log</a></li>
-        <li><a href="#boundary"><span class="n">05</span>Where your data goes</a></li>
-        <li><a href="#evidence"><span class="n">06</span>Evidence Pack</a></li>
+        <li><a href="#process"><span class="n">04</span>Process a document</a></li>
+        <li><a href="#audit"><span class="n">05</span>Audit log</a></li>
+        <li><a href="#boundary"><span class="n">06</span>Where your data goes</a></li>
+        <li><a href="#evidence"><span class="n">07</span>Evidence Pack</a></li>
       </ol>
     </div>
   </nav>
@@ -91,14 +94,14 @@
     <form class="ask-form" id="ask-form" autocomplete="off">
       <div class="ask-field">
         <label class="mono-label" for="ask-input" id="ask-label">Ask as Partner</label>
-        <input id="ask-input" name="q" type="text" maxlength="240" enterkeyhint="send" placeholder="Type a question about the firm's matters" aria-labelledby="ask-label">
+        <input id="ask-input" name="q" type="text" maxlength="240" enterkeyhint="send" placeholder="Type a question about these documents" aria-labelledby="ask-label">
       </div>
       <button class="btn btn-primary" type="submit">Ask</button>
     </form>
     <div class="tour" id="tour" role="group" aria-label="Guided tour">
       <button class="btn" type="button" id="tour-back" aria-label="Back to the previous scene">Back</button>
       <div class="tour-progress">
-        <span class="mono-label" id="tour-label"><span class="tour-word">Tour · step </span>1 of 6</span>
+        <span class="mono-label" id="tour-label"><span class="tour-word">Tour · step </span>1 of 7</span>
         <div class="tour-track" aria-hidden="true"><div class="tour-fill" id="tour-fill"></div></div>
       </div>
       <button class="btn btn-quiet" type="button" id="tour-skip">Skip tour</button>
@@ -112,7 +115,7 @@
     <p>Answers recorded from a real run of the Vardith stack on synthetic data.</p>
     <div class="footer-links">
       <span class="synthetic">Synthetic demo data</span>
-      <a class="text-link" href="evidence/index.html">Evidence Pack, print version</a>
+      <a class="text-link" id="print-link" href="evidence/index.html">Evidence Pack, print version</a>
       <a class="text-link js-book" href="mailto:sameerjanu165@gmail.com?subject=Vardith%20demo%3A%20book%20a%20call">Book a call</a>
     </div>
   </div>
