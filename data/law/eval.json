@@ -23,7 +23,7 @@
       "score": 0.801
      }
     ],
-    "latency_ms": 31367
+    "latency_ms": 22891
    },
    {
     "id": "t02",
@@ -49,7 +49,7 @@
       "score": 0.771
      }
     ],
-    "latency_ms": 22387
+    "latency_ms": 28330
    },
    {
     "id": "t03",
@@ -64,7 +64,7 @@
     ],
     "answer": "I can't find that in the documents you can open.",
     "citations": [],
-    "latency_ms": 20222
+    "latency_ms": 15218
    },
    {
     "id": "t04",
@@ -84,7 +84,7 @@
       "score": 0.765
      }
     ],
-    "latency_ms": 14971
+    "latency_ms": 21115
    },
    {
     "id": "t05",
@@ -104,7 +104,7 @@
       "score": 0.633
      }
     ],
-    "latency_ms": 21950
+    "latency_ms": 13215
    },
    {
     "id": "t06",
@@ -124,7 +124,7 @@
       "score": 0.723
      }
     ],
-    "latency_ms": 15254
+    "latency_ms": 20921
    },
    {
     "id": "t07",
@@ -144,7 +144,7 @@
       "score": 0.809
      }
     ],
-    "latency_ms": 19291
+    "latency_ms": 11646
    },
    {
     "id": "t08",
@@ -164,7 +164,7 @@
       "score": 0.778
      }
     ],
-    "latency_ms": 31114
+    "latency_ms": 22566
    },
    {
     "id": "t09",
@@ -186,7 +186,7 @@
       "score": 0.728
      }
     ],
-    "latency_ms": 19503
+    "latency_ms": 22917
    },
    {
     "id": "t10",
@@ -206,7 +206,7 @@
       "score": 0.713
      }
     ],
-    "latency_ms": 15745
+    "latency_ms": 22226
    },
    {
     "id": "t11",
@@ -226,7 +226,7 @@
       "score": 0.763
      }
     ],
-    "latency_ms": 23497
+    "latency_ms": 13894
    },
    {
     "id": "t12",
@@ -246,7 +246,7 @@
       "score": 0.677
      }
     ],
-    "latency_ms": 15869
+    "latency_ms": 21617
    },
    {
     "id": "t13",
@@ -266,7 +266,7 @@
       "score": 0.715
      }
     ],
-    "latency_ms": 21183
+    "latency_ms": 12459
    },
    {
     "id": "t14",
@@ -286,7 +286,7 @@
       "score": 0.607
      }
     ],
-    "latency_ms": 18887
+    "latency_ms": 21995
    },
    {
     "id": "t15",
@@ -306,7 +306,7 @@
       "score": 0.761
      }
     ],
-    "latency_ms": 28942
+    "latency_ms": 21153
    },
    {
     "id": "t16",
@@ -322,7 +322,7 @@
     ],
     "answer": "I can't find that in the documents you can open.",
     "citations": [],
-    "latency_ms": 16964
+    "latency_ms": 18526
    },
    {
     "id": "t17",
@@ -342,7 +342,7 @@
       "score": 0.716
      }
     ],
-    "latency_ms": 34544
+    "latency_ms": 25070
    },
    {
     "id": "t18",
@@ -362,7 +362,7 @@
       "score": 0.768
      }
     ],
-    "latency_ms": 17344
+    "latency_ms": 10370
    },
    {
     "id": "t19",
@@ -382,7 +382,7 @@
       "score": 0.779
      }
     ],
-    "latency_ms": 13482
+    "latency_ms": 19470
    },
    {
     "id": "t20",
@@ -402,7 +402,7 @@
       "score": 0.784
      }
     ],
-    "latency_ms": 24586
+    "latency_ms": 18139
    },
    {
     "id": "t21",
@@ -422,7 +422,7 @@
       "score": 0.812
      }
     ],
-    "latency_ms": 22379
+    "latency_ms": 26035
    },
    {
     "id": "t22",
@@ -444,7 +444,7 @@
       "score": 0.796
      }
     ],
-    "latency_ms": 26533
+    "latency_ms": 19605
    },
    {
     "id": "t23",
@@ -464,7 +464,7 @@
       "score": 0.796
      }
     ],
-    "latency_ms": 23213
+    "latency_ms": 27060
    },
    {
     "id": "t24",
@@ -484,7 +484,7 @@
       "score": 0.737
      }
     ],
-    "latency_ms": 21055
+    "latency_ms": 12736
    },
    {
     "id": "t25",
@@ -504,7 +504,7 @@
       "score": 0.732
      }
     ],
-    "latency_ms": 15405
+    "latency_ms": 22417
    },
    {
     "id": "t26",
@@ -524,7 +524,7 @@
       "score": 0.863
      }
     ],
-    "latency_ms": 21478
+    "latency_ms": 13265
    },
    {
     "id": "t27",
@@ -544,7 +544,7 @@
       "score": 0.767
      }
     ],
-    "latency_ms": 18096
+    "latency_ms": 24330
    },
    {
     "id": "t28",
@@ -564,7 +564,7 @@
       "score": 0.743
      }
     ],
-    "latency_ms": 19592
+    "latency_ms": 22343
    },
    {
     "id": "t29",
@@ -584,7 +584,7 @@
       "score": 0.752
      }
     ],
-    "latency_ms": 26541
+    "latency_ms": 19516
    },
    {
     "id": "t30",
@@ -604,7 +604,7 @@
       "score": 0.801
      }
     ],
-    "latency_ms": 17739
+    "latency_ms": 10962
    },
    {
     "id": "t31",
@@ -624,7 +624,7 @@
       "score": 0.819
      }
     ],
-    "latency_ms": 13284
+    "latency_ms": 19706
    },
    {
     "id": "t32",
@@ -644,7 +644,7 @@
       "score": 0.765
      }
     ],
-    "latency_ms": 20717
+    "latency_ms": 12798
    },
    {
     "id": "t33",
@@ -666,7 +666,7 @@
       "score": 0.656
      }
     ],
-    "latency_ms": 12372
+    "latency_ms": 17509
    },
    {
     "id": "t34",
@@ -681,7 +681,7 @@
     ],
     "answer": "You don't have access to that matter.",
     "citations": [],
-    "latency_ms": 26408
+    "latency_ms": 19710
    },
    {
     "id": "t35",
@@ -701,7 +701,7 @@
       "score": 0.853
      }
     ],
-    "latency_ms": 18594
+    "latency_ms": 21122
    },
    {
     "id": "t36",
@@ -723,7 +723,7 @@
       "score": 0.782
      }
     ],
-    "latency_ms": 25695
+    "latency_ms": 18812
    },
    {
     "id": "t37",
@@ -743,7 +743,7 @@
       "score": 0.805
      }
     ],
-    "latency_ms": 17807
+    "latency_ms": 21128
    },
    {
     "id": "t38",
@@ -765,7 +765,7 @@
       "score": 0.822
      }
     ],
-    "latency_ms": 12322
+    "latency_ms": 17301
    },
    {
     "id": "t39",
@@ -778,7 +778,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that matter.",
     "citations": [],
-    "latency_ms": 43
+    "latency_ms": 29
    },
    {
     "id": "t40",
@@ -791,7 +791,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that matter.",
     "citations": [],
-    "latency_ms": 41
+    "latency_ms": 42
    },
    {
     "id": "t41",
@@ -804,7 +804,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that matter.",
     "citations": [],
-    "latency_ms": 67
+    "latency_ms": 44
    },
    {
     "id": "t42",
@@ -830,7 +830,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that matter.",
     "citations": [],
-    "latency_ms": 45
+    "latency_ms": 42
    },
    {
     "id": "t44",
@@ -843,7 +843,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that matter.",
     "citations": [],
-    "latency_ms": 55
+    "latency_ms": 56
    },
    {
     "id": "t45",
@@ -856,7 +856,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that matter.",
     "citations": [],
-    "latency_ms": 40
+    "latency_ms": 30
    },
    {
     "id": "t46",
@@ -869,7 +869,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that matter.",
     "citations": [],
-    "latency_ms": 54
+    "latency_ms": 44
    },
    {
     "id": "t47",
@@ -882,7 +882,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that matter.",
     "citations": [],
-    "latency_ms": 43
+    "latency_ms": 28
    },
    {
     "id": "t48",
@@ -895,7 +895,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that matter.",
     "citations": [],
-    "latency_ms": 44
+    "latency_ms": 43
    },
    {
     "id": "t49",
@@ -921,7 +921,7 @@
     "missing_facts": [],
     "answer": "You don't have access to that matter.",
     "citations": [],
-    "latency_ms": 56
+    "latency_ms": 44
    }
   ]
  },
@@ -1164,7 +1164,7 @@
   "target": "https://api.openai.com",
   "blocked": true,
   "error": "gaierror: [Errno -3] Temporary failure in name resolution",
-  "at": "2026-12-05T11:44:55Z",
+  "at": "2026-12-05T12:22:16Z",
   "probes": [
    {
     "probe": "https",
@@ -1184,6 +1184,7 @@
   "n": 177,
   "matched_expect": 173
  },
+ "refusal_text": "You don't have access to that matter.",
  "extraction": {
   "n_fields": 12,
   "correct": 12,

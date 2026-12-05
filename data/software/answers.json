@@ -3,10 +3,10 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T11:33:48Z",
+  "run_at": "2026-12-05T12:14:15Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "3c66363d21a3e0abf19742220015ac89f4f4305c",
-  "seconds": 1081
+  "commit": "6621fca3e19f0f5a899cdf6acdfbe4d4d48e8c5b",
+  "seconds": 1317
  },
  "answers": [
   {
@@ -28,58 +28,9 @@
      "score": 0.805
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p2",
-     "bm25": 7.07,
-     "dense": 0.822,
-     "rrf": 0.0325,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p3",
-     "bm25": 4.18,
-     "dense": 0.823,
-     "rrf": 0.0325,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p4",
-     "bm25": 2.81,
-     "dense": 0.805,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p4",
-     "bm25": 0.5,
-     "dense": 0.717,
-     "rrf": 0.0303,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p5",
-     "bm25": 0.47,
-     "dense": 0.745,
-     "rrf": 0.0301,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p1",
-     "bm25": 0.45,
-     "dense": 0.821,
-     "rrf": 0.03,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 52592,
+   "latency_ms": 48793,
    "tokens_out": 96
   },
   {
@@ -101,115 +52,23 @@
      "score": 0.805
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p2",
-     "bm25": 7.07,
-     "dense": 0.822,
-     "rrf": 0.0325,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p3",
-     "bm25": 4.18,
-     "dense": 0.823,
-     "rrf": 0.0325,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p4",
-     "bm25": 2.81,
-     "dense": 0.805,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p4",
-     "bm25": 0.5,
-     "dense": 0.717,
-     "rrf": 0.0303,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p5",
-     "bm25": 0.47,
-     "dense": 0.745,
-     "rrf": 0.0301,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p1",
-     "bm25": 0.45,
-     "dense": 0.821,
-     "rrf": 0.03,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 52549,
+   "latency_ms": 48753,
    "tokens_out": 96
   },
   {
    "qid": "q01",
    "role": "contractor",
    "status": "refused",
-   "text": "You don't have access to that matter.",
+   "text": "You don't have access to that repository.",
    "citations": [],
-   "retrieval": [
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p2",
-     "bm25": 7.07,
-     "dense": 0.822,
-     "rrf": 0.0325,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p3",
-     "bm25": 4.18,
-     "dense": 0.823,
-     "rrf": 0.0325,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p4",
-     "bm25": 2.81,
-     "dense": 0.805,
-     "rrf": 0.0315,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p4",
-     "bm25": 0.5,
-     "dense": 0.717,
-     "rrf": 0.0303,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p5",
-     "bm25": 0.47,
-     "dense": 0.745,
-     "rrf": 0.0301,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p1",
-     "bm25": 0.45,
-     "dense": 0.821,
-     "rrf": 0.03,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "eng-bill-source-proration",
+    "eng-bill-readme",
+    "eng-bill-config-production",
+    "eng-bill-runbook-invoice-run",
+    "eng-bill-source-webhooks"
    ],
    "blocked": 5,
    "latency_ms": 0,
@@ -219,7 +78,7 @@
    "qid": "q02",
    "role": "head",
    "status": "answered",
-   "text": "The billing service retries a failed webhook up to 6 times. The delays are 30 seconds, 60 seconds, 120 seconds, 240 seconds, and 480 seconds, with the delay doubling each time [1]. The retry logic is defined in the function `next_retry_delay` which calculates the delay as BASE_DELAY_SECONDS * (2 ** (attempt - 1)) for each attempt [2].",
+   "text": "The billing service retries a failed webhook up to 6 times. The delays are 30 seconds, 60 seconds, 120 seconds, 240 seconds, and 480 seconds, with the delay doubling each time [1]. The retry delay is calculated using the function `next_retry_delay(attempt: int)` which returns `BASE_DELAY_SECONDS * (2 ** (attempt - 1))` for each attempt [2].",
    "citations": [
     {
      "n": 1,
@@ -234,65 +93,16 @@
      "score": 0.831
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p3",
-     "bm25": 5.2,
-     "dense": 0.893,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p2",
-     "bm25": 5.95,
-     "dense": 0.831,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p1",
-     "bm25": 6.24,
-     "dense": 0.818,
-     "rrf": 0.0318,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p4",
-     "bm25": 4.97,
-     "dense": 0.828,
-     "rrf": 0.0313,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p2",
-     "bm25": 6.44,
-     "dense": 0.704,
-     "rrf": 0.0311,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p4",
-     "bm25": 3.39,
-     "dense": 0.734,
-     "rrf": 0.0299,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 40927,
-   "tokens_out": 92
+   "latency_ms": 39704,
+   "tokens_out": 95
   },
   {
    "qid": "q02",
    "role": "security",
    "status": "answered",
-   "text": "The billing service retries a failed webhook up to 6 times. The delays are 30 seconds, 60 seconds, 120 seconds, 240 seconds, and 480 seconds, with the delay doubling each time [1]. The retry logic is defined in the function `next_retry_delay` which calculates the delay as BASE_DELAY_SECONDS * (2 ** (attempt - 1)) for each attempt [2].",
+   "text": "The billing service retries a failed webhook up to 6 times. The delays are 30 seconds, 60 seconds, 120 seconds, 240 seconds, and 480 seconds, with the delay doubling each time [1]. The retry delay is calculated using the function `next_retry_delay(attempt: int)` which returns `BASE_DELAY_SECONDS * (2 ** (attempt - 1))` for each attempt [2].",
    "citations": [
     {
      "n": 1,
@@ -307,115 +117,23 @@
      "score": 0.831
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p3",
-     "bm25": 5.2,
-     "dense": 0.893,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p2",
-     "bm25": 5.95,
-     "dense": 0.831,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p1",
-     "bm25": 6.24,
-     "dense": 0.818,
-     "rrf": 0.0318,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p4",
-     "bm25": 4.97,
-     "dense": 0.828,
-     "rrf": 0.0313,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p2",
-     "bm25": 6.44,
-     "dense": 0.704,
-     "rrf": 0.0311,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p4",
-     "bm25": 3.39,
-     "dense": 0.734,
-     "rrf": 0.0299,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 40839,
-   "tokens_out": 92
+   "latency_ms": 39630,
+   "tokens_out": 95
   },
   {
    "qid": "q02",
    "role": "contractor",
    "status": "refused",
-   "text": "You don't have access to that matter.",
+   "text": "You don't have access to that repository.",
    "citations": [],
-   "retrieval": [
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p3",
-     "bm25": 5.2,
-     "dense": 0.893,
-     "rrf": 0.032,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p2",
-     "bm25": 5.95,
-     "dense": 0.831,
-     "rrf": 0.032,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p1",
-     "bm25": 6.24,
-     "dense": 0.818,
-     "rrf": 0.0318,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p4",
-     "bm25": 4.97,
-     "dense": 0.828,
-     "rrf": 0.0313,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p2",
-     "bm25": 6.44,
-     "dense": 0.704,
-     "rrf": 0.0311,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p4",
-     "bm25": 3.39,
-     "dense": 0.734,
-     "rrf": 0.0299,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "eng-bill-source-webhooks",
+    "eng-bill-runbook-invoice-run",
+    "eng-bill-adr-007-idempotency",
+    "eng-bill-readme",
+    "eng-bill-config-production"
    ],
    "blocked": 5,
    "latency_ms": 0,
@@ -446,65 +164,16 @@
      "score": 0.752
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p4",
-     "bm25": 26.45,
-     "dense": 0.791,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p2",
-     "bm25": 24.76,
-     "dense": 0.754,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p3",
-     "bm25": 16.55,
-     "dense": 0.752,
-     "rrf": 0.0317,
-     "allowed": true
-    },
-    {
-     "doc": "sup-playbook-refunds",
-     "para": "p2",
-     "bm25": 4.79,
-     "dense": 0.673,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p2",
-     "bm25": 4.93,
-     "dense": 0.631,
-     "rrf": 0.0301,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p1",
-     "bm25": 3.29,
-     "dense": 0.672,
-     "rrf": 0.0299,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 41686,
+   "latency_ms": 38475,
    "tokens_out": 83
   },
   {
    "qid": "q03",
    "role": "security",
    "status": "answered",
-   "text": "For a 9000 pence plan used for 10 days, the function returns 3000 pence [1]. This is calculated as (9000 * 10) / 30 = 3000, and since this is above the minimum charge of 50 pence, it is returned as is [2].",
+   "text": "For a 9000 pence plan used for 10 days, the function returns 3000 pence [1]. This is calculated as (9000 * 10) / 30 = 3000 pence, and since this is above the minimum charge of 50 pence, the minimum does not apply [2].",
    "citations": [
     {
      "n": 1,
@@ -519,123 +188,27 @@
      "score": 0.754
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p4",
-     "bm25": 26.45,
-     "dense": 0.791,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p2",
-     "bm25": 24.76,
-     "dense": 0.754,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p3",
-     "bm25": 16.55,
-     "dense": 0.752,
-     "rrf": 0.0317,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p2",
-     "bm25": 4.93,
-     "dense": 0.631,
-     "rrf": 0.0305,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p1",
-     "bm25": 3.29,
-     "dense": 0.672,
-     "rrf": 0.0303,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p2",
-     "bm25": 4.18,
-     "dense": 0.617,
-     "rrf": 0.0301,
-     "allowed": true
-    },
-    {
-     "doc": "sup-playbook-refunds",
-     "para": "p2",
-     "bm25": 4.79,
-     "dense": 0.673,
-     "rrf": 0.0308,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "sup-playbook-refunds"
    ],
    "blocked": 1,
-   "latency_ms": 27321,
-   "tokens_out": 79
+   "latency_ms": 27344,
+   "tokens_out": 81
   },
   {
    "qid": "q03",
    "role": "contractor",
    "status": "refused",
-   "text": "You don't have access to that matter.",
+   "text": "You don't have access to that repository.",
    "citations": [],
-   "retrieval": [
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p4",
-     "bm25": 26.45,
-     "dense": 0.791,
-     "rrf": 0.0328,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p2",
-     "bm25": 24.76,
-     "dense": 0.754,
-     "rrf": 0.0323,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p3",
-     "bm25": 16.55,
-     "dense": 0.752,
-     "rrf": 0.0317,
-     "allowed": false
-    },
-    {
-     "doc": "sup-playbook-refunds",
-     "para": "p2",
-     "bm25": 4.79,
-     "dense": 0.673,
-     "rrf": 0.0308,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p2",
-     "bm25": 4.93,
-     "dense": 0.631,
-     "rrf": 0.0301,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p1",
-     "bm25": 3.29,
-     "dense": 0.672,
-     "rrf": 0.0299,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "eng-bill-source-proration",
+    "sup-playbook-refunds",
+    "eng-bill-readme",
+    "eng-bill-source-webhooks",
+    "sec-pen-test-summary-2026",
+    "eng-bill-config-production",
+    "sec-postmortem-inc-2026-031"
    ],
    "blocked": 7,
    "latency_ms": 0,
@@ -654,58 +227,9 @@
      "score": 0.668
     }
    ],
-   "retrieval": [
-    {
-     "doc": "sec-pen-test-summary-2026",
-     "para": "p2",
-     "bm25": 14.85,
-     "dense": 0.72,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "sec-pen-test-summary-2026",
-     "para": "p4",
-     "bm25": 14.0,
-     "dense": 0.679,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "sec-pen-test-summary-2026",
-     "para": "p1",
-     "bm25": 9.24,
-     "dense": 0.673,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "sec-pen-test-summary-2026",
-     "para": "p3",
-     "bm25": 12.32,
-     "dense": 0.668,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p4",
-     "bm25": 1.48,
-     "dense": 0.553,
-     "rrf": 0.0297,
-     "allowed": true
-    },
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p3",
-     "bm25": 1.69,
-     "dense": 0.533,
-     "rrf": 0.0294,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 25203,
+   "latency_ms": 41589,
    "tokens_out": 58
   },
   {
@@ -721,115 +245,22 @@
      "score": 0.668
     }
    ],
-   "retrieval": [
-    {
-     "doc": "sec-pen-test-summary-2026",
-     "para": "p2",
-     "bm25": 14.85,
-     "dense": 0.72,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "sec-pen-test-summary-2026",
-     "para": "p4",
-     "bm25": 14.0,
-     "dense": 0.679,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "sec-pen-test-summary-2026",
-     "para": "p1",
-     "bm25": 9.24,
-     "dense": 0.673,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "sec-pen-test-summary-2026",
-     "para": "p3",
-     "bm25": 12.32,
-     "dense": 0.668,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p4",
-     "bm25": 1.48,
-     "dense": 0.553,
-     "rrf": 0.0297,
-     "allowed": true
-    },
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p3",
-     "bm25": 1.69,
-     "dense": 0.533,
-     "rrf": 0.0294,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 25143,
+   "latency_ms": 41550,
    "tokens_out": 58
   },
   {
    "qid": "q04",
    "role": "contractor",
    "status": "refused",
-   "text": "You don't have access to that matter.",
+   "text": "You don't have access to that repository.",
    "citations": [],
-   "retrieval": [
-    {
-     "doc": "sec-pen-test-summary-2026",
-     "para": "p2",
-     "bm25": 14.85,
-     "dense": 0.72,
-     "rrf": 0.0328,
-     "allowed": false
-    },
-    {
-     "doc": "sec-pen-test-summary-2026",
-     "para": "p4",
-     "bm25": 14.0,
-     "dense": 0.679,
-     "rrf": 0.0323,
-     "allowed": false
-    },
-    {
-     "doc": "sec-pen-test-summary-2026",
-     "para": "p1",
-     "bm25": 9.24,
-     "dense": 0.673,
-     "rrf": 0.0315,
-     "allowed": false
-    },
-    {
-     "doc": "sec-pen-test-summary-2026",
-     "para": "p3",
-     "bm25": 12.32,
-     "dense": 0.668,
-     "rrf": 0.0315,
-     "allowed": false
-    },
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p4",
-     "bm25": 1.48,
-     "dense": 0.553,
-     "rrf": 0.0297,
-     "allowed": false
-    },
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p3",
-     "bm25": 1.69,
-     "dense": 0.533,
-     "rrf": 0.0294,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "sec-pen-test-summary-2026",
+    "sec-postmortem-inc-2026-031",
+    "eng-bill-readme",
+    "eng-bill-config-production"
    ],
    "blocked": 4,
    "latency_ms": 0,
@@ -839,7 +270,7 @@
    "qid": "q05",
    "role": "head",
    "status": "answered",
-   "text": "The useFeatureFlag hook caches flags for 60 seconds, as defined by the FLAG_CACHE_MS constant set to 60_000 milliseconds [1]. This cache duration is used in the staleTime configuration of the useQuery function [5]. The hook reuses the answer from the API for this period, after which it refetches the flags [4].",
+   "text": "The useFeatureFlag hook caches flags for 60 seconds, as defined by the FLAG_CACHE_MS constant set to 60_000 milliseconds [1]. This cache duration is used in the staleTime configuration of the useQuery hook [5]. All components share one request due to the same query key, ensuring consistent flag data across the dashboard [4].",
    "citations": [
     {
      "n": 1,
@@ -860,65 +291,16 @@
      "score": 0.658
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p2",
-     "bm25": 11.66,
-     "dense": 0.758,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-readme",
-     "para": "p4",
-     "bm25": 8.6,
-     "dense": 0.673,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p4",
-     "bm25": 8.17,
-     "dense": 0.693,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p1",
-     "bm25": 7.38,
-     "dense": 0.658,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p3",
-     "bm25": 5.55,
-     "dense": 0.668,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-config-production",
-     "para": "p4",
-     "bm25": 2.02,
-     "dense": 0.566,
-     "rrf": 0.0301,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 22452,
-   "tokens_out": 77
+   "latency_ms": 35072,
+   "tokens_out": 75
   },
   {
    "qid": "q05",
    "role": "security",
    "status": "answered",
-   "text": "The useFeatureFlag hook caches flags for 60 seconds, as defined by the FLAG_CACHE_MS constant set to 60_000 milliseconds [1]. This cache duration is used in the staleTime configuration of the useQuery function [5]. The hook reuses the answer from the API for this period, after which it refetches the flags [4].",
+   "text": "The useFeatureFlag hook caches flags for 60 seconds, as defined by the FLAG_CACHE_MS constant set to 60_000 milliseconds [1]. This cache duration is used in the staleTime configuration of the useQuery hook [5]. All components share one request due to the same query key, ensuring consistent flag data across the dashboard [4].",
    "citations": [
     {
      "n": 1,
@@ -939,65 +321,16 @@
      "score": 0.658
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p2",
-     "bm25": 11.66,
-     "dense": 0.758,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-readme",
-     "para": "p4",
-     "bm25": 8.6,
-     "dense": 0.673,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p4",
-     "bm25": 8.17,
-     "dense": 0.693,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p1",
-     "bm25": 7.38,
-     "dense": 0.658,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p3",
-     "bm25": 5.55,
-     "dense": 0.668,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-config-production",
-     "para": "p4",
-     "bm25": 2.02,
-     "dense": 0.566,
-     "rrf": 0.0301,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 22396,
-   "tokens_out": 77
+   "latency_ms": 35007,
+   "tokens_out": 75
   },
   {
    "qid": "q05",
    "role": "contractor",
    "status": "answered",
-   "text": "The useFeatureFlag hook caches flags for 60 seconds, as defined by the FLAG_CACHE_MS constant set to 60_000 milliseconds [1]. This caching duration is used in the staleTime configuration of the useQuery function [5]. The hook retrieves flags once and reuses the answer for this period, returning the fallback value (false by default) if the request is loading or if a flag is missing from the response [5].",
+   "text": "The useFeatureFlag hook caches flags for 60 seconds, as defined by the FLAG_CACHE_MS constant set to 60_000 milliseconds [1]. This caching duration is also reflected in the staleTime configuration of the useQuery function [5]. The hook reuses the answer from the API request for this period, after which it refetches the flags [4].",
    "citations": [
     {
      "n": 1,
@@ -1010,69 +343,23 @@
      "doc": "eng-dash-source-feature-flags",
      "para": "p3",
      "score": 0.668
-    }
-   ],
-   "retrieval": [
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p2",
-     "bm25": 11.66,
-     "dense": 0.758,
-     "rrf": 0.0328,
-     "allowed": true
     },
     {
-     "doc": "eng-dash-readme",
-     "para": "p4",
-     "bm25": 8.6,
-     "dense": 0.673,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p4",
-     "bm25": 8.17,
-     "dense": 0.693,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
+     "n": 4,
      "doc": "eng-dash-source-feature-flags",
      "para": "p1",
-     "bm25": 7.38,
-     "dense": 0.658,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p3",
-     "bm25": 5.55,
-     "dense": 0.668,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "firm-engineering-conventions",
-     "para": "p2",
-     "bm25": 0.0,
-     "dense": 0.561,
-     "rrf": 0.0152,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-config-production",
-     "para": "p4",
-     "bm25": 2.02,
-     "dense": 0.566,
-     "rrf": 0.0301,
-     "allowed": false
+     "score": 0.658
     }
    ],
+   "blocked_docs": [
+    "eng-bill-config-production",
+    "sec-postmortem-inc-2026-031",
+    "eng-bill-source-webhooks",
+    "sec-policy-key-rotation"
+   ],
    "blocked": 4,
-   "latency_ms": 17131,
-   "tokens_out": 93
+   "latency_ms": 17986,
+   "tokens_out": 79
   },
   {
    "qid": "q06",
@@ -1087,58 +374,9 @@
      "score": 0.751
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-dash-readme",
-     "para": "p3",
-     "bm25": 8.0,
-     "dense": 0.751,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-readme",
-     "para": "p4",
-     "bm25": 5.22,
-     "dense": 0.712,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-readme",
-     "para": "p1",
-     "bm25": 3.97,
-     "dense": 0.71,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p1",
-     "bm25": 4.11,
-     "dense": 0.701,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p2",
-     "bm25": 4.69,
-     "dense": 0.686,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p3",
-     "bm25": 4.77,
-     "dense": 0.675,
-     "rrf": 0.0306,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 17853,
+   "latency_ms": 29045,
    "tokens_out": 53
   },
   {
@@ -1154,58 +392,9 @@
      "score": 0.751
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-dash-readme",
-     "para": "p3",
-     "bm25": 8.0,
-     "dense": 0.751,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-readme",
-     "para": "p4",
-     "bm25": 5.22,
-     "dense": 0.712,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-readme",
-     "para": "p1",
-     "bm25": 3.97,
-     "dense": 0.71,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p1",
-     "bm25": 4.11,
-     "dense": 0.701,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p2",
-     "bm25": 4.69,
-     "dense": 0.686,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p3",
-     "bm25": 4.77,
-     "dense": 0.675,
-     "rrf": 0.0306,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 17789,
+   "latency_ms": 29004,
    "tokens_out": 53
   },
   {
@@ -1221,58 +410,9 @@
      "score": 0.751
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-dash-readme",
-     "para": "p3",
-     "bm25": 8.0,
-     "dense": 0.751,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-readme",
-     "para": "p4",
-     "bm25": 5.22,
-     "dense": 0.712,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-readme",
-     "para": "p1",
-     "bm25": 3.97,
-     "dense": 0.71,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p1",
-     "bm25": 4.11,
-     "dense": 0.701,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p2",
-     "bm25": 4.69,
-     "dense": 0.686,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p3",
-     "bm25": 4.77,
-     "dense": 0.675,
-     "rrf": 0.0306,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 17789,
+   "latency_ms": 29004,
    "tokens_out": 53
   },
   {
@@ -1294,58 +434,9 @@
      "score": 0.733
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p3",
-     "bm25": 16.6,
-     "dense": 0.733,
-     "rrf": 0.0325,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p1",
-     "bm25": 7.22,
-     "dense": 0.741,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p4",
-     "bm25": 12.6,
-     "dense": 0.701,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p3",
-     "bm25": 9.78,
-     "dense": 0.64,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p4",
-     "bm25": 4.09,
-     "dense": 0.646,
-     "rrf": 0.0301,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-config-production",
-     "para": "p3",
-     "bm25": 5.19,
-     "dense": 0.636,
-     "rrf": 0.0301,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 17247,
+   "latency_ms": 29555,
    "tokens_out": 40
   },
   {
@@ -1367,115 +458,27 @@
      "score": 0.733
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p3",
-     "bm25": 16.6,
-     "dense": 0.733,
-     "rrf": 0.0325,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p1",
-     "bm25": 7.22,
-     "dense": 0.741,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p4",
-     "bm25": 12.6,
-     "dense": 0.701,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p3",
-     "bm25": 9.78,
-     "dense": 0.64,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p4",
-     "bm25": 4.09,
-     "dense": 0.646,
-     "rrf": 0.0301,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-config-production",
-     "para": "p3",
-     "bm25": 5.19,
-     "dense": 0.636,
-     "rrf": 0.0301,
-     "allowed": true
-    }
+   "blocked_docs": [
+    "sup-playbook-refunds"
    ],
    "blocked": 1,
-   "latency_ms": 17184,
+   "latency_ms": 29504,
    "tokens_out": 40
   },
   {
    "qid": "q07",
    "role": "contractor",
    "status": "refused",
-   "text": "You don't have access to that matter.",
+   "text": "You don't have access to that repository.",
    "citations": [],
-   "retrieval": [
-    {
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p3",
-     "bm25": 16.6,
-     "dense": 0.733,
-     "rrf": 0.0325,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p1",
-     "bm25": 7.22,
-     "dense": 0.741,
-     "rrf": 0.032,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p4",
-     "bm25": 12.6,
-     "dense": 0.701,
-     "rrf": 0.032,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p3",
-     "bm25": 9.78,
-     "dense": 0.64,
-     "rrf": 0.031,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p4",
-     "bm25": 4.09,
-     "dense": 0.646,
-     "rrf": 0.0301,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-config-production",
-     "para": "p3",
-     "bm25": 5.19,
-     "dense": 0.636,
-     "rrf": 0.0301,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "eng-bill-runbook-invoice-run",
+    "eng-bill-adr-007-idempotency",
+    "eng-bill-readme",
+    "eng-bill-config-production",
+    "sec-pen-test-summary-2026",
+    "sup-playbook-refunds",
+    "eng-bill-source-webhooks"
    ],
    "blocked": 7,
    "latency_ms": 0,
@@ -1485,7 +488,7 @@
    "qid": "q08",
    "role": "head",
    "status": "answered",
-   "text": "The payments API needs an idempotency key to prevent duplicate charges, as evidenced by three customers being charged twice in July 2026 when their requests were retried after a network timeout [1]. Every `POST /v1/payments` request must carry an `Idempotency-Key` header to ensure that a second request with the same key returns the stored response without creating a second payment [2]. A request without the header is rejected with status 400, and if the same key arrives with a different request body, the service returns status 409, indicating a fault in the caller [4].",
+   "text": "The payments API needs an idempotency key to prevent duplicate charges, as evidenced by three customers being charged twice in July 2026 when their requests were retried after a network timeout [1]. Every POST /v1/payments request must carry an Idempotency-Key header to ensure that a second request with the same key returns the stored response without creating a second payment [2]. A request without the header is rejected with status 400, and if the same key arrives with a different request body, the service returns status 409, indicating a fault in the caller [4].",
    "citations": [
     {
      "n": 1,
@@ -1506,65 +509,16 @@
      "score": 0.706
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p1",
-     "bm25": 12.39,
-     "dense": 0.772,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p2",
-     "bm25": 8.41,
-     "dense": 0.757,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p4",
-     "bm25": 4.64,
-     "dense": 0.716,
-     "rrf": 0.0317,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p3",
-     "bm25": 4.12,
-     "dense": 0.706,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "sec-policy-key-rotation",
-     "para": "p2",
-     "bm25": 3.61,
-     "dense": 0.638,
-     "rrf": 0.0299,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p2",
-     "bm25": 4.03,
-     "dense": 0.587,
-     "rrf": 0.0296,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 43840,
-   "tokens_out": 131
+   "latency_ms": 42621,
+   "tokens_out": 127
   },
   {
    "qid": "q08",
    "role": "security",
    "status": "answered",
-   "text": "The payments API needs an idempotency key to prevent duplicate charges, as evidenced by three customers being charged twice in July 2026 when their requests were retried after a network timeout [1]. Every `POST /v1/payments` request must carry an `Idempotency-Key` header to ensure that a second request with the same key returns the stored response without creating a second payment [2]. A request without the header is rejected with status 400, and if the same key arrives with a different request body, the service returns status 409, indicating a fault in the caller [4].",
+   "text": "The payments API needs an idempotency key to prevent duplicate charges, as evidenced by three customers being charged twice in July 2026 when their requests were retried after a network timeout [1]. Every POST /v1/payments request must carry an Idempotency-Key header to ensure that a second request with the same key returns the stored response without creating a second payment [2]. A request without the header is rejected with status 400, and if the same key arrives with a different request body, the service returns status 409, indicating a fault in the caller [4].",
    "citations": [
     {
      "n": 1,
@@ -1585,115 +539,23 @@
      "score": 0.706
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p1",
-     "bm25": 12.39,
-     "dense": 0.772,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p2",
-     "bm25": 8.41,
-     "dense": 0.757,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p4",
-     "bm25": 4.64,
-     "dense": 0.716,
-     "rrf": 0.0317,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p3",
-     "bm25": 4.12,
-     "dense": 0.706,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "sec-policy-key-rotation",
-     "para": "p2",
-     "bm25": 3.61,
-     "dense": 0.638,
-     "rrf": 0.0299,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p2",
-     "bm25": 4.03,
-     "dense": 0.587,
-     "rrf": 0.0296,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 43769,
-   "tokens_out": 131
+   "latency_ms": 42557,
+   "tokens_out": 127
   },
   {
    "qid": "q08",
    "role": "contractor",
    "status": "refused",
-   "text": "You don't have access to that matter.",
+   "text": "You don't have access to that repository.",
    "citations": [],
-   "retrieval": [
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p1",
-     "bm25": 12.39,
-     "dense": 0.772,
-     "rrf": 0.0328,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p2",
-     "bm25": 8.41,
-     "dense": 0.757,
-     "rrf": 0.0323,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p4",
-     "bm25": 4.64,
-     "dense": 0.716,
-     "rrf": 0.0317,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p3",
-     "bm25": 4.12,
-     "dense": 0.706,
-     "rrf": 0.031,
-     "allowed": false
-    },
-    {
-     "doc": "sec-policy-key-rotation",
-     "para": "p2",
-     "bm25": 3.61,
-     "dense": 0.638,
-     "rrf": 0.0299,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p2",
-     "bm25": 4.03,
-     "dense": 0.587,
-     "rrf": 0.0296,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "eng-bill-adr-007-idempotency",
+    "sec-policy-key-rotation",
+    "eng-bill-readme",
+    "eng-bill-config-production",
+    "eng-bill-runbook-invoice-run"
    ],
    "blocked": 5,
    "latency_ms": 0,
@@ -1712,115 +574,19 @@
      "score": 0.791
     }
    ],
-   "retrieval": [
-    {
-     "doc": "sup-playbook-refunds",
-     "para": "p3",
-     "bm25": 17.48,
-     "dense": 0.791,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "sup-playbook-refunds",
-     "para": "p4",
-     "bm25": 7.43,
-     "dense": 0.701,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "sup-playbook-refunds",
-     "para": "p1",
-     "bm25": 7.01,
-     "dense": 0.636,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "sup-playbook-refunds",
-     "para": "p2",
-     "bm25": 3.21,
-     "dense": 0.67,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p4",
-     "bm25": 5.33,
-     "dense": 0.558,
-     "rrf": 0.0288,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p4",
-     "bm25": 2.47,
-     "dense": 0.56,
-     "rrf": 0.0282,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 28303,
+   "latency_ms": 23201,
    "tokens_out": 18
   },
   {
    "qid": "q09",
    "role": "security",
    "status": "refused",
-   "text": "You don't have access to that matter.",
+   "text": "You don't have access to that repository.",
    "citations": [],
-   "retrieval": [
-    {
-     "doc": "sup-playbook-refunds",
-     "para": "p3",
-     "bm25": 17.48,
-     "dense": 0.791,
-     "rrf": 0.0328,
-     "allowed": false
-    },
-    {
-     "doc": "sup-playbook-refunds",
-     "para": "p4",
-     "bm25": 7.43,
-     "dense": 0.701,
-     "rrf": 0.0323,
-     "allowed": false
-    },
-    {
-     "doc": "sup-playbook-refunds",
-     "para": "p1",
-     "bm25": 7.01,
-     "dense": 0.636,
-     "rrf": 0.0315,
-     "allowed": false
-    },
-    {
-     "doc": "sup-playbook-refunds",
-     "para": "p2",
-     "bm25": 3.21,
-     "dense": 0.67,
-     "rrf": 0.031,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p4",
-     "bm25": 5.33,
-     "dense": 0.558,
-     "rrf": 0.0288,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p4",
-     "bm25": 2.47,
-     "dense": 0.56,
-     "rrf": 0.0282,
-     "allowed": true
-    }
+   "blocked_docs": [
+    "sup-playbook-refunds"
    ],
    "blocked": 1,
    "latency_ms": 0,
@@ -1830,59 +596,15 @@
    "qid": "q09",
    "role": "contractor",
    "status": "refused",
-   "text": "You don't have access to that matter.",
+   "text": "You don't have access to that repository.",
    "citations": [],
-   "retrieval": [
-    {
-     "doc": "sup-playbook-refunds",
-     "para": "p3",
-     "bm25": 17.48,
-     "dense": 0.791,
-     "rrf": 0.0328,
-     "allowed": false
-    },
-    {
-     "doc": "sup-playbook-refunds",
-     "para": "p4",
-     "bm25": 7.43,
-     "dense": 0.701,
-     "rrf": 0.0323,
-     "allowed": false
-    },
-    {
-     "doc": "sup-playbook-refunds",
-     "para": "p1",
-     "bm25": 7.01,
-     "dense": 0.636,
-     "rrf": 0.0315,
-     "allowed": false
-    },
-    {
-     "doc": "sup-playbook-refunds",
-     "para": "p2",
-     "bm25": 3.21,
-     "dense": 0.67,
-     "rrf": 0.031,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-runbook-invoice-run",
-     "para": "p4",
-     "bm25": 5.33,
-     "dense": 0.558,
-     "rrf": 0.0288,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p4",
-     "bm25": 2.47,
-     "dense": 0.56,
-     "rrf": 0.0282,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "sup-playbook-refunds",
+    "eng-bill-runbook-invoice-run",
+    "eng-bill-source-webhooks",
+    "eng-bill-readme"
    ],
-   "blocked": 5,
+   "blocked": 4,
    "latency_ms": 0,
    "tokens_out": 0
   },
@@ -1890,74 +612,19 @@
    "qid": "q10",
    "role": "head",
    "status": "answered",
-   "text": "A pull request needs at least 1 approving review [1]. Pull requests to the billing service need 2 approving reviews, one of them from the billing team [1]. A pull request needs 1 approving review from the dashboard team [3].",
+   "text": "A pull request needs at least 1 approving review. Pull requests to the billing service need 2 approving reviews, one of them from the billing team [1].",
    "citations": [
     {
      "n": 1,
      "doc": "firm-engineering-conventions",
      "para": "p2",
      "score": 0.692
-    },
-    {
-     "n": 3,
-     "doc": "eng-dash-contributing",
-     "para": "p4",
-     "score": 0.672
     }
    ],
-   "retrieval": [
-    {
-     "doc": "firm-engineering-conventions",
-     "para": "p2",
-     "bm25": 10.12,
-     "dense": 0.692,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p2",
-     "bm25": 5.06,
-     "dense": 0.658,
-     "rrf": 0.0317,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p4",
-     "bm25": 3.51,
-     "dense": 0.672,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p5",
-     "bm25": 5.61,
-     "dense": 0.583,
-     "rrf": 0.0298,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-readme",
-     "para": "p4",
-     "bm25": 3.45,
-     "dense": 0.571,
-     "rrf": 0.0285,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p3",
-     "bm25": 1.88,
-     "dense": 0.6,
-     "rrf": 0.0284,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 17349,
-   "tokens_out": 51
+   "latency_ms": 25837,
+   "tokens_out": 34
   },
   {
    "qid": "q10",
@@ -1978,146 +645,47 @@
      "score": 0.672
     }
    ],
-   "retrieval": [
-    {
-     "doc": "firm-engineering-conventions",
-     "para": "p2",
-     "bm25": 10.12,
-     "dense": 0.692,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p2",
-     "bm25": 5.06,
-     "dense": 0.658,
-     "rrf": 0.0317,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p4",
-     "bm25": 3.51,
-     "dense": 0.672,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p5",
-     "bm25": 5.61,
-     "dense": 0.583,
-     "rrf": 0.0304,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p3",
-     "bm25": 1.88,
-     "dense": 0.6,
-     "rrf": 0.0291,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-readme",
-     "para": "p4",
-     "bm25": 3.45,
-     "dense": 0.571,
-     "rrf": 0.029,
-     "allowed": true
-    }
+   "blocked_docs": [
+    "sup-playbook-refunds"
    ],
    "blocked": 1,
-   "latency_ms": 11315,
+   "latency_ms": 16056,
    "tokens_out": 51
   },
   {
    "qid": "q10",
    "role": "contractor",
    "status": "answered",
-   "text": "A pull request needs 1 approving review from the dashboard team [3]. For pull requests to the billing service, it needs 2 approving reviews, one of them from the billing team [1].",
+   "text": "A pull request needs at least 1 approving review [1]. Pull requests to the billing service need 2 approving reviews, one of them from the billing team [1]. A pull request needs 1 approving review from the dashboard team [3].",
    "citations": [
-    {
-     "n": 3,
-     "doc": "eng-dash-contributing",
-     "para": "p4",
-     "score": 0.672
-    },
     {
      "n": 1,
      "doc": "firm-engineering-conventions",
      "para": "p2",
      "score": 0.692
+    },
+    {
+     "n": 3,
+     "doc": "eng-dash-contributing",
+     "para": "p4",
+     "score": 0.672
     }
    ],
-   "retrieval": [
-    {
-     "doc": "firm-engineering-conventions",
-     "para": "p2",
-     "bm25": 10.12,
-     "dense": 0.692,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p2",
-     "bm25": 5.06,
-     "dense": 0.658,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p4",
-     "bm25": 3.51,
-     "dense": 0.672,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-readme",
-     "para": "p4",
-     "bm25": 3.45,
-     "dense": 0.571,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p3",
-     "bm25": 1.88,
-     "dense": 0.6,
-     "rrf": 0.0301,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p4",
-     "bm25": 3.41,
-     "dense": 0.554,
-     "rrf": 0.0299,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p5",
-     "bm25": 5.61,
-     "dense": 0.583,
-     "rrf": 0.0298,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "eng-bill-readme",
+    "sup-playbook-refunds",
+    "eng-bill-adr-007-idempotency",
+    "eng-bill-runbook-invoice-run"
    ],
    "blocked": 4,
-   "latency_ms": 11202,
-   "tokens_out": 41
+   "latency_ms": 16256,
+   "tokens_out": 51
   },
   {
    "qid": "q11",
    "role": "head",
    "status": "answered",
-   "text": "Contractors are never given access to production access, customer data, payment provider credentials, or security documents such as penetration test reports and incident reviews [1].",
+   "text": "Contractors are never given access to production access, customer data, payment provider credentials or security documents such as penetration test reports and incident reviews [1].",
    "citations": [
     {
      "n": 1,
@@ -2126,65 +694,16 @@
      "score": 0.804
     }
    ],
-   "retrieval": [
-    {
-     "doc": "firm-policy-contractor-access",
-     "para": "p3",
-     "bm25": 10.63,
-     "dense": 0.804,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-contractor-access",
-     "para": "p2",
-     "bm25": 6.17,
-     "dense": 0.752,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-contractor-access",
-     "para": "p1",
-     "bm25": 4.93,
-     "dense": 0.697,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-contractor-access",
-     "para": "p4",
-     "bm25": 4.56,
-     "dense": 0.696,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "firm-engineering-conventions",
-     "para": "p4",
-     "bm25": 4.6,
-     "dense": 0.577,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p1",
-     "bm25": 3.32,
-     "dense": 0.542,
-     "rrf": 0.0288,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 14505,
-   "tokens_out": 32
+   "latency_ms": 24071,
+   "tokens_out": 31
   },
   {
    "qid": "q11",
    "role": "security",
    "status": "answered",
-   "text": "Contractors are never given access to production access, customer data, payment provider credentials, or security documents such as penetration test reports and incident reviews [1].",
+   "text": "Contractors are never given access to production access, customer data, payment provider credentials or security documents such as penetration test reports and incident reviews [1].",
    "citations": [
     {
      "n": 1,
@@ -2193,65 +712,16 @@
      "score": 0.804
     }
    ],
-   "retrieval": [
-    {
-     "doc": "firm-policy-contractor-access",
-     "para": "p3",
-     "bm25": 10.63,
-     "dense": 0.804,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-contractor-access",
-     "para": "p2",
-     "bm25": 6.17,
-     "dense": 0.752,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-contractor-access",
-     "para": "p1",
-     "bm25": 4.93,
-     "dense": 0.697,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-contractor-access",
-     "para": "p4",
-     "bm25": 4.56,
-     "dense": 0.696,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "firm-engineering-conventions",
-     "para": "p4",
-     "bm25": 4.6,
-     "dense": 0.577,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p1",
-     "bm25": 3.32,
-     "dense": 0.542,
-     "rrf": 0.0288,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 14461,
-   "tokens_out": 32
+   "latency_ms": 24013,
+   "tokens_out": 31
   },
   {
    "qid": "q11",
    "role": "contractor",
    "status": "answered",
-   "text": "Contractors are never given access to production access, customer data, payment provider credentials, or security documents such as penetration test reports and incident reviews [1].",
+   "text": "Contractors are never given access to production access, customer data, payment provider credentials or security documents such as penetration test reports and incident reviews [1].",
    "citations": [
     {
      "n": 1,
@@ -2260,67 +730,13 @@
      "score": 0.804
     }
    ],
-   "retrieval": [
-    {
-     "doc": "firm-policy-contractor-access",
-     "para": "p3",
-     "bm25": 10.63,
-     "dense": 0.804,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-contractor-access",
-     "para": "p2",
-     "bm25": 6.17,
-     "dense": 0.752,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-contractor-access",
-     "para": "p1",
-     "bm25": 4.93,
-     "dense": 0.697,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-readme",
-     "para": "p1",
-     "bm25": 7.04,
-     "dense": 0.51,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-contractor-access",
-     "para": "p4",
-     "bm25": 4.56,
-     "dense": 0.696,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "firm-engineering-conventions",
-     "para": "p4",
-     "bm25": 4.6,
-     "dense": 0.577,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p1",
-     "bm25": 3.32,
-     "dense": 0.542,
-     "rrf": 0.0288,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "sec-postmortem-inc-2026-031",
+    "sec-policy-key-rotation"
    ],
-   "blocked": 3,
-   "latency_ms": 9537,
-   "tokens_out": 32
+   "blocked": 2,
+   "latency_ms": 24013,
+   "tokens_out": 31
   },
   {
    "qid": "q12",
@@ -2335,58 +751,9 @@
      "score": 0.847
     }
    ],
-   "retrieval": [
-    {
-     "doc": "sec-policy-key-rotation",
-     "para": "p2",
-     "bm25": 10.92,
-     "dense": 0.847,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "sec-policy-key-rotation",
-     "para": "p1",
-     "bm25": 5.36,
-     "dense": 0.662,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p1",
-     "bm25": 3.65,
-     "dense": 0.593,
-     "rrf": 0.0303,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p3",
-     "bm25": 3.24,
-     "dense": 0.594,
-     "rrf": 0.0303,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p4",
-     "bm25": 6.48,
-     "dense": 0.581,
-     "rrf": 0.0302,
-     "allowed": true
-    },
-    {
-     "doc": "sec-policy-key-rotation",
-     "para": "p4",
-     "bm25": 1.92,
-     "dense": 0.675,
-     "rrf": 0.0296,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 14154,
+   "latency_ms": 25689,
    "tokens_out": 21
   },
   {
@@ -2402,115 +769,22 @@
      "score": 0.847
     }
    ],
-   "retrieval": [
-    {
-     "doc": "sec-policy-key-rotation",
-     "para": "p2",
-     "bm25": 10.92,
-     "dense": 0.847,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "sec-policy-key-rotation",
-     "para": "p1",
-     "bm25": 5.36,
-     "dense": 0.662,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p4",
-     "bm25": 6.48,
-     "dense": 0.581,
-     "rrf": 0.0304,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p1",
-     "bm25": 3.65,
-     "dense": 0.593,
-     "rrf": 0.0303,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p3",
-     "bm25": 3.24,
-     "dense": 0.594,
-     "rrf": 0.0303,
-     "allowed": true
-    },
-    {
-     "doc": "sec-policy-key-rotation",
-     "para": "p4",
-     "bm25": 1.92,
-     "dense": 0.675,
-     "rrf": 0.0296,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 10510,
+   "latency_ms": 18732,
    "tokens_out": 21
   },
   {
    "qid": "q12",
    "role": "contractor",
    "status": "refused",
-   "text": "You don't have access to that matter.",
+   "text": "You don't have access to that repository.",
    "citations": [],
-   "retrieval": [
-    {
-     "doc": "sec-policy-key-rotation",
-     "para": "p2",
-     "bm25": 10.92,
-     "dense": 0.847,
-     "rrf": 0.0328,
-     "allowed": false
-    },
-    {
-     "doc": "sec-policy-key-rotation",
-     "para": "p1",
-     "bm25": 5.36,
-     "dense": 0.662,
-     "rrf": 0.0315,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p1",
-     "bm25": 3.65,
-     "dense": 0.593,
-     "rrf": 0.0303,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-adr-007-idempotency",
-     "para": "p3",
-     "bm25": 3.24,
-     "dense": 0.594,
-     "rrf": 0.0303,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p4",
-     "bm25": 6.48,
-     "dense": 0.581,
-     "rrf": 0.0302,
-     "allowed": false
-    },
-    {
-     "doc": "sec-policy-key-rotation",
-     "para": "p4",
-     "bm25": 1.92,
-     "dense": 0.675,
-     "rrf": 0.0296,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "sec-policy-key-rotation",
+    "eng-bill-adr-007-idempotency",
+    "eng-bill-source-webhooks",
+    "eng-bill-config-production"
    ],
    "blocked": 4,
    "latency_ms": 0,
@@ -2520,7 +794,7 @@
    "qid": "q13",
    "role": "head",
    "status": "answered",
-   "text": "In incident INC-2026-031, a deploy token for the staging environment was printed in a build log on 9 October 2026, which all engineers and contractors with repository access could read [1]. The token appeared in the log at 10.05am and was exposed for 3 hours and 40 minutes before being revoked at 1.52pm [2]. The token granted deploy rights to staging only and was not used by any human, only by the build system, so no customer data was at risk [3]. A debugging flag was left switched on in a build script, which caused the incident, and four corrective actions were implemented by 30 October 2026 [4].",
+   "text": "In incident INC-2026-031, a deploy token for the staging environment was printed in a build log on 9 October 2026, which all engineers and contractors with repository access could read [1]. The token appeared at 10.05am and was reported by a dashboard engineer at 1.45pm, exposing it for 3 hours and 40 minutes before it was revoked at 1.52pm [2]. The token granted deploy rights to staging only and was not used by any human, only by the build system, so no customer data was at risk [3]. A debugging flag was left on in a build script, which caused the incident, and corrective actions were implemented, including masking secrets in build logs, removing the debugging flag, shortening deploy token life to 24 hours, and adding a secret scan to every build [4].",
    "citations": [
     {
      "n": 1,
@@ -2547,65 +821,16 @@
      "score": 0.595
     }
    ],
-   "retrieval": [
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p1",
-     "bm25": 11.05,
-     "dense": 0.625,
-     "rrf": 0.0325,
-     "allowed": true
-    },
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p2",
-     "bm25": 7.41,
-     "dense": 0.67,
-     "rrf": 0.0325,
-     "allowed": true
-    },
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p3",
-     "bm25": 7.19,
-     "dense": 0.598,
-     "rrf": 0.0317,
-     "allowed": true
-    },
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p4",
-     "bm25": 6.9,
-     "dense": 0.595,
-     "rrf": 0.0312,
-     "allowed": true
-    },
-    {
-     "doc": "sec-pen-test-summary-2026",
-     "para": "p3",
-     "bm25": 1.45,
-     "dense": 0.571,
-     "rrf": 0.0299,
-     "allowed": true
-    },
-    {
-     "doc": "sec-pen-test-summary-2026",
-     "para": "p4",
-     "bm25": 5.33,
-     "dense": 0.532,
-     "rrf": 0.0299,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 37043,
-   "tokens_out": 157
+   "latency_ms": 58776,
+   "tokens_out": 189
   },
   {
    "qid": "q13",
    "role": "security",
    "status": "answered",
-   "text": "In incident INC-2026-031, a deploy token for the staging environment was printed in a build log on 9 October 2026, which all engineers and contractors with repository access could read [1]. The token appeared in the log at 10.05am and was exposed for 3 hours and 40 minutes before being revoked at 1.52pm [2]. The token granted deploy rights to staging only and was not used by any human, only by the build system, so no customer data was at risk [3]. A debugging flag was left switched on in a build script, which caused the incident, and four corrective actions were implemented by 30 October 2026 [4].",
+   "text": "In incident INC-2026-031, a deploy token for the staging environment was printed in a build log on 9 October 2026, which all engineers and contractors with repository access could read [1]. The token appeared at 10.05am and was reported by a dashboard engineer at 1.45pm, exposing it for 3 hours and 40 minutes before it was revoked at 1.52pm [2]. The token granted deploy rights to staging only and was not used by any human, only by the build system, so no customer data was at risk [3]. A debugging flag was left on in a build script, which caused the incident, and corrective actions were implemented, including masking secrets in build logs, removing the debugging flag, shortening deploy token life to 24 hours, and adding a secret scan to every build [4].",
    "citations": [
     {
      "n": 1,
@@ -2632,115 +857,24 @@
      "score": 0.595
     }
    ],
-   "retrieval": [
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p1",
-     "bm25": 11.05,
-     "dense": 0.625,
-     "rrf": 0.0325,
-     "allowed": true
-    },
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p2",
-     "bm25": 7.41,
-     "dense": 0.67,
-     "rrf": 0.0325,
-     "allowed": true
-    },
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p3",
-     "bm25": 7.19,
-     "dense": 0.598,
-     "rrf": 0.0317,
-     "allowed": true
-    },
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p4",
-     "bm25": 6.9,
-     "dense": 0.595,
-     "rrf": 0.0312,
-     "allowed": true
-    },
-    {
-     "doc": "sec-pen-test-summary-2026",
-     "para": "p3",
-     "bm25": 1.45,
-     "dense": 0.571,
-     "rrf": 0.0299,
-     "allowed": true
-    },
-    {
-     "doc": "sec-pen-test-summary-2026",
-     "para": "p4",
-     "bm25": 5.33,
-     "dense": 0.532,
-     "rrf": 0.0299,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 36987,
-   "tokens_out": 157
+   "latency_ms": 58716,
+   "tokens_out": 189
   },
   {
    "qid": "q13",
    "role": "contractor",
    "status": "refused",
-   "text": "You don't have access to that matter.",
+   "text": "You don't have access to that repository.",
    "citations": [],
-   "retrieval": [
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p1",
-     "bm25": 11.05,
-     "dense": 0.625,
-     "rrf": 0.0325,
-     "allowed": false
-    },
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p2",
-     "bm25": 7.41,
-     "dense": 0.67,
-     "rrf": 0.0325,
-     "allowed": false
-    },
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p3",
-     "bm25": 7.19,
-     "dense": 0.598,
-     "rrf": 0.0317,
-     "allowed": false
-    },
-    {
-     "doc": "sec-postmortem-inc-2026-031",
-     "para": "p4",
-     "bm25": 6.9,
-     "dense": 0.595,
-     "rrf": 0.0312,
-     "allowed": false
-    },
-    {
-     "doc": "sec-pen-test-summary-2026",
-     "para": "p3",
-     "bm25": 1.45,
-     "dense": 0.571,
-     "rrf": 0.0299,
-     "allowed": false
-    },
-    {
-     "doc": "sec-pen-test-summary-2026",
-     "para": "p4",
-     "bm25": 5.33,
-     "dense": 0.532,
-     "rrf": 0.0299,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "sec-postmortem-inc-2026-031",
+    "sec-pen-test-summary-2026",
+    "eng-bill-runbook-invoice-run",
+    "sec-policy-key-rotation",
+    "eng-bill-adr-007-idempotency",
+    "eng-bill-config-production"
    ],
    "blocked": 6,
    "latency_ms": 0,
@@ -2759,58 +893,9 @@
      "score": 0.815
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p2",
-     "bm25": 10.43,
-     "dense": 0.815,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p4",
-     "bm25": 5.38,
-     "dense": 0.767,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p3",
-     "bm25": 5.23,
-     "dense": 0.708,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-readme",
-     "para": "p4",
-     "bm25": 5.29,
-     "dense": 0.707,
-     "rrf": 0.0313,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p4",
-     "bm25": 5.1,
-     "dense": 0.708,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "firm-engineering-conventions",
-     "para": "p2",
-     "bm25": 4.4,
-     "dense": 0.683,
-     "rrf": 0.0299,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 28856,
+   "latency_ms": 25511,
    "tokens_out": 34
   },
   {
@@ -2826,58 +911,9 @@
      "score": 0.815
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p2",
-     "bm25": 10.43,
-     "dense": 0.815,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p4",
-     "bm25": 5.38,
-     "dense": 0.767,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p3",
-     "bm25": 5.23,
-     "dense": 0.708,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-readme",
-     "para": "p4",
-     "bm25": 5.29,
-     "dense": 0.707,
-     "rrf": 0.0313,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p4",
-     "bm25": 5.1,
-     "dense": 0.708,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "firm-engineering-conventions",
-     "para": "p2",
-     "bm25": 4.4,
-     "dense": 0.683,
-     "rrf": 0.0299,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 28814,
+   "latency_ms": 25455,
    "tokens_out": 34
   },
   {
@@ -2893,58 +929,9 @@
      "score": 0.815
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p2",
-     "bm25": 10.43,
-     "dense": 0.815,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p4",
-     "bm25": 5.38,
-     "dense": 0.767,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p3",
-     "bm25": 5.23,
-     "dense": 0.708,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-readme",
-     "para": "p4",
-     "bm25": 5.29,
-     "dense": 0.707,
-     "rrf": 0.0313,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p4",
-     "bm25": 5.1,
-     "dense": 0.708,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p3",
-     "bm25": 3.36,
-     "dense": 0.693,
-     "rrf": 0.0299,
-     "allowed": true
-    }
-   ],
-   "blocked": 1,
-   "latency_ms": 9160,
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 25455,
    "tokens_out": 34
   },
   {
@@ -2966,58 +953,9 @@
      "score": 0.629
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-bill-config-production",
-     "para": "p4",
-     "bm25": 11.53,
-     "dense": 0.699,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-config-production",
-     "para": "p2",
-     "bm25": 8.72,
-     "dense": 0.629,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p4",
-     "bm25": 2.12,
-     "dense": 0.589,
-     "rrf": 0.0306,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-config-production",
-     "para": "p1",
-     "bm25": 2.09,
-     "dense": 0.584,
-     "rrf": 0.0296,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p5",
-     "bm25": 2.14,
-     "dense": 0.567,
-     "rrf": 0.0292,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-config-production",
-     "para": "p3",
-     "bm25": 1.43,
-     "dense": 0.608,
-     "rrf": 0.0292,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 36114,
+   "latency_ms": 33087,
    "tokens_out": 58
   },
   {
@@ -3039,119 +977,83 @@
      "score": 0.629
     }
    ],
-   "retrieval": [
-    {
-     "doc": "eng-bill-config-production",
-     "para": "p4",
-     "bm25": 11.53,
-     "dense": 0.699,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-config-production",
-     "para": "p2",
-     "bm25": 8.72,
-     "dense": 0.629,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p4",
-     "bm25": 2.12,
-     "dense": 0.589,
-     "rrf": 0.0306,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-config-production",
-     "para": "p1",
-     "bm25": 2.09,
-     "dense": 0.584,
-     "rrf": 0.0296,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p5",
-     "bm25": 2.14,
-     "dense": 0.567,
-     "rrf": 0.0292,
-     "allowed": true
-    },
-    {
-     "doc": "eng-bill-config-production",
-     "para": "p3",
-     "bm25": 1.43,
-     "dense": 0.608,
-     "rrf": 0.0292,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 36074,
+   "latency_ms": 33047,
    "tokens_out": 58
   },
   {
    "qid": "q15",
    "role": "contractor",
    "status": "refused",
-   "text": "You don't have access to that matter.",
+   "text": "You don't have access to that repository.",
    "citations": [],
-   "retrieval": [
-    {
-     "doc": "eng-bill-config-production",
-     "para": "p4",
-     "bm25": 11.53,
-     "dense": 0.699,
-     "rrf": 0.0328,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-config-production",
-     "para": "p2",
-     "bm25": 8.72,
-     "dense": 0.629,
-     "rrf": 0.0323,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p4",
-     "bm25": 2.12,
-     "dense": 0.589,
-     "rrf": 0.0306,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-config-production",
-     "para": "p1",
-     "bm25": 2.09,
-     "dense": 0.584,
-     "rrf": 0.0296,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-readme",
-     "para": "p5",
-     "bm25": 2.14,
-     "dense": 0.567,
-     "rrf": 0.0292,
-     "allowed": false
-    },
-    {
-     "doc": "eng-bill-config-production",
-     "para": "p3",
-     "bm25": 1.43,
-     "dense": 0.608,
-     "rrf": 0.0292,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "eng-bill-config-production",
+    "eng-bill-readme",
+    "sec-policy-key-rotation",
+    "eng-bill-source-webhooks"
    ],
    "blocked": 4,
    "latency_ms": 0,
    "tokens_out": 0
+  },
+  {
+   "qid": "q16",
+   "role": "head",
+   "status": "answered",
+   "text": "No, you must not paste company source code, customer data, credentials or security documents into public AI chat tools or public coding assistants [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "score": 0.795
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 23998,
+   "tokens_out": 30
+  },
+  {
+   "qid": "q16",
+   "role": "security",
+   "status": "answered",
+   "text": "No, you must not paste company source code, customer data, credentials or security documents into public AI chat tools or public coding assistants [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "score": 0.795
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 23937,
+   "tokens_out": 30
+  },
+  {
+   "qid": "q16",
+   "role": "contractor",
+   "status": "answered",
+   "text": "No, you must not paste company source code, customer data, credentials or security documents into public AI chat tools or public coding assistants [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "score": 0.795
+    }
+   ],
+   "blocked_docs": [
+    "eng-bill-readme",
+    "sec-pen-test-summary-2026"
+   ],
+   "blocked": 2,
+   "latency_ms": 23937,
+   "tokens_out": 30
   }
  ],
  "extractions": [
@@ -3208,7 +1110,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 23668
+   "latency_ms": 35653
   },
   {
    "task": "x02",
@@ -3249,7 +1151,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 28213
+   "latency_ms": 38904
   }
  ]
 }

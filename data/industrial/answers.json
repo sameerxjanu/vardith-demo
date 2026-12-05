@@ -3,10 +3,10 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T11:33:57Z",
+  "run_at": "2026-12-05T12:15:13Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "3c66363d21a3e0abf19742220015ac89f4f4305c",
-  "seconds": 963
+  "commit": "6621fca3e19f0f5a899cdf6acdfbe4d4d48e8c5b",
+  "seconds": 941
  },
  "answers": [
   {
@@ -22,58 +22,9 @@
      "score": 0.828
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p2",
-     "bm25": 12.78,
-     "dense": 0.828,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p4",
-     "bm25": 8.91,
-     "dense": 0.76,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p3",
-     "bm25": 10.2,
-     "dense": 0.696,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p5",
-     "bm25": 8.3,
-     "dense": 0.709,
-     "rrf": 0.0313,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p1",
-     "bm25": 8.49,
-     "dense": 0.699,
-     "rrf": 0.0312,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p2",
-     "bm25": 3.4,
-     "dense": 0.694,
-     "rrf": 0.0294,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 36980,
+   "latency_ms": 16620,
    "tokens_out": 21
   },
   {
@@ -89,58 +40,9 @@
      "score": 0.828
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p2",
-     "bm25": 12.78,
-     "dense": 0.828,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p4",
-     "bm25": 8.91,
-     "dense": 0.76,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p3",
-     "bm25": 10.2,
-     "dense": 0.696,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p5",
-     "bm25": 8.3,
-     "dense": 0.709,
-     "rrf": 0.0313,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p1",
-     "bm25": 8.49,
-     "dense": 0.699,
-     "rrf": 0.0312,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p2",
-     "bm25": 3.4,
-     "dense": 0.694,
-     "rrf": 0.0294,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 36938,
+   "latency_ms": 16563,
    "tokens_out": 21
   },
   {
@@ -156,58 +58,11 @@
      "score": 0.828
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p2",
-     "bm25": 12.78,
-     "dense": 0.828,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p4",
-     "bm25": 8.91,
-     "dense": 0.76,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p3",
-     "bm25": 10.2,
-     "dense": 0.696,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p5",
-     "bm25": 8.3,
-     "dense": 0.709,
-     "rrf": 0.0313,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p1",
-     "bm25": 8.49,
-     "dense": 0.699,
-     "rrf": 0.0312,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p2",
-     "bm25": 3.4,
-     "dense": 0.694,
-     "rrf": 0.0294,
-     "allowed": true
-    }
+   "blocked_docs": [
+    "com-memo-price-review"
    ],
    "blocked": 1,
-   "latency_ms": 36938,
+   "latency_ms": 16563,
    "tokens_out": 21
   },
   {
@@ -223,58 +78,9 @@
      "score": 0.753
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p3",
-     "bm25": 13.39,
-     "dense": 0.753,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p1",
-     "bm25": 4.53,
-     "dense": 0.607,
-     "rrf": 0.0318,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p4",
-     "bm25": 2.65,
-     "dense": 0.623,
-     "rrf": 0.0311,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p2",
-     "bm25": 3.4,
-     "dense": 0.591,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p2",
-     "bm25": 3.12,
-     "dense": 0.597,
-     "rrf": 0.0305,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p5",
-     "bm25": 3.22,
-     "dense": 0.587,
-     "rrf": 0.0303,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 28558,
+   "latency_ms": 13228,
    "tokens_out": 24
   },
   {
@@ -290,58 +96,9 @@
      "score": 0.753
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p3",
-     "bm25": 13.39,
-     "dense": 0.753,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p1",
-     "bm25": 4.53,
-     "dense": 0.607,
-     "rrf": 0.0318,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p4",
-     "bm25": 2.65,
-     "dense": 0.623,
-     "rrf": 0.0311,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p2",
-     "bm25": 3.4,
-     "dense": 0.591,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p2",
-     "bm25": 3.12,
-     "dense": 0.597,
-     "rrf": 0.0305,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p5",
-     "bm25": 3.22,
-     "dense": 0.587,
-     "rrf": 0.0303,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 28487,
+   "latency_ms": 13142,
    "tokens_out": 24
   },
   {
@@ -357,58 +114,9 @@
      "score": 0.753
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p3",
-     "bm25": 13.39,
-     "dense": 0.753,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p1",
-     "bm25": 4.53,
-     "dense": 0.607,
-     "rrf": 0.0318,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p4",
-     "bm25": 2.65,
-     "dense": 0.623,
-     "rrf": 0.0311,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p2",
-     "bm25": 3.4,
-     "dense": 0.591,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p2",
-     "bm25": 3.12,
-     "dense": 0.597,
-     "rrf": 0.0305,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p5",
-     "bm25": 3.22,
-     "dense": 0.587,
-     "rrf": 0.0303,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 28487,
+   "latency_ms": 13142,
    "tokens_out": 24
   },
   {
@@ -424,115 +132,20 @@
      "score": 0.674
     }
    ],
-   "retrieval": [
-    {
-     "doc": "hr-note-shift-pay-agreement",
-     "para": "p2",
-     "bm25": 5.12,
-     "dense": 0.674,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "hr-note-shift-pay-agreement",
-     "para": "p1",
-     "bm25": 5.09,
-     "dense": 0.671,
-     "rrf": 0.0318,
-     "allowed": true
-    },
-    {
-     "doc": "com-memo-price-review",
-     "para": "p2",
-     "bm25": 7.78,
-     "dense": 0.633,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "hr-note-shift-pay-agreement",
-     "para": "p4",
-     "bm25": 7.11,
-     "dense": 0.637,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "hr-note-shift-pay-agreement",
-     "para": "p3",
-     "bm25": 3.68,
-     "dense": 0.638,
-     "rrf": 0.0306,
-     "allowed": true
-    },
-    {
-     "doc": "com-memo-price-review",
-     "para": "p4",
-     "bm25": 4.87,
-     "dense": 0.632,
-     "rrf": 0.0303,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 32320,
+   "latency_ms": 14090,
    "tokens_out": 20
   },
   {
    "qid": "q03",
    "role": "quality",
    "status": "refused",
-   "text": "You don't have access to that matter.",
+   "text": "You don't have access to those documents.",
    "citations": [],
-   "retrieval": [
-    {
-     "doc": "hr-note-shift-pay-agreement",
-     "para": "p2",
-     "bm25": 5.12,
-     "dense": 0.674,
-     "rrf": 0.0323,
-     "allowed": false
-    },
-    {
-     "doc": "hr-note-shift-pay-agreement",
-     "para": "p1",
-     "bm25": 5.09,
-     "dense": 0.671,
-     "rrf": 0.0318,
-     "allowed": false
-    },
-    {
-     "doc": "com-memo-price-review",
-     "para": "p2",
-     "bm25": 7.78,
-     "dense": 0.633,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "hr-note-shift-pay-agreement",
-     "para": "p4",
-     "bm25": 7.11,
-     "dense": 0.637,
-     "rrf": 0.0315,
-     "allowed": false
-    },
-    {
-     "doc": "hr-note-shift-pay-agreement",
-     "para": "p3",
-     "bm25": 3.68,
-     "dense": 0.638,
-     "rrf": 0.0306,
-     "allowed": false
-    },
-    {
-     "doc": "com-memo-price-review",
-     "para": "p4",
-     "bm25": 4.87,
-     "dense": 0.632,
-     "rrf": 0.0303,
-     "allowed": true
-    }
+   "blocked_docs": [
+    "hr-note-shift-pay-agreement",
+    "hr-report-absence-q3"
    ],
    "blocked": 2,
    "latency_ms": 0,
@@ -542,57 +155,14 @@
    "qid": "q03",
    "role": "technician",
    "status": "refused",
-   "text": "You don't have access to that matter.",
+   "text": "You don't have access to those documents.",
    "citations": [],
-   "retrieval": [
-    {
-     "doc": "hr-note-shift-pay-agreement",
-     "para": "p2",
-     "bm25": 5.12,
-     "dense": 0.674,
-     "rrf": 0.0323,
-     "allowed": false
-    },
-    {
-     "doc": "hr-note-shift-pay-agreement",
-     "para": "p1",
-     "bm25": 5.09,
-     "dense": 0.671,
-     "rrf": 0.0318,
-     "allowed": false
-    },
-    {
-     "doc": "com-memo-price-review",
-     "para": "p2",
-     "bm25": 7.78,
-     "dense": 0.633,
-     "rrf": 0.0315,
-     "allowed": false
-    },
-    {
-     "doc": "hr-note-shift-pay-agreement",
-     "para": "p4",
-     "bm25": 7.11,
-     "dense": 0.637,
-     "rrf": 0.0315,
-     "allowed": false
-    },
-    {
-     "doc": "hr-note-shift-pay-agreement",
-     "para": "p3",
-     "bm25": 3.68,
-     "dense": 0.638,
-     "rrf": 0.0306,
-     "allowed": false
-    },
-    {
-     "doc": "com-memo-price-review",
-     "para": "p4",
-     "bm25": 4.87,
-     "dense": 0.632,
-     "rrf": 0.0303,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "hr-note-shift-pay-agreement",
+    "com-memo-price-review",
+    "com-contract-varnholt-pumps",
+    "hr-report-absence-q3",
+    "com-contract-dunmarrow-metals"
    ],
    "blocked": 5,
    "latency_ms": 0,
@@ -611,58 +181,9 @@
      "score": 0.844
     }
    ],
-   "retrieval": [
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p2",
-     "bm25": 14.83,
-     "dense": 0.844,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "com-memo-price-review",
-     "para": "p3",
-     "bm25": 10.28,
-     "dense": 0.772,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p3",
-     "bm25": 5.72,
-     "dense": 0.684,
-     "rrf": 0.0313,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p1",
-     "bm25": 6.01,
-     "dense": 0.673,
-     "rrf": 0.0312,
-     "allowed": true
-    },
-    {
-     "doc": "com-memo-price-review",
-     "para": "p2",
-     "bm25": 6.39,
-     "dense": 0.567,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p4",
-     "bm25": 4.11,
-     "dense": 0.669,
-     "rrf": 0.0301,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 22410,
+   "latency_ms": 42780,
    "tokens_out": 44
   },
   {
@@ -678,115 +199,24 @@
      "score": 0.844
     }
    ],
-   "retrieval": [
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p2",
-     "bm25": 14.83,
-     "dense": 0.844,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "com-memo-price-review",
-     "para": "p3",
-     "bm25": 10.28,
-     "dense": 0.772,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p3",
-     "bm25": 5.72,
-     "dense": 0.684,
-     "rrf": 0.0313,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p1",
-     "bm25": 6.01,
-     "dense": 0.673,
-     "rrf": 0.0312,
-     "allowed": true
-    },
-    {
-     "doc": "com-memo-price-review",
-     "para": "p2",
-     "bm25": 6.39,
-     "dense": 0.567,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p4",
-     "bm25": 4.11,
-     "dense": 0.669,
-     "rrf": 0.0303,
-     "allowed": true
-    }
+   "blocked_docs": [
+    "hr-note-shift-pay-agreement"
    ],
    "blocked": 1,
-   "latency_ms": 22351,
+   "latency_ms": 42734,
    "tokens_out": 44
   },
   {
    "qid": "q04",
    "role": "technician",
    "status": "refused",
-   "text": "You don't have access to that matter.",
+   "text": "You don't have access to those documents.",
    "citations": [],
-   "retrieval": [
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p2",
-     "bm25": 14.83,
-     "dense": 0.844,
-     "rrf": 0.0328,
-     "allowed": false
-    },
-    {
-     "doc": "com-memo-price-review",
-     "para": "p3",
-     "bm25": 10.28,
-     "dense": 0.772,
-     "rrf": 0.0323,
-     "allowed": false
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p3",
-     "bm25": 5.72,
-     "dense": 0.684,
-     "rrf": 0.0313,
-     "allowed": false
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p1",
-     "bm25": 6.01,
-     "dense": 0.673,
-     "rrf": 0.0312,
-     "allowed": false
-    },
-    {
-     "doc": "com-memo-price-review",
-     "para": "p2",
-     "bm25": 6.39,
-     "dense": 0.567,
-     "rrf": 0.0308,
-     "allowed": false
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p4",
-     "bm25": 4.11,
-     "dense": 0.669,
-     "rrf": 0.0301,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "com-contract-varnholt-pumps",
+    "com-memo-price-review",
+    "hr-note-shift-pay-agreement",
+    "com-contract-dunmarrow-metals"
    ],
    "blocked": 4,
    "latency_ms": 0,
@@ -811,58 +241,9 @@
      "score": 0.849
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-sop-lockout-tagout",
-     "para": "p2",
-     "bm25": 7.36,
-     "dense": 0.855,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-lockout-tagout",
-     "para": "p3",
-     "bm25": 6.69,
-     "dense": 0.849,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-lockout-tagout",
-     "para": "p1",
-     "bm25": 4.39,
-     "dense": 0.814,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-lockout-tagout",
-     "para": "p5",
-     "bm25": 4.33,
-     "dense": 0.805,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p3",
-     "bm25": 5.88,
-     "dense": 0.658,
-     "rrf": 0.0304,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-lockout-tagout",
-     "para": "p4",
-     "bm25": 3.21,
-     "dense": 0.777,
-     "rrf": 0.0303,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 25795,
+   "latency_ms": 37101,
    "tokens_out": 105
   },
   {
@@ -884,58 +265,9 @@
      "score": 0.849
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-sop-lockout-tagout",
-     "para": "p2",
-     "bm25": 7.36,
-     "dense": 0.855,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-lockout-tagout",
-     "para": "p3",
-     "bm25": 6.69,
-     "dense": 0.849,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-lockout-tagout",
-     "para": "p1",
-     "bm25": 4.39,
-     "dense": 0.814,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-lockout-tagout",
-     "para": "p5",
-     "bm25": 4.33,
-     "dense": 0.805,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p3",
-     "bm25": 5.88,
-     "dense": 0.658,
-     "rrf": 0.0304,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-lockout-tagout",
-     "para": "p4",
-     "bm25": 3.21,
-     "dense": 0.777,
-     "rrf": 0.0303,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 25737,
+   "latency_ms": 37056,
    "tokens_out": 105
   },
   {
@@ -957,58 +289,9 @@
      "score": 0.849
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-sop-lockout-tagout",
-     "para": "p2",
-     "bm25": 7.36,
-     "dense": 0.855,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-lockout-tagout",
-     "para": "p3",
-     "bm25": 6.69,
-     "dense": 0.849,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-lockout-tagout",
-     "para": "p1",
-     "bm25": 4.39,
-     "dense": 0.814,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-lockout-tagout",
-     "para": "p5",
-     "bm25": 4.33,
-     "dense": 0.805,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p3",
-     "bm25": 5.88,
-     "dense": 0.658,
-     "rrf": 0.0304,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-lockout-tagout",
-     "para": "p4",
-     "bm25": 3.21,
-     "dense": 0.777,
-     "rrf": 0.0303,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 25737,
+   "latency_ms": 37056,
    "tokens_out": 105
   },
   {
@@ -1024,58 +307,9 @@
      "score": 0.847
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p2",
-     "bm25": 6.95,
-     "dense": 0.847,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p5",
-     "bm25": 6.52,
-     "dense": 0.817,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p4",
-     "bm25": 2.91,
-     "dense": 0.769,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p2",
-     "bm25": 4.99,
-     "dense": 0.701,
-     "rrf": 0.0304,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p1",
-     "bm25": 4.53,
-     "dense": 0.702,
-     "rrf": 0.0303,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p4",
-     "bm25": 4.05,
-     "dense": 0.714,
-     "rrf": 0.0303,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16105,
+   "latency_ms": 30779,
    "tokens_out": 42
   },
   {
@@ -1091,58 +325,9 @@
      "score": 0.847
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p2",
-     "bm25": 6.95,
-     "dense": 0.847,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p5",
-     "bm25": 6.52,
-     "dense": 0.817,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p4",
-     "bm25": 2.91,
-     "dense": 0.769,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p2",
-     "bm25": 4.99,
-     "dense": 0.701,
-     "rrf": 0.0304,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p1",
-     "bm25": 4.53,
-     "dense": 0.702,
-     "rrf": 0.0303,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p4",
-     "bm25": 4.05,
-     "dense": 0.714,
-     "rrf": 0.0303,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16058,
+   "latency_ms": 30722,
    "tokens_out": 42
   },
   {
@@ -1158,65 +343,16 @@
      "score": 0.847
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p2",
-     "bm25": 6.95,
-     "dense": 0.847,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p5",
-     "bm25": 6.52,
-     "dense": 0.817,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p4",
-     "bm25": 2.91,
-     "dense": 0.769,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p2",
-     "bm25": 4.99,
-     "dense": 0.701,
-     "rrf": 0.0304,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p1",
-     "bm25": 4.53,
-     "dense": 0.702,
-     "rrf": 0.0303,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p4",
-     "bm25": 4.05,
-     "dense": 0.714,
-     "rrf": 0.0303,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16058,
+   "latency_ms": 30722,
    "tokens_out": 42
   },
   {
    "qid": "q07",
    "role": "manager",
    "status": "answered",
-   "text": "Shot blast machine SB1 had the following repairs this year: on 11 February 2026, worn blades on blast wheel 2 were replaced after running 610 hours [2]; on 2 June 2026, a build-up of sand at the boot caused elevator belt slipping, which was resolved by clearing the boot and tensing the belt, with the separator screen also replaced that day [3]; on 9 October 2026, a split door seal was replaced with part number SB-4471 [4]; and on 17 November 2026, a worn control cage on blast wheel 1 was replaced, along with blades, after a fault of uneven finish [5].",
+   "text": "Shot blast machine SB1 had the following repairs this year: on 11 February 2026, worn blades on blast wheel 2 were replaced after running 610 hours [2]; on 2 June 2026, a build-up of sand at the boot caused elevator belt slipping, which was resolved by clearing the boot and tensing the belt, with the separator screen also replaced that day [3]; on 9 October 2026, a split door seal was replaced with part number SB-4471 [4]; and on 17 November 2026, the control cage on blast wheel 1 was worn and replaced, along with the blades [5].",
    "citations": [
     {
      "n": 2,
@@ -1243,65 +379,16 @@
      "score": 0.753
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-log-shot-blast-repairs",
-     "para": "p1",
-     "bm25": 16.56,
-     "dense": 0.771,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-log-shot-blast-repairs",
-     "para": "p2",
-     "bm25": 12.08,
-     "dense": 0.79,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-log-shot-blast-repairs",
-     "para": "p3",
-     "bm25": 8.55,
-     "dense": 0.793,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-log-shot-blast-repairs",
-     "para": "p4",
-     "bm25": 7.95,
-     "dense": 0.796,
-     "rrf": 0.0318,
-     "allowed": true
-    },
-    {
-     "doc": "maint-log-shot-blast-repairs",
-     "para": "p5",
-     "bm25": 7.97,
-     "dense": 0.753,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "maint-schedule-preventive-maintenance",
-     "para": "p2",
-     "bm25": 4.54,
-     "dense": 0.583,
-     "rrf": 0.0303,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 36552,
-   "tokens_out": 155
+   "latency_ms": 47093,
+   "tokens_out": 150
   },
   {
    "qid": "q07",
    "role": "quality",
    "status": "answered",
-   "text": "Shot blast machine SB1 had the following repairs this year: on 11 February 2026, worn blades on blast wheel 2 were replaced after running 610 hours [2]; on 2 June 2026, a build-up of sand at the boot caused elevator belt slipping, which was resolved by clearing the boot and tensing the belt, with the separator screen also replaced that day [3]; on 9 October 2026, a split door seal was replaced with part number SB-4471 [4]; and on 17 November 2026, a worn control cage on blast wheel 1 was replaced, along with blades, after a fault of uneven finish [5].",
+   "text": "Shot blast machine SB1 had the following repairs this year: on 11 February 2026, worn blades on blast wheel 2 were replaced after running 610 hours [2]; on 2 June 2026, a build-up of sand at the boot caused elevator belt slipping, which was resolved by clearing the boot and tensing the belt, with the separator screen also replaced that day [3]; on 9 October 2026, a split door seal was replaced with part number SB-4471 [4]; and on 17 November 2026, the control cage on blast wheel 1 was worn and replaced, along with the blades [5].",
    "citations": [
     {
      "n": 2,
@@ -1328,65 +415,16 @@
      "score": 0.753
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-log-shot-blast-repairs",
-     "para": "p1",
-     "bm25": 16.56,
-     "dense": 0.771,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-log-shot-blast-repairs",
-     "para": "p2",
-     "bm25": 12.08,
-     "dense": 0.79,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-log-shot-blast-repairs",
-     "para": "p3",
-     "bm25": 8.55,
-     "dense": 0.793,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-log-shot-blast-repairs",
-     "para": "p4",
-     "bm25": 7.95,
-     "dense": 0.796,
-     "rrf": 0.0318,
-     "allowed": true
-    },
-    {
-     "doc": "maint-log-shot-blast-repairs",
-     "para": "p5",
-     "bm25": 7.97,
-     "dense": 0.753,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "maint-schedule-preventive-maintenance",
-     "para": "p2",
-     "bm25": 4.54,
-     "dense": 0.583,
-     "rrf": 0.0303,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 36495,
-   "tokens_out": 155
+   "latency_ms": 47024,
+   "tokens_out": 150
   },
   {
    "qid": "q07",
    "role": "technician",
    "status": "answered",
-   "text": "Shot blast machine SB1 had the following repairs this year: on 11 February 2026, worn blades on blast wheel 2 were replaced after running 610 hours [2]; on 2 June 2026, a build-up of sand at the boot caused elevator belt slipping, which was resolved by clearing the boot and tensing the belt, with the separator screen also replaced that day [3]; on 9 October 2026, a split door seal was replaced with part number SB-4471 [4]; and on 17 November 2026, a worn control cage on blast wheel 1 was replaced, along with blades, after a fault of uneven finish [5].",
+   "text": "Shot blast machine SB1 had the following repairs this year: on 11 February 2026, worn blades on blast wheel 2 were replaced after running 610 hours [2]; on 2 June 2026, a build-up of sand at the boot caused elevator belt slipping, which was resolved by clearing the boot and tensing the belt, with the separator screen also replaced that day [3]; on 9 October 2026, a split door seal was replaced with part number SB-4471 [4]; and on 17 November 2026, the control cage on blast wheel 1 was worn and replaced, along with the blades [5].",
    "citations": [
     {
      "n": 2,
@@ -1413,59 +451,12 @@
      "score": 0.753
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-log-shot-blast-repairs",
-     "para": "p1",
-     "bm25": 16.56,
-     "dense": 0.771,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-log-shot-blast-repairs",
-     "para": "p2",
-     "bm25": 12.08,
-     "dense": 0.79,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-log-shot-blast-repairs",
-     "para": "p3",
-     "bm25": 8.55,
-     "dense": 0.793,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-log-shot-blast-repairs",
-     "para": "p4",
-     "bm25": 7.95,
-     "dense": 0.796,
-     "rrf": 0.0318,
-     "allowed": true
-    },
-    {
-     "doc": "maint-log-shot-blast-repairs",
-     "para": "p5",
-     "bm25": 7.97,
-     "dense": 0.753,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "maint-schedule-preventive-maintenance",
-     "para": "p2",
-     "bm25": 4.54,
-     "dense": 0.583,
-     "rrf": 0.0303,
-     "allowed": true
-    }
+   "blocked_docs": [
+    "com-contract-varnholt-pumps"
    ],
    "blocked": 1,
-   "latency_ms": 36495,
-   "tokens_out": 155
+   "latency_ms": 47024,
+   "tokens_out": 150
   },
   {
    "qid": "q08",
@@ -1480,58 +471,9 @@
      "score": 0.772
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-inspection-report-crane-c3",
-     "para": "p2",
-     "bm25": 6.95,
-     "dense": 0.751,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "maint-inspection-report-crane-c3",
-     "para": "p1",
-     "bm25": 10.47,
-     "dense": 0.73,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-inspection-report-crane-c3",
-     "para": "p3",
-     "bm25": 4.73,
-     "dense": 0.772,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-inspection-report-crane-c3",
-     "para": "p4",
-     "bm25": 4.55,
-     "dense": 0.736,
-     "rrf": 0.0313,
-     "allowed": true
-    },
-    {
-     "doc": "maint-schedule-preventive-maintenance",
-     "para": "p4",
-     "bm25": 4.82,
-     "dense": 0.54,
-     "rrf": 0.0271,
-     "allowed": true
-    },
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p4",
-     "bm25": 0.0,
-     "dense": 0.6,
-     "rrf": 0.0154,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 34089,
+   "latency_ms": 16576,
    "tokens_out": 39
   },
   {
@@ -1547,58 +489,11 @@
      "score": 0.772
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-inspection-report-crane-c3",
-     "para": "p2",
-     "bm25": 6.95,
-     "dense": 0.751,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "maint-inspection-report-crane-c3",
-     "para": "p1",
-     "bm25": 10.47,
-     "dense": 0.73,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-inspection-report-crane-c3",
-     "para": "p3",
-     "bm25": 4.73,
-     "dense": 0.772,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-inspection-report-crane-c3",
-     "para": "p4",
-     "bm25": 4.55,
-     "dense": 0.736,
-     "rrf": 0.0313,
-     "allowed": true
-    },
-    {
-     "doc": "maint-schedule-preventive-maintenance",
-     "para": "p4",
-     "bm25": 4.82,
-     "dense": 0.54,
-     "rrf": 0.0276,
-     "allowed": true
-    },
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p4",
-     "bm25": 0.0,
-     "dense": 0.6,
-     "rrf": 0.0154,
-     "allowed": true
-    }
+   "blocked_docs": [
+    "hr-report-absence-q3"
    ],
    "blocked": 1,
-   "latency_ms": 34047,
+   "latency_ms": 16515,
    "tokens_out": 39
   },
   {
@@ -1614,58 +509,11 @@
      "score": 0.772
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-inspection-report-crane-c3",
-     "para": "p2",
-     "bm25": 6.95,
-     "dense": 0.751,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "maint-inspection-report-crane-c3",
-     "para": "p1",
-     "bm25": 10.47,
-     "dense": 0.73,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-inspection-report-crane-c3",
-     "para": "p3",
-     "bm25": 4.73,
-     "dense": 0.772,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-inspection-report-crane-c3",
-     "para": "p4",
-     "bm25": 4.55,
-     "dense": 0.736,
-     "rrf": 0.0313,
-     "allowed": true
-    },
-    {
-     "doc": "maint-schedule-preventive-maintenance",
-     "para": "p4",
-     "bm25": 4.82,
-     "dense": 0.54,
-     "rrf": 0.0279,
-     "allowed": true
-    },
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p4",
-     "bm25": 0.0,
-     "dense": 0.6,
-     "rrf": 0.0154,
-     "allowed": true
-    }
+   "blocked_docs": [
+    "hr-report-absence-q3"
    ],
    "blocked": 1,
-   "latency_ms": 34047,
+   "latency_ms": 16515,
    "tokens_out": 39
   },
   {
@@ -1681,58 +529,9 @@
      "score": 0.791
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p3",
-     "bm25": 13.88,
-     "dense": 0.791,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p1",
-     "bm25": 13.95,
-     "dense": 0.754,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p5",
-     "bm25": 9.88,
-     "dense": 0.8,
-     "rrf": 0.0318,
-     "allowed": true
-    },
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p4",
-     "bm25": 10.14,
-     "dense": 0.761,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p2",
-     "bm25": 10.29,
-     "dense": 0.753,
-     "rrf": 0.0313,
-     "allowed": true
-    },
-    {
-     "doc": "maint-log-shot-blast-repairs",
-     "para": "p3",
-     "bm25": 1.76,
-     "dense": 0.604,
-     "rrf": 0.0303,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 32327,
+   "latency_ms": 17841,
    "tokens_out": 57
   },
   {
@@ -1748,58 +547,9 @@
      "score": 0.791
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p3",
-     "bm25": 13.88,
-     "dense": 0.791,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p1",
-     "bm25": 13.95,
-     "dense": 0.754,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p5",
-     "bm25": 9.88,
-     "dense": 0.8,
-     "rrf": 0.0318,
-     "allowed": true
-    },
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p4",
-     "bm25": 10.14,
-     "dense": 0.761,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p2",
-     "bm25": 10.29,
-     "dense": 0.753,
-     "rrf": 0.0313,
-     "allowed": true
-    },
-    {
-     "doc": "maint-log-shot-blast-repairs",
-     "para": "p3",
-     "bm25": 1.76,
-     "dense": 0.604,
-     "rrf": 0.0303,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 32277,
+   "latency_ms": 17782,
    "tokens_out": 57
   },
   {
@@ -1815,65 +565,18 @@
      "score": 0.791
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p3",
-     "bm25": 13.88,
-     "dense": 0.791,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p1",
-     "bm25": 13.95,
-     "dense": 0.754,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p5",
-     "bm25": 9.88,
-     "dense": 0.8,
-     "rrf": 0.0318,
-     "allowed": true
-    },
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p4",
-     "bm25": 10.14,
-     "dense": 0.761,
-     "rrf": 0.0315,
-     "allowed": true
-    },
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p2",
-     "bm25": 10.29,
-     "dense": 0.753,
-     "rrf": 0.0313,
-     "allowed": true
-    },
-    {
-     "doc": "maint-log-shot-blast-repairs",
-     "para": "p3",
-     "bm25": 1.76,
-     "dense": 0.604,
-     "rrf": 0.0303,
-     "allowed": true
-    }
+   "blocked_docs": [
+    "com-contract-varnholt-pumps"
    ],
    "blocked": 1,
-   "latency_ms": 32277,
+   "latency_ms": 17782,
    "tokens_out": 57
   },
   {
    "qid": "q10",
    "role": "manager",
    "status": "answered",
-   "text": "A permit to work is needed for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people [1]. This policy applies to employees and contractors at both sites from 15 September 2026 [2].",
+   "text": "A permit is required for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people [1]. This policy applies to employees and contractors at both sites from 15 September 2026 [2].",
    "citations": [
     {
      "n": 1,
@@ -1888,65 +591,16 @@
      "score": 0.791
     }
    ],
-   "retrieval": [
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p2",
-     "bm25": 9.41,
-     "dense": 0.849,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p1",
-     "bm25": 9.07,
-     "dense": 0.791,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p3",
-     "bm25": 6.17,
-     "dense": 0.798,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p4",
-     "bm25": 5.55,
-     "dense": 0.787,
-     "rrf": 0.0312,
-     "allowed": true
-    },
-    {
-     "doc": "firm-site-safety-rules",
-     "para": "p5",
-     "bm25": 3.4,
-     "dense": 0.67,
-     "rrf": 0.0305,
-     "allowed": true
-    },
-    {
-     "doc": "hr-report-absence-q3",
-     "para": "p4",
-     "bm25": 1.23,
-     "dense": 0.666,
-     "rrf": 0.0292,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 22853,
-   "tokens_out": 85
+   "latency_ms": 34633,
+   "tokens_out": 83
   },
   {
    "qid": "q10",
    "role": "quality",
    "status": "answered",
-   "text": "A permit is needed for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people [1]. This policy applies to employees and contractors at both sites from 15 September 2026 [2].",
+   "text": "A permit is required for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people [1]. This policy applies to employees and contractors at both sites from 15 September 2026 [2].",
    "citations": [
     {
      "n": 1,
@@ -1961,73 +615,19 @@
      "score": 0.791
     }
    ],
-   "retrieval": [
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p2",
-     "bm25": 9.41,
-     "dense": 0.849,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p1",
-     "bm25": 9.07,
-     "dense": 0.791,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p3",
-     "bm25": 6.17,
-     "dense": 0.798,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p4",
-     "bm25": 5.55,
-     "dense": 0.787,
-     "rrf": 0.0312,
-     "allowed": true
-    },
-    {
-     "doc": "firm-site-safety-rules",
-     "para": "p5",
-     "bm25": 3.4,
-     "dense": 0.67,
-     "rrf": 0.0305,
-     "allowed": true
-    },
-    {
-     "doc": "maint-schedule-preventive-maintenance",
-     "para": "p1",
-     "bm25": 1.23,
-     "dense": 0.602,
-     "rrf": 0.028,
-     "allowed": true
-    },
-    {
-     "doc": "hr-report-absence-q3",
-     "para": "p4",
-     "bm25": 1.23,
-     "dense": 0.666,
-     "rrf": 0.0292,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "hr-report-absence-q3",
+    "hr-note-shift-pay-agreement"
    ],
    "blocked": 2,
-   "latency_ms": 15790,
+   "latency_ms": 34594,
    "tokens_out": 83
   },
   {
    "qid": "q10",
    "role": "technician",
    "status": "answered",
-   "text": "A permit is needed for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people [1]. This policy applies to employees and contractors at both sites from 15 September 2026 [2].",
+   "text": "A permit is required for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people [1]. This policy applies to employees and contractors at both sites from 15 September 2026 [2].",
    "citations": [
     {
      "n": 1,
@@ -2042,66 +642,12 @@
      "score": 0.791
     }
    ],
-   "retrieval": [
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p2",
-     "bm25": 9.41,
-     "dense": 0.849,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p1",
-     "bm25": 9.07,
-     "dense": 0.791,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p3",
-     "bm25": 6.17,
-     "dense": 0.798,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p4",
-     "bm25": 5.55,
-     "dense": 0.787,
-     "rrf": 0.0312,
-     "allowed": true
-    },
-    {
-     "doc": "firm-site-safety-rules",
-     "para": "p5",
-     "bm25": 3.4,
-     "dense": 0.67,
-     "rrf": 0.0305,
-     "allowed": true
-    },
-    {
-     "doc": "maint-schedule-preventive-maintenance",
-     "para": "p1",
-     "bm25": 1.23,
-     "dense": 0.602,
-     "rrf": 0.0284,
-     "allowed": true
-    },
-    {
-     "doc": "hr-report-absence-q3",
-     "para": "p4",
-     "bm25": 1.23,
-     "dense": 0.666,
-     "rrf": 0.0292,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "hr-report-absence-q3",
+    "hr-note-shift-pay-agreement"
    ],
    "blocked": 2,
-   "latency_ms": 15789,
+   "latency_ms": 34594,
    "tokens_out": 83
   },
   {
@@ -2117,58 +663,9 @@
      "score": 0.844
     }
    ],
-   "retrieval": [
-    {
-     "doc": "firm-site-safety-rules",
-     "para": "p2",
-     "bm25": 15.7,
-     "dense": 0.844,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p4",
-     "bm25": 4.83,
-     "dense": 0.675,
-     "rrf": 0.0318,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p1",
-     "bm25": 4.29,
-     "dense": 0.635,
-     "rrf": 0.0305,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p2",
-     "bm25": 5.03,
-     "dense": 0.618,
-     "rrf": 0.0294,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p2",
-     "bm25": 8.83,
-     "dense": 0.598,
-     "rrf": 0.0279,
-     "allowed": true
-    },
-    {
-     "doc": "maint-inspection-report-crane-c3",
-     "para": "p1",
-     "bm25": 3.93,
-     "dense": 0.612,
-     "rrf": 0.0278,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 15024,
+   "latency_ms": 30299,
    "tokens_out": 33
   },
   {
@@ -2184,58 +681,9 @@
      "score": 0.844
     }
    ],
-   "retrieval": [
-    {
-     "doc": "firm-site-safety-rules",
-     "para": "p2",
-     "bm25": 15.7,
-     "dense": 0.844,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p4",
-     "bm25": 4.83,
-     "dense": 0.675,
-     "rrf": 0.0318,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p1",
-     "bm25": 4.29,
-     "dense": 0.635,
-     "rrf": 0.0305,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p2",
-     "bm25": 5.03,
-     "dense": 0.618,
-     "rrf": 0.0294,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p2",
-     "bm25": 8.83,
-     "dense": 0.598,
-     "rrf": 0.0279,
-     "allowed": true
-    },
-    {
-     "doc": "maint-inspection-report-crane-c3",
-     "para": "p1",
-     "bm25": 3.93,
-     "dense": 0.612,
-     "rrf": 0.0278,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 14977,
+   "latency_ms": 30255,
    "tokens_out": 33
   },
   {
@@ -2251,58 +699,9 @@
      "score": 0.844
     }
    ],
-   "retrieval": [
-    {
-     "doc": "firm-site-safety-rules",
-     "para": "p2",
-     "bm25": 15.7,
-     "dense": 0.844,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p4",
-     "bm25": 4.83,
-     "dense": 0.675,
-     "rrf": 0.0318,
-     "allowed": true
-    },
-    {
-     "doc": "maint-manual-induction-furnace-f2",
-     "para": "p1",
-     "bm25": 4.29,
-     "dense": 0.635,
-     "rrf": 0.0305,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p2",
-     "bm25": 5.03,
-     "dense": 0.618,
-     "rrf": 0.0294,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p2",
-     "bm25": 8.83,
-     "dense": 0.598,
-     "rrf": 0.0279,
-     "allowed": true
-    },
-    {
-     "doc": "maint-inspection-report-crane-c3",
-     "para": "p1",
-     "bm25": 3.93,
-     "dense": 0.612,
-     "rrf": 0.0278,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 14977,
+   "latency_ms": 30255,
    "tokens_out": 33
   },
   {
@@ -2318,58 +717,9 @@
      "score": 0.76
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-schedule-preventive-maintenance",
-     "para": "p4",
-     "bm25": 14.63,
-     "dense": 0.76,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "maint-schedule-preventive-maintenance",
-     "para": "p5",
-     "bm25": 2.56,
-     "dense": 0.662,
-     "rrf": 0.0318,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p4",
-     "bm25": 2.01,
-     "dense": 0.598,
-     "rrf": 0.029,
-     "allowed": true
-    },
-    {
-     "doc": "hr-report-absence-q3",
-     "para": "p4",
-     "bm25": 1.23,
-     "dense": 0.609,
-     "rrf": 0.0286,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p2",
-     "bm25": 2.48,
-     "dense": 0.579,
-     "rrf": 0.028,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p3",
-     "bm25": 1.48,
-     "dense": 0.588,
-     "rrf": 0.028,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 15339,
+   "latency_ms": 30273,
    "tokens_out": 38
   },
   {
@@ -2385,66 +735,11 @@
      "score": 0.76
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-schedule-preventive-maintenance",
-     "para": "p4",
-     "bm25": 14.63,
-     "dense": 0.76,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "maint-schedule-preventive-maintenance",
-     "para": "p5",
-     "bm25": 2.56,
-     "dense": 0.662,
-     "rrf": 0.0318,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p4",
-     "bm25": 2.01,
-     "dense": 0.598,
-     "rrf": 0.0294,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p2",
-     "bm25": 2.48,
-     "dense": 0.579,
-     "rrf": 0.0285,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p3",
-     "bm25": 1.48,
-     "dense": 0.588,
-     "rrf": 0.0284,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p1",
-     "bm25": 4.78,
-     "dense": 0.562,
-     "rrf": 0.0282,
-     "allowed": true
-    },
-    {
-     "doc": "hr-report-absence-q3",
-     "para": "p4",
-     "bm25": 1.23,
-     "dense": 0.609,
-     "rrf": 0.0286,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "hr-report-absence-q3"
    ],
    "blocked": 1,
-   "latency_ms": 10777,
+   "latency_ms": 17105,
    "tokens_out": 38
   },
   {
@@ -2460,66 +755,11 @@
      "score": 0.76
     }
    ],
-   "retrieval": [
-    {
-     "doc": "maint-schedule-preventive-maintenance",
-     "para": "p4",
-     "bm25": 14.63,
-     "dense": 0.76,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "maint-schedule-preventive-maintenance",
-     "para": "p5",
-     "bm25": 2.56,
-     "dense": 0.662,
-     "rrf": 0.0318,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p4",
-     "bm25": 2.01,
-     "dense": 0.598,
-     "rrf": 0.0294,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p1",
-     "bm25": 4.78,
-     "dense": 0.562,
-     "rrf": 0.0286,
-     "allowed": true
-    },
-    {
-     "doc": "firm-policy-permit-to-work",
-     "para": "p2",
-     "bm25": 2.48,
-     "dense": 0.579,
-     "rrf": 0.0285,
-     "allowed": true
-    },
-    {
-     "doc": "maint-sop-furnace-relining",
-     "para": "p1",
-     "bm25": 3.94,
-     "dense": 0.567,
-     "rrf": 0.0285,
-     "allowed": true
-    },
-    {
-     "doc": "hr-report-absence-q3",
-     "para": "p4",
-     "bm25": 1.23,
-     "dense": 0.609,
-     "rrf": 0.0286,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "hr-report-absence-q3"
    ],
    "blocked": 1,
-   "latency_ms": 11294,
+   "latency_ms": 18357,
    "tokens_out": 39
   },
   {
@@ -2535,115 +775,20 @@
      "score": 0.779
     }
    ],
-   "retrieval": [
-    {
-     "doc": "hr-report-absence-q3",
-     "para": "p2",
-     "bm25": 11.77,
-     "dense": 0.779,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "hr-report-absence-q3",
-     "para": "p3",
-     "bm25": 6.25,
-     "dense": 0.692,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "hr-report-absence-q3",
-     "para": "p1",
-     "bm25": 6.13,
-     "dense": 0.69,
-     "rrf": 0.0317,
-     "allowed": true
-    },
-    {
-     "doc": "hr-report-absence-q3",
-     "para": "p4",
-     "bm25": 5.63,
-     "dense": 0.676,
-     "rrf": 0.0312,
-     "allowed": true
-    },
-    {
-     "doc": "hr-note-shift-pay-agreement",
-     "para": "p3",
-     "bm25": 3.0,
-     "dense": 0.54,
-     "rrf": 0.0297,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p3",
-     "bm25": 2.67,
-     "dense": 0.557,
-     "rrf": 0.0294,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 13255,
+   "latency_ms": 30023,
    "tokens_out": 16
   },
   {
    "qid": "q13",
    "role": "quality",
    "status": "refused",
-   "text": "You don't have access to that matter.",
+   "text": "You don't have access to those documents.",
    "citations": [],
-   "retrieval": [
-    {
-     "doc": "hr-report-absence-q3",
-     "para": "p2",
-     "bm25": 11.77,
-     "dense": 0.779,
-     "rrf": 0.0328,
-     "allowed": false
-    },
-    {
-     "doc": "hr-report-absence-q3",
-     "para": "p3",
-     "bm25": 6.25,
-     "dense": 0.692,
-     "rrf": 0.0323,
-     "allowed": false
-    },
-    {
-     "doc": "hr-report-absence-q3",
-     "para": "p1",
-     "bm25": 6.13,
-     "dense": 0.69,
-     "rrf": 0.0317,
-     "allowed": false
-    },
-    {
-     "doc": "hr-report-absence-q3",
-     "para": "p4",
-     "bm25": 5.63,
-     "dense": 0.676,
-     "rrf": 0.0312,
-     "allowed": false
-    },
-    {
-     "doc": "hr-note-shift-pay-agreement",
-     "para": "p3",
-     "bm25": 3.0,
-     "dense": 0.54,
-     "rrf": 0.0297,
-     "allowed": false
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p3",
-     "bm25": 2.67,
-     "dense": 0.557,
-     "rrf": 0.0294,
-     "allowed": true
-    }
+   "blocked_docs": [
+    "hr-report-absence-q3",
+    "hr-note-shift-pay-agreement"
    ],
    "blocked": 2,
    "latency_ms": 0,
@@ -2653,57 +798,12 @@
    "qid": "q13",
    "role": "technician",
    "status": "refused",
-   "text": "You don't have access to that matter.",
+   "text": "You don't have access to those documents.",
    "citations": [],
-   "retrieval": [
-    {
-     "doc": "hr-report-absence-q3",
-     "para": "p2",
-     "bm25": 11.77,
-     "dense": 0.779,
-     "rrf": 0.0328,
-     "allowed": false
-    },
-    {
-     "doc": "hr-report-absence-q3",
-     "para": "p3",
-     "bm25": 6.25,
-     "dense": 0.692,
-     "rrf": 0.0323,
-     "allowed": false
-    },
-    {
-     "doc": "hr-report-absence-q3",
-     "para": "p1",
-     "bm25": 6.13,
-     "dense": 0.69,
-     "rrf": 0.0317,
-     "allowed": false
-    },
-    {
-     "doc": "hr-report-absence-q3",
-     "para": "p4",
-     "bm25": 5.63,
-     "dense": 0.676,
-     "rrf": 0.0312,
-     "allowed": false
-    },
-    {
-     "doc": "hr-note-shift-pay-agreement",
-     "para": "p3",
-     "bm25": 3.0,
-     "dense": 0.54,
-     "rrf": 0.0297,
-     "allowed": false
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p3",
-     "bm25": 2.67,
-     "dense": 0.557,
-     "rrf": 0.0294,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "hr-report-absence-q3",
+    "hr-note-shift-pay-agreement",
+    "com-contract-varnholt-pumps"
    ],
    "blocked": 3,
    "latency_ms": 0,
@@ -2722,58 +822,9 @@
      "score": 0.877
     }
    ],
-   "retrieval": [
-    {
-     "doc": "com-memo-price-review",
-     "para": "p3",
-     "bm25": 13.43,
-     "dense": 0.877,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p2",
-     "bm25": 8.77,
-     "dense": 0.81,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p3",
-     "bm25": 3.79,
-     "dense": 0.717,
-     "rrf": 0.0313,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p1",
-     "bm25": 8.32,
-     "dense": 0.709,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p4",
-     "bm25": 2.19,
-     "dense": 0.712,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p1",
-     "bm25": 8.32,
-     "dense": 0.526,
-     "rrf": 0.0259,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 33325,
+   "latency_ms": 15040,
    "tokens_out": 26
   },
   {
@@ -2789,115 +840,21 @@
      "score": 0.877
     }
    ],
-   "retrieval": [
-    {
-     "doc": "com-memo-price-review",
-     "para": "p3",
-     "bm25": 13.43,
-     "dense": 0.877,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p2",
-     "bm25": 8.77,
-     "dense": 0.81,
-     "rrf": 0.0323,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p3",
-     "bm25": 3.79,
-     "dense": 0.717,
-     "rrf": 0.0313,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p1",
-     "bm25": 8.32,
-     "dense": 0.709,
-     "rrf": 0.031,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p4",
-     "bm25": 2.19,
-     "dense": 0.712,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p1",
-     "bm25": 8.32,
-     "dense": 0.526,
-     "rrf": 0.0262,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 33255,
+   "latency_ms": 14949,
    "tokens_out": 26
   },
   {
    "qid": "q14",
    "role": "technician",
    "status": "refused",
-   "text": "You don't have access to that matter.",
+   "text": "You don't have access to those documents.",
    "citations": [],
-   "retrieval": [
-    {
-     "doc": "com-memo-price-review",
-     "para": "p3",
-     "bm25": 13.43,
-     "dense": 0.877,
-     "rrf": 0.0328,
-     "allowed": false
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p2",
-     "bm25": 8.77,
-     "dense": 0.81,
-     "rrf": 0.0323,
-     "allowed": false
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p3",
-     "bm25": 3.79,
-     "dense": 0.717,
-     "rrf": 0.0313,
-     "allowed": false
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p1",
-     "bm25": 8.32,
-     "dense": 0.709,
-     "rrf": 0.031,
-     "allowed": false
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p4",
-     "bm25": 2.19,
-     "dense": 0.712,
-     "rrf": 0.0308,
-     "allowed": false
-    },
-    {
-     "doc": "maint-fault-codes-machining-centre",
-     "para": "p1",
-     "bm25": 8.32,
-     "dense": 0.526,
-     "rrf": 0.0259,
-     "allowed": true
-    }
+   "blocked_docs": [
+    "com-memo-price-review",
+    "com-contract-varnholt-pumps",
+    "com-contract-dunmarrow-metals"
    ],
    "blocked": 3,
    "latency_ms": 0,
@@ -2916,58 +873,9 @@
      "score": 0.8
     }
    ],
-   "retrieval": [
-    {
-     "doc": "com-contract-dunmarrow-metals",
-     "para": "p3",
-     "bm25": 13.83,
-     "dense": 0.8,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-dunmarrow-metals",
-     "para": "p4",
-     "bm25": 8.42,
-     "dense": 0.748,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "com-memo-price-review",
-     "para": "p4",
-     "bm25": 9.91,
-     "dense": 0.731,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-dunmarrow-metals",
-     "para": "p2",
-     "bm25": 6.22,
-     "dense": 0.71,
-     "rrf": 0.0312,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-dunmarrow-metals",
-     "para": "p1",
-     "bm25": 5.97,
-     "dense": 0.701,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p2",
-     "bm25": 5.5,
-     "dense": 0.658,
-     "rrf": 0.0301,
-     "allowed": true
-    }
-   ],
+   "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 33437,
+   "latency_ms": 15335,
    "tokens_out": 28
   },
   {
@@ -2983,119 +891,86 @@
      "score": 0.8
     }
    ],
-   "retrieval": [
-    {
-     "doc": "com-contract-dunmarrow-metals",
-     "para": "p3",
-     "bm25": 13.83,
-     "dense": 0.8,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-dunmarrow-metals",
-     "para": "p4",
-     "bm25": 8.42,
-     "dense": 0.748,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "com-memo-price-review",
-     "para": "p4",
-     "bm25": 9.91,
-     "dense": 0.731,
-     "rrf": 0.032,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-dunmarrow-metals",
-     "para": "p2",
-     "bm25": 6.22,
-     "dense": 0.71,
-     "rrf": 0.0312,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-dunmarrow-metals",
-     "para": "p1",
-     "bm25": 5.97,
-     "dense": 0.701,
-     "rrf": 0.0308,
-     "allowed": true
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p2",
-     "bm25": 5.5,
-     "dense": 0.658,
-     "rrf": 0.0301,
-     "allowed": true
-    }
+   "blocked_docs": [
+    "hr-note-shift-pay-agreement"
    ],
    "blocked": 1,
-   "latency_ms": 33371,
+   "latency_ms": 15274,
    "tokens_out": 28
   },
   {
    "qid": "q15",
    "role": "technician",
    "status": "refused",
-   "text": "You don't have access to that matter.",
+   "text": "You don't have access to those documents.",
    "citations": [],
-   "retrieval": [
-    {
-     "doc": "com-contract-dunmarrow-metals",
-     "para": "p3",
-     "bm25": 13.83,
-     "dense": 0.8,
-     "rrf": 0.0328,
-     "allowed": false
-    },
-    {
-     "doc": "com-contract-dunmarrow-metals",
-     "para": "p4",
-     "bm25": 8.42,
-     "dense": 0.748,
-     "rrf": 0.032,
-     "allowed": false
-    },
-    {
-     "doc": "com-memo-price-review",
-     "para": "p4",
-     "bm25": 9.91,
-     "dense": 0.731,
-     "rrf": 0.032,
-     "allowed": false
-    },
-    {
-     "doc": "com-contract-dunmarrow-metals",
-     "para": "p2",
-     "bm25": 6.22,
-     "dense": 0.71,
-     "rrf": 0.0312,
-     "allowed": false
-    },
-    {
-     "doc": "com-contract-dunmarrow-metals",
-     "para": "p1",
-     "bm25": 5.97,
-     "dense": 0.701,
-     "rrf": 0.0308,
-     "allowed": false
-    },
-    {
-     "doc": "com-contract-varnholt-pumps",
-     "para": "p2",
-     "bm25": 5.5,
-     "dense": 0.658,
-     "rrf": 0.0301,
-     "allowed": false
-    }
+   "blocked_docs": [
+    "com-contract-dunmarrow-metals",
+    "com-memo-price-review",
+    "com-contract-varnholt-pumps",
+    "hr-note-shift-pay-agreement"
    ],
    "blocked": 4,
    "latency_ms": 0,
    "tokens_out": 0
+  },
+  {
+   "qid": "q16",
+   "role": "manager",
+   "status": "answered",
+   "text": "No, you cannot rely on the plant assistant's answer without reading the manual. An answer is a pointer to the manual, never a substitute for it [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "score": 0.733
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 13757,
+   "tokens_out": 34
+  },
+  {
+   "qid": "q16",
+   "role": "quality",
+   "status": "answered",
+   "text": "No, you cannot rely on the plant assistant's answer without reading the manual. An answer is a pointer to the manual, never a substitute for it [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "score": 0.733
+    }
+   ],
+   "blocked_docs": [
+    "hr-report-absence-q3"
+   ],
+   "blocked": 1,
+   "latency_ms": 13698,
+   "tokens_out": 34
+  },
+  {
+   "qid": "q16",
+   "role": "technician",
+   "status": "answered",
+   "text": "No, you cannot rely on the plant assistant's answer without reading the manual. An answer is a pointer to the manual, never a substitute for it [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "score": 0.733
+    }
+   ],
+   "blocked_docs": [
+    "hr-report-absence-q3"
+   ],
+   "blocked": 1,
+   "latency_ms": 13698,
+   "tokens_out": 34
   }
  ],
  "extractions": [
@@ -3152,7 +1027,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 30009
+   "latency_ms": 40386
   }
  ]
 }

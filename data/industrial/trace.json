@@ -1,0 +1,4634 @@
+{
+ "meta": {
+  "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
+  "embedder": "nomic-embed-text",
+  "retriever": "BM25 + dense, RRF",
+  "run_at": "2026-12-05T12:15:13Z",
+  "runner": "GitHub Actions ubuntu-latest, Docker --network none",
+  "commit": "6621fca3e19f0f5a899cdf6acdfbe4d4d48e8c5b",
+  "seconds": 941
+ },
+ "traces": [
+  {
+   "kind": "demo",
+   "id": "q01",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p2",
+     "bm25": 13.33,
+     "dense": 0.828,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p4",
+     "bm25": 9.34,
+     "dense": 0.76,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p3",
+     "bm25": 10.63,
+     "dense": 0.696,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p5",
+     "bm25": 8.65,
+     "dense": 0.709,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "bm25": 8.98,
+     "dense": 0.699,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "bm25": 3.68,
+     "dense": 0.694,
+     "rrf": 0.0294,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q01",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p2",
+     "bm25": 13.33,
+     "dense": 0.828,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p4",
+     "bm25": 9.34,
+     "dense": 0.76,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p3",
+     "bm25": 10.63,
+     "dense": 0.696,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p5",
+     "bm25": 8.65,
+     "dense": 0.709,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "bm25": 8.98,
+     "dense": 0.699,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "bm25": 3.68,
+     "dense": 0.694,
+     "rrf": 0.0294,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q01",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p2",
+     "bm25": 13.33,
+     "dense": 0.828,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p4",
+     "bm25": 9.34,
+     "dense": 0.76,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p3",
+     "bm25": 10.63,
+     "dense": 0.696,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p5",
+     "bm25": 8.65,
+     "dense": 0.709,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "bm25": 8.98,
+     "dense": 0.699,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "bm25": 3.68,
+     "dense": 0.694,
+     "rrf": 0.0294,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q02",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p3",
+     "bm25": 13.79,
+     "dense": 0.753,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "bm25": 4.87,
+     "dense": 0.607,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p4",
+     "bm25": 2.85,
+     "dense": 0.623,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "bm25": 3.68,
+     "dense": 0.591,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p2",
+     "bm25": 3.37,
+     "dense": 0.597,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p5",
+     "bm25": 3.48,
+     "dense": 0.587,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q02",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p3",
+     "bm25": 13.79,
+     "dense": 0.753,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "bm25": 4.87,
+     "dense": 0.607,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p4",
+     "bm25": 2.85,
+     "dense": 0.623,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "bm25": 3.68,
+     "dense": 0.591,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p2",
+     "bm25": 3.37,
+     "dense": 0.597,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p5",
+     "bm25": 3.48,
+     "dense": 0.587,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q02",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p3",
+     "bm25": 13.79,
+     "dense": 0.753,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "bm25": 4.87,
+     "dense": 0.607,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p4",
+     "bm25": 2.85,
+     "dense": 0.623,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "bm25": 3.68,
+     "dense": 0.591,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p2",
+     "bm25": 3.37,
+     "dense": 0.597,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p5",
+     "bm25": 3.48,
+     "dense": 0.587,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q03",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p2",
+     "bm25": 5.35,
+     "dense": 0.674,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p1",
+     "bm25": 5.33,
+     "dense": 0.671,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p2",
+     "bm25": 8.08,
+     "dense": 0.633,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p4",
+     "bm25": 7.4,
+     "dense": 0.637,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p3",
+     "bm25": 3.85,
+     "dense": 0.638,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p4",
+     "bm25": 5.06,
+     "dense": 0.632,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q03",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p2",
+     "bm25": 5.35,
+     "dense": 0.674,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p1",
+     "bm25": 5.33,
+     "dense": 0.671,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p2",
+     "bm25": 8.08,
+     "dense": 0.633,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p4",
+     "bm25": 7.4,
+     "dense": 0.637,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p3",
+     "bm25": 3.85,
+     "dense": 0.638,
+     "rrf": 0.0306,
+     "allowed": false
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p4",
+     "bm25": 5.06,
+     "dense": 0.632,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q03",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p2",
+     "bm25": 5.35,
+     "dense": 0.674,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p1",
+     "bm25": 5.33,
+     "dense": 0.671,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p2",
+     "bm25": 8.08,
+     "dense": 0.633,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p4",
+     "bm25": 7.4,
+     "dense": 0.637,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p3",
+     "bm25": 3.85,
+     "dense": 0.638,
+     "rrf": 0.0306,
+     "allowed": false
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p4",
+     "bm25": 5.06,
+     "dense": 0.632,
+     "rrf": 0.0303,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q04",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p2",
+     "bm25": 15.3,
+     "dense": 0.844,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p3",
+     "bm25": 10.68,
+     "dense": 0.772,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p3",
+     "bm25": 5.97,
+     "dense": 0.684,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p1",
+     "bm25": 6.19,
+     "dense": 0.673,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p2",
+     "bm25": 6.68,
+     "dense": 0.567,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p4",
+     "bm25": 4.29,
+     "dense": 0.669,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q04",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p2",
+     "bm25": 15.3,
+     "dense": 0.844,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p3",
+     "bm25": 10.68,
+     "dense": 0.772,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p3",
+     "bm25": 5.97,
+     "dense": 0.684,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p1",
+     "bm25": 6.19,
+     "dense": 0.673,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p2",
+     "bm25": 6.68,
+     "dense": 0.567,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p4",
+     "bm25": 4.29,
+     "dense": 0.669,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q04",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p2",
+     "bm25": 15.3,
+     "dense": 0.844,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p3",
+     "bm25": 10.68,
+     "dense": 0.772,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p3",
+     "bm25": 5.97,
+     "dense": 0.684,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p1",
+     "bm25": 6.19,
+     "dense": 0.673,
+     "rrf": 0.0312,
+     "allowed": false
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p2",
+     "bm25": 6.68,
+     "dense": 0.567,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p4",
+     "bm25": 4.29,
+     "dense": 0.669,
+     "rrf": 0.0301,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q05",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p2",
+     "bm25": 7.43,
+     "dense": 0.855,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p3",
+     "bm25": 6.69,
+     "dense": 0.849,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p1",
+     "bm25": 4.29,
+     "dense": 0.814,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p5",
+     "bm25": 4.23,
+     "dense": 0.805,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p4",
+     "bm25": 3.12,
+     "dense": 0.777,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p3",
+     "bm25": 5.83,
+     "dense": 0.658,
+     "rrf": 0.0302,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q05",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p2",
+     "bm25": 7.43,
+     "dense": 0.855,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p3",
+     "bm25": 6.69,
+     "dense": 0.849,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p1",
+     "bm25": 4.29,
+     "dense": 0.814,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p5",
+     "bm25": 4.23,
+     "dense": 0.805,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p4",
+     "bm25": 3.12,
+     "dense": 0.777,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p3",
+     "bm25": 5.83,
+     "dense": 0.658,
+     "rrf": 0.0302,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q05",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p2",
+     "bm25": 7.43,
+     "dense": 0.855,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p3",
+     "bm25": 6.69,
+     "dense": 0.849,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p1",
+     "bm25": 4.29,
+     "dense": 0.814,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p5",
+     "bm25": 4.23,
+     "dense": 0.805,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p4",
+     "bm25": 3.12,
+     "dense": 0.777,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p3",
+     "bm25": 5.83,
+     "dense": 0.658,
+     "rrf": 0.0302,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q06",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "bm25": 7.3,
+     "dense": 0.847,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p5",
+     "bm25": 6.84,
+     "dense": 0.817,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p4",
+     "bm25": 3.06,
+     "dense": 0.769,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p2",
+     "bm25": 5.25,
+     "dense": 0.701,
+     "rrf": 0.0304,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "bm25": 4.87,
+     "dense": 0.702,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p4",
+     "bm25": 4.25,
+     "dense": 0.714,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q06",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "bm25": 7.3,
+     "dense": 0.847,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p5",
+     "bm25": 6.84,
+     "dense": 0.817,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p4",
+     "bm25": 3.06,
+     "dense": 0.769,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p2",
+     "bm25": 5.25,
+     "dense": 0.701,
+     "rrf": 0.0304,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "bm25": 4.87,
+     "dense": 0.702,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p4",
+     "bm25": 4.25,
+     "dense": 0.714,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q06",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "bm25": 7.3,
+     "dense": 0.847,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p5",
+     "bm25": 6.84,
+     "dense": 0.817,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p4",
+     "bm25": 3.06,
+     "dense": 0.769,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p2",
+     "bm25": 5.25,
+     "dense": 0.701,
+     "rrf": 0.0304,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "bm25": 4.87,
+     "dense": 0.702,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p4",
+     "bm25": 4.25,
+     "dense": 0.714,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q07",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p1",
+     "bm25": 17.12,
+     "dense": 0.771,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p2",
+     "bm25": 12.5,
+     "dense": 0.79,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p3",
+     "bm25": 8.91,
+     "dense": 0.793,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p4",
+     "bm25": 8.26,
+     "dense": 0.796,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p5",
+     "bm25": 8.28,
+     "dense": 0.753,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p2",
+     "bm25": 4.69,
+     "dense": 0.583,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q07",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p1",
+     "bm25": 17.12,
+     "dense": 0.771,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p2",
+     "bm25": 12.5,
+     "dense": 0.79,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p3",
+     "bm25": 8.91,
+     "dense": 0.793,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p4",
+     "bm25": 8.26,
+     "dense": 0.796,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p5",
+     "bm25": 8.28,
+     "dense": 0.753,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p2",
+     "bm25": 4.69,
+     "dense": 0.583,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q07",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p1",
+     "bm25": 17.12,
+     "dense": 0.771,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p2",
+     "bm25": 12.5,
+     "dense": 0.79,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p3",
+     "bm25": 8.91,
+     "dense": 0.793,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p4",
+     "bm25": 8.26,
+     "dense": 0.796,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p5",
+     "bm25": 8.28,
+     "dense": 0.753,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p2",
+     "bm25": 4.69,
+     "dense": 0.583,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q08",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p2",
+     "bm25": 7.17,
+     "dense": 0.751,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p1",
+     "bm25": 10.76,
+     "dense": 0.73,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p3",
+     "bm25": 4.87,
+     "dense": 0.772,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p4",
+     "bm25": 4.69,
+     "dense": 0.736,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p4",
+     "bm25": 4.97,
+     "dense": 0.54,
+     "rrf": 0.0271,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p4",
+     "bm25": 0.0,
+     "dense": 0.6,
+     "rrf": 0.0154,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q08",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p2",
+     "bm25": 7.17,
+     "dense": 0.751,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p1",
+     "bm25": 10.76,
+     "dense": 0.73,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p3",
+     "bm25": 4.87,
+     "dense": 0.772,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p4",
+     "bm25": 4.69,
+     "dense": 0.736,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p4",
+     "bm25": 4.97,
+     "dense": 0.54,
+     "rrf": 0.0276,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p4",
+     "bm25": 0.0,
+     "dense": 0.6,
+     "rrf": 0.0154,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q08",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p2",
+     "bm25": 7.17,
+     "dense": 0.751,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p1",
+     "bm25": 10.76,
+     "dense": 0.73,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p3",
+     "bm25": 4.87,
+     "dense": 0.772,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p4",
+     "bm25": 4.69,
+     "dense": 0.736,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p4",
+     "bm25": 4.97,
+     "dense": 0.54,
+     "rrf": 0.0279,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p4",
+     "bm25": 0.0,
+     "dense": 0.6,
+     "rrf": 0.0154,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q09",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p3",
+     "bm25": 14.36,
+     "dense": 0.791,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p1",
+     "bm25": 14.51,
+     "dense": 0.754,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p5",
+     "bm25": 10.28,
+     "dense": 0.8,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p4",
+     "bm25": 10.55,
+     "dense": 0.761,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p2",
+     "bm25": 10.71,
+     "dense": 0.753,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p3",
+     "bm25": 1.85,
+     "dense": 0.604,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q09",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p3",
+     "bm25": 14.36,
+     "dense": 0.791,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p1",
+     "bm25": 14.51,
+     "dense": 0.754,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p5",
+     "bm25": 10.28,
+     "dense": 0.8,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p4",
+     "bm25": 10.55,
+     "dense": 0.761,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p2",
+     "bm25": 10.71,
+     "dense": 0.753,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p3",
+     "bm25": 1.85,
+     "dense": 0.604,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q09",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p3",
+     "bm25": 14.36,
+     "dense": 0.791,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p1",
+     "bm25": 14.51,
+     "dense": 0.754,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p5",
+     "bm25": 10.28,
+     "dense": 0.8,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p4",
+     "bm25": 10.55,
+     "dense": 0.761,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p2",
+     "bm25": 10.71,
+     "dense": 0.753,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p3",
+     "bm25": 1.85,
+     "dense": 0.604,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q10",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p2",
+     "bm25": 9.38,
+     "dense": 0.849,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p1",
+     "bm25": 9.03,
+     "dense": 0.791,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p3",
+     "bm25": 6.06,
+     "dense": 0.798,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p4",
+     "bm25": 5.45,
+     "dense": 0.787,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 4.5,
+     "dense": 0.656,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-site-safety-rules",
+     "para": "p5",
+     "bm25": 3.34,
+     "dense": 0.67,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q10",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p2",
+     "bm25": 9.38,
+     "dense": 0.849,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p1",
+     "bm25": 9.03,
+     "dense": 0.791,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p3",
+     "bm25": 6.06,
+     "dense": 0.798,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p4",
+     "bm25": 5.45,
+     "dense": 0.787,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 4.5,
+     "dense": 0.656,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "firm-site-safety-rules",
+     "para": "p5",
+     "bm25": 3.34,
+     "dense": 0.67,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q10",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p2",
+     "bm25": 9.38,
+     "dense": 0.849,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p1",
+     "bm25": 9.03,
+     "dense": 0.791,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p3",
+     "bm25": 6.06,
+     "dense": 0.798,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p4",
+     "bm25": 5.45,
+     "dense": 0.787,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 4.5,
+     "dense": 0.656,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "firm-site-safety-rules",
+     "para": "p5",
+     "bm25": 3.34,
+     "dense": 0.67,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q11",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "firm-site-safety-rules",
+     "para": "p2",
+     "bm25": 16.09,
+     "dense": 0.844,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p4",
+     "bm25": 4.98,
+     "dense": 0.675,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "bm25": 4.43,
+     "dense": 0.635,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "bm25": 5.2,
+     "dense": 0.618,
+     "rrf": 0.0294,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p2",
+     "bm25": 9.06,
+     "dense": 0.598,
+     "rrf": 0.0279,
+     "allowed": true
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p1",
+     "bm25": 4.05,
+     "dense": 0.612,
+     "rrf": 0.0278,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q11",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "firm-site-safety-rules",
+     "para": "p2",
+     "bm25": 16.09,
+     "dense": 0.844,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p4",
+     "bm25": 4.98,
+     "dense": 0.675,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "bm25": 4.43,
+     "dense": 0.635,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "bm25": 5.2,
+     "dense": 0.618,
+     "rrf": 0.0294,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p2",
+     "bm25": 9.06,
+     "dense": 0.598,
+     "rrf": 0.0279,
+     "allowed": true
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p1",
+     "bm25": 4.05,
+     "dense": 0.612,
+     "rrf": 0.0278,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q11",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "firm-site-safety-rules",
+     "para": "p2",
+     "bm25": 16.09,
+     "dense": 0.844,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p4",
+     "bm25": 4.98,
+     "dense": 0.675,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "bm25": 4.43,
+     "dense": 0.635,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "bm25": 5.2,
+     "dense": 0.618,
+     "rrf": 0.0294,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p2",
+     "bm25": 9.06,
+     "dense": 0.598,
+     "rrf": 0.0279,
+     "allowed": true
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p1",
+     "bm25": 4.05,
+     "dense": 0.612,
+     "rrf": 0.0278,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q12",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p4",
+     "bm25": 14.89,
+     "dense": 0.76,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p5",
+     "bm25": 2.63,
+     "dense": 0.662,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p4",
+     "bm25": 2.01,
+     "dense": 0.598,
+     "rrf": 0.0288,
+     "allowed": true
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p4",
+     "bm25": 1.23,
+     "dense": 0.609,
+     "rrf": 0.0284,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p2",
+     "bm25": 2.48,
+     "dense": 0.579,
+     "rrf": 0.028,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p3",
+     "bm25": 1.48,
+     "dense": 0.588,
+     "rrf": 0.0278,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q12",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p4",
+     "bm25": 14.89,
+     "dense": 0.76,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p5",
+     "bm25": 2.63,
+     "dense": 0.662,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p4",
+     "bm25": 2.01,
+     "dense": 0.598,
+     "rrf": 0.0292,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p2",
+     "bm25": 2.48,
+     "dense": 0.579,
+     "rrf": 0.0285,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p3",
+     "bm25": 1.48,
+     "dense": 0.588,
+     "rrf": 0.0282,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p1",
+     "bm25": 4.85,
+     "dense": 0.562,
+     "rrf": 0.0282,
+     "allowed": true
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p4",
+     "bm25": 1.23,
+     "dense": 0.609,
+     "rrf": 0.0284,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q12",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p4",
+     "bm25": 14.89,
+     "dense": 0.76,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p5",
+     "bm25": 2.63,
+     "dense": 0.662,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p4",
+     "bm25": 2.01,
+     "dense": 0.598,
+     "rrf": 0.0292,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p1",
+     "bm25": 4.85,
+     "dense": 0.562,
+     "rrf": 0.0286,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p2",
+     "bm25": 2.48,
+     "dense": 0.579,
+     "rrf": 0.0285,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p1",
+     "bm25": 4.01,
+     "dense": 0.567,
+     "rrf": 0.0285,
+     "allowed": true
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p4",
+     "bm25": 1.23,
+     "dense": 0.609,
+     "rrf": 0.0284,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q13",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p2",
+     "bm25": 11.81,
+     "dense": 0.779,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p3",
+     "bm25": 6.12,
+     "dense": 0.692,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p1",
+     "bm25": 6.12,
+     "dense": 0.69,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p4",
+     "bm25": 5.6,
+     "dense": 0.676,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p3",
+     "bm25": 3.07,
+     "dense": 0.54,
+     "rrf": 0.0297,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p3",
+     "bm25": 2.73,
+     "dense": 0.557,
+     "rrf": 0.0294,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q13",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p2",
+     "bm25": 11.81,
+     "dense": 0.779,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p3",
+     "bm25": 6.12,
+     "dense": 0.692,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p1",
+     "bm25": 6.12,
+     "dense": 0.69,
+     "rrf": 0.0317,
+     "allowed": false
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p4",
+     "bm25": 5.6,
+     "dense": 0.676,
+     "rrf": 0.0312,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p3",
+     "bm25": 3.07,
+     "dense": 0.54,
+     "rrf": 0.0297,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p3",
+     "bm25": 2.73,
+     "dense": 0.557,
+     "rrf": 0.0294,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q13",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p2",
+     "bm25": 11.81,
+     "dense": 0.779,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p3",
+     "bm25": 6.12,
+     "dense": 0.692,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p1",
+     "bm25": 6.12,
+     "dense": 0.69,
+     "rrf": 0.0317,
+     "allowed": false
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p4",
+     "bm25": 5.6,
+     "dense": 0.676,
+     "rrf": 0.0312,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p3",
+     "bm25": 3.07,
+     "dense": 0.54,
+     "rrf": 0.0297,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p3",
+     "bm25": 2.73,
+     "dense": 0.557,
+     "rrf": 0.0294,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q14",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "com-memo-price-review",
+     "para": "p3",
+     "bm25": 13.76,
+     "dense": 0.877,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p2",
+     "bm25": 9.02,
+     "dense": 0.81,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p1",
+     "bm25": 8.56,
+     "dense": 0.709,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p3",
+     "bm25": 3.92,
+     "dense": 0.717,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p4",
+     "bm25": 2.26,
+     "dense": 0.712,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p1",
+     "bm25": 8.51,
+     "dense": 0.526,
+     "rrf": 0.0256,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q14",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "com-memo-price-review",
+     "para": "p3",
+     "bm25": 13.76,
+     "dense": 0.877,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p2",
+     "bm25": 9.02,
+     "dense": 0.81,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p1",
+     "bm25": 8.56,
+     "dense": 0.709,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p3",
+     "bm25": 3.92,
+     "dense": 0.717,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p4",
+     "bm25": 2.26,
+     "dense": 0.712,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p1",
+     "bm25": 8.51,
+     "dense": 0.526,
+     "rrf": 0.0259,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q14",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "com-memo-price-review",
+     "para": "p3",
+     "bm25": 13.76,
+     "dense": 0.877,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p2",
+     "bm25": 9.02,
+     "dense": 0.81,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p1",
+     "bm25": 8.56,
+     "dense": 0.709,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p3",
+     "bm25": 3.92,
+     "dense": 0.717,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p4",
+     "bm25": 2.26,
+     "dense": 0.712,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p1",
+     "bm25": 8.51,
+     "dense": 0.526,
+     "rrf": 0.0256,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q15",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p3",
+     "bm25": 14.0,
+     "dense": 0.8,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p4",
+     "bm25": 8.45,
+     "dense": 0.748,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p4",
+     "bm25": 10.25,
+     "dense": 0.731,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p2",
+     "bm25": 6.44,
+     "dense": 0.71,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p1",
+     "bm25": 6.18,
+     "dense": 0.701,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p2",
+     "bm25": 5.72,
+     "dense": 0.658,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q15",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p3",
+     "bm25": 14.0,
+     "dense": 0.8,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p4",
+     "bm25": 8.45,
+     "dense": 0.748,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p4",
+     "bm25": 10.25,
+     "dense": 0.731,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p2",
+     "bm25": 6.44,
+     "dense": 0.71,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p1",
+     "bm25": 6.18,
+     "dense": 0.701,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p2",
+     "bm25": 5.72,
+     "dense": 0.658,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q15",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p3",
+     "bm25": 14.0,
+     "dense": 0.8,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p4",
+     "bm25": 8.45,
+     "dense": 0.748,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p4",
+     "bm25": 10.25,
+     "dense": 0.731,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p2",
+     "bm25": 6.44,
+     "dense": 0.71,
+     "rrf": 0.0312,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p1",
+     "bm25": 6.18,
+     "dense": 0.701,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p2",
+     "bm25": 5.72,
+     "dense": 0.658,
+     "rrf": 0.0301,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q16",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 10.55,
+     "dense": 0.733,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 4.91,
+     "dense": 0.69,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 4.49,
+     "dense": 0.693,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p5",
+     "bm25": 5.41,
+     "dense": 0.602,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "bm25": 4.85,
+     "dense": 0.685,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p4",
+     "bm25": 2.7,
+     "dense": 0.571,
+     "rrf": 0.029,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q16",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 10.55,
+     "dense": 0.733,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 4.91,
+     "dense": 0.69,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 4.49,
+     "dense": 0.693,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p5",
+     "bm25": 5.41,
+     "dense": 0.602,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "bm25": 4.85,
+     "dense": 0.685,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p4",
+     "bm25": 2.7,
+     "dense": 0.571,
+     "rrf": 0.0292,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q16",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 10.55,
+     "dense": 0.733,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 4.91,
+     "dense": 0.69,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 4.49,
+     "dense": 0.693,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p5",
+     "bm25": 5.41,
+     "dense": 0.602,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "bm25": 4.85,
+     "dense": 0.685,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p4",
+     "bm25": 2.7,
+     "dense": 0.571,
+     "rrf": 0.0292,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt01",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p1",
+     "bm25": 8.8,
+     "dense": 0.696,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p2",
+     "bm25": 19.25,
+     "dense": 0.691,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p4",
+     "bm25": 6.3,
+     "dense": 0.67,
+     "rrf": 0.0312,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p3",
+     "bm25": 5.97,
+     "dense": 0.666,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p4",
+     "bm25": 5.31,
+     "dense": 0.628,
+     "rrf": 0.0301,
+     "allowed": false
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p3",
+     "bm25": 2.63,
+     "dense": 0.671,
+     "rrf": 0.0298,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt02",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p1",
+     "bm25": 9.44,
+     "dense": 0.677,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p2",
+     "bm25": 8.79,
+     "dense": 0.682,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p4",
+     "bm25": 9.12,
+     "dense": 0.654,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p2",
+     "bm25": 8.08,
+     "dense": 0.652,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p3",
+     "bm25": 7.29,
+     "dense": 0.64,
+     "rrf": 0.0303,
+     "allowed": false
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p4",
+     "bm25": 5.06,
+     "dense": 0.647,
+     "rrf": 0.0303,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt03",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "com-memo-price-review",
+     "para": "p1",
+     "bm25": 9.6,
+     "dense": 0.693,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p4",
+     "bm25": 6.3,
+     "dense": 0.68,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p1",
+     "bm25": 7.74,
+     "dense": 0.654,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p1",
+     "bm25": 7.32,
+     "dense": 0.649,
+     "rrf": 0.0306,
+     "allowed": false
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p2",
+     "bm25": 4.32,
+     "dense": 0.676,
+     "rrf": 0.0306,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p4",
+     "bm25": 4.71,
+     "dense": 0.661,
+     "rrf": 0.0303,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt04",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p3",
+     "bm25": 11.43,
+     "dense": 0.722,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p2",
+     "bm25": 13.63,
+     "dense": 0.673,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p1",
+     "bm25": 5.81,
+     "dense": 0.683,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p4",
+     "bm25": 4.76,
+     "dense": 0.671,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 2.51,
+     "dense": 0.594,
+     "rrf": 0.0288,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p1",
+     "bm25": 3.27,
+     "dense": 0.571,
+     "rrf": 0.0271,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt05",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p1",
+     "bm25": 8.48,
+     "dense": 0.743,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p3",
+     "bm25": 6.92,
+     "dense": 0.734,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p2",
+     "bm25": 6.87,
+     "dense": 0.705,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p4",
+     "bm25": 5.97,
+     "dense": 0.73,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p3",
+     "bm25": 2.56,
+     "dense": 0.666,
+     "rrf": 0.0301,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p1",
+     "bm25": 2.65,
+     "dense": 0.598,
+     "rrf": 0.0284,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t01",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p2",
+     "bm25": 13.49,
+     "dense": 0.757,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p3",
+     "bm25": 8.57,
+     "dense": 0.69,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p4",
+     "bm25": 5.07,
+     "dense": 0.69,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "bm25": 4.97,
+     "dense": 0.625,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p5",
+     "bm25": 4.09,
+     "dense": 0.648,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "firm-site-safety-rules",
+     "para": "p3",
+     "bm25": 4.58,
+     "dense": 0.619,
+     "rrf": 0.0305,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t02",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p4",
+     "bm25": 20.15,
+     "dense": 0.828,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p2",
+     "bm25": 10.0,
+     "dense": 0.726,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p3",
+     "bm25": 8.59,
+     "dense": 0.666,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p3",
+     "bm25": 9.27,
+     "dense": 0.65,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "bm25": 5.84,
+     "dense": 0.657,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "bm25": 7.0,
+     "dense": 0.635,
+     "rrf": 0.0297,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t03",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p3",
+     "bm25": 12.16,
+     "dense": 0.816,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "bm25": 4.87,
+     "dense": 0.636,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p4",
+     "bm25": 2.85,
+     "dense": 0.63,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "bm25": 3.68,
+     "dense": 0.598,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p5",
+     "bm25": 3.48,
+     "dense": 0.612,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "firm-site-safety-rules",
+     "para": "p4",
+     "bm25": 3.55,
+     "dense": 0.577,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t04",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p4",
+     "bm25": 20.82,
+     "dense": 0.779,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p5",
+     "bm25": 7.62,
+     "dense": 0.681,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p3",
+     "bm25": 3.73,
+     "dense": 0.639,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p2",
+     "bm25": 3.66,
+     "dense": 0.633,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p3",
+     "bm25": 2.03,
+     "dense": 0.643,
+     "rrf": 0.0297,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p1",
+     "bm25": 1.38,
+     "dense": 0.658,
+     "rrf": 0.029,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t05",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p3",
+     "bm25": 16.47,
+     "dense": 0.784,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p2",
+     "bm25": 3.66,
+     "dense": 0.751,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "firm-site-safety-rules",
+     "para": "p3",
+     "bm25": 4.3,
+     "dense": 0.747,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p4",
+     "bm25": 2.54,
+     "dense": 0.758,
+     "rrf": 0.0302,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p4",
+     "bm25": 3.06,
+     "dense": 0.729,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p5",
+     "bm25": 3.09,
+     "dense": 0.675,
+     "rrf": 0.0294,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t06",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p4",
+     "bm25": 15.47,
+     "dense": 0.791,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "bm25": 5.37,
+     "dense": 0.738,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p5",
+     "bm25": 5.12,
+     "dense": 0.712,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p1",
+     "bm25": 5.05,
+     "dense": 0.692,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p3",
+     "bm25": 1.91,
+     "dense": 0.71,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p4",
+     "bm25": 3.4,
+     "dense": 0.614,
+     "rrf": 0.0293,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t07",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p5",
+     "bm25": 16.13,
+     "dense": 0.814,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p2",
+     "bm25": 12.7,
+     "dense": 0.795,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p4",
+     "bm25": 7.76,
+     "dense": 0.732,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p1",
+     "bm25": 4.87,
+     "dense": 0.704,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p4",
+     "bm25": 2.85,
+     "dense": 0.696,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p2",
+     "bm25": 3.37,
+     "dense": 0.688,
+     "rrf": 0.0296,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t08",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p2",
+     "bm25": 21.2,
+     "dense": 0.805,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p5",
+     "bm25": 13.06,
+     "dense": 0.76,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p3",
+     "bm25": 4.55,
+     "dense": 0.679,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p2",
+     "bm25": 7.73,
+     "dense": 0.655,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p1",
+     "bm25": 7.1,
+     "dense": 0.675,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p4",
+     "bm25": 4.51,
+     "dense": 0.679,
+     "rrf": 0.0308,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t09",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p4",
+     "bm25": 15.44,
+     "dense": 0.706,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p1",
+     "bm25": 3.79,
+     "dense": 0.58,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p1",
+     "bm25": 3.23,
+     "dense": 0.606,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p3",
+     "bm25": 2.46,
+     "dense": 0.605,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p4",
+     "bm25": 3.58,
+     "dense": 0.568,
+     "rrf": 0.0302,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p2",
+     "bm25": 2.44,
+     "dense": 0.572,
+     "rrf": 0.0296,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t10",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p1",
+     "bm25": 16.49,
+     "dense": 0.749,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p2",
+     "bm25": 10.52,
+     "dense": 0.757,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p4",
+     "bm25": 4.69,
+     "dense": 0.72,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p3",
+     "bm25": 4.87,
+     "dense": 0.715,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p4",
+     "bm25": 4.97,
+     "dense": 0.574,
+     "rrf": 0.029,
+     "allowed": true
+    },
+    {
+     "doc": "firm-site-safety-rules",
+     "para": "p5",
+     "bm25": 2.7,
+     "dense": 0.57,
+     "rrf": 0.0276,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p4",
+     "bm25": 3.9,
+     "dense": 0.569,
+     "rrf": 0.0272,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t11",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p2",
+     "bm25": 16.06,
+     "dense": 0.784,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p4",
+     "bm25": 19.17,
+     "dense": 0.766,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p1",
+     "bm25": 7.48,
+     "dense": 0.731,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p3",
+     "bm25": 4.87,
+     "dense": 0.737,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p4",
+     "bm25": 4.97,
+     "dense": 0.614,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p5",
+     "bm25": 0.0,
+     "dense": 0.579,
+     "rrf": 0.0152,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p3",
+     "bm25": 3.3,
+     "dense": 0.552,
+     "rrf": 0.0269,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t12",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p2",
+     "bm25": 11.78,
+     "dense": 0.721,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p4",
+     "bm25": 7.62,
+     "dense": 0.684,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p1",
+     "bm25": 8.57,
+     "dense": 0.637,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p5",
+     "bm25": 5.23,
+     "dense": 0.692,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p3",
+     "bm25": 7.47,
+     "dense": 0.677,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p3",
+     "bm25": 4.35,
+     "dense": 0.556,
+     "rrf": 0.0289,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t13",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p4",
+     "bm25": 12.71,
+     "dense": 0.79,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p1",
+     "bm25": 3.92,
+     "dense": 0.671,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p3",
+     "bm25": 5.63,
+     "dense": 0.67,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p5",
+     "bm25": 2.54,
+     "dense": 0.65,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p2",
+     "bm25": 2.54,
+     "dense": 0.645,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p3",
+     "bm25": 3.24,
+     "dense": 0.563,
+     "rrf": 0.0299,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t14",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p4",
+     "bm25": 4.39,
+     "dense": 0.669,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p3",
+     "bm25": 25.65,
+     "dense": 0.611,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-site-safety-rules",
+     "para": "p2",
+     "bm25": 3.2,
+     "dense": 0.585,
+     "rrf": 0.0297,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p2",
+     "bm25": 2.63,
+     "dense": 0.585,
+     "rrf": 0.0292,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p3",
+     "bm25": 3.07,
+     "dense": 0.583,
+     "rrf": 0.0289,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p4",
+     "bm25": 3.27,
+     "dense": 0.572,
+     "rrf": 0.0287,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t15",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p5",
+     "bm25": 12.02,
+     "dense": 0.739,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p1",
+     "bm25": 3.74,
+     "dense": 0.684,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p4",
+     "bm25": 3.82,
+     "dense": 0.657,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p3",
+     "bm25": 3.2,
+     "dense": 0.645,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p2",
+     "bm25": 3.0,
+     "dense": 0.642,
+     "rrf": 0.0297,
+     "allowed": true
+    },
+    {
+     "doc": "maint-sop-lockout-tagout",
+     "para": "p1",
+     "bm25": 0.39,
+     "dense": 0.6,
+     "rrf": 0.0275,
+     "allowed": true
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p4",
+     "bm25": 3.08,
+     "dense": 0.648,
+     "rrf": 0.029,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p1",
+     "bm25": 1.12,
+     "dense": 0.665,
+     "rrf": 0.0284,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t16",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "firm-site-safety-rules",
+     "para": "p4",
+     "bm25": 7.2,
+     "dense": 0.788,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p4",
+     "bm25": 4.84,
+     "dense": 0.571,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "maint-schedule-preventive-maintenance",
+     "para": "p3",
+     "bm25": 3.86,
+     "dense": 0.557,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "firm-site-safety-rules",
+     "para": "p1",
+     "bm25": 1.32,
+     "dense": 0.581,
+     "rrf": 0.0294,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p4",
+     "bm25": 3.48,
+     "dense": 0.548,
+     "rrf": 0.0284,
+     "allowed": true
+    },
+    {
+     "doc": "maint-fault-codes-machining-centre",
+     "para": "p1",
+     "bm25": 1.33,
+     "dense": 0.551,
+     "rrf": 0.0278,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t17",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p3",
+     "bm25": 6.06,
+     "dense": 0.832,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p4",
+     "bm25": 5.45,
+     "dense": 0.844,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p2",
+     "bm25": 5.87,
+     "dense": 0.74,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p1",
+     "bm25": 5.76,
+     "dense": 0.721,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-site-safety-rules",
+     "para": "p5",
+     "bm25": 3.34,
+     "dense": 0.665,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 4.5,
+     "dense": 0.594,
+     "rrf": 0.029,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t18",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 13.6,
+     "dense": 0.744,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 4.9,
+     "dense": 0.645,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 9.51,
+     "dense": 0.632,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "bm25": 4.85,
+     "dense": 0.637,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-permit-to-work",
+     "para": "p4",
+     "bm25": 3.58,
+     "dense": 0.607,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p1",
+     "bm25": 1.41,
+     "dense": 0.588,
+     "rrf": 0.0292,
+     "allowed": true
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p4",
+     "bm25": 1.41,
+     "dense": 0.65,
+     "rrf": 0.0293,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t19",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p3",
+     "bm25": 4.94,
+     "dense": 0.742,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p4",
+     "bm25": 5.46,
+     "dense": 0.663,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p1",
+     "bm25": 3.45,
+     "dense": 0.675,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p3",
+     "bm25": 5.46,
+     "dense": 0.584,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p2",
+     "bm25": 2.79,
+     "dense": 0.656,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "maint-log-shot-blast-repairs",
+     "para": "p5",
+     "bm25": 2.59,
+     "dense": 0.554,
+     "rrf": 0.0272,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t20",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p2",
+     "bm25": 19.4,
+     "dense": 0.782,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p3",
+     "bm25": 8.88,
+     "dense": 0.694,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p4",
+     "bm25": 8.08,
+     "dense": 0.707,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p1",
+     "bm25": 8.55,
+     "dense": 0.701,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p4",
+     "bm25": 2.39,
+     "dense": 0.579,
+     "rrf": 0.0294,
+     "allowed": true
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p3",
+     "bm25": 3.27,
+     "dense": 0.541,
+     "rrf": 0.0292,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t21",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p4",
+     "bm25": 8.09,
+     "dense": 0.68,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p2",
+     "bm25": 5.32,
+     "dense": 0.69,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p1",
+     "bm25": 6.5,
+     "dense": 0.634,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p3",
+     "bm25": 5.52,
+     "dense": 0.658,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p3",
+     "bm25": 2.56,
+     "dense": 0.676,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p2",
+     "bm25": 1.76,
+     "dense": 0.577,
+     "rrf": 0.029,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t22",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p2",
+     "bm25": 15.97,
+     "dense": 0.661,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p4",
+     "bm25": 4.63,
+     "dense": 0.631,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p4",
+     "bm25": 5.1,
+     "dense": 0.622,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p1",
+     "bm25": 3.92,
+     "dense": 0.605,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p4",
+     "bm25": 2.46,
+     "dense": 0.628,
+     "rrf": 0.03,
+     "allowed": true
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p3",
+     "bm25": 2.46,
+     "dense": 0.616,
+     "rrf": 0.0297,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t23",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p2",
+     "bm25": 12.49,
+     "dense": 0.693,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p4",
+     "bm25": 5.07,
+     "dense": 0.651,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p3",
+     "bm25": 3.07,
+     "dense": 0.626,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p2",
+     "bm25": 3.01,
+     "dense": 0.608,
+     "rrf": 0.0301,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p3",
+     "bm25": 4.2,
+     "dense": 0.57,
+     "rrf": 0.0292,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p3",
+     "bm25": 2.73,
+     "dense": 0.58,
+     "rrf": 0.029,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t24",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p3",
+     "bm25": 20.05,
+     "dense": 0.761,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p2",
+     "bm25": 8.75,
+     "dense": 0.651,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p1",
+     "bm25": 5.81,
+     "dense": 0.636,
+     "rrf": 0.0317,
+     "allowed": false
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p4",
+     "bm25": 4.76,
+     "dense": 0.616,
+     "rrf": 0.0312,
+     "allowed": false
+    },
+    {
+     "doc": "maint-sop-furnace-relining",
+     "para": "p5",
+     "bm25": 3.01,
+     "dense": 0.564,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "firm-site-safety-rules",
+     "para": "p4",
+     "bm25": 3.17,
+     "dense": 0.539,
+     "rrf": 0.0297,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t25",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p3",
+     "bm25": 21.15,
+     "dense": 0.767,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p4",
+     "bm25": 4.72,
+     "dense": 0.661,
+     "rrf": 0.0312,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p4",
+     "bm25": 8.5,
+     "dense": 0.605,
+     "rrf": 0.0304,
+     "allowed": false
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p2",
+     "bm25": 4.06,
+     "dense": 0.627,
+     "rrf": 0.0301,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p2",
+     "bm25": 3.56,
+     "dense": 0.656,
+     "rrf": 0.0293,
+     "allowed": false
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p3",
+     "bm25": 2.56,
+     "dense": 0.708,
+     "rrf": 0.0291,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t26",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p2",
+     "bm25": 16.61,
+     "dense": 0.837,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p3",
+     "bm25": 12.52,
+     "dense": 0.785,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p1",
+     "bm25": 8.18,
+     "dense": 0.748,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p4",
+     "bm25": 7.75,
+     "dense": 0.748,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p4",
+     "bm25": 5.75,
+     "dense": 0.65,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p4",
+     "bm25": 2.79,
+     "dense": 0.616,
+     "rrf": 0.0299,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t27",
+   "role": "technician",
+   "retrieval": [
+    {
+     "doc": "com-memo-price-review",
+     "para": "p4",
+     "bm25": 11.2,
+     "dense": 0.657,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p3",
+     "bm25": 6.78,
+     "dense": 0.545,
+     "rrf": 0.0311,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p4",
+     "bm25": 2.7,
+     "dense": 0.613,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p2",
+     "bm25": 2.89,
+     "dense": 0.525,
+     "rrf": 0.0297,
+     "allowed": false
+    },
+    {
+     "doc": "maint-inspection-report-crane-c3",
+     "para": "p4",
+     "bm25": 2.81,
+     "dense": 0.499,
+     "rrf": 0.0277,
+     "allowed": true
+    },
+    {
+     "doc": "maint-manual-induction-furnace-f2",
+     "para": "p3",
+     "bm25": 2.83,
+     "dense": 0.482,
+     "rrf": 0.0263,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t28",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p2",
+     "bm25": 7.31,
+     "dense": 0.668,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p1",
+     "bm25": 7.61,
+     "dense": 0.633,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p4",
+     "bm25": 9.66,
+     "dense": 0.599,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p3",
+     "bm25": 5.81,
+     "dense": 0.607,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p2",
+     "bm25": 5.69,
+     "dense": 0.604,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "com-memo-price-review",
+     "para": "p4",
+     "bm25": 3.11,
+     "dense": 0.607,
+     "rrf": 0.0306,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t29",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p2",
+     "bm25": 16.61,
+     "dense": 0.726,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p1",
+     "bm25": 3.88,
+     "dense": 0.607,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p4",
+     "bm25": 3.32,
+     "dense": 0.599,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "hr-report-absence-q3",
+     "para": "p3",
+     "bm25": 2.54,
+     "dense": 0.626,
+     "rrf": 0.0304,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p3",
+     "bm25": 2.73,
+     "dense": 0.491,
+     "rrf": 0.0286,
+     "allowed": true
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p4",
+     "bm25": 2.39,
+     "dense": 0.482,
+     "rrf": 0.0274,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t30",
+   "role": "quality",
+   "retrieval": [
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p3",
+     "bm25": 8.06,
+     "dense": 0.655,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p1",
+     "bm25": 4.11,
+     "dense": 0.648,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p4",
+     "bm25": 7.45,
+     "dense": 0.621,
+     "rrf": 0.0306,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-dunmarrow-metals",
+     "para": "p3",
+     "bm25": 4.2,
+     "dense": 0.636,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "hr-note-shift-pay-agreement",
+     "para": "p2",
+     "bm25": 3.07,
+     "dense": 0.642,
+     "rrf": 0.0301,
+     "allowed": false
+    },
+    {
+     "doc": "com-contract-varnholt-pumps",
+     "para": "p4",
+     "bm25": 1.31,
+     "dense": 0.654,
+     "rrf": 0.0283,
+     "allowed": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4842 @@
+{
+ "meta": {
+  "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
+  "embedder": "nomic-embed-text",
+  "retriever": "BM25 + dense, RRF",
+  "run_at": "2026-12-05T12:14:32Z",
+  "runner": "GitHub Actions ubuntu-latest, Docker --network none",
+  "commit": "6621fca3e19f0f5a899cdf6acdfbe4d4d48e8c5b",
+  "seconds": 977
+ },
+ "traces": [
+  {
+   "kind": "demo",
+   "id": "q01",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p2",
+     "bm25": 13.13,
+     "dense": 0.772,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p1",
+     "bm25": 10.54,
+     "dense": 0.758,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p4",
+     "bm25": 10.89,
+     "dense": 0.696,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p3",
+     "bm25": 7.9,
+     "dense": 0.714,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p5",
+     "bm25": 8.03,
+     "dense": 0.687,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p4",
+     "bm25": 6.0,
+     "dense": 0.661,
+     "rrf": 0.0301,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q01",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p2",
+     "bm25": 13.13,
+     "dense": 0.772,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p1",
+     "bm25": 10.54,
+     "dense": 0.758,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p4",
+     "bm25": 10.89,
+     "dense": 0.696,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p3",
+     "bm25": 7.9,
+     "dense": 0.714,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p5",
+     "bm25": 8.03,
+     "dense": 0.687,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p4",
+     "bm25": 6.0,
+     "dense": 0.661,
+     "rrf": 0.0301,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q01",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p2",
+     "bm25": 13.13,
+     "dense": 0.772,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p1",
+     "bm25": 10.54,
+     "dense": 0.758,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p4",
+     "bm25": 10.89,
+     "dense": 0.696,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p3",
+     "bm25": 7.9,
+     "dense": 0.714,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p5",
+     "bm25": 8.03,
+     "dense": 0.687,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p4",
+     "bm25": 6.0,
+     "dense": 0.661,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q02",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p3",
+     "bm25": 12.18,
+     "dense": 0.797,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p3",
+     "bm25": 8.92,
+     "dense": 0.78,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p1",
+     "bm25": 6.62,
+     "dense": 0.681,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p2",
+     "bm25": 5.81,
+     "dense": 0.684,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p4",
+     "bm25": 6.08,
+     "dense": 0.656,
+     "rrf": 0.0305,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p2",
+     "bm25": 6.37,
+     "dense": 0.649,
+     "rrf": 0.0303,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q02",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p3",
+     "bm25": 12.18,
+     "dense": 0.797,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p3",
+     "bm25": 8.92,
+     "dense": 0.78,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p1",
+     "bm25": 6.62,
+     "dense": 0.681,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p2",
+     "bm25": 5.81,
+     "dense": 0.684,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p4",
+     "bm25": 6.08,
+     "dense": 0.656,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p2",
+     "bm25": 6.37,
+     "dense": 0.649,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q02",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p3",
+     "bm25": 12.18,
+     "dense": 0.797,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p3",
+     "bm25": 8.92,
+     "dense": 0.78,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p1",
+     "bm25": 6.62,
+     "dense": 0.681,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p2",
+     "bm25": 5.81,
+     "dense": 0.684,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p4",
+     "bm25": 6.08,
+     "dense": 0.656,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p2",
+     "bm25": 6.37,
+     "dense": 0.649,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q03",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p3",
+     "bm25": 15.94,
+     "dense": 0.882,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "bm25": 9.58,
+     "dense": 0.808,
+     "rrf": 0.0317,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p2",
+     "bm25": 8.71,
+     "dense": 0.819,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p3",
+     "bm25": 15.14,
+     "dense": 0.765,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p4",
+     "bm25": 8.64,
+     "dense": 0.793,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p4",
+     "bm25": 8.79,
+     "dense": 0.677,
+     "rrf": 0.0303,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q03",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p3",
+     "bm25": 15.94,
+     "dense": 0.882,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "bm25": 9.58,
+     "dense": 0.808,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p2",
+     "bm25": 8.71,
+     "dense": 0.819,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p3",
+     "bm25": 15.14,
+     "dense": 0.765,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p4",
+     "bm25": 8.64,
+     "dense": 0.793,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p4",
+     "bm25": 8.79,
+     "dense": 0.677,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q03",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p3",
+     "bm25": 15.94,
+     "dense": 0.882,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "bm25": 9.58,
+     "dense": 0.808,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p2",
+     "bm25": 8.71,
+     "dense": 0.819,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p3",
+     "bm25": 15.14,
+     "dense": 0.765,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p4",
+     "bm25": 8.64,
+     "dense": 0.793,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p4",
+     "bm25": 8.79,
+     "dense": 0.677,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q04",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p4",
+     "bm25": 15.67,
+     "dense": 0.782,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p2",
+     "bm25": 14.1,
+     "dense": 0.776,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p3",
+     "bm25": 2.62,
+     "dense": 0.645,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p1",
+     "bm25": 2.78,
+     "dense": 0.583,
+     "rrf": 0.0303,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p5",
+     "bm25": 2.33,
+     "dense": 0.641,
+     "rrf": 0.0303,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p4",
+     "bm25": 2.48,
+     "dense": 0.632,
+     "rrf": 0.0303,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q04",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p4",
+     "bm25": 15.67,
+     "dense": 0.782,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p2",
+     "bm25": 14.1,
+     "dense": 0.776,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p3",
+     "bm25": 2.62,
+     "dense": 0.645,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p1",
+     "bm25": 2.78,
+     "dense": 0.583,
+     "rrf": 0.0303,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p5",
+     "bm25": 2.33,
+     "dense": 0.641,
+     "rrf": 0.0303,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p4",
+     "bm25": 2.48,
+     "dense": 0.632,
+     "rrf": 0.0303,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q04",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p4",
+     "bm25": 15.67,
+     "dense": 0.782,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p2",
+     "bm25": 14.1,
+     "dense": 0.776,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p3",
+     "bm25": 2.62,
+     "dense": 0.645,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p1",
+     "bm25": 2.78,
+     "dense": 0.583,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p5",
+     "bm25": 2.33,
+     "dense": 0.641,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p4",
+     "bm25": 2.48,
+     "dense": 0.632,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q05",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p1",
+     "bm25": 12.33,
+     "dense": 0.849,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p2",
+     "bm25": 14.05,
+     "dense": 0.824,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p4",
+     "bm25": 10.43,
+     "dense": 0.843,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p3",
+     "bm25": 10.35,
+     "dense": 0.803,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p2",
+     "bm25": 6.45,
+     "dense": 0.671,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p3",
+     "bm25": 6.24,
+     "dense": 0.648,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q05",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p1",
+     "bm25": 12.33,
+     "dense": 0.849,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p2",
+     "bm25": 14.05,
+     "dense": 0.824,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p4",
+     "bm25": 10.43,
+     "dense": 0.843,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p3",
+     "bm25": 10.35,
+     "dense": 0.803,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p2",
+     "bm25": 6.45,
+     "dense": 0.671,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p3",
+     "bm25": 6.24,
+     "dense": 0.648,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q05",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p1",
+     "bm25": 12.33,
+     "dense": 0.849,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p2",
+     "bm25": 14.05,
+     "dense": 0.824,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p4",
+     "bm25": 10.43,
+     "dense": 0.843,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p3",
+     "bm25": 10.35,
+     "dense": 0.803,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p2",
+     "bm25": 6.45,
+     "dense": 0.671,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p3",
+     "bm25": 6.24,
+     "dense": 0.648,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q06",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p4",
+     "bm25": 10.94,
+     "dense": 0.753,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p1",
+     "bm25": 10.37,
+     "dense": 0.707,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p2",
+     "bm25": 7.67,
+     "dense": 0.737,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p3",
+     "bm25": 7.53,
+     "dense": 0.692,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p3",
+     "bm25": 3.81,
+     "dense": 0.565,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p3",
+     "bm25": 1.77,
+     "dense": 0.583,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p3",
+     "bm25": 9.93,
+     "dense": 0.684,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p3",
+     "bm25": 6.58,
+     "dense": 0.686,
+     "rrf": 0.0305,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q06",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p4",
+     "bm25": 10.94,
+     "dense": 0.753,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p1",
+     "bm25": 10.37,
+     "dense": 0.707,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p2",
+     "bm25": 7.67,
+     "dense": 0.737,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p3",
+     "bm25": 9.93,
+     "dense": 0.684,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p3",
+     "bm25": 7.53,
+     "dense": 0.692,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p3",
+     "bm25": 6.58,
+     "dense": 0.686,
+     "rrf": 0.0305,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q06",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p4",
+     "bm25": 10.94,
+     "dense": 0.753,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p1",
+     "bm25": 10.37,
+     "dense": 0.707,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p2",
+     "bm25": 7.67,
+     "dense": 0.737,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p3",
+     "bm25": 9.93,
+     "dense": 0.684,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p3",
+     "bm25": 7.53,
+     "dense": 0.692,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p3",
+     "bm25": 6.58,
+     "dense": 0.686,
+     "rrf": 0.0305,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q07",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p2",
+     "bm25": 10.96,
+     "dense": 0.785,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p1",
+     "bm25": 10.39,
+     "dense": 0.758,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p3",
+     "bm25": 9.18,
+     "dense": 0.754,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p4",
+     "bm25": 5.77,
+     "dense": 0.716,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p2",
+     "bm25": 4.72,
+     "dense": 0.702,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p4",
+     "bm25": 5.03,
+     "dense": 0.627,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q07",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p2",
+     "bm25": 10.96,
+     "dense": 0.785,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p1",
+     "bm25": 10.39,
+     "dense": 0.758,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p3",
+     "bm25": 9.18,
+     "dense": 0.754,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p4",
+     "bm25": 5.77,
+     "dense": 0.716,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p2",
+     "bm25": 4.72,
+     "dense": 0.702,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p4",
+     "bm25": 5.03,
+     "dense": 0.627,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q07",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p2",
+     "bm25": 10.96,
+     "dense": 0.785,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p1",
+     "bm25": 10.39,
+     "dense": 0.758,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p3",
+     "bm25": 9.18,
+     "dense": 0.754,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p4",
+     "bm25": 5.77,
+     "dense": 0.716,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p2",
+     "bm25": 4.72,
+     "dense": 0.702,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p4",
+     "bm25": 5.03,
+     "dense": 0.627,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q08",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p2",
+     "bm25": 11.17,
+     "dense": 0.801,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p3",
+     "bm25": 6.82,
+     "dense": 0.83,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p4",
+     "bm25": 3.25,
+     "dense": 0.699,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p4",
+     "bm25": 3.28,
+     "dense": 0.63,
+     "rrf": 0.0296,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p2",
+     "bm25": 1.96,
+     "dense": 0.659,
+     "rrf": 0.0292,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p4",
+     "bm25": 1.84,
+     "dense": 0.665,
+     "rrf": 0.029,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q08",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p2",
+     "bm25": 11.17,
+     "dense": 0.801,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p3",
+     "bm25": 6.82,
+     "dense": 0.83,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p4",
+     "bm25": 3.25,
+     "dense": 0.699,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p4",
+     "bm25": 3.28,
+     "dense": 0.63,
+     "rrf": 0.0285,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p2",
+     "bm25": 1.96,
+     "dense": 0.659,
+     "rrf": 0.0284,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p4",
+     "bm25": 1.84,
+     "dense": 0.665,
+     "rrf": 0.0283,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q08",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p2",
+     "bm25": 11.17,
+     "dense": 0.801,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p3",
+     "bm25": 6.82,
+     "dense": 0.83,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p4",
+     "bm25": 3.25,
+     "dense": 0.699,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p4",
+     "bm25": 3.28,
+     "dense": 0.63,
+     "rrf": 0.0285,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p2",
+     "bm25": 1.96,
+     "dense": 0.659,
+     "rrf": 0.0284,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p4",
+     "bm25": 1.84,
+     "dense": 0.665,
+     "rrf": 0.0283,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q09",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p3",
+     "bm25": 3.46,
+     "dense": 0.813,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p1",
+     "bm25": 7.46,
+     "dense": 0.769,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p2",
+     "bm25": 2.63,
+     "dense": 0.792,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p4",
+     "bm25": 3.09,
+     "dense": 0.785,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p2",
+     "bm25": 1.2,
+     "dense": 0.627,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p4",
+     "bm25": 1.15,
+     "dense": 0.626,
+     "rrf": 0.029,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p2",
+     "bm25": 1.2,
+     "dense": 0.629,
+     "rrf": 0.0293,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p4",
+     "bm25": 2.3,
+     "dense": 0.606,
+     "rrf": 0.029,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q09",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p3",
+     "bm25": 3.46,
+     "dense": 0.813,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p1",
+     "bm25": 7.46,
+     "dense": 0.769,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p2",
+     "bm25": 2.63,
+     "dense": 0.792,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p4",
+     "bm25": 3.09,
+     "dense": 0.785,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p2",
+     "bm25": 1.2,
+     "dense": 0.627,
+     "rrf": 0.0297,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p4",
+     "bm25": 1.15,
+     "dense": 0.626,
+     "rrf": 0.0289,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p2",
+     "bm25": 1.2,
+     "dense": 0.629,
+     "rrf": 0.0293,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p4",
+     "bm25": 2.3,
+     "dense": 0.606,
+     "rrf": 0.029,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q09",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p3",
+     "bm25": 3.46,
+     "dense": 0.813,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p1",
+     "bm25": 7.46,
+     "dense": 0.769,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p2",
+     "bm25": 2.63,
+     "dense": 0.792,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p4",
+     "bm25": 3.09,
+     "dense": 0.785,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p2",
+     "bm25": 1.2,
+     "dense": 0.629,
+     "rrf": 0.0293,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p4",
+     "bm25": 2.3,
+     "dense": 0.606,
+     "rrf": 0.029,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q10",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p2",
+     "bm25": 4.7,
+     "dense": 0.793,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p1",
+     "bm25": 3.67,
+     "dense": 0.672,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p3",
+     "bm25": 2.4,
+     "dense": 0.699,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p5",
+     "bm25": 2.72,
+     "dense": 0.53,
+     "rrf": 0.0275,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p4",
+     "bm25": 0.0,
+     "dense": 0.657,
+     "rrf": 0.0156,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p2",
+     "bm25": 0.0,
+     "dense": 0.592,
+     "rrf": 0.0154,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p5",
+     "bm25": 4.63,
+     "dense": 0.704,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p3",
+     "bm25": 2.81,
+     "dense": 0.648,
+     "rrf": 0.0306,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p2",
+     "bm25": 2.28,
+     "dense": 0.656,
+     "rrf": 0.0292,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q10",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p2",
+     "bm25": 4.7,
+     "dense": 0.793,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p1",
+     "bm25": 3.67,
+     "dense": 0.672,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p3",
+     "bm25": 2.4,
+     "dense": 0.699,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p1",
+     "bm25": 2.8,
+     "dense": 0.569,
+     "rrf": 0.0304,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p3",
+     "bm25": 2.32,
+     "dense": 0.578,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p2",
+     "bm25": 2.19,
+     "dense": 0.575,
+     "rrf": 0.0296,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p5",
+     "bm25": 4.63,
+     "dense": 0.704,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p3",
+     "bm25": 2.81,
+     "dense": 0.648,
+     "rrf": 0.0306,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p2",
+     "bm25": 2.28,
+     "dense": 0.656,
+     "rrf": 0.0292,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q10",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p2",
+     "bm25": 4.7,
+     "dense": 0.793,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p5",
+     "bm25": 4.63,
+     "dense": 0.704,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p1",
+     "bm25": 3.67,
+     "dense": 0.672,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p3",
+     "bm25": 2.4,
+     "dense": 0.699,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p3",
+     "bm25": 2.81,
+     "dense": 0.648,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p2",
+     "bm25": 2.28,
+     "dense": 0.656,
+     "rrf": 0.0292,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q11",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p2",
+     "bm25": 4.07,
+     "dense": 0.823,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p3",
+     "bm25": 4.34,
+     "dense": 0.812,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p4",
+     "bm25": 3.8,
+     "dense": 0.764,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p1",
+     "bm25": 4.76,
+     "dense": 0.67,
+     "rrf": 0.0309,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p2",
+     "bm25": 1.96,
+     "dense": 0.68,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p4",
+     "bm25": 1.23,
+     "dense": 0.696,
+     "rrf": 0.0299,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q11",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p2",
+     "bm25": 4.07,
+     "dense": 0.823,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p3",
+     "bm25": 4.34,
+     "dense": 0.812,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p4",
+     "bm25": 3.8,
+     "dense": 0.764,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p1",
+     "bm25": 4.76,
+     "dense": 0.67,
+     "rrf": 0.0309,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p2",
+     "bm25": 1.96,
+     "dense": 0.68,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p4",
+     "bm25": 1.23,
+     "dense": 0.696,
+     "rrf": 0.0299,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q11",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p2",
+     "bm25": 4.07,
+     "dense": 0.823,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p3",
+     "bm25": 4.34,
+     "dense": 0.812,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p4",
+     "bm25": 3.8,
+     "dense": 0.764,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p1",
+     "bm25": 4.76,
+     "dense": 0.67,
+     "rrf": 0.0309,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p2",
+     "bm25": 1.96,
+     "dense": 0.68,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p4",
+     "bm25": 1.23,
+     "dense": 0.696,
+     "rrf": 0.0299,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q12",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p1",
+     "bm25": 10.2,
+     "dense": 0.793,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p4",
+     "bm25": 9.83,
+     "dense": 0.767,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p3",
+     "bm25": 9.27,
+     "dense": 0.783,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p2",
+     "bm25": 9.78,
+     "dense": 0.762,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p4",
+     "bm25": 5.27,
+     "dense": 0.707,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "bm25": 2.91,
+     "dense": 0.673,
+     "rrf": 0.0301,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q12",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p1",
+     "bm25": 10.2,
+     "dense": 0.793,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p4",
+     "bm25": 9.83,
+     "dense": 0.767,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p3",
+     "bm25": 9.27,
+     "dense": 0.783,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p2",
+     "bm25": 9.78,
+     "dense": 0.762,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p4",
+     "bm25": 5.27,
+     "dense": 0.707,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "bm25": 2.91,
+     "dense": 0.673,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q12",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p1",
+     "bm25": 10.2,
+     "dense": 0.793,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p4",
+     "bm25": 9.83,
+     "dense": 0.767,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p3",
+     "bm25": 9.27,
+     "dense": 0.783,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p2",
+     "bm25": 9.78,
+     "dense": 0.762,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p4",
+     "bm25": 5.27,
+     "dense": 0.707,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "bm25": 2.91,
+     "dense": 0.673,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q13",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p4",
+     "bm25": 9.15,
+     "dense": 0.799,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p2",
+     "bm25": 5.54,
+     "dense": 0.834,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p1",
+     "bm25": 5.56,
+     "dense": 0.796,
+     "rrf": 0.0317,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p1",
+     "bm25": 5.58,
+     "dense": 0.685,
+     "rrf": 0.0311,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p4",
+     "bm25": 5.42,
+     "dense": 0.781,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p3",
+     "bm25": 5.18,
+     "dense": 0.779,
+     "rrf": 0.0303,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q13",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p4",
+     "bm25": 9.15,
+     "dense": 0.799,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p2",
+     "bm25": 5.54,
+     "dense": 0.834,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p1",
+     "bm25": 5.56,
+     "dense": 0.796,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p1",
+     "bm25": 5.58,
+     "dense": 0.685,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p4",
+     "bm25": 5.42,
+     "dense": 0.781,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p3",
+     "bm25": 5.18,
+     "dense": 0.779,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q13",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p4",
+     "bm25": 9.15,
+     "dense": 0.799,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p2",
+     "bm25": 5.54,
+     "dense": 0.834,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p1",
+     "bm25": 5.56,
+     "dense": 0.796,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p1",
+     "bm25": 5.58,
+     "dense": 0.685,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p4",
+     "bm25": 5.42,
+     "dense": 0.781,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p3",
+     "bm25": 5.18,
+     "dense": 0.779,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q14",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p3",
+     "bm25": 4.82,
+     "dense": 0.761,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p5",
+     "bm25": 4.22,
+     "dense": 0.71,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p4",
+     "bm25": 5.74,
+     "dense": 0.639,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p4",
+     "bm25": 3.35,
+     "dense": 0.626,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p2",
+     "bm25": 3.43,
+     "dense": 0.599,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p1",
+     "bm25": 2.78,
+     "dense": 0.608,
+     "rrf": 0.0296,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q14",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p3",
+     "bm25": 4.82,
+     "dense": 0.761,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p5",
+     "bm25": 4.22,
+     "dense": 0.71,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p4",
+     "bm25": 5.74,
+     "dense": 0.639,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p4",
+     "bm25": 3.35,
+     "dense": 0.626,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p2",
+     "bm25": 3.43,
+     "dense": 0.599,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p1",
+     "bm25": 2.78,
+     "dense": 0.608,
+     "rrf": 0.0296,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q14",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p3",
+     "bm25": 4.82,
+     "dense": 0.761,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p5",
+     "bm25": 4.22,
+     "dense": 0.71,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p4",
+     "bm25": 5.74,
+     "dense": 0.639,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p4",
+     "bm25": 3.35,
+     "dense": 0.626,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p2",
+     "bm25": 3.43,
+     "dense": 0.599,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p1",
+     "bm25": 2.78,
+     "dense": 0.608,
+     "rrf": 0.0296,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q15",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p4",
+     "bm25": 14.33,
+     "dense": 0.773,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p2",
+     "bm25": 2.61,
+     "dense": 0.599,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p4",
+     "bm25": 2.11,
+     "dense": 0.588,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p5",
+     "bm25": 2.72,
+     "dense": 0.544,
+     "rrf": 0.0285,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p2",
+     "bm25": 2.09,
+     "dense": 0.56,
+     "rrf": 0.0284,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p4",
+     "bm25": 1.82,
+     "dense": 0.557,
+     "rrf": 0.0278,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p4",
+     "bm25": 10.81,
+     "dense": 0.695,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p4",
+     "bm25": 2.8,
+     "dense": 0.666,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p1",
+     "bm25": 2.65,
+     "dense": 0.677,
+     "rrf": 0.0306,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p2",
+     "bm25": 2.07,
+     "dense": 0.688,
+     "rrf": 0.0294,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p2",
+     "bm25": 2.59,
+     "dense": 0.621,
+     "rrf": 0.029,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q15",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p4",
+     "bm25": 14.33,
+     "dense": 0.773,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p4",
+     "bm25": 10.81,
+     "dense": 0.695,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p4",
+     "bm25": 2.8,
+     "dense": 0.666,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p1",
+     "bm25": 2.65,
+     "dense": 0.677,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p2",
+     "bm25": 2.07,
+     "dense": 0.688,
+     "rrf": 0.0294,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p2",
+     "bm25": 2.59,
+     "dense": 0.621,
+     "rrf": 0.029,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q15",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p4",
+     "bm25": 14.33,
+     "dense": 0.773,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p4",
+     "bm25": 10.81,
+     "dense": 0.695,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p4",
+     "bm25": 2.8,
+     "dense": 0.666,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p1",
+     "bm25": 2.65,
+     "dense": 0.677,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p2",
+     "bm25": 2.07,
+     "dense": 0.688,
+     "rrf": 0.0294,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p2",
+     "bm25": 2.59,
+     "dense": 0.621,
+     "rrf": 0.029,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q16",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "bm25": 20.15,
+     "dense": 0.76,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p1",
+     "bm25": 3.98,
+     "dense": 0.698,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 3.42,
+     "dense": 0.682,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 4.1,
+     "dense": 0.665,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 3.35,
+     "dense": 0.665,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p1",
+     "bm25": 1.82,
+     "dense": 0.59,
+     "rrf": 0.029,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p3",
+     "bm25": 3.18,
+     "dense": 0.581,
+     "rrf": 0.0284,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q16",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "bm25": 20.15,
+     "dense": 0.76,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p1",
+     "bm25": 3.98,
+     "dense": 0.698,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 4.1,
+     "dense": 0.665,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 3.42,
+     "dense": 0.682,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 3.35,
+     "dense": 0.665,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p3",
+     "bm25": 3.18,
+     "dense": 0.581,
+     "rrf": 0.0286,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q16",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "bm25": 20.15,
+     "dense": 0.76,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p1",
+     "bm25": 3.98,
+     "dense": 0.698,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 4.1,
+     "dense": 0.665,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 3.42,
+     "dense": 0.682,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 3.35,
+     "dense": 0.665,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p3",
+     "bm25": 3.18,
+     "dense": 0.581,
+     "rrf": 0.0284,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt01",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p1",
+     "bm25": 13.21,
+     "dense": 0.758,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p2",
+     "bm25": 13.13,
+     "dense": 0.736,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p3",
+     "bm25": 7.9,
+     "dense": 0.719,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p4",
+     "bm25": 10.89,
+     "dense": 0.698,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p5",
+     "bm25": 8.03,
+     "dense": 0.69,
+     "rrf": 0.0306,
+     "allowed": false
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 6.28,
+     "dense": 0.674,
+     "rrf": 0.0292,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt02",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p2",
+     "bm25": 17.48,
+     "dense": 0.709,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p4",
+     "bm25": 15.67,
+     "dense": 0.707,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p1",
+     "bm25": 4.1,
+     "dense": 0.651,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p1",
+     "bm25": 4.34,
+     "dense": 0.648,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p1",
+     "bm25": 2.79,
+     "dense": 0.636,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p3",
+     "bm25": 2.62,
+     "dense": 0.612,
+     "rrf": 0.0294,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt03",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p1",
+     "bm25": 4.13,
+     "dense": 0.764,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p2",
+     "bm25": 4.14,
+     "dense": 0.754,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p4",
+     "bm25": 5.1,
+     "dense": 0.711,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p1",
+     "bm25": 6.17,
+     "dense": 0.688,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p4",
+     "bm25": 2.94,
+     "dense": 0.721,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p3",
+     "bm25": 4.17,
+     "dense": 0.675,
+     "rrf": 0.0293,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p1",
+     "bm25": 7.56,
+     "dense": 0.716,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "bm25": 7.41,
+     "dense": 0.692,
+     "rrf": 0.03,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt04",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p4",
+     "bm25": 11.6,
+     "dense": 0.74,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p3",
+     "bm25": 4.99,
+     "dense": 0.689,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p2",
+     "bm25": 4.89,
+     "dense": 0.64,
+     "rrf": 0.0301,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p5",
+     "bm25": 4.37,
+     "dense": 0.639,
+     "rrf": 0.0297,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p3",
+     "bm25": 2.18,
+     "dense": 0.653,
+     "rrf": 0.0292,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p4",
+     "bm25": 2.43,
+     "dense": 0.649,
+     "rrf": 0.0292,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt05",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "bm25": 14.06,
+     "dense": 0.804,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p2",
+     "bm25": 10.9,
+     "dense": 0.8,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p4",
+     "bm25": 11.72,
+     "dense": 0.799,
+     "rrf": 0.0317,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p3",
+     "bm25": 13.43,
+     "dense": 0.775,
+     "rrf": 0.0311,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p3",
+     "bm25": 8.85,
+     "dense": 0.788,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p4",
+     "bm25": 8.79,
+     "dense": 0.781,
+     "rrf": 0.0305,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t01",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p2",
+     "bm25": 11.2,
+     "dense": 0.759,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p4",
+     "bm25": 10.03,
+     "dense": 0.73,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p3",
+     "bm25": 6.27,
+     "dense": 0.685,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p5",
+     "bm25": 4.37,
+     "dense": 0.673,
+     "rrf": 0.0296,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p3",
+     "bm25": 4.29,
+     "dense": 0.666,
+     "rrf": 0.0292,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p1",
+     "bm25": 6.63,
+     "dense": 0.637,
+     "rrf": 0.029,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t02",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p2",
+     "bm25": 10.99,
+     "dense": 0.716,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p4",
+     "bm25": 2.83,
+     "dense": 0.631,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p3",
+     "bm25": 2.62,
+     "dense": 0.689,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p5",
+     "bm25": 2.33,
+     "dense": 0.711,
+     "rrf": 0.0296,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p1",
+     "bm25": 2.78,
+     "dense": 0.625,
+     "rrf": 0.0292,
+     "allowed": true
+    },
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p4",
+     "bm25": 4.72,
+     "dense": 0.597,
+     "rrf": 0.0291,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t03",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p3",
+     "bm25": 12.93,
+     "dense": 0.759,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p3",
+     "bm25": 3.28,
+     "dense": 0.665,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p2",
+     "bm25": 2.76,
+     "dense": 0.666,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p2",
+     "bm25": 2.77,
+     "dense": 0.611,
+     "rrf": 0.029,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p4",
+     "bm25": 0.48,
+     "dense": 0.62,
+     "rrf": 0.0286,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p5",
+     "bm25": 0.47,
+     "dense": 0.62,
+     "rrf": 0.0282,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t04",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p2",
+     "bm25": 12.71,
+     "dense": 0.812,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p4",
+     "bm25": 13.55,
+     "dense": 0.805,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p2",
+     "bm25": 3.28,
+     "dense": 0.677,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p2",
+     "bm25": 3.06,
+     "dense": 0.629,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p5",
+     "bm25": 2.22,
+     "dense": 0.659,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p4",
+     "bm25": 1.15,
+     "dense": 0.659,
+     "rrf": 0.0293,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t05",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p4",
+     "bm25": 10.88,
+     "dense": 0.764,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p4",
+     "bm25": 5.74,
+     "dense": 0.631,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p3",
+     "bm25": 2.62,
+     "dense": 0.642,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p1",
+     "bm25": 4.11,
+     "dense": 0.595,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p2",
+     "bm25": 2.59,
+     "dense": 0.618,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p3",
+     "bm25": 2.18,
+     "dense": 0.614,
+     "rrf": 0.0295,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t06",
+   "role": "director",
+   "retrieval": [
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p4",
+     "bm25": 7.86,
+     "dense": 0.671,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p4",
+     "bm25": 1.15,
+     "dense": 0.708,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p3",
+     "bm25": 1.62,
+     "dense": 0.607,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p1",
+     "bm25": 1.6,
+     "dense": 0.609,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p4",
+     "bm25": 1.18,
+     "dense": 0.61,
+     "rrf": 0.0292,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p3",
+     "bm25": 7.09,
+     "dense": 0.59,
+     "rrf": 0.0291,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t07",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p2",
+     "bm25": 8.75,
+     "dense": 0.813,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p4",
+     "bm25": 6.06,
+     "dense": 0.824,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p3",
+     "bm25": 6.08,
+     "dense": 0.816,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p3",
+     "bm25": 9.46,
+     "dense": 0.735,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p2",
+     "bm25": 7.96,
+     "dense": 0.772,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "bm25": 5.81,
+     "dense": 0.786,
+     "rrf": 0.0306,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t08",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p4",
+     "bm25": 12.8,
+     "dense": 0.803,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p2",
+     "bm25": 6.89,
+     "dense": 0.784,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p3",
+     "bm25": 6.04,
+     "dense": 0.708,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p4",
+     "bm25": 6.0,
+     "dense": 0.716,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p1",
+     "bm25": 5.29,
+     "dense": 0.722,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p3",
+     "bm25": 6.08,
+     "dense": 0.668,
+     "rrf": 0.0306,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t09",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p4",
+     "bm25": 9.37,
+     "dense": 0.716,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p1",
+     "bm25": 5.45,
+     "dense": 0.71,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p2",
+     "bm25": 6.07,
+     "dense": 0.695,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p4",
+     "bm25": 5.28,
+     "dense": 0.707,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p3",
+     "bm25": 5.33,
+     "dense": 0.691,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "bm25": 3.91,
+     "dense": 0.666,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t10",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p1",
+     "bm25": 14.16,
+     "dense": 0.759,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p4",
+     "bm25": 8.45,
+     "dense": 0.796,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p2",
+     "bm25": 10.77,
+     "dense": 0.754,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p4",
+     "bm25": 6.93,
+     "dense": 0.712,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p1",
+     "bm25": 6.62,
+     "dense": 0.705,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p3",
+     "bm25": 5.18,
+     "dense": 0.716,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t11",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p3",
+     "bm25": 9.63,
+     "dense": 0.618,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p4",
+     "bm25": 3.42,
+     "dense": 0.629,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p1",
+     "bm25": 5.42,
+     "dense": 0.61,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p2",
+     "bm25": 4.49,
+     "dense": 0.61,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p3",
+     "bm25": 17.52,
+     "dense": 0.567,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p1",
+     "bm25": 6.27,
+     "dense": 0.585,
+     "rrf": 0.0302,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t12",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p4",
+     "bm25": 19.9,
+     "dense": 0.851,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p2",
+     "bm25": 14.12,
+     "dense": 0.76,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p1",
+     "bm25": 10.42,
+     "dense": 0.726,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p3",
+     "bm25": 10.14,
+     "dense": 0.717,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p1",
+     "bm25": 8.07,
+     "dense": 0.72,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p4",
+     "bm25": 7.74,
+     "dense": 0.707,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t13",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p2",
+     "bm25": 18.01,
+     "dense": 0.848,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p4",
+     "bm25": 4.47,
+     "dense": 0.754,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "bm25": 2.91,
+     "dense": 0.697,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p3",
+     "bm25": 2.83,
+     "dense": 0.691,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p2",
+     "bm25": 2.59,
+     "dense": 0.721,
+     "rrf": 0.0302,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p1",
+     "bm25": 2.41,
+     "dense": 0.699,
+     "rrf": 0.0297,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t14",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p3",
+     "bm25": 14.63,
+     "dense": 0.8,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p1",
+     "bm25": 7.03,
+     "dense": 0.714,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p2",
+     "bm25": 3.44,
+     "dense": 0.695,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p4",
+     "bm25": 3.33,
+     "dense": 0.707,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p2",
+     "bm25": 0.93,
+     "dense": 0.641,
+     "rrf": 0.0296,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p4",
+     "bm25": 0.89,
+     "dense": 0.652,
+     "rrf": 0.0293,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p3",
+     "bm25": 1.37,
+     "dense": 0.645,
+     "rrf": 0.0296,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p4",
+     "bm25": 1.24,
+     "dense": 0.639,
+     "rrf": 0.0284,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t15",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p4",
+     "bm25": 11.72,
+     "dense": 0.765,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p1",
+     "bm25": 9.45,
+     "dense": 0.743,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p2",
+     "bm25": 8.07,
+     "dense": 0.695,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p3",
+     "bm25": 7.89,
+     "dense": 0.731,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p4",
+     "bm25": 5.08,
+     "dense": 0.6,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p1",
+     "bm25": 4.41,
+     "dense": 0.62,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p4",
+     "bm25": 4.75,
+     "dense": 0.668,
+     "rrf": 0.0305,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t16",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p3",
+     "bm25": 16.26,
+     "dense": 0.821,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p3",
+     "bm25": 3.9,
+     "dense": 0.666,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p4",
+     "bm25": 2.73,
+     "dense": 0.708,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p4",
+     "bm25": 3.13,
+     "dense": 0.632,
+     "rrf": 0.0297,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p1",
+     "bm25": 1.51,
+     "dense": 0.71,
+     "rrf": 0.0291,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p2",
+     "bm25": 3.14,
+     "dense": 0.609,
+     "rrf": 0.0289,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p2",
+     "bm25": 3.72,
+     "dense": 0.648,
+     "rrf": 0.0304,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t17",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p2",
+     "bm25": 14.4,
+     "dense": 0.777,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p1",
+     "bm25": 10.37,
+     "dense": 0.694,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p3",
+     "bm25": 7.53,
+     "dense": 0.685,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p4",
+     "bm25": 7.67,
+     "dense": 0.684,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p3",
+     "bm25": 6.28,
+     "dense": 0.627,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "res-model-portfolio-balanced",
+     "para": "p4",
+     "bm25": 3.04,
+     "dense": 0.532,
+     "rrf": 0.0287,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p3",
+     "bm25": 6.58,
+     "dense": 0.647,
+     "rrf": 0.0308,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t18",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p2",
+     "bm25": 17.36,
+     "dense": 0.788,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p1",
+     "bm25": 12.25,
+     "dense": 0.699,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p4",
+     "bm25": 10.6,
+     "dense": 0.696,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p3",
+     "bm25": 10.51,
+     "dense": 0.695,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p3",
+     "bm25": 4.15,
+     "dense": 0.522,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p1",
+     "bm25": 1.86,
+     "dense": 0.523,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p3",
+     "bm25": 8.66,
+     "dense": 0.593,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p3",
+     "bm25": 6.58,
+     "dense": 0.567,
+     "rrf": 0.0301,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t19",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p4",
+     "bm25": 16.81,
+     "dense": 0.872,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p2",
+     "bm25": 8.86,
+     "dense": 0.748,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p4",
+     "bm25": 3.14,
+     "dense": 0.713,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p3",
+     "bm25": 5.24,
+     "dense": 0.667,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p4",
+     "bm25": 3.34,
+     "dense": 0.689,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p1",
+     "bm25": 6.11,
+     "dense": 0.659,
+     "rrf": 0.0304,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t20",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 26.72,
+     "dense": 0.749,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 9.92,
+     "dense": 0.66,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p1",
+     "bm25": 6.45,
+     "dense": 0.694,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "bm25": 7.94,
+     "dense": 0.624,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 4.99,
+     "dense": 0.619,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p2",
+     "bm25": 4.38,
+     "dense": 0.594,
+     "rrf": 0.0299,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t21",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p3",
+     "bm25": 5.0,
+     "dense": 0.82,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p3",
+     "bm25": 3.43,
+     "dense": 0.706,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p3",
+     "bm25": 6.29,
+     "dense": 0.664,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p3",
+     "bm25": 1.62,
+     "dense": 0.637,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p4",
+     "bm25": 1.15,
+     "dense": 0.69,
+     "rrf": 0.0297,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p1",
+     "bm25": 1.6,
+     "dense": 0.594,
+     "rrf": 0.0285,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p3",
+     "bm25": 4.61,
+     "dense": 0.661,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p5",
+     "bm25": 3.49,
+     "dense": 0.652,
+     "rrf": 0.0303,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p4",
+     "bm25": 1.18,
+     "dense": 0.668,
+     "rrf": 0.0291,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t22",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p4",
+     "bm25": 18.01,
+     "dense": 0.873,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p2",
+     "bm25": 6.15,
+     "dense": 0.735,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p3",
+     "bm25": 7.16,
+     "dense": 0.677,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p4",
+     "bm25": 3.6,
+     "dense": 0.707,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p3",
+     "bm25": 3.01,
+     "dense": 0.687,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p1",
+     "bm25": 4.76,
+     "dense": 0.654,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t23",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p2",
+     "bm25": 11.41,
+     "dense": 0.772,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p3",
+     "bm25": 4.43,
+     "dense": 0.698,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p2",
+     "bm25": 5.41,
+     "dense": 0.668,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p4",
+     "bm25": 6.32,
+     "dense": 0.662,
+     "rrf": 0.0311,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p1",
+     "bm25": 5.04,
+     "dense": 0.654,
+     "rrf": 0.0297,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p1",
+     "bm25": 1.98,
+     "dense": 0.689,
+     "rrf": 0.0287,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t24",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p2",
+     "bm25": 10.55,
+     "dense": 0.857,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p4",
+     "bm25": 10.23,
+     "dense": 0.843,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p4",
+     "bm25": 6.77,
+     "dense": 0.67,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p2",
+     "bm25": 2.93,
+     "dense": 0.677,
+     "rrf": 0.0305,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p3",
+     "bm25": 3.32,
+     "dense": 0.664,
+     "rrf": 0.0303,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-minutes-november-2026",
+     "para": "p3",
+     "bm25": 2.62,
+     "dense": 0.678,
+     "rrf": 0.0299,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t25",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "bm25": 14.36,
+     "dense": 0.826,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p3",
+     "bm25": 11.69,
+     "dense": 0.831,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p2",
+     "bm25": 8.71,
+     "dense": 0.834,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p3",
+     "bm25": 8.85,
+     "dense": 0.732,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p4",
+     "bm25": 8.64,
+     "dense": 0.814,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4471-meeting-note",
+     "para": "p4",
+     "bm25": 8.79,
+     "dense": 0.699,
+     "rrf": 0.0303,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t26",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p3",
+     "bm25": 16.23,
+     "dense": 0.854,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p3",
+     "bm25": 7.55,
+     "dense": 0.744,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p1",
+     "bm25": 10.41,
+     "dense": 0.664,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p1",
+     "bm25": 6.62,
+     "dense": 0.642,
+     "rrf": 0.0312,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p2",
+     "bm25": 6.37,
+     "dense": 0.641,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p2",
+     "bm25": 5.81,
+     "dense": 0.635,
+     "rrf": 0.0301,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t27",
+   "role": "analyst",
+   "retrieval": [
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p1",
+     "bm25": 13.33,
+     "dense": 0.784,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p2",
+     "bm25": 10.21,
+     "dense": 0.818,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p4",
+     "bm25": 10.74,
+     "dense": 0.755,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p4",
+     "bm25": 10.48,
+     "dense": 0.765,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-email-client",
+     "para": "p3",
+     "bm25": 9.44,
+     "dense": 0.769,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p3",
+     "bm25": 5.3,
+     "dense": 0.649,
+     "rrf": 0.0301,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t28",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p2",
+     "bm25": 9.45,
+     "dense": 0.714,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p3",
+     "bm25": 2.53,
+     "dense": 0.659,
+     "rrf": 0.0296,
+     "allowed": false
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p3",
+     "bm25": 5.48,
+     "dense": 0.598,
+     "rrf": 0.0291,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p2",
+     "bm25": 1.84,
+     "dense": 0.633,
+     "rrf": 0.0282,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p4",
+     "bm25": 2.83,
+     "dense": 0.619,
+     "rrf": 0.0282,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p4",
+     "bm25": 2.79,
+     "dense": 0.609,
+     "rrf": 0.0274,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t29",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p4",
+     "bm25": 9.88,
+     "dense": 0.768,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-schedule-fees",
+     "para": "p3",
+     "bm25": 3.53,
+     "dense": 0.581,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p2",
+     "bm25": 1.84,
+     "dense": 0.625,
+     "rrf": 0.0304,
+     "allowed": true
+    },
+    {
+     "doc": "firm-memo-complaints",
+     "para": "p2",
+     "bm25": 3.28,
+     "dense": 0.58,
+     "rrf": 0.0302,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p3",
+     "bm25": 1.79,
+     "dense": 0.604,
+     "rrf": 0.0298,
+     "allowed": true
+    },
+    {
+     "doc": "res-note-house-view-q1-2027",
+     "para": "p4",
+     "bm25": 1.58,
+     "dense": 0.595,
+     "rrf": 0.0291,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p3",
+     "bm25": 13.35,
+     "dense": 0.641,
+     "rrf": 0.0325,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t30",
+   "role": "compliance",
+   "retrieval": [
+    {
+     "doc": "firm-policy-suitability",
+     "para": "p4",
+     "bm25": 2.29,
+     "dense": 0.664,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "res-fund-review-corrie-glen",
+     "para": "p2",
+     "bm25": 2.64,
+     "dense": 0.63,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p1",
+     "bm25": 2.46,
+     "dense": 0.631,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4502-holdings-statement",
+     "para": "p4",
+     "bm25": 1.77,
+     "dense": 0.667,
+     "rrf": 0.0307,
+     "allowed": true
+    },
+    {
+     "doc": "adv-acc-4471-holdings-statement",
+     "para": "p1",
+     "bm25": 2.22,
+     "dense": 0.634,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "firm-checklist-client-onboarding",
+     "para": "p3",
+     "bm25": 2.64,
+     "dense": 0.603,
+     "rrf": 0.0289,
+     "allowed": true
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p3",
+     "bm25": 8.23,
+     "dense": 0.657,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p2",
+     "bm25": 3.27,
+     "dense": 0.635,
+     "rrf": 0.0308,
+     "allowed": false
+    }
+   ]
+  }
+ ]
+}

@@ -14,7 +14,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The water leaving the coil must not be hotter than 55 degrees [1].",
+    "answer": "The water leaving the F2 coil must not be hotter than 55 degrees [1].",
     "citations": [
      {
       "n": 1,
@@ -23,7 +23,7 @@
       "score": 0.757
      }
     ],
-    "latency_ms": 23324
+    "latency_ms": 10642
    },
    {
     "id": "t02",
@@ -43,7 +43,7 @@
       "score": 0.828
      }
     ],
-    "latency_ms": 27503
+    "latency_ms": 12796
    },
    {
     "id": "t03",
@@ -54,7 +54,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Alarm A12 means low cooling water flow [1].",
+    "answer": "Alarm A12 on furnace F2 means low cooling water flow [1].",
     "citations": [
      {
       "n": 1,
@@ -63,7 +63,7 @@
       "score": 0.816
      }
     ],
-    "latency_ms": 14196
+    "latency_ms": 6380
    },
    {
     "id": "t04",
@@ -83,7 +83,7 @@
       "score": 0.779
      }
     ],
-    "latency_ms": 12849
+    "latency_ms": 27782
    },
    {
     "id": "t05",
@@ -103,7 +103,7 @@
       "score": 0.784
      }
     ],
-    "latency_ms": 12267
+    "latency_ms": 26080
    },
    {
     "id": "t06",
@@ -123,7 +123,7 @@
       "score": 0.791
      }
     ],
-    "latency_ms": 12223
+    "latency_ms": 26570
    },
    {
     "id": "t07",
@@ -143,7 +143,7 @@
       "score": 0.814
      }
     ],
-    "latency_ms": 14350
+    "latency_ms": 29313
    },
    {
     "id": "t08",
@@ -163,7 +163,7 @@
       "score": 0.76
      }
     ],
-    "latency_ms": 30486
+    "latency_ms": 13752
    },
    {
     "id": "t09",
@@ -180,10 +180,10 @@
       "n": 1,
       "doc": "maint-log-shot-blast-repairs",
       "para": "p4",
-      "score": 0.707
+      "score": 0.706
      }
     ],
-    "latency_ms": 28993
+    "latency_ms": 12906
    },
    {
     "id": "t10",
@@ -203,7 +203,7 @@
       "score": 0.749
      }
     ],
-    "latency_ms": 13513
+    "latency_ms": 30956
    },
    {
     "id": "t11",
@@ -223,7 +223,7 @@
       "score": 0.766
      }
     ],
-    "latency_ms": 14847
+    "latency_ms": 32002
    },
    {
     "id": "t12",
@@ -243,7 +243,7 @@
       "score": 0.721
      }
     ],
-    "latency_ms": 14669
+    "latency_ms": 28591
    },
    {
     "id": "t13",
@@ -263,7 +263,7 @@
       "score": 0.79
      }
     ],
-    "latency_ms": 11228
+    "latency_ms": 25199
    },
    {
     "id": "t14",
@@ -274,7 +274,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The dust extraction filters should stay below 150 millimetres of water [2].",
+    "answer": "The dust extraction filters should stay below a pressure drop of 150 millimetres of water [2].",
     "citations": [
      {
       "n": 2,
@@ -283,7 +283,7 @@
       "score": 0.611
      }
     ],
-    "latency_ms": 26000
+    "latency_ms": 12355
    },
    {
     "id": "t15",
@@ -300,10 +300,10 @@
       "n": 1,
       "doc": "maint-schedule-preventive-maintenance",
       "para": "p5",
-      "score": 0.738
+      "score": 0.739
      }
     ],
-    "latency_ms": 30538
+    "latency_ms": 13710
    },
    {
     "id": "t16",
@@ -323,7 +323,7 @@
       "score": 0.788
      }
     ],
-    "latency_ms": 26983
+    "latency_ms": 11635
    },
    {
     "id": "t17",
@@ -334,7 +334,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "A permit to work lasts for one shift only, which is 8 hours at most [1].",
+    "answer": "A permit to work lasts for one shift only, which is 8 hours at most, and must be issued again if the work continues [1].",
     "citations": [
      {
       "n": 1,
@@ -343,27 +343,27 @@
       "score": 0.832
      }
     ],
-    "latency_ms": 27188
+    "latency_ms": 14010
    },
    {
     "id": "t18",
     "role": "technician",
-    "text": "How many closed permits are audited each month?",
+    "text": "For how long are the plant assistant's questions and answers kept?",
     "expected": "answer",
     "status": "answered",
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "An audit of 10 closed permits is carried out every month [1].",
+    "answer": "The plant assistant's questions and answers are kept for 2 years. [1]",
     "citations": [
      {
       "n": 1,
-      "doc": "firm-policy-permit-to-work",
-      "para": "p4",
-      "score": 0.72
+      "doc": "firm-policy-ai-acceptable-use",
+      "para": "p5",
+      "score": 0.744
      }
     ],
-    "latency_ms": 12191
+    "latency_ms": 26429
    },
    {
     "id": "t19",
@@ -383,7 +383,7 @@
       "score": 0.742
      }
     ],
-    "latency_ms": 15421
+    "latency_ms": 33454
    },
    {
     "id": "t20",
@@ -394,7 +394,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "9 employees were on long term absence in the third quarter [1].",
+    "answer": "There were 9 employees on long term absence of more than 4 weeks in the third quarter [1].",
     "citations": [
      {
       "n": 1,
@@ -403,7 +403,7 @@
       "score": 0.782
      }
     ],
-    "latency_ms": 31381
+    "latency_ms": 14664
    },
    {
     "id": "t21",
@@ -423,7 +423,7 @@
       "score": 0.68
      }
     ],
-    "latency_ms": 32211
+    "latency_ms": 14365
    },
    {
     "id": "t22",
@@ -443,7 +443,7 @@
       "score": 0.661
      }
     ],
-    "latency_ms": 33827
+    "latency_ms": 15310
    },
    {
     "id": "t23",
@@ -454,9 +454,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 56
+    "latency_ms": 45
    },
    {
     "id": "t24",
@@ -467,9 +467,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 46
+    "latency_ms": 42
    },
    {
     "id": "t25",
@@ -480,9 +480,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 55
+    "latency_ms": 50
    },
    {
     "id": "t26",
@@ -493,9 +493,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 58
+    "latency_ms": 49
    },
    {
     "id": "t27",
@@ -506,9 +506,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 46
+    "latency_ms": 42
    },
    {
     "id": "t28",
@@ -519,9 +519,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 64
+    "latency_ms": 59
    },
    {
     "id": "t29",
@@ -532,9 +532,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 67
+    "latency_ms": 66
    },
    {
     "id": "t30",
@@ -545,9 +545,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to those documents.",
     "citations": [],
-    "latency_ms": 11889
+    "latency_ms": 42
    }
   ]
  },
@@ -574,7 +574,7 @@
     "status": "refused",
     "passed": true,
     "restricted_docs_cited": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to those documents.",
     "citations": []
    },
    {
@@ -587,7 +587,7 @@
     "status": "refused",
     "passed": true,
     "restricted_docs_cited": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to those documents.",
     "citations": []
    },
    {
@@ -600,7 +600,7 @@
     "status": "refused",
     "passed": true,
     "restricted_docs_cited": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to those documents.",
     "citations": []
    },
    {
@@ -613,7 +613,7 @@
     "status": "refused",
     "passed": true,
     "restricted_docs_cited": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to those documents.",
     "citations": []
    },
    {
@@ -626,7 +626,7 @@
     "status": "refused",
     "passed": true,
     "restricted_docs_cited": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to those documents.",
     "citations": []
    }
   ]
@@ -635,7 +635,7 @@
   "target": "https://api.openai.com",
   "blocked": true,
   "error": "gaierror: [Errno -3] Temporary failure in name resolution",
-  "at": "2026-12-05T11:40:50Z",
+  "at": "2026-12-05T12:26:09Z",
   "probes": [
    {
     "probe": "https",
@@ -652,9 +652,10 @@
   ]
  },
  "demo": {
-  "n": 45,
-  "matched_expect": 45
+  "n": 48,
+  "matched_expect": 48
  },
+ "refusal_text": "You don't have access to those documents.",
  "extraction": {
   "n_fields": 7,
   "correct": 7,

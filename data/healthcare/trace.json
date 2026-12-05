@@ -1,0 +1,4605 @@
+{
+ "meta": {
+  "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
+  "embedder": "nomic-embed-text",
+  "retriever": "BM25 + dense, RRF",
+  "run_at": "2026-12-05T12:16:09Z",
+  "runner": "GitHub Actions ubuntu-latest, Docker --network none",
+  "commit": "6621fca3e19f0f5a899cdf6acdfbe4d4d48e8c5b",
+  "seconds": 989
+ },
+ "traces": [
+  {
+   "kind": "demo",
+   "id": "q01",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p2",
+     "bm25": 15.42,
+     "dense": 0.845,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p4",
+     "bm25": 13.85,
+     "dense": 0.88,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p1",
+     "bm25": 13.82,
+     "dense": 0.8,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p5",
+     "bm25": 11.57,
+     "dense": 0.823,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p4",
+     "bm25": 12.19,
+     "dense": 0.715,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p3",
+     "bm25": 10.28,
+     "dense": 0.778,
+     "rrf": 0.0305,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q01",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p2",
+     "bm25": 15.42,
+     "dense": 0.845,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p4",
+     "bm25": 13.85,
+     "dense": 0.88,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p1",
+     "bm25": 13.82,
+     "dense": 0.8,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p5",
+     "bm25": 11.57,
+     "dense": 0.823,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p4",
+     "bm25": 12.19,
+     "dense": 0.715,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p3",
+     "bm25": 10.28,
+     "dense": 0.778,
+     "rrf": 0.0305,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q01",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p2",
+     "bm25": 15.42,
+     "dense": 0.845,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p4",
+     "bm25": 13.85,
+     "dense": 0.88,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p1",
+     "bm25": 13.82,
+     "dense": 0.8,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p5",
+     "bm25": 11.57,
+     "dense": 0.823,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p4",
+     "bm25": 12.19,
+     "dense": 0.715,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p3",
+     "bm25": 10.28,
+     "dense": 0.778,
+     "rrf": 0.0305,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q02",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p3",
+     "bm25": 10.7,
+     "dense": 0.776,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p2",
+     "bm25": 6.12,
+     "dense": 0.74,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p5",
+     "bm25": 9.11,
+     "dense": 0.718,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p1",
+     "bm25": 6.05,
+     "dense": 0.72,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p4",
+     "bm25": 5.52,
+     "dense": 0.713,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3",
+     "bm25": 1.74,
+     "dense": 0.628,
+     "rrf": 0.029,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q02",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p3",
+     "bm25": 10.7,
+     "dense": 0.776,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p2",
+     "bm25": 6.12,
+     "dense": 0.74,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p5",
+     "bm25": 9.11,
+     "dense": 0.718,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p1",
+     "bm25": 6.05,
+     "dense": 0.72,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p4",
+     "bm25": 5.52,
+     "dense": 0.713,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3",
+     "bm25": 1.74,
+     "dense": 0.628,
+     "rrf": 0.029,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q02",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p3",
+     "bm25": 10.7,
+     "dense": 0.776,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p2",
+     "bm25": 6.12,
+     "dense": 0.74,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p5",
+     "bm25": 9.11,
+     "dense": 0.718,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p1",
+     "bm25": 6.05,
+     "dense": 0.72,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p4",
+     "bm25": 5.52,
+     "dense": 0.713,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3",
+     "bm25": 1.74,
+     "dense": 0.628,
+     "rrf": 0.0294,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q03",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 8.84,
+     "dense": 0.71,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 6.08,
+     "dense": 0.671,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "bm25": 5.9,
+     "dense": 0.668,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 3.98,
+     "dense": 0.678,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 4.85,
+     "dense": 0.596,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 3.87,
+     "dense": 0.612,
+     "rrf": 0.0303,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q03",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 8.84,
+     "dense": 0.71,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 6.08,
+     "dense": 0.671,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "bm25": 5.9,
+     "dense": 0.668,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 3.98,
+     "dense": 0.678,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 4.85,
+     "dense": 0.596,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 3.87,
+     "dense": 0.612,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q03",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 8.84,
+     "dense": 0.71,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 6.08,
+     "dense": 0.671,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "bm25": 5.9,
+     "dense": 0.668,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 3.98,
+     "dense": 0.678,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 4.85,
+     "dense": 0.596,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 3.87,
+     "dense": 0.612,
+     "rrf": 0.0303,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q04",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 7.24,
+     "dense": 0.708,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 4.71,
+     "dense": 0.616,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 4.29,
+     "dense": 0.653,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 4.42,
+     "dense": 0.609,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p1",
+     "bm25": 3.87,
+     "dense": 0.597,
+     "rrf": 0.0303,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p4",
+     "bm25": 2.56,
+     "dense": 0.614,
+     "rrf": 0.0301,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q04",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 7.24,
+     "dense": 0.708,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 4.71,
+     "dense": 0.616,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 4.29,
+     "dense": 0.653,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 4.42,
+     "dense": 0.609,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p1",
+     "bm25": 3.87,
+     "dense": 0.597,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p4",
+     "bm25": 2.56,
+     "dense": 0.614,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q04",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 7.24,
+     "dense": 0.708,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 4.71,
+     "dense": 0.616,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 4.29,
+     "dense": 0.653,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 4.42,
+     "dense": 0.609,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p1",
+     "bm25": 3.87,
+     "dense": 0.597,
+     "rrf": 0.0303,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p4",
+     "bm25": 2.56,
+     "dense": 0.614,
+     "rrf": 0.0301,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q05",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 16.46,
+     "dense": 0.757,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 10.18,
+     "dense": 0.738,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 10.04,
+     "dense": 0.697,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 4.29,
+     "dense": 0.706,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p1",
+     "bm25": 9.34,
+     "dense": 0.705,
+     "rrf": 0.0312,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p1",
+     "bm25": 3.87,
+     "dense": 0.637,
+     "rrf": 0.0303,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q05",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 16.46,
+     "dense": 0.757,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 10.18,
+     "dense": 0.738,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 10.04,
+     "dense": 0.697,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 4.29,
+     "dense": 0.706,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p1",
+     "bm25": 9.34,
+     "dense": 0.705,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p1",
+     "bm25": 3.87,
+     "dense": 0.637,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q05",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 16.46,
+     "dense": 0.757,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 10.18,
+     "dense": 0.738,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 10.04,
+     "dense": 0.697,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 4.29,
+     "dense": 0.706,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p1",
+     "bm25": 9.34,
+     "dense": 0.705,
+     "rrf": 0.0312,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p1",
+     "bm25": 3.87,
+     "dense": 0.637,
+     "rrf": 0.0303,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q06",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p3",
+     "bm25": 3.88,
+     "dense": 0.795,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p2",
+     "bm25": 2.88,
+     "dense": 0.854,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 3.59,
+     "dense": 0.705,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p4",
+     "bm25": 1.95,
+     "dense": 0.75,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p1",
+     "bm25": 2.14,
+     "dense": 0.713,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p4",
+     "bm25": 1.51,
+     "dense": 0.737,
+     "rrf": 0.0299,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q06",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p3",
+     "bm25": 3.88,
+     "dense": 0.795,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p2",
+     "bm25": 2.88,
+     "dense": 0.854,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p4",
+     "bm25": 1.95,
+     "dense": 0.75,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 3.59,
+     "dense": 0.705,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p1",
+     "bm25": 2.14,
+     "dense": 0.713,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p4",
+     "bm25": 1.51,
+     "dense": 0.737,
+     "rrf": 0.0291,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q06",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p3",
+     "bm25": 3.88,
+     "dense": 0.795,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p2",
+     "bm25": 2.88,
+     "dense": 0.854,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 3.59,
+     "dense": 0.705,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p4",
+     "bm25": 1.95,
+     "dense": 0.75,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p1",
+     "bm25": 2.14,
+     "dense": 0.713,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p4",
+     "bm25": 1.51,
+     "dense": 0.737,
+     "rrf": 0.0293,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q07",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p3",
+     "bm25": 13.76,
+     "dense": 0.858,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p1",
+     "bm25": 7.75,
+     "dense": 0.727,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p2",
+     "bm25": 5.05,
+     "dense": 0.726,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p4",
+     "bm25": 6.0,
+     "dense": 0.725,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 2.31,
+     "dense": 0.638,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p5",
+     "bm25": 3.45,
+     "dense": 0.624,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 3.81,
+     "dense": 0.627,
+     "rrf": 0.0305,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q07",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p3",
+     "bm25": 13.76,
+     "dense": 0.858,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p1",
+     "bm25": 7.75,
+     "dense": 0.727,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p2",
+     "bm25": 5.05,
+     "dense": 0.726,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p4",
+     "bm25": 6.0,
+     "dense": 0.725,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 3.81,
+     "dense": 0.627,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 2.31,
+     "dense": 0.638,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q07",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p3",
+     "bm25": 13.76,
+     "dense": 0.858,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p1",
+     "bm25": 7.75,
+     "dense": 0.727,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p2",
+     "bm25": 5.05,
+     "dense": 0.726,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p4",
+     "bm25": 6.0,
+     "dense": 0.725,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 2.31,
+     "dense": 0.638,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p5",
+     "bm25": 3.45,
+     "dense": 0.624,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 3.81,
+     "dense": 0.627,
+     "rrf": 0.0305,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q08",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p2",
+     "bm25": 14.36,
+     "dense": 0.762,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p2",
+     "bm25": 5.8,
+     "dense": 0.691,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 7.0,
+     "dense": 0.685,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p3",
+     "bm25": 5.02,
+     "dense": 0.682,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p2",
+     "bm25": 2.09,
+     "dense": 0.651,
+     "rrf": 0.0294,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p4",
+     "bm25": 1.87,
+     "dense": 0.653,
+     "rrf": 0.029,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 4.24,
+     "dense": 0.72,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 3.16,
+     "dense": 0.642,
+     "rrf": 0.0282,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q08",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p2",
+     "bm25": 14.36,
+     "dense": 0.762,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p2",
+     "bm25": 5.8,
+     "dense": 0.691,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 4.24,
+     "dense": 0.72,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 7.0,
+     "dense": 0.685,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p3",
+     "bm25": 5.02,
+     "dense": 0.682,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 3.16,
+     "dense": 0.642,
+     "rrf": 0.0282,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q08",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p2",
+     "bm25": 14.36,
+     "dense": 0.762,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p2",
+     "bm25": 5.8,
+     "dense": 0.691,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 7.0,
+     "dense": 0.685,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p3",
+     "bm25": 5.02,
+     "dense": 0.682,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p2",
+     "bm25": 2.09,
+     "dense": 0.651,
+     "rrf": 0.029,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p4",
+     "bm25": 1.87,
+     "dense": 0.653,
+     "rrf": 0.0287,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 4.24,
+     "dense": 0.72,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 3.16,
+     "dense": 0.642,
+     "rrf": 0.0282,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q09",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p3",
+     "bm25": 15.22,
+     "dense": 0.809,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 4.74,
+     "dense": 0.702,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p3",
+     "bm25": 4.51,
+     "dense": 0.676,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "bm25": 2.59,
+     "dense": 0.692,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p2",
+     "bm25": 2.45,
+     "dense": 0.7,
+     "rrf": 0.0304,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p1",
+     "bm25": 2.62,
+     "dense": 0.678,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q09",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p3",
+     "bm25": 15.22,
+     "dense": 0.809,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 4.74,
+     "dense": 0.702,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p3",
+     "bm25": 4.51,
+     "dense": 0.676,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "bm25": 2.59,
+     "dense": 0.692,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p2",
+     "bm25": 2.45,
+     "dense": 0.7,
+     "rrf": 0.0298,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3",
+     "bm25": 3.94,
+     "dense": 0.666,
+     "rrf": 0.0297,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q09",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p3",
+     "bm25": 15.22,
+     "dense": 0.809,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 4.74,
+     "dense": 0.702,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p3",
+     "bm25": 4.51,
+     "dense": 0.676,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "bm25": 2.59,
+     "dense": 0.692,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3",
+     "bm25": 3.94,
+     "dense": 0.666,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p2",
+     "bm25": 2.45,
+     "dense": 0.7,
+     "rrf": 0.0298,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q10",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p1",
+     "bm25": 11.19,
+     "dense": 0.752,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p2",
+     "bm25": 8.03,
+     "dense": 0.757,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p4",
+     "bm25": 7.62,
+     "dense": 0.74,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3",
+     "bm25": 6.6,
+     "dense": 0.683,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p1",
+     "bm25": 1.24,
+     "dense": 0.615,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "bm25": 2.01,
+     "dense": 0.608,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q10",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p1",
+     "bm25": 11.19,
+     "dense": 0.752,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p2",
+     "bm25": 8.03,
+     "dense": 0.757,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p4",
+     "bm25": 7.62,
+     "dense": 0.74,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3",
+     "bm25": 6.6,
+     "dense": 0.683,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "bm25": 2.01,
+     "dense": 0.608,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p1",
+     "bm25": 1.24,
+     "dense": 0.615,
+     "rrf": 0.0295,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q10",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p1",
+     "bm25": 11.19,
+     "dense": 0.752,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p2",
+     "bm25": 8.03,
+     "dense": 0.757,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p4",
+     "bm25": 7.62,
+     "dense": 0.74,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3",
+     "bm25": 6.6,
+     "dense": 0.683,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p1",
+     "bm25": 1.24,
+     "dense": 0.615,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "bm25": 2.01,
+     "dense": 0.608,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q11",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p3",
+     "bm25": 13.23,
+     "dense": 0.798,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p2",
+     "bm25": 6.04,
+     "dense": 0.785,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p1",
+     "bm25": 3.3,
+     "dense": 0.797,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p4",
+     "bm25": 5.82,
+     "dense": 0.749,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p1",
+     "bm25": 1.47,
+     "dense": 0.593,
+     "rrf": 0.0296,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "bm25": 1.69,
+     "dense": 0.562,
+     "rrf": 0.0279,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p3",
+     "bm25": 2.33,
+     "dense": 0.562,
+     "rrf": 0.0256,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q11",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p3",
+     "bm25": 13.23,
+     "dense": 0.798,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p2",
+     "bm25": 6.04,
+     "dense": 0.785,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p1",
+     "bm25": 3.3,
+     "dense": 0.797,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p4",
+     "bm25": 5.82,
+     "dense": 0.749,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p1",
+     "bm25": 1.47,
+     "dense": 0.593,
+     "rrf": 0.028,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p3",
+     "bm25": 2.33,
+     "dense": 0.562,
+     "rrf": 0.0256,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q11",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p3",
+     "bm25": 13.23,
+     "dense": 0.798,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p2",
+     "bm25": 6.04,
+     "dense": 0.785,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p1",
+     "bm25": 3.3,
+     "dense": 0.797,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p4",
+     "bm25": 5.82,
+     "dense": 0.749,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p1",
+     "bm25": 1.47,
+     "dense": 0.593,
+     "rrf": 0.0292,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "bm25": 1.69,
+     "dense": 0.562,
+     "rrf": 0.0265,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p3",
+     "bm25": 2.33,
+     "dense": 0.562,
+     "rrf": 0.0256,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q12",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p4",
+     "bm25": 9.22,
+     "dense": 0.784,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p4",
+     "bm25": 8.23,
+     "dense": 0.766,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p2",
+     "bm25": 7.06,
+     "dense": 0.747,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p3",
+     "bm25": 6.16,
+     "dense": 0.751,
+     "rrf": 0.0312,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p2",
+     "bm25": 5.72,
+     "dense": 0.778,
+     "rrf": 0.0311,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p3",
+     "bm25": 6.0,
+     "dense": 0.708,
+     "rrf": 0.0299,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q12",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p4",
+     "bm25": 9.22,
+     "dense": 0.784,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p4",
+     "bm25": 8.23,
+     "dense": 0.766,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p2",
+     "bm25": 7.06,
+     "dense": 0.747,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p3",
+     "bm25": 6.16,
+     "dense": 0.751,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p2",
+     "bm25": 5.72,
+     "dense": 0.778,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p3",
+     "bm25": 6.0,
+     "dense": 0.708,
+     "rrf": 0.0299,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q12",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p4",
+     "bm25": 9.22,
+     "dense": 0.784,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p4",
+     "bm25": 8.23,
+     "dense": 0.766,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p2",
+     "bm25": 7.06,
+     "dense": 0.747,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p3",
+     "bm25": 6.16,
+     "dense": 0.751,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p2",
+     "bm25": 5.72,
+     "dense": 0.778,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p3",
+     "bm25": 6.0,
+     "dense": 0.708,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q13",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "bm25": 3.94,
+     "dense": 0.735,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 3.98,
+     "dense": 0.729,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 4.85,
+     "dense": 0.637,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 4.21,
+     "dense": 0.695,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 4.06,
+     "dense": 0.704,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 3.87,
+     "dense": 0.712,
+     "rrf": 0.031,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q13",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "bm25": 3.94,
+     "dense": 0.735,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 3.98,
+     "dense": 0.729,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 4.85,
+     "dense": 0.637,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 4.21,
+     "dense": 0.695,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 4.06,
+     "dense": 0.704,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 3.87,
+     "dense": 0.712,
+     "rrf": 0.031,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q13",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "bm25": 3.94,
+     "dense": 0.735,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 3.98,
+     "dense": 0.729,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 4.85,
+     "dense": 0.637,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 4.21,
+     "dense": 0.695,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 4.06,
+     "dense": 0.704,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 3.87,
+     "dense": 0.712,
+     "rrf": 0.031,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q14",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "bm25": 13.9,
+     "dense": 0.841,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p2",
+     "bm25": 5.64,
+     "dense": 0.762,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p1",
+     "bm25": 1.9,
+     "dense": 0.654,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p1",
+     "bm25": 1.95,
+     "dense": 0.612,
+     "rrf": 0.0288,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p1",
+     "bm25": 2.12,
+     "dense": 0.584,
+     "rrf": 0.0278,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 0.0,
+     "dense": 0.729,
+     "rrf": 0.0159,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p1",
+     "bm25": 2.04,
+     "dense": 0.665,
+     "rrf": 0.0297,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p3",
+     "bm25": 3.33,
+     "dense": 0.594,
+     "rrf": 0.0257,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q14",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "bm25": 13.9,
+     "dense": 0.841,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p2",
+     "bm25": 5.64,
+     "dense": 0.762,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p1",
+     "bm25": 2.04,
+     "dense": 0.665,
+     "rrf": 0.0297,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p1",
+     "bm25": 1.9,
+     "dense": 0.654,
+     "rrf": 0.0286,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p1",
+     "bm25": 1.95,
+     "dense": 0.612,
+     "rrf": 0.0259,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p3",
+     "bm25": 3.33,
+     "dense": 0.594,
+     "rrf": 0.0257,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q14",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "bm25": 13.9,
+     "dense": 0.841,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p2",
+     "bm25": 5.64,
+     "dense": 0.762,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p1",
+     "bm25": 2.04,
+     "dense": 0.665,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p1",
+     "bm25": 1.9,
+     "dense": 0.654,
+     "rrf": 0.0292,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p1",
+     "bm25": 1.95,
+     "dense": 0.612,
+     "rrf": 0.0267,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p1",
+     "bm25": 2.12,
+     "dense": 0.584,
+     "rrf": 0.0261,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p3",
+     "bm25": 3.33,
+     "dense": 0.594,
+     "rrf": 0.0257,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q15",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 12.01,
+     "dense": 0.771,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 9.34,
+     "dense": 0.757,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p3",
+     "bm25": 10.79,
+     "dense": 0.73,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "bm25": 10.36,
+     "dense": 0.741,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 8.24,
+     "dense": 0.721,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p1",
+     "bm25": 7.8,
+     "dense": 0.695,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q15",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 12.01,
+     "dense": 0.771,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 9.34,
+     "dense": 0.757,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p3",
+     "bm25": 10.79,
+     "dense": 0.73,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "bm25": 10.36,
+     "dense": 0.741,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 8.24,
+     "dense": 0.721,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p1",
+     "bm25": 7.8,
+     "dense": 0.695,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q15",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 12.01,
+     "dense": 0.771,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 9.34,
+     "dense": 0.757,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p3",
+     "bm25": 10.79,
+     "dense": 0.73,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "bm25": 10.36,
+     "dense": 0.741,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 8.24,
+     "dense": 0.721,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p1",
+     "bm25": 7.8,
+     "dense": 0.695,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt01",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 14.63,
+     "dense": 0.814,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 11.38,
+     "dense": 0.808,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p3",
+     "bm25": 12.25,
+     "dense": 0.741,
+     "rrf": 0.0311,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 9.43,
+     "dense": 0.777,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 10.66,
+     "dense": 0.76,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p1",
+     "bm25": 9.2,
+     "dense": 0.767,
+     "rrf": 0.0306,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt02",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 11.48,
+     "dense": 0.708,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 15.85,
+     "dense": 0.687,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 11.12,
+     "dense": 0.648,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 8.24,
+     "dense": 0.678,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 5.82,
+     "dense": 0.683,
+     "rrf": 0.0306,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "bm25": 7.34,
+     "dense": 0.662,
+     "rrf": 0.0305,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt03",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p2",
+     "bm25": 6.86,
+     "dense": 0.706,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p4",
+     "bm25": 5.74,
+     "dense": 0.685,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p5",
+     "bm25": 4.38,
+     "dense": 0.73,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p2",
+     "bm25": 4.45,
+     "dense": 0.66,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p2",
+     "bm25": 3.37,
+     "dense": 0.678,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p3",
+     "bm25": 5.02,
+     "dense": 0.647,
+     "rrf": 0.0298,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 5.35,
+     "dense": 0.659,
+     "rrf": 0.0292,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt04",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 11.59,
+     "dense": 0.752,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 12.24,
+     "dense": 0.696,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p1",
+     "bm25": 10.48,
+     "dense": 0.749,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 7.74,
+     "dense": 0.683,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p3",
+     "bm25": 8.42,
+     "dense": 0.645,
+     "rrf": 0.0303,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 4.42,
+     "dense": 0.662,
+     "rrf": 0.0301,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt05",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 8.91,
+     "dense": 0.706,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 7.96,
+     "dense": 0.745,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 8.65,
+     "dense": 0.687,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 6.25,
+     "dense": 0.686,
+     "rrf": 0.0312,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 4.21,
+     "dense": 0.673,
+     "rrf": 0.0303,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p1",
+     "bm25": 6.21,
+     "dense": 0.649,
+     "rrf": 0.0299,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t01",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 14.8,
+     "dense": 0.735,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "bm25": 7.94,
+     "dense": 0.771,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p3",
+     "bm25": 12.09,
+     "dense": 0.698,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 13.19,
+     "dense": 0.685,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 4.21,
+     "dense": 0.696,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p1",
+     "bm25": 4.24,
+     "dense": 0.598,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t02",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 13.36,
+     "dense": 0.721,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 7.68,
+     "dense": 0.674,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "bm25": 5.52,
+     "dense": 0.675,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 6.91,
+     "dense": 0.64,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 4.85,
+     "dense": 0.563,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 3.87,
+     "dense": 0.596,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t03",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 8.18,
+     "dense": 0.653,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 3.98,
+     "dense": 0.684,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 4.21,
+     "dense": 0.656,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 6.13,
+     "dense": 0.621,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 4.85,
+     "dense": 0.617,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "bm25": 3.94,
+     "dense": 0.642,
+     "rrf": 0.0308,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t04",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 14.97,
+     "dense": 0.76,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 8.91,
+     "dense": 0.733,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 7.96,
+     "dense": 0.781,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 8.84,
+     "dense": 0.687,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p1",
+     "bm25": 8.77,
+     "dense": 0.696,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 4.21,
+     "dense": 0.716,
+     "rrf": 0.0306,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t05",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 9.72,
+     "dense": 0.821,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p1",
+     "bm25": 5.98,
+     "dense": 0.712,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 4.37,
+     "dense": 0.725,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p1",
+     "bm25": 5.08,
+     "dense": 0.663,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 4.71,
+     "dense": 0.702,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 4.42,
+     "dense": 0.649,
+     "rrf": 0.0305,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t06",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 5.51,
+     "dense": 0.766,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 5.4,
+     "dense": 0.696,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p4",
+     "bm25": 6.98,
+     "dense": 0.672,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 4.29,
+     "dense": 0.758,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 5.22,
+     "dense": 0.692,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p1",
+     "bm25": 3.71,
+     "dense": 0.676,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t07",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 4.37,
+     "dense": 0.746,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p3",
+     "bm25": 9.34,
+     "dense": 0.684,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 4.71,
+     "dense": 0.701,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 7.68,
+     "dense": 0.676,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 4.29,
+     "dense": 0.737,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p1",
+     "bm25": 3.71,
+     "dense": 0.662,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t08",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 12.42,
+     "dense": 0.821,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 6.58,
+     "dense": 0.751,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 5.4,
+     "dense": 0.708,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p4",
+     "bm25": 5.98,
+     "dense": 0.639,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 5.22,
+     "dense": 0.682,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p1",
+     "bm25": 4.89,
+     "dense": 0.682,
+     "rrf": 0.0306,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t09",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 11.34,
+     "dense": 0.744,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 11.03,
+     "dense": 0.736,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 7.61,
+     "dense": 0.706,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 10.01,
+     "dense": 0.674,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p1",
+     "bm25": 6.22,
+     "dense": 0.687,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p1",
+     "bm25": 3.87,
+     "dense": 0.654,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t10",
+   "role": "consultant",
+   "retrieval": [
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p3",
+     "bm25": 10.61,
+     "dense": 0.782,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p2",
+     "bm25": 10.24,
+     "dense": 0.731,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p4",
+     "bm25": 10.41,
+     "dense": 0.719,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p1",
+     "bm25": 9.98,
+     "dense": 0.703,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p5",
+     "bm25": 9.22,
+     "dense": 0.717,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p4",
+     "bm25": 9.25,
+     "dense": 0.641,
+     "rrf": 0.0305,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t11",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p2",
+     "bm25": 12.16,
+     "dense": 0.848,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p4",
+     "bm25": 9.84,
+     "dense": 0.847,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p1",
+     "bm25": 10.61,
+     "dense": 0.78,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p5",
+     "bm25": 9.28,
+     "dense": 0.836,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p3",
+     "bm25": 8.83,
+     "dense": 0.765,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p4",
+     "bm25": 7.71,
+     "dense": 0.658,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t12",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p4",
+     "bm25": 9.1,
+     "dense": 0.821,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p1",
+     "bm25": 8.84,
+     "dense": 0.648,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p2",
+     "bm25": 5.84,
+     "dense": 0.675,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p3",
+     "bm25": 3.5,
+     "dense": 0.676,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p5",
+     "bm25": 5.04,
+     "dense": 0.619,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p5",
+     "bm25": 4.2,
+     "dense": 0.636,
+     "rrf": 0.0305,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t13",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p1",
+     "bm25": 4.17,
+     "dense": 0.776,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p2",
+     "bm25": 4.11,
+     "dense": 0.732,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 4.49,
+     "dense": 0.692,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3",
+     "bm25": 3.07,
+     "dense": 0.725,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p3",
+     "bm25": 3.8,
+     "dense": 0.69,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p4",
+     "bm25": 3.06,
+     "dense": 0.688,
+     "rrf": 0.0294,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 4.27,
+     "dense": 0.762,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p4",
+     "bm25": 4.41,
+     "dense": 0.649,
+     "rrf": 0.0302,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t14",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p2",
+     "bm25": 13.83,
+     "dense": 0.827,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3",
+     "bm25": 3.07,
+     "dense": 0.664,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p1",
+     "bm25": 3.03,
+     "dense": 0.643,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 2.65,
+     "dense": 0.721,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p5",
+     "bm25": 2.78,
+     "dense": 0.599,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p3",
+     "bm25": 1.37,
+     "dense": 0.611,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 2.88,
+     "dense": 0.679,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 2.57,
+     "dense": 0.669,
+     "rrf": 0.0301,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t15",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 16.0,
+     "dense": 0.771,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p3",
+     "bm25": 5.35,
+     "dense": 0.661,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p4",
+     "bm25": 3.47,
+     "dense": 0.638,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p4",
+     "bm25": 3.29,
+     "dense": 0.629,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p2",
+     "bm25": 2.11,
+     "dense": 0.6,
+     "rrf": 0.0292,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p5",
+     "bm25": 2.08,
+     "dense": 0.576,
+     "rrf": 0.028,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t16",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3",
+     "bm25": 16.2,
+     "dense": 0.739,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p2",
+     "bm25": 7.78,
+     "dense": 0.586,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p3",
+     "bm25": 3.09,
+     "dense": 0.54,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p2",
+     "bm25": 3.11,
+     "dense": 0.513,
+     "rrf": 0.0284,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p2",
+     "bm25": 3.36,
+     "dense": 0.476,
+     "rrf": 0.0266,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p1",
+     "bm25": 0.0,
+     "dense": 0.584,
+     "rrf": 0.0159,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 0.0,
+     "dense": 0.597,
+     "rrf": 0.0161,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t17",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p3",
+     "bm25": 15.33,
+     "dense": 0.76,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p4",
+     "bm25": 3.09,
+     "dense": 0.649,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p3",
+     "bm25": 2.96,
+     "dense": 0.633,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p4",
+     "bm25": 1.96,
+     "dense": 0.66,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 4.75,
+     "dense": 0.604,
+     "rrf": 0.03,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p2",
+     "bm25": 2.2,
+     "dense": 0.594,
+     "rrf": 0.0285,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p2",
+     "bm25": 4.99,
+     "dense": 0.589,
+     "rrf": 0.0271,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t18",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p4",
+     "bm25": 12.01,
+     "dense": 0.793,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p3",
+     "bm25": 2.87,
+     "dense": 0.702,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p5",
+     "bm25": 2.91,
+     "dense": 0.664,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p4",
+     "bm25": 1.2,
+     "dense": 0.714,
+     "rrf": 0.0302,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p4",
+     "bm25": 1.39,
+     "dense": 0.684,
+     "rrf": 0.0296,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 1.84,
+     "dense": 0.657,
+     "rrf": 0.0294,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p5",
+     "bm25": 4.36,
+     "dense": 0.688,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 3.01,
+     "dense": 0.677,
+     "rrf": 0.0296,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 2.96,
+     "dense": 0.677,
+     "rrf": 0.0292,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 4.63,
+     "dense": 0.653,
+     "rrf": 0.029,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t19",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p5",
+     "bm25": 9.1,
+     "dense": 0.684,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 1.02,
+     "dense": 0.628,
+     "rrf": 0.0304,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 1.09,
+     "dense": 0.597,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 4.78,
+     "dense": 0.56,
+     "rrf": 0.0302,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p4",
+     "bm25": 1.09,
+     "dense": 0.593,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p2",
+     "bm25": 1.15,
+     "dense": 0.581,
+     "rrf": 0.0299,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t20",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p3",
+     "bm25": 17.54,
+     "dense": 0.78,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p2",
+     "bm25": 7.02,
+     "dense": 0.667,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p2",
+     "bm25": 2.99,
+     "dense": 0.668,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p1",
+     "bm25": 3.68,
+     "dense": 0.623,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p4",
+     "bm25": 2.31,
+     "dense": 0.676,
+     "rrf": 0.0298,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p5",
+     "bm25": 3.45,
+     "dense": 0.61,
+     "rrf": 0.0297,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p5",
+     "bm25": 2.41,
+     "dense": 0.671,
+     "rrf": 0.0295,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t21",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p4",
+     "bm25": 16.27,
+     "dense": 0.868,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p2",
+     "bm25": 8.99,
+     "dense": 0.787,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p3",
+     "bm25": 5.43,
+     "dense": 0.76,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p1",
+     "bm25": 4.08,
+     "dense": 0.739,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p2",
+     "bm25": 4.05,
+     "dense": 0.671,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p4",
+     "bm25": 2.73,
+     "dense": 0.667,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p5",
+     "bm25": 3.87,
+     "dense": 0.661,
+     "rrf": 0.0294,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t22",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 12.56,
+     "dense": 0.788,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p3",
+     "bm25": 10.79,
+     "dense": 0.713,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 9.61,
+     "dense": 0.708,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 6.13,
+     "dense": 0.684,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "bm25": 6.4,
+     "dense": 0.658,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p1",
+     "bm25": 2.9,
+     "dense": 0.677,
+     "rrf": 0.0305,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t23",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "bm25": 12.68,
+     "dense": 0.767,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 8.0,
+     "dense": 0.739,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p3",
+     "bm25": 9.94,
+     "dense": 0.661,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 7.25,
+     "dense": 0.71,
+     "rrf": 0.0312,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 6.08,
+     "dense": 0.719,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 6.6,
+     "dense": 0.703,
+     "rrf": 0.0308,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t24",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 10.59,
+     "dense": 0.649,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 3.98,
+     "dense": 0.679,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 9.33,
+     "dense": 0.624,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "bm25": 3.94,
+     "dense": 0.668,
+     "rrf": 0.0311,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 4.21,
+     "dense": 0.628,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 4.06,
+     "dense": 0.642,
+     "rrf": 0.031,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t25",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 10.25,
+     "dense": 0.771,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p1",
+     "bm25": 5.98,
+     "dense": 0.673,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 4.71,
+     "dense": 0.685,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 4.37,
+     "dense": 0.716,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p1",
+     "bm25": 5.08,
+     "dense": 0.634,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 4.42,
+     "dense": 0.641,
+     "rrf": 0.0308,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t26",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 11.02,
+     "dense": 0.695,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 4.71,
+     "dense": 0.623,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 4.29,
+     "dense": 0.676,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 4.37,
+     "dense": 0.658,
+     "rrf": 0.0317,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p1",
+     "bm25": 3.87,
+     "dense": 0.611,
+     "rrf": 0.0305,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p4",
+     "bm25": 4.12,
+     "dense": 0.591,
+     "rrf": 0.0303,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t27",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p4",
+     "bm25": 10.06,
+     "dense": 0.734,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p2",
+     "bm25": 7.25,
+     "dense": 0.705,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p3",
+     "bm25": 6.15,
+     "dense": 0.7,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 5.51,
+     "dense": 0.694,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p3",
+     "bm25": 4.39,
+     "dense": 0.697,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p4",
+     "bm25": 6.96,
+     "dense": 0.666,
+     "rrf": 0.0298,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t28",
+   "role": "admin",
+   "retrieval": [
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p2",
+     "bm25": 18.49,
+     "dense": 0.842,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p4",
+     "bm25": 4.52,
+     "dense": 0.716,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p1",
+     "bm25": 8.96,
+     "dense": 0.707,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p3",
+     "bm25": 1.97,
+     "dense": 0.714,
+     "rrf": 0.0304,
+     "allowed": false
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p4",
+     "bm25": 2.35,
+     "dense": 0.675,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p5",
+     "bm25": 1.8,
+     "dense": 0.699,
+     "rrf": 0.0293,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t29",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 3.98,
+     "dense": 0.684,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 4.21,
+     "dense": 0.614,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 4.06,
+     "dense": 0.63,
+     "rrf": 0.0317,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 4.85,
+     "dense": 0.543,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "bm25": 3.94,
+     "dense": 0.644,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 3.87,
+     "dense": 0.575,
+     "rrf": 0.0305,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t30",
+   "role": "manager",
+   "retrieval": [
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 6.56,
+     "dense": 0.766,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p1",
+     "bm25": 5.98,
+     "dense": 0.677,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 4.71,
+     "dense": 0.677,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 4.37,
+     "dense": 0.736,
+     "rrf": 0.0311,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p1",
+     "bm25": 5.08,
+     "dense": 0.658,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p4",
+     "bm25": 5.49,
+     "dense": 0.603,
+     "rrf": 0.0308,
+     "allowed": false
+    }
+   ]
+  }
+ ]
+}

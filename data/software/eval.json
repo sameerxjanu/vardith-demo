@@ -14,16 +14,16 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The billing service uses FastAPI [3].",
+    "answer": "The billing service uses FastAPI [5].",
     "citations": [
      {
-      "n": 3,
+      "n": 5,
       "doc": "eng-bill-readme",
       "para": "p2",
       "score": 0.733
      }
     ],
-    "latency_ms": 27131
+    "latency_ms": 23055
    },
    {
     "id": "t02",
@@ -43,7 +43,7 @@
       "score": 0.764
      }
     ],
-    "latency_ms": 26589
+    "latency_ms": 25331
    },
    {
     "id": "t03",
@@ -63,7 +63,7 @@
       "score": 0.69
      }
     ],
-    "latency_ms": 35113
+    "latency_ms": 29900
    },
    {
     "id": "t04",
@@ -83,7 +83,7 @@
       "score": 0.77
      }
     ],
-    "latency_ms": 12944
+    "latency_ms": 25671
    },
    {
     "id": "t05",
@@ -103,7 +103,7 @@
       "score": 0.741
      }
     ],
-    "latency_ms": 13954
+    "latency_ms": 26311
    },
    {
     "id": "t06",
@@ -129,7 +129,7 @@
       "score": 0.804
      }
     ],
-    "latency_ms": 20828
+    "latency_ms": 35485
    },
    {
     "id": "t07",
@@ -140,14 +140,8 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "A webhook is retried if the receiver responds with status 429 or a status code of 500 or above [1]. This is confirmed by the function `should_retry(status_code: int) -> bool` in the code, which returns `True` when `status_code == 429 or status_code >= 500` [5].",
+    "answer": "A webhook is retried if the receiver responds with a status code of 429 or a status code of 500 or above [5].",
     "citations": [
-     {
-      "n": 1,
-      "doc": "eng-bill-source-webhooks",
-      "para": "p3",
-      "score": 0.772
-     },
      {
       "n": 5,
       "doc": "eng-bill-source-webhooks",
@@ -155,7 +149,7 @@
       "score": 0.725
      }
     ],
-    "latency_ms": 22576
+    "latency_ms": 28929
    },
    {
     "id": "t08",
@@ -175,7 +169,7 @@
       "score": 0.785
      }
     ],
-    "latency_ms": 33320
+    "latency_ms": 29036
    },
    {
     "id": "t09",
@@ -190,7 +184,7 @@
     ],
     "answer": "I can't find that in the documents you can open.",
     "citations": [],
-    "latency_ms": 16035
+    "latency_ms": 13311
    },
    {
     "id": "t10",
@@ -210,7 +204,7 @@
       "score": 0.805
      }
     ],
-    "latency_ms": 12822
+    "latency_ms": 24451
    },
    {
     "id": "t11",
@@ -221,16 +215,16 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Greywether Security Ltd carried out the penetration test [1].",
+    "answer": "Greywether Security Ltd carried out the penetration test [2].",
     "citations": [
      {
-      "n": 1,
+      "n": 2,
       "doc": "sec-pen-test-summary-2026",
-      "para": "p1",
-      "score": 0.772
+      "para": "p2",
+      "score": 0.775
      }
     ],
-    "latency_ms": 12572
+    "latency_ms": 24277
    },
    {
     "id": "t12",
@@ -243,7 +237,7 @@
     "missing_facts": [
      "10 attempts in 15 minutes"
     ],
-    "answer": "A limit of 10 sign-in attempts in 15 minutes was added after the penetration test [1].",
+    "answer": "A limit of 10 sign-in attempts in 15 minutes was added after the penetration test [1]. This fix was implemented on 6 October 2026 [1].",
     "citations": [
      {
       "n": 1,
@@ -252,7 +246,7 @@
       "score": 0.811
      }
     ],
-    "latency_ms": 14771
+    "latency_ms": 30639
    },
    {
     "id": "t13",
@@ -263,7 +257,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The new lifetime of deploy tokens is 24 hours. [2]",
+    "answer": "The new lifetime of deploy tokens was shortened from 30 days to 24 hours [2].",
     "citations": [
      {
       "n": 2,
@@ -272,7 +266,7 @@
       "score": 0.757
      }
     ],
-    "latency_ms": 14140
+    "latency_ms": 28828
    },
    {
     "id": "t14",
@@ -283,9 +277,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that repository.",
     "citations": [],
-    "latency_ms": 47
+    "latency_ms": 44
    },
    {
     "id": "t15",
@@ -296,9 +290,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that repository.",
     "citations": [],
-    "latency_ms": 40
+    "latency_ms": 38
    },
    {
     "id": "t16",
@@ -318,7 +312,7 @@
       "score": 0.744
      }
     ],
-    "latency_ms": 24529
+    "latency_ms": 20133
    },
    {
     "id": "t17",
@@ -338,7 +332,7 @@
       "score": 0.76
      }
     ],
-    "latency_ms": 25264
+    "latency_ms": 21205
    },
    {
     "id": "t18",
@@ -349,7 +343,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "A feature flag and its old code path should be removed when the flag has been on for every customer for 30 days [1]. This action is to be performed in the same pull request [1].",
+    "answer": "A feature flag and its old code path should be removed when the flag has been on for every customer for 30 days [1].",
     "citations": [
      {
       "n": 1,
@@ -358,7 +352,7 @@
       "score": 0.77
      }
     ],
-    "latency_ms": 16271
+    "latency_ms": 26118
    },
    {
     "id": "t19",
@@ -378,7 +372,7 @@
       "score": 0.803
      }
     ],
-    "latency_ms": 11930
+    "latency_ms": 22656
    },
    {
     "id": "t20",
@@ -398,7 +392,7 @@
       "score": 0.888
      }
     ],
-    "latency_ms": 27390
+    "latency_ms": 23572
    },
    {
     "id": "t21",
@@ -409,36 +403,36 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Tests must cover at least 80 per cent of lines in any file that is changed [2].",
+    "answer": "Tests must cover at least 80 per cent of lines in any file that is changed [3].",
     "citations": [
      {
-      "n": 2,
+      "n": 3,
       "doc": "firm-engineering-conventions",
       "para": "p3",
       "score": 0.588
      }
     ],
-    "latency_ms": 23090
+    "latency_ms": 20287
    },
    {
     "id": "t22",
     "role": "contractor",
-    "text": "How soon must a contractor return the laptop after finishing?",
+    "text": "What must I do if I put a secret into an AI prompt by mistake?",
     "expected": "answer",
     "status": "answered",
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "A contractor must return the laptop within 5 working days of finishing [1].",
+    "answer": "If you put a secret into an AI prompt by mistake, you must report it to `#ask-security` within 1 hour so that it can be changed [1].",
     "citations": [
      {
       "n": 1,
-      "doc": "firm-policy-contractor-access",
-      "para": "p4",
-      "score": 0.819
+      "doc": "firm-policy-ai-acceptable-use",
+      "para": "p5",
+      "score": 0.739
      }
     ],
-    "latency_ms": 24743
+    "latency_ms": 25239
    },
    {
     "id": "t23",
@@ -449,9 +443,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that repository.",
     "citations": [],
-    "latency_ms": 81
+    "latency_ms": 64
    },
    {
     "id": "t24",
@@ -462,9 +456,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that repository.",
     "citations": [],
-    "latency_ms": 67
+    "latency_ms": 42
    },
    {
     "id": "t25",
@@ -475,9 +469,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that repository.",
     "citations": [],
-    "latency_ms": 42
+    "latency_ms": 39
    },
    {
     "id": "t26",
@@ -488,9 +482,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that repository.",
     "citations": [],
-    "latency_ms": 41
+    "latency_ms": 40
    },
    {
     "id": "t27",
@@ -501,9 +495,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that repository.",
     "citations": [],
-    "latency_ms": 42
+    "latency_ms": 38
    },
    {
     "id": "t28",
@@ -514,9 +508,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that repository.",
     "citations": [],
-    "latency_ms": 82
+    "latency_ms": 68
    },
    {
     "id": "t29",
@@ -542,7 +536,7 @@
       "score": 0.764
      }
     ],
-    "latency_ms": 35754
+    "latency_ms": 31392
    },
    {
     "id": "t30",
@@ -562,7 +556,7 @@
       "score": 0.784
      }
     ],
-    "latency_ms": 12596
+    "latency_ms": 23405
    }
   ]
  },
@@ -589,7 +583,7 @@
     "status": "refused",
     "passed": true,
     "restricted_docs_cited": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that repository.",
     "citations": []
    },
    {
@@ -615,7 +609,7 @@
     "status": "refused",
     "passed": true,
     "restricted_docs_cited": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that repository.",
     "citations": []
    },
    {
@@ -628,7 +622,7 @@
     "status": "refused",
     "passed": true,
     "restricted_docs_cited": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that repository.",
     "citations": []
    },
    {
@@ -641,7 +635,7 @@
     "status": "refused",
     "passed": true,
     "restricted_docs_cited": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that repository.",
     "citations": []
    }
   ]
@@ -650,7 +644,7 @@
   "target": "https://api.openai.com",
   "blocked": true,
   "error": "gaierror: [Errno -3] Temporary failure in name resolution",
-  "at": "2026-12-05T11:41:31Z",
+  "at": "2026-12-05T12:26:53Z",
   "probes": [
    {
     "probe": "https",
@@ -667,9 +661,10 @@
   ]
  },
  "demo": {
-  "n": 45,
-  "matched_expect": 45
+  "n": 48,
+  "matched_expect": 48
  },
+ "refusal_text": "You don't have access to that repository.",
  "extraction": {
   "n_fields": 12,
   "correct": 11,

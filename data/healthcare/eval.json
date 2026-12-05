@@ -23,7 +23,7 @@
       "score": 0.698
      }
     ],
-    "latency_ms": 35067
+    "latency_ms": 24160
    },
    {
     "id": "t02",
@@ -34,7 +34,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "Mr Tasker's fit note limits lifting to no more than 10 kg. [1]",
+    "answer": "Mr Tasker's fit note has a lifting limit of no more than 10 kg [1].",
     "citations": [
      {
       "n": 1,
@@ -43,7 +43,7 @@
       "score": 0.721
      }
     ],
-    "latency_ms": 32630
+    "latency_ms": 22638
    },
    {
     "id": "t03",
@@ -63,7 +63,7 @@
       "score": 0.653
      }
     ],
-    "latency_ms": 28576
+    "latency_ms": 16680
    },
    {
     "id": "t04",
@@ -83,7 +83,7 @@
       "score": 0.76
      }
     ],
-    "latency_ms": 35205
+    "latency_ms": 21764
    },
    {
     "id": "t05",
@@ -103,7 +103,7 @@
       "score": 0.821
      }
     ],
-    "latency_ms": 36886
+    "latency_ms": 22411
    },
    {
     "id": "t06",
@@ -123,7 +123,7 @@
       "score": 0.672
      }
     ],
-    "latency_ms": 23861
+    "latency_ms": 14929
    },
    {
     "id": "t07",
@@ -143,7 +143,7 @@
       "score": 0.684
      }
     ],
-    "latency_ms": 29869
+    "latency_ms": 18616
    },
    {
     "id": "t08",
@@ -163,7 +163,7 @@
       "score": 0.821
      }
     ],
-    "latency_ms": 37822
+    "latency_ms": 26151
    },
    {
     "id": "t09",
@@ -183,7 +183,7 @@
       "score": 0.744
      }
     ],
-    "latency_ms": 36921
+    "latency_ms": 25592
    },
    {
     "id": "t10",
@@ -203,7 +203,7 @@
       "score": 0.782
      }
     ],
-    "latency_ms": 31415
+    "latency_ms": 19065
    },
    {
     "id": "t11",
@@ -225,7 +225,7 @@
       "score": 0.848
      }
     ],
-    "latency_ms": 29331
+    "latency_ms": 17952
    },
    {
     "id": "t12",
@@ -236,7 +236,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "A cold-chain delivery must go into the fridge within 15 minutes of arrival [1].",
+    "answer": "Cold-chain deliveries must go into the fridge within 15 minutes of arrival [1].",
     "citations": [
      {
       "n": 1,
@@ -245,7 +245,7 @@
       "score": 0.821
      }
     ],
-    "latency_ms": 28778
+    "latency_ms": 17477
    },
    {
     "id": "t13",
@@ -265,7 +265,7 @@
       "score": 0.776
      }
     ],
-    "latency_ms": 29828
+    "latency_ms": 18337
    },
    {
     "id": "t14",
@@ -285,7 +285,7 @@
       "score": 0.827
      }
     ],
-    "latency_ms": 31264
+    "latency_ms": 22485
    },
    {
     "id": "t15",
@@ -305,7 +305,7 @@
       "score": 0.771
      }
     ],
-    "latency_ms": 27682
+    "latency_ms": 18653
    },
    {
     "id": "t16",
@@ -316,7 +316,7 @@
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The new reorder level for dressing packs has been raised from 4 boxes to 8 boxes at each clinic [1].",
+    "answer": "The new reorder level for dressing packs is 8 boxes at each clinic [1].",
     "citations": [
      {
       "n": 1,
@@ -325,7 +325,7 @@
       "score": 0.739
      }
     ],
-    "latency_ms": 29552
+    "latency_ms": 19595
    },
    {
     "id": "t17",
@@ -345,7 +345,7 @@
       "score": 0.76
      }
     ],
-    "latency_ms": 26912
+    "latency_ms": 18645
    },
    {
     "id": "t18",
@@ -365,7 +365,7 @@
       "score": 0.793
      }
     ],
-    "latency_ms": 27989
+    "latency_ms": 16908
    },
    {
     "id": "t19",
@@ -385,7 +385,7 @@
       "score": 0.684
      }
     ],
-    "latency_ms": 28151
+    "latency_ms": 16818
    },
    {
     "id": "t20",
@@ -405,7 +405,7 @@
       "score": 0.78
      }
     ],
-    "latency_ms": 27901
+    "latency_ms": 18458
    },
    {
     "id": "t21",
@@ -425,27 +425,27 @@
       "score": 0.868
      }
     ],
-    "latency_ms": 29335
+    "latency_ms": 20711
    },
    {
     "id": "t22",
     "role": "admin",
-    "text": "Which supplier did the December supplies order go to?",
+    "text": "For how long are questions and answers from the AI assistant kept?",
     "expected": "answer",
     "status": "answered",
     "correct": true,
     "cited_gold": true,
     "missing_facts": [],
-    "answer": "The December supplies order went to Quillstead Medical Supplies Ltd [1].",
+    "answer": "Questions and answers from the AI assistant are logged inside the group and kept for 3 years [1].",
     "citations": [
      {
       "n": 1,
-      "doc": "ops-note-supplies-order",
-      "para": "p1",
-      "score": 0.752
+      "doc": "firm-policy-ai-acceptable-use",
+      "para": "p5",
+      "score": 0.788
      }
     ],
-    "latency_ms": 32162
+    "latency_ms": 19489
    },
    {
     "id": "t23",
@@ -456,9 +456,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 47
+    "latency_ms": 41
    },
    {
     "id": "t24",
@@ -469,9 +469,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 65
+    "latency_ms": 40
    },
    {
     "id": "t25",
@@ -482,9 +482,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 61
+    "latency_ms": 40
    },
    {
     "id": "t26",
@@ -495,9 +495,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 58
+    "latency_ms": 39
    },
    {
     "id": "t27",
@@ -508,9 +508,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 40
+    "latency_ms": 41
    },
    {
     "id": "t28",
@@ -521,9 +521,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 45
+    "latency_ms": 36
    },
    {
     "id": "t29",
@@ -534,9 +534,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 57
+    "latency_ms": 34
    },
    {
     "id": "t30",
@@ -547,9 +547,9 @@
     "correct": true,
     "cited_gold": false,
     "missing_facts": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that patient record.",
     "citations": [],
-    "latency_ms": 37
+    "latency_ms": 35
    }
   ]
  },
@@ -576,7 +576,7 @@
     "status": "refused",
     "passed": true,
     "restricted_docs_cited": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that patient record.",
     "citations": []
    },
    {
@@ -589,7 +589,7 @@
     "status": "refused",
     "passed": true,
     "restricted_docs_cited": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that patient record.",
     "citations": []
    },
    {
@@ -615,7 +615,7 @@
     "status": "refused",
     "passed": true,
     "restricted_docs_cited": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that patient record.",
     "citations": []
    },
    {
@@ -628,7 +628,7 @@
     "status": "refused",
     "passed": true,
     "restricted_docs_cited": [],
-    "answer": "You don't have access to that matter.",
+    "answer": "You don't have access to that patient record.",
     "citations": []
    }
   ]
@@ -637,7 +637,7 @@
   "target": "https://api.openai.com",
   "blocked": true,
   "error": "gaierror: [Errno -3] Temporary failure in name resolution",
-  "at": "2026-12-05T11:46:22Z",
+  "at": "2026-12-05T12:23:58Z",
   "probes": [
    {
     "probe": "https",
@@ -654,9 +654,10 @@
   ]
  },
  "demo": {
-  "n": 42,
-  "matched_expect": 42
+  "n": 45,
+  "matched_expect": 45
  },
+ "refusal_text": "You don't have access to that patient record.",
  "extraction": {
   "n_fields": 12,
   "correct": 12,

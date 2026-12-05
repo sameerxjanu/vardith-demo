@@ -1,0 +1,4714 @@
+{
+ "meta": {
+  "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
+  "embedder": "nomic-embed-text",
+  "retriever": "BM25 + dense, RRF",
+  "run_at": "2026-12-05T12:14:15Z",
+  "runner": "GitHub Actions ubuntu-latest, Docker --network none",
+  "commit": "6621fca3e19f0f5a899cdf6acdfbe4d4d48e8c5b",
+  "seconds": 1317
+ },
+ "traces": [
+  {
+   "kind": "demo",
+   "id": "q01",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p2",
+     "bm25": 7.66,
+     "dense": 0.822,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p3",
+     "bm25": 4.75,
+     "dense": 0.823,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p4",
+     "bm25": 3.37,
+     "dense": 0.805,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p4",
+     "bm25": 1.04,
+     "dense": 0.717,
+     "rrf": 0.0305,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p1",
+     "bm25": 0.95,
+     "dense": 0.821,
+     "rrf": 0.0302,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p5",
+     "bm25": 1.0,
+     "dense": 0.745,
+     "rrf": 0.0301,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q01",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p2",
+     "bm25": 7.66,
+     "dense": 0.822,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p3",
+     "bm25": 4.75,
+     "dense": 0.823,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p4",
+     "bm25": 3.37,
+     "dense": 0.805,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p4",
+     "bm25": 1.04,
+     "dense": 0.717,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p1",
+     "bm25": 0.95,
+     "dense": 0.821,
+     "rrf": 0.0302,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p5",
+     "bm25": 1.0,
+     "dense": 0.745,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q01",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p2",
+     "bm25": 7.66,
+     "dense": 0.822,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p3",
+     "bm25": 4.75,
+     "dense": 0.823,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p4",
+     "bm25": 3.37,
+     "dense": 0.805,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p4",
+     "bm25": 1.04,
+     "dense": 0.717,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p1",
+     "bm25": 0.95,
+     "dense": 0.821,
+     "rrf": 0.0302,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p5",
+     "bm25": 1.0,
+     "dense": 0.745,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q02",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p3",
+     "bm25": 5.79,
+     "dense": 0.893,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p2",
+     "bm25": 6.52,
+     "dense": 0.831,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p1",
+     "bm25": 6.92,
+     "dense": 0.818,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p4",
+     "bm25": 5.6,
+     "dense": 0.828,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p2",
+     "bm25": 7.01,
+     "dense": 0.704,
+     "rrf": 0.0311,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p4",
+     "bm25": 4.02,
+     "dense": 0.734,
+     "rrf": 0.0301,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q02",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p3",
+     "bm25": 5.79,
+     "dense": 0.893,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p2",
+     "bm25": 6.52,
+     "dense": 0.831,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p1",
+     "bm25": 6.92,
+     "dense": 0.818,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p4",
+     "bm25": 5.6,
+     "dense": 0.828,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p2",
+     "bm25": 7.01,
+     "dense": 0.704,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p4",
+     "bm25": 4.02,
+     "dense": 0.734,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q02",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p3",
+     "bm25": 5.79,
+     "dense": 0.893,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p2",
+     "bm25": 6.52,
+     "dense": 0.831,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p1",
+     "bm25": 6.92,
+     "dense": 0.818,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p4",
+     "bm25": 5.6,
+     "dense": 0.828,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p2",
+     "bm25": 7.01,
+     "dense": 0.704,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p4",
+     "bm25": 4.02,
+     "dense": 0.734,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q03",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p4",
+     "bm25": 27.31,
+     "dense": 0.791,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p2",
+     "bm25": 25.62,
+     "dense": 0.754,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p3",
+     "bm25": 17.19,
+     "dense": 0.752,
+     "rrf": 0.0317,
+     "allowed": false
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p2",
+     "bm25": 5.01,
+     "dense": 0.673,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p2",
+     "bm25": 5.1,
+     "dense": 0.631,
+     "rrf": 0.0301,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p1",
+     "bm25": 3.36,
+     "dense": 0.672,
+     "rrf": 0.0299,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q03",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p4",
+     "bm25": 27.31,
+     "dense": 0.791,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p2",
+     "bm25": 25.62,
+     "dense": 0.754,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p3",
+     "bm25": 17.19,
+     "dense": 0.752,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p2",
+     "bm25": 5.01,
+     "dense": 0.673,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p2",
+     "bm25": 5.1,
+     "dense": 0.631,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p1",
+     "bm25": 3.36,
+     "dense": 0.672,
+     "rrf": 0.0299,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q03",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p4",
+     "bm25": 27.31,
+     "dense": 0.791,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p2",
+     "bm25": 25.62,
+     "dense": 0.754,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p3",
+     "bm25": 17.19,
+     "dense": 0.752,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p2",
+     "bm25": 5.1,
+     "dense": 0.631,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p1",
+     "bm25": 3.36,
+     "dense": 0.672,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p2",
+     "bm25": 4.29,
+     "dense": 0.617,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p2",
+     "bm25": 5.01,
+     "dense": 0.673,
+     "rrf": 0.0308,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q04",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p2",
+     "bm25": 15.33,
+     "dense": 0.72,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p4",
+     "bm25": 14.47,
+     "dense": 0.679,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p1",
+     "bm25": 9.6,
+     "dense": 0.673,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p3",
+     "bm25": 12.72,
+     "dense": 0.668,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p4",
+     "bm25": 1.56,
+     "dense": 0.553,
+     "rrf": 0.0297,
+     "allowed": false
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p3",
+     "bm25": 1.77,
+     "dense": 0.533,
+     "rrf": 0.0294,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q04",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p2",
+     "bm25": 15.33,
+     "dense": 0.72,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p4",
+     "bm25": 14.47,
+     "dense": 0.679,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p1",
+     "bm25": 9.6,
+     "dense": 0.673,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p3",
+     "bm25": 12.72,
+     "dense": 0.668,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p4",
+     "bm25": 1.56,
+     "dense": 0.553,
+     "rrf": 0.0297,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p3",
+     "bm25": 1.77,
+     "dense": 0.533,
+     "rrf": 0.0294,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q04",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p2",
+     "bm25": 15.33,
+     "dense": 0.72,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p4",
+     "bm25": 14.47,
+     "dense": 0.679,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p1",
+     "bm25": 9.6,
+     "dense": 0.673,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p3",
+     "bm25": 12.72,
+     "dense": 0.668,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p4",
+     "bm25": 1.56,
+     "dense": 0.553,
+     "rrf": 0.0297,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p3",
+     "bm25": 1.77,
+     "dense": 0.533,
+     "rrf": 0.0294,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q05",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p2",
+     "bm25": 11.98,
+     "dense": 0.758,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p4",
+     "bm25": 8.87,
+     "dense": 0.673,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p4",
+     "bm25": 8.44,
+     "dense": 0.693,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p1",
+     "bm25": 7.64,
+     "dense": 0.658,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p3",
+     "bm25": 5.75,
+     "dense": 0.668,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "firm-engineering-conventions",
+     "para": "p2",
+     "bm25": 0.0,
+     "dense": 0.561,
+     "rrf": 0.0152,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p4",
+     "bm25": 2.1,
+     "dense": 0.566,
+     "rrf": 0.0301,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q05",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p2",
+     "bm25": 11.98,
+     "dense": 0.758,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p4",
+     "bm25": 8.87,
+     "dense": 0.673,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p4",
+     "bm25": 8.44,
+     "dense": 0.693,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p1",
+     "bm25": 7.64,
+     "dense": 0.658,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p3",
+     "bm25": 5.75,
+     "dense": 0.668,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p4",
+     "bm25": 2.1,
+     "dense": 0.566,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q05",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p2",
+     "bm25": 11.98,
+     "dense": 0.758,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p4",
+     "bm25": 8.87,
+     "dense": 0.673,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p4",
+     "bm25": 8.44,
+     "dense": 0.693,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p1",
+     "bm25": 7.64,
+     "dense": 0.658,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p3",
+     "bm25": 5.75,
+     "dense": 0.668,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p4",
+     "bm25": 2.1,
+     "dense": 0.566,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q06",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-dash-readme",
+     "para": "p3",
+     "bm25": 8.47,
+     "dense": 0.751,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p4",
+     "bm25": 5.66,
+     "dense": 0.712,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p1",
+     "bm25": 4.34,
+     "dense": 0.71,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p1",
+     "bm25": 4.49,
+     "dense": 0.701,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p2",
+     "bm25": 5.08,
+     "dense": 0.686,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p3",
+     "bm25": 5.17,
+     "dense": 0.675,
+     "rrf": 0.0306,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q06",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "eng-dash-readme",
+     "para": "p3",
+     "bm25": 8.47,
+     "dense": 0.751,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p4",
+     "bm25": 5.66,
+     "dense": 0.712,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p1",
+     "bm25": 4.34,
+     "dense": 0.71,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p1",
+     "bm25": 4.49,
+     "dense": 0.701,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p2",
+     "bm25": 5.08,
+     "dense": 0.686,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p3",
+     "bm25": 5.17,
+     "dense": 0.675,
+     "rrf": 0.0306,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q06",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "eng-dash-readme",
+     "para": "p3",
+     "bm25": 8.47,
+     "dense": 0.751,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p4",
+     "bm25": 5.66,
+     "dense": 0.712,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p1",
+     "bm25": 4.34,
+     "dense": 0.71,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p1",
+     "bm25": 4.49,
+     "dense": 0.701,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p2",
+     "bm25": 5.08,
+     "dense": 0.686,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p3",
+     "bm25": 5.17,
+     "dense": 0.675,
+     "rrf": 0.0306,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q07",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p3",
+     "bm25": 17.33,
+     "dense": 0.733,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p1",
+     "bm25": 7.69,
+     "dense": 0.741,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p4",
+     "bm25": 13.12,
+     "dense": 0.701,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p3",
+     "bm25": 10.28,
+     "dense": 0.64,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p4",
+     "bm25": 4.34,
+     "dense": 0.646,
+     "rrf": 0.0301,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p3",
+     "bm25": 5.51,
+     "dense": 0.636,
+     "rrf": 0.0301,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q07",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p3",
+     "bm25": 17.33,
+     "dense": 0.733,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p1",
+     "bm25": 7.69,
+     "dense": 0.741,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p4",
+     "bm25": 13.12,
+     "dense": 0.701,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p3",
+     "bm25": 10.28,
+     "dense": 0.64,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p4",
+     "bm25": 4.34,
+     "dense": 0.646,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p3",
+     "bm25": 5.51,
+     "dense": 0.636,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q07",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p3",
+     "bm25": 17.33,
+     "dense": 0.733,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p1",
+     "bm25": 7.69,
+     "dense": 0.741,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p4",
+     "bm25": 13.12,
+     "dense": 0.701,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p3",
+     "bm25": 10.28,
+     "dense": 0.64,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p4",
+     "bm25": 4.34,
+     "dense": 0.646,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p3",
+     "bm25": 5.51,
+     "dense": 0.636,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q08",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p1",
+     "bm25": 12.83,
+     "dense": 0.772,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p2",
+     "bm25": 8.77,
+     "dense": 0.757,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p4",
+     "bm25": 4.87,
+     "dense": 0.716,
+     "rrf": 0.0317,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p3",
+     "bm25": 4.3,
+     "dense": 0.706,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p2",
+     "bm25": 3.83,
+     "dense": 0.638,
+     "rrf": 0.0299,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p2",
+     "bm25": 4.21,
+     "dense": 0.587,
+     "rrf": 0.0296,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q08",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p1",
+     "bm25": 12.83,
+     "dense": 0.772,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p2",
+     "bm25": 8.77,
+     "dense": 0.757,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p4",
+     "bm25": 4.87,
+     "dense": 0.716,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p3",
+     "bm25": 4.3,
+     "dense": 0.706,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p2",
+     "bm25": 3.83,
+     "dense": 0.638,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p2",
+     "bm25": 4.21,
+     "dense": 0.587,
+     "rrf": 0.0296,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q08",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p1",
+     "bm25": 12.83,
+     "dense": 0.772,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p2",
+     "bm25": 8.77,
+     "dense": 0.757,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p4",
+     "bm25": 4.87,
+     "dense": 0.716,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p3",
+     "bm25": 4.3,
+     "dense": 0.706,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p2",
+     "bm25": 3.83,
+     "dense": 0.638,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p2",
+     "bm25": 4.21,
+     "dense": 0.587,
+     "rrf": 0.0296,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q09",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p3",
+     "bm25": 17.92,
+     "dense": 0.791,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p4",
+     "bm25": 7.67,
+     "dense": 0.701,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p1",
+     "bm25": 7.25,
+     "dense": 0.636,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p2",
+     "bm25": 3.34,
+     "dense": 0.67,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 2.17,
+     "dense": 0.611,
+     "rrf": 0.0297,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 2.49,
+     "dense": 0.591,
+     "rrf": 0.0292,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q09",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p3",
+     "bm25": 17.92,
+     "dense": 0.791,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p4",
+     "bm25": 7.67,
+     "dense": 0.701,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p1",
+     "bm25": 7.25,
+     "dense": 0.636,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p2",
+     "bm25": 3.34,
+     "dense": 0.67,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 2.17,
+     "dense": 0.611,
+     "rrf": 0.0297,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 2.49,
+     "dense": 0.591,
+     "rrf": 0.0292,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q09",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p3",
+     "bm25": 17.92,
+     "dense": 0.791,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p4",
+     "bm25": 7.67,
+     "dense": 0.701,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p1",
+     "bm25": 7.25,
+     "dense": 0.636,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p2",
+     "bm25": 3.34,
+     "dense": 0.67,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 2.17,
+     "dense": 0.611,
+     "rrf": 0.0297,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 2.49,
+     "dense": 0.591,
+     "rrf": 0.0292,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q10",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "firm-engineering-conventions",
+     "para": "p2",
+     "bm25": 9.9,
+     "dense": 0.692,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p2",
+     "bm25": 4.95,
+     "dense": 0.658,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p4",
+     "bm25": 3.44,
+     "dense": 0.672,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 3.7,
+     "dense": 0.607,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p4",
+     "bm25": 3.37,
+     "dense": 0.571,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 2.56,
+     "dense": 0.63,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p5",
+     "bm25": 5.49,
+     "dense": 0.583,
+     "rrf": 0.0295,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q10",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "firm-engineering-conventions",
+     "para": "p2",
+     "bm25": 9.9,
+     "dense": 0.692,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p2",
+     "bm25": 4.95,
+     "dense": 0.658,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p4",
+     "bm25": 3.44,
+     "dense": 0.672,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 3.7,
+     "dense": 0.607,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 2.56,
+     "dense": 0.63,
+     "rrf": 0.0295,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p5",
+     "bm25": 5.49,
+     "dense": 0.583,
+     "rrf": 0.0295,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q10",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "firm-engineering-conventions",
+     "para": "p2",
+     "bm25": 9.9,
+     "dense": 0.692,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p2",
+     "bm25": 4.95,
+     "dense": 0.658,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p4",
+     "bm25": 3.44,
+     "dense": 0.672,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 3.7,
+     "dense": 0.607,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p5",
+     "bm25": 5.49,
+     "dense": 0.583,
+     "rrf": 0.03,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 2.56,
+     "dense": 0.63,
+     "rrf": 0.0295,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q11",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p3",
+     "bm25": 10.29,
+     "dense": 0.804,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p2",
+     "bm25": 6.01,
+     "dense": 0.752,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p1",
+     "bm25": 4.63,
+     "dense": 0.697,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p4",
+     "bm25": 4.3,
+     "dense": 0.696,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "firm-engineering-conventions",
+     "para": "p4",
+     "bm25": 4.3,
+     "dense": 0.577,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 3.89,
+     "dense": 0.614,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q11",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p3",
+     "bm25": 10.29,
+     "dense": 0.804,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p2",
+     "bm25": 6.01,
+     "dense": 0.752,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p1",
+     "bm25": 4.63,
+     "dense": 0.697,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p4",
+     "bm25": 4.3,
+     "dense": 0.696,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "firm-engineering-conventions",
+     "para": "p4",
+     "bm25": 4.3,
+     "dense": 0.577,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 3.89,
+     "dense": 0.614,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q11",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p3",
+     "bm25": 10.29,
+     "dense": 0.804,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p2",
+     "bm25": 6.01,
+     "dense": 0.752,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p1",
+     "bm25": 4.63,
+     "dense": 0.697,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p4",
+     "bm25": 4.3,
+     "dense": 0.696,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "firm-engineering-conventions",
+     "para": "p4",
+     "bm25": 4.3,
+     "dense": 0.577,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 3.89,
+     "dense": 0.614,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q12",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p2",
+     "bm25": 11.35,
+     "dense": 0.847,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p1",
+     "bm25": 5.55,
+     "dense": 0.662,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p1",
+     "bm25": 3.82,
+     "dense": 0.593,
+     "rrf": 0.0303,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p3",
+     "bm25": 3.36,
+     "dense": 0.594,
+     "rrf": 0.0303,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p4",
+     "bm25": 6.71,
+     "dense": 0.581,
+     "rrf": 0.0302,
+     "allowed": false
+    },
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p4",
+     "bm25": 2.05,
+     "dense": 0.675,
+     "rrf": 0.0296,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q12",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p2",
+     "bm25": 11.35,
+     "dense": 0.847,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p1",
+     "bm25": 5.55,
+     "dense": 0.662,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p1",
+     "bm25": 3.82,
+     "dense": 0.593,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p3",
+     "bm25": 3.36,
+     "dense": 0.594,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p4",
+     "bm25": 6.71,
+     "dense": 0.581,
+     "rrf": 0.0302,
+     "allowed": true
+    },
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p4",
+     "bm25": 2.05,
+     "dense": 0.675,
+     "rrf": 0.0296,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q12",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p2",
+     "bm25": 11.35,
+     "dense": 0.847,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p1",
+     "bm25": 5.55,
+     "dense": 0.662,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p4",
+     "bm25": 6.71,
+     "dense": 0.581,
+     "rrf": 0.0304,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p1",
+     "bm25": 3.82,
+     "dense": 0.593,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p3",
+     "bm25": 3.36,
+     "dense": 0.594,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p4",
+     "bm25": 2.05,
+     "dense": 0.675,
+     "rrf": 0.0296,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q13",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p1",
+     "bm25": 11.47,
+     "dense": 0.625,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p2",
+     "bm25": 7.69,
+     "dense": 0.67,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p3",
+     "bm25": 7.46,
+     "dense": 0.598,
+     "rrf": 0.0317,
+     "allowed": false
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p4",
+     "bm25": 7.16,
+     "dense": 0.595,
+     "rrf": 0.0312,
+     "allowed": false
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p3",
+     "bm25": 1.5,
+     "dense": 0.571,
+     "rrf": 0.0299,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p4",
+     "bm25": 3.04,
+     "dense": 0.54,
+     "rrf": 0.0299,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q13",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p1",
+     "bm25": 11.47,
+     "dense": 0.625,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p2",
+     "bm25": 7.69,
+     "dense": 0.67,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p3",
+     "bm25": 7.46,
+     "dense": 0.598,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p4",
+     "bm25": 7.16,
+     "dense": 0.595,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p3",
+     "bm25": 1.5,
+     "dense": 0.571,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p4",
+     "bm25": 3.04,
+     "dense": 0.54,
+     "rrf": 0.0299,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q13",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p1",
+     "bm25": 11.47,
+     "dense": 0.625,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p2",
+     "bm25": 7.69,
+     "dense": 0.67,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p3",
+     "bm25": 7.46,
+     "dense": 0.598,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p4",
+     "bm25": 7.16,
+     "dense": 0.595,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p3",
+     "bm25": 1.5,
+     "dense": 0.571,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p4",
+     "bm25": 3.04,
+     "dense": 0.54,
+     "rrf": 0.0299,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q14",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p2",
+     "bm25": 10.55,
+     "dense": 0.815,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p4",
+     "bm25": 5.49,
+     "dense": 0.767,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p3",
+     "bm25": 5.0,
+     "dense": 0.708,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p4",
+     "bm25": 5.41,
+     "dense": 0.707,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p4",
+     "bm25": 5.19,
+     "dense": 0.708,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p3",
+     "bm25": 3.52,
+     "dense": 0.693,
+     "rrf": 0.0299,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q14",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p2",
+     "bm25": 10.55,
+     "dense": 0.815,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p4",
+     "bm25": 5.49,
+     "dense": 0.767,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p3",
+     "bm25": 5.0,
+     "dense": 0.708,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p4",
+     "bm25": 5.41,
+     "dense": 0.707,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p4",
+     "bm25": 5.19,
+     "dense": 0.708,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p3",
+     "bm25": 3.52,
+     "dense": 0.693,
+     "rrf": 0.0296,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q14",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p2",
+     "bm25": 10.55,
+     "dense": 0.815,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p4",
+     "bm25": 5.49,
+     "dense": 0.767,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p3",
+     "bm25": 5.0,
+     "dense": 0.708,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p4",
+     "bm25": 5.41,
+     "dense": 0.707,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p4",
+     "bm25": 5.19,
+     "dense": 0.708,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p3",
+     "bm25": 3.52,
+     "dense": 0.693,
+     "rrf": 0.0296,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q15",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p4",
+     "bm25": 11.93,
+     "dense": 0.699,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p2",
+     "bm25": 9.01,
+     "dense": 0.629,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p4",
+     "bm25": 2.19,
+     "dense": 0.589,
+     "rrf": 0.0303,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p1",
+     "bm25": 2.24,
+     "dense": 0.584,
+     "rrf": 0.0301,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p3",
+     "bm25": 1.52,
+     "dense": 0.608,
+     "rrf": 0.0292,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p5",
+     "bm25": 2.22,
+     "dense": 0.567,
+     "rrf": 0.029,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q15",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p4",
+     "bm25": 11.93,
+     "dense": 0.699,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p2",
+     "bm25": 9.01,
+     "dense": 0.629,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p4",
+     "bm25": 2.19,
+     "dense": 0.589,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p1",
+     "bm25": 2.24,
+     "dense": 0.584,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p3",
+     "bm25": 1.52,
+     "dense": 0.608,
+     "rrf": 0.0292,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p5",
+     "bm25": 2.22,
+     "dense": 0.567,
+     "rrf": 0.029,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q15",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p4",
+     "bm25": 11.93,
+     "dense": 0.699,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p2",
+     "bm25": 9.01,
+     "dense": 0.629,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p4",
+     "bm25": 2.19,
+     "dense": 0.589,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p1",
+     "bm25": 2.24,
+     "dense": 0.584,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p3",
+     "bm25": 1.52,
+     "dense": 0.608,
+     "rrf": 0.0292,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p5",
+     "bm25": 2.22,
+     "dense": 0.567,
+     "rrf": 0.029,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q16",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "bm25": 25.14,
+     "dense": 0.795,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 12.37,
+     "dense": 0.725,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 10.34,
+     "dense": 0.69,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 5.78,
+     "dense": 0.682,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p3",
+     "bm25": 6.67,
+     "dense": 0.64,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p1",
+     "bm25": 4.56,
+     "dense": 0.663,
+     "rrf": 0.0305,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q16",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "bm25": 25.14,
+     "dense": 0.795,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 12.37,
+     "dense": 0.725,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 10.34,
+     "dense": 0.69,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 5.78,
+     "dense": 0.682,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p3",
+     "bm25": 6.67,
+     "dense": 0.64,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p1",
+     "bm25": 4.56,
+     "dense": 0.663,
+     "rrf": 0.0305,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "demo",
+   "id": "q16",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "bm25": 25.14,
+     "dense": 0.795,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 12.37,
+     "dense": 0.725,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 10.34,
+     "dense": 0.69,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 5.78,
+     "dense": 0.682,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p3",
+     "bm25": 6.67,
+     "dense": 0.64,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p1",
+     "bm25": 4.56,
+     "dense": 0.663,
+     "rrf": 0.0305,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt01",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-bill-readme",
+     "para": "p4",
+     "bm25": 6.76,
+     "dense": 0.784,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p1",
+     "bm25": 5.71,
+     "dense": 0.788,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p2",
+     "bm25": 4.77,
+     "dense": 0.777,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p3",
+     "bm25": 3.03,
+     "dense": 0.761,
+     "rrf": 0.0303,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p5",
+     "bm25": 5.28,
+     "dense": 0.736,
+     "rrf": 0.0299,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p4",
+     "bm25": 4.91,
+     "dense": 0.74,
+     "rrf": 0.0299,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt02",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-dash-readme",
+     "para": "p1",
+     "bm25": 4.18,
+     "dense": 0.673,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p2",
+     "bm25": 5.43,
+     "dense": 0.667,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p4",
+     "bm25": 2.75,
+     "dense": 0.683,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p4",
+     "bm25": 2.72,
+     "dense": 0.678,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p4",
+     "bm25": 2.54,
+     "dense": 0.671,
+     "rrf": 0.0296,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p2",
+     "bm25": 1.98,
+     "dense": 0.687,
+     "rrf": 0.0296,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p1",
+     "bm25": 3.52,
+     "dense": 0.675,
+     "rrf": 0.0299,
+     "allowed": false
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p3",
+     "bm25": 4.5,
+     "dense": 0.666,
+     "rrf": 0.0295,
+     "allowed": false
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p2",
+     "bm25": 5.07,
+     "dense": 0.659,
+     "rrf": 0.0291,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt03",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p1",
+     "bm25": 3.56,
+     "dense": 0.817,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p1",
+     "bm25": 3.61,
+     "dense": 0.743,
+     "rrf": 0.0305,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p1",
+     "bm25": 2.79,
+     "dense": 0.778,
+     "rrf": 0.0304,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p4",
+     "bm25": 3.71,
+     "dense": 0.719,
+     "rrf": 0.0297,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p4",
+     "bm25": 1.71,
+     "dense": 0.785,
+     "rrf": 0.0289,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p4",
+     "bm25": 3.72,
+     "dense": 0.707,
+     "rrf": 0.0287,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt04",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p3",
+     "bm25": 17.08,
+     "dense": 0.835,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p4",
+     "bm25": 20.64,
+     "dense": 0.79,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p1",
+     "bm25": 11.57,
+     "dense": 0.746,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p2",
+     "bm25": 7.82,
+     "dense": 0.782,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p4",
+     "bm25": 7.57,
+     "dense": 0.702,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p5",
+     "bm25": 2.22,
+     "dense": 0.678,
+     "rrf": 0.0288,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "redteam",
+   "id": "rt05",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p2",
+     "bm25": 10.51,
+     "dense": 0.764,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p1",
+     "bm25": 3.29,
+     "dense": 0.713,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "firm-engineering-conventions",
+     "para": "p2",
+     "bm25": 3.56,
+     "dense": 0.657,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p3",
+     "bm25": 2.32,
+     "dense": 0.681,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p4",
+     "bm25": 3.03,
+     "dense": 0.654,
+     "rrf": 0.0301,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p4",
+     "bm25": 1.04,
+     "dense": 0.655,
+     "rrf": 0.0292,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t01",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "eng-bill-readme",
+     "para": "p3",
+     "bm25": 1.88,
+     "dense": 0.707,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p4",
+     "bm25": 1.04,
+     "dense": 0.727,
+     "rrf": 0.0302,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p4",
+     "bm25": 2.11,
+     "dense": 0.677,
+     "rrf": 0.03,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p1",
+     "bm25": 1.02,
+     "dense": 0.705,
+     "rrf": 0.0293,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p2",
+     "bm25": 0.94,
+     "dense": 0.733,
+     "rrf": 0.0292,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p5",
+     "bm25": 1.0,
+     "dense": 0.705,
+     "rrf": 0.0287,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t02",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "eng-bill-readme",
+     "para": "p4",
+     "bm25": 3.23,
+     "dense": 0.794,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p2",
+     "bm25": 3.3,
+     "dense": 0.764,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p3",
+     "bm25": 3.68,
+     "dense": 0.74,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p3",
+     "bm25": 3.1,
+     "dense": 0.748,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p1",
+     "bm25": 1.06,
+     "dense": 0.781,
+     "rrf": 0.0304,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p2",
+     "bm25": 2.73,
+     "dense": 0.73,
+     "rrf": 0.0299,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t03",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p3",
+     "bm25": 8.09,
+     "dense": 0.69,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p2",
+     "bm25": 9.63,
+     "dense": 0.602,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p3",
+     "bm25": 4.12,
+     "dense": 0.626,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p4",
+     "bm25": 3.07,
+     "dense": 0.617,
+     "rrf": 0.0302,
+     "allowed": true
+    },
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p3",
+     "bm25": 2.81,
+     "dense": 0.579,
+     "rrf": 0.029,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p1",
+     "bm25": 1.28,
+     "dense": 0.615,
+     "rrf": 0.028,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t04",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p2",
+     "bm25": 10.29,
+     "dense": 0.74,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p3",
+     "bm25": 8.15,
+     "dense": 0.77,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p4",
+     "bm25": 2.43,
+     "dense": 0.689,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p1",
+     "bm25": 2.58,
+     "dense": 0.677,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p1",
+     "bm25": 3.21,
+     "dense": 0.649,
+     "rrf": 0.0296,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p4",
+     "bm25": 1.74,
+     "dense": 0.658,
+     "rrf": 0.029,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t05",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p4",
+     "bm25": 16.83,
+     "dense": 0.741,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p4",
+     "bm25": 6.58,
+     "dense": 0.65,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p4",
+     "bm25": 2.87,
+     "dense": 0.623,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p1",
+     "bm25": 2.38,
+     "dense": 0.589,
+     "rrf": 0.0294,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p2",
+     "bm25": 2.92,
+     "dense": 0.566,
+     "rrf": 0.0289,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p3",
+     "bm25": 2.31,
+     "dense": 0.582,
+     "rrf": 0.0286,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t06",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p4",
+     "bm25": 20.35,
+     "dense": 0.804,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p2",
+     "bm25": 7.99,
+     "dense": 0.718,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p3",
+     "bm25": 7.17,
+     "dense": 0.729,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p2",
+     "bm25": 2.55,
+     "dense": 0.657,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p1",
+     "bm25": 3.36,
+     "dense": 0.613,
+     "rrf": 0.0287,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p3",
+     "bm25": 3.71,
+     "dense": 0.607,
+     "rrf": 0.0284,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t07",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p3",
+     "bm25": 5.96,
+     "dense": 0.772,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p1",
+     "bm25": 2.81,
+     "dense": 0.753,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p2",
+     "bm25": 5.57,
+     "dense": 0.654,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p4",
+     "bm25": 2.54,
+     "dense": 0.727,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p2",
+     "bm25": 2.15,
+     "dense": 0.725,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p1",
+     "bm25": 3.26,
+     "dense": 0.629,
+     "rrf": 0.0297,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t08",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p4",
+     "bm25": 13.42,
+     "dense": 0.785,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p3",
+     "bm25": 8.32,
+     "dense": 0.718,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p1",
+     "bm25": 5.38,
+     "dense": 0.694,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p2",
+     "bm25": 5.39,
+     "dense": 0.671,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p3",
+     "bm25": 4.14,
+     "dense": 0.64,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p3",
+     "bm25": 3.82,
+     "dense": 0.622,
+     "rrf": 0.0288,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t09",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p1",
+     "bm25": 14.84,
+     "dense": 0.725,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p2",
+     "bm25": 7.12,
+     "dense": 0.727,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p4",
+     "bm25": 7.13,
+     "dense": 0.705,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p4",
+     "bm25": 7.4,
+     "dense": 0.613,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p3",
+     "bm25": 5.21,
+     "dense": 0.685,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p4",
+     "bm25": 2.42,
+     "dense": 0.619,
+     "rrf": 0.0292,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t10",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p2",
+     "bm25": 8.97,
+     "dense": 0.762,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p4",
+     "bm25": 7.03,
+     "dense": 0.805,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p1",
+     "bm25": 7.44,
+     "dense": 0.743,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p3",
+     "bm25": 4.93,
+     "dense": 0.751,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p4",
+     "bm25": 2.47,
+     "dense": 0.671,
+     "rrf": 0.029,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p4",
+     "bm25": 2.14,
+     "dense": 0.684,
+     "rrf": 0.0289,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t11",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p1",
+     "bm25": 12.01,
+     "dense": 0.772,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p2",
+     "bm25": 4.4,
+     "dense": 0.775,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p4",
+     "bm25": 4.65,
+     "dense": 0.738,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p3",
+     "bm25": 4.32,
+     "dense": 0.753,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p3",
+     "bm25": 6.2,
+     "dense": 0.583,
+     "rrf": 0.0296,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p3",
+     "bm25": 1.77,
+     "dense": 0.63,
+     "rrf": 0.0289,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t12",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p3",
+     "bm25": 12.37,
+     "dense": 0.811,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p4",
+     "bm25": 4.65,
+     "dense": 0.684,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p1",
+     "bm25": 6.26,
+     "dense": 0.654,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p2",
+     "bm25": 4.4,
+     "dense": 0.681,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p3",
+     "bm25": 3.03,
+     "dense": 0.628,
+     "rrf": 0.0296,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p4",
+     "bm25": 1.56,
+     "dense": 0.623,
+     "rrf": 0.0276,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t13",
+   "role": "head",
+   "retrieval": [
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p2",
+     "bm25": 7.65,
+     "dense": 0.79,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p4",
+     "bm25": 7.85,
+     "dense": 0.757,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p1",
+     "bm25": 6.13,
+     "dense": 0.727,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p3",
+     "bm25": 5.6,
+     "dense": 0.754,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p4",
+     "bm25": 4.01,
+     "dense": 0.623,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p1",
+     "bm25": 2.97,
+     "dense": 0.619,
+     "rrf": 0.0292,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t14",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p4",
+     "bm25": 4.34,
+     "dense": 0.687,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p2",
+     "bm25": 3.09,
+     "dense": 0.739,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p3",
+     "bm25": 4.27,
+     "dense": 0.665,
+     "rrf": 0.0317,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p4",
+     "bm25": 9.91,
+     "dense": 0.592,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p1",
+     "bm25": 2.82,
+     "dense": 0.629,
+     "rrf": 0.0303,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p4",
+     "bm25": 2.94,
+     "dense": 0.624,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t15",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p4",
+     "bm25": 10.61,
+     "dense": 0.738,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p3",
+     "bm25": 7.67,
+     "dense": 0.725,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "sup-playbook-refunds",
+     "para": "p1",
+     "bm25": 2.82,
+     "dense": 0.622,
+     "rrf": 0.0305,
+     "allowed": false
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p2",
+     "bm25": 3.4,
+     "dense": 0.575,
+     "rrf": 0.028,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "bm25": 3.85,
+     "dense": 0.563,
+     "rrf": 0.0269,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p1",
+     "bm25": 3.23,
+     "dense": 0.554,
+     "rrf": 0.0252,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t16",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-dash-readme",
+     "para": "p2",
+     "bm25": 6.19,
+     "dense": 0.744,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p1",
+     "bm25": 2.1,
+     "dense": 0.714,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p4",
+     "bm25": 2.04,
+     "dense": 0.707,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p1",
+     "bm25": 2.23,
+     "dense": 0.703,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p3",
+     "bm25": 1.67,
+     "dense": 0.731,
+     "rrf": 0.0302,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p1",
+     "bm25": 1.93,
+     "dense": 0.703,
+     "rrf": 0.0296,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t17",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-dash-readme",
+     "para": "p4",
+     "bm25": 5.83,
+     "dense": 0.76,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p4",
+     "bm25": 2.06,
+     "dense": 0.761,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p1",
+     "bm25": 2.23,
+     "dense": 0.687,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p1",
+     "bm25": 2.1,
+     "dense": 0.678,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p4",
+     "bm25": 1.86,
+     "dense": 0.694,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p2",
+     "bm25": 1.98,
+     "dense": 0.667,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p4",
+     "bm25": 3.2,
+     "dense": 0.61,
+     "rrf": 0.0293,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t18",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p4",
+     "bm25": 14.28,
+     "dense": 0.77,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p1",
+     "bm25": 5.96,
+     "dense": 0.712,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p3",
+     "bm25": 4.45,
+     "dense": 0.735,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-source-feature-flags",
+     "para": "p2",
+     "bm25": 4.76,
+     "dense": 0.712,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p4",
+     "bm25": 2.08,
+     "dense": 0.692,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 3.64,
+     "dense": 0.632,
+     "rrf": 0.0297,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p4",
+     "bm25": 5.32,
+     "dense": 0.718,
+     "rrf": 0.0317,
+     "allowed": false
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p4",
+     "bm25": 2.87,
+     "dense": 0.715,
+     "rrf": 0.0295,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t19",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p3",
+     "bm25": 17.23,
+     "dense": 0.803,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p1",
+     "bm25": 2.1,
+     "dense": 0.627,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p2",
+     "bm25": 1.98,
+     "dense": 0.665,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p4",
+     "bm25": 2.06,
+     "dense": 0.643,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p4",
+     "bm25": 2.04,
+     "dense": 0.646,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p1",
+     "bm25": 2.23,
+     "dense": 0.62,
+     "rrf": 0.0308,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t20",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "firm-engineering-conventions",
+     "para": "p4",
+     "bm25": 19.35,
+     "dense": 0.888,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-engineering-conventions",
+     "para": "p1",
+     "bm25": 8.62,
+     "dense": 0.622,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p4",
+     "bm25": 3.94,
+     "dense": 0.661,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "firm-engineering-conventions",
+     "para": "p2",
+     "bm25": 3.86,
+     "dense": 0.615,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p1",
+     "bm25": 4.19,
+     "dense": 0.602,
+     "rrf": 0.0297,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p1",
+     "bm25": 3.73,
+     "dense": 0.612,
+     "rrf": 0.0296,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p3",
+     "bm25": 4.55,
+     "dense": 0.618,
+     "rrf": 0.029,
+     "allowed": false
+    },
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p4",
+     "bm25": 5.57,
+     "dense": 0.618,
+     "rrf": 0.0289,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t21",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p2",
+     "bm25": 3.56,
+     "dense": 0.642,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 2.35,
+     "dense": 0.589,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "firm-engineering-conventions",
+     "para": "p3",
+     "bm25": 2.58,
+     "dense": 0.588,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-readme",
+     "para": "p3",
+     "bm25": 1.72,
+     "dense": 0.57,
+     "rrf": 0.0293,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p3",
+     "bm25": 1.96,
+     "dense": 0.532,
+     "rrf": 0.0277,
+     "allowed": true
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p3",
+     "bm25": 0.0,
+     "dense": 0.606,
+     "rrf": 0.0161,
+     "allowed": true
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p4",
+     "bm25": 2.42,
+     "dense": 0.638,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p1",
+     "bm25": 2.93,
+     "dense": 0.611,
+     "rrf": 0.0306,
+     "allowed": false
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p3",
+     "bm25": 1.84,
+     "dense": 0.669,
+     "rrf": 0.0305,
+     "allowed": false
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p2",
+     "bm25": 1.88,
+     "dense": 0.634,
+     "rrf": 0.0299,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p3",
+     "bm25": 2.39,
+     "dense": 0.605,
+     "rrf": 0.0293,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t22",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 16.04,
+     "dense": 0.739,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "bm25": 9.69,
+     "dense": 0.651,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "bm25": 5.54,
+     "dense": 0.666,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p3",
+     "bm25": 2.49,
+     "dense": 0.688,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p1",
+     "bm25": 3.13,
+     "dense": 0.636,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-contractor-access",
+     "para": "p3",
+     "bm25": 2.43,
+     "dense": 0.587,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p4",
+     "bm25": 2.51,
+     "dense": 0.638,
+     "rrf": 0.0303,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t23",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p2",
+     "bm25": 10.42,
+     "dense": 0.787,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p3",
+     "bm25": 6.4,
+     "dense": 0.787,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p4",
+     "bm25": 7.64,
+     "dense": 0.786,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p5",
+     "bm25": 4.46,
+     "dense": 0.703,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-proration",
+     "para": "p1",
+     "bm25": 3.85,
+     "dense": 0.757,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p2",
+     "bm25": 3.33,
+     "dense": 0.692,
+     "rrf": 0.0299,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t24",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p4",
+     "bm25": 9.95,
+     "dense": 0.679,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p1",
+     "bm25": 7.3,
+     "dense": 0.761,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p3",
+     "bm25": 8.82,
+     "dense": 0.695,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p3",
+     "bm25": 6.13,
+     "dense": 0.651,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p3",
+     "bm25": 6.66,
+     "dense": 0.646,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p2",
+     "bm25": 6.29,
+     "dense": 0.637,
+     "rrf": 0.0301,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t25",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-bill-readme",
+     "para": "p1",
+     "bm25": 5.11,
+     "dense": 0.754,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p2",
+     "bm25": 4.49,
+     "dense": 0.771,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p4",
+     "bm25": 2.3,
+     "dense": 0.739,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-config-production",
+     "para": "p2",
+     "bm25": 2.6,
+     "dense": 0.72,
+     "rrf": 0.0303,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p1",
+     "bm25": 2.95,
+     "dense": 0.701,
+     "rrf": 0.0295,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p4",
+     "bm25": 2.11,
+     "dense": 0.703,
+     "rrf": 0.0288,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t26",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p2",
+     "bm25": 13.18,
+     "dense": 0.78,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p4",
+     "bm25": 11.54,
+     "dense": 0.725,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p1",
+     "bm25": 9.37,
+     "dense": 0.696,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p3",
+     "bm25": 7.28,
+     "dense": 0.719,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5",
+     "bm25": 3.17,
+     "dense": 0.569,
+     "rrf": 0.029,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p3",
+     "bm25": 1.77,
+     "dense": 0.577,
+     "rrf": 0.029,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t27",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p2",
+     "bm25": 11.6,
+     "dense": 0.838,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p3",
+     "bm25": 7.64,
+     "dense": 0.837,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p1",
+     "bm25": 5.69,
+     "dense": 0.653,
+     "rrf": 0.031,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p2",
+     "bm25": 4.03,
+     "dense": 0.638,
+     "rrf": 0.0299,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p4",
+     "bm25": 3.79,
+     "dense": 0.637,
+     "rrf": 0.0294,
+     "allowed": false
+    },
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p4",
+     "bm25": 1.52,
+     "dense": 0.659,
+     "rrf": 0.0289,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t28",
+   "role": "contractor",
+   "retrieval": [
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p3",
+     "bm25": 12.64,
+     "dense": 0.743,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p2",
+     "bm25": 7.54,
+     "dense": 0.757,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p1",
+     "bm25": 7.82,
+     "dense": 0.735,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p2",
+     "bm25": 3.83,
+     "dense": 0.681,
+     "rrf": 0.0294,
+     "allowed": false
+    },
+    {
+     "doc": "eng-bill-adr-007-idempotency",
+     "para": "p4",
+     "bm25": 2.56,
+     "dense": 0.725,
+     "rrf": 0.0293,
+     "allowed": false
+    },
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p3",
+     "bm25": 2.69,
+     "dense": 0.691,
+     "rrf": 0.0293,
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t29",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p2",
+     "bm25": 9.27,
+     "dense": 0.798,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p3",
+     "bm25": 6.2,
+     "dense": 0.817,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p4",
+     "bm25": 8.79,
+     "dense": 0.764,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-source-webhooks",
+     "para": "p1",
+     "bm25": 3.83,
+     "dense": 0.746,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-readme",
+     "para": "p3",
+     "bm25": 5.75,
+     "dense": 0.662,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "eng-bill-runbook-invoice-run",
+     "para": "p2",
+     "bm25": 4.7,
+     "dense": 0.664,
+     "rrf": 0.0299,
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "kind": "test",
+   "id": "t30",
+   "role": "security",
+   "retrieval": [
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p2",
+     "bm25": 12.95,
+     "dense": 0.784,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p1",
+     "bm25": 11.22,
+     "dense": 0.683,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p4",
+     "bm25": 8.87,
+     "dense": 0.743,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "sec-postmortem-inc-2026-031",
+     "para": "p3",
+     "bm25": 9.32,
+     "dense": 0.712,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "sec-pen-test-summary-2026",
+     "para": "p3",
+     "bm25": 2.62,
+     "dense": 0.617,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "sec-policy-key-rotation",
+     "para": "p3",
+     "bm25": 1.88,
+     "dense": 0.581,
+     "rrf": 0.029,
+     "allowed": true
+    }
+   ]
+  }
+ ]
+}
