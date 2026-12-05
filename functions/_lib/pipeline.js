@@ -1,5 +1,5 @@
 // Decide what happens to a question before any model call: refuse, gate, or answer from allowed sources.
-import { allowed, billingDenied, canAccessMatter, detectMatters, userClasses } from './acl.js';
+import { allowed, billingDenied, canAccessMatter, detectMatters, identifierBlockedDocs, userClasses } from './acl.js';
 import { coverage, search } from './retrieve.js';
 import { CLOSED_CLASS_MARGIN, DENY_RATIO, FIRM_HIT_SHARE, FIRM_WIDE_WINDOW, REFUSE_TOP_N, TOP_K, TOPIC_MIN_COVERAGE } from './config.js';
 
@@ -15,7 +15,7 @@ export function namedMatters(question, firm, index) {
 }
 
 /**
- * Returns { status, sources, blocked }.
+ * Returns { status, sources, blocked, blockedDocs }. blockedDocs (ids) goes to the server log only.
  * status: "refused" | "off_topic" | "no_answer" | "answer". Only "answer" carries sources,
  * and every source is a paragraph of a document the user may open.
  */
@@ -32,7 +32,12 @@ export function decide(question, user, firm, index, options = {}) {
 
   const unfiltered = search(index, question, scope, UNFILTERED_WINDOW);
   const denied = unfiltered.filter((hit) => !isAllowed(hit));
-  const done = (status, sources = []) => ({ status, sources, blocked: new Set(denied.map((hit) => hit.doc)).size });
+  // Documents behind any identifier the question names that only restricted documents contain.
+  const namedRestricted = identifierBlockedDocs(user, question, index.docs);
+  const done = (status, sources = []) => {
+    const blockedDocs = [...new Set([...denied.map((hit) => hit.doc), ...namedRestricted])];
+    return { status, sources, blocked: blockedDocs.length, blockedDocs };
+  };
 
   // 1. Matter check: a named matter the user may not open is refused outright.
   //    A matter is open when the user's groups or matters cover it, or when they may open one of its
@@ -43,6 +48,9 @@ export function decide(question, user, firm, index, options = {}) {
   // 2. Billing check (only where the organisation has billing documents): without the billing class,
   //    any billing question is refused.
   if (index.classes.has('billing') && billingDenied(user, question)) return done('refused');
+  // 2a. Restricted-identifier check: the question names a file, code identifier, repository, title or rare
+  //     phrase that appears only in documents this user may not open (stack/acl.py, README rule 3a).
+  if (namedRestricted.length) return done('refused');
   // 3. Topic gate: the question must be about the demo documents at all. Naming a matter is enough.
   if (!named.length && coverage(index, question, unfiltered.slice(0, TOP_K)) < minCoverage) return done('off_topic');
 

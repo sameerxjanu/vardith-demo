@@ -126,14 +126,18 @@ def answer_question(question: str, user: dict, firm: dict, index, llm) -> dict:
         scope = lambda d: d.get("group") == "firm" or d.get("matter") in ids
     unfiltered = index.search(question, keep=scope, top_k=acl.BLOCKED_WINDOW)
     withheld = acl.blocked_docs(user, unfiltered, docs)
+    named_restricted = acl.identifier_blocked_docs(user, question, docs)
     refusal = acl.refusal_text(firm)
     top = unfiltered[:TOP_K]
 
     refuse = (
         bool(acl.denied_matters(user, question, firm["matters"], docs))
         or acl.class_denied(user, question, firm)
+        or bool(named_restricted)  # restricted-identifier rule
         or acl.top_hits_all_denied(user, unfiltered, docs)
     )
+    if named_restricted:  # the access event records the documents the question named
+        withheld = withheld + [d for d in named_restricted if d not in withheld]
     if refuse:
         return {"status": "refused", "text": refusal, "citations": [],
                 "retrieval": [_row(h, acl.allowed(user, docs[h["doc"]])) for h in top],

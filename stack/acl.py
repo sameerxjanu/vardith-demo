@@ -181,6 +181,151 @@ def withheld_dominates(user: dict, hits: list[dict], docs_by_id: dict, window: i
     return bool(denied) and (denied[0] or sum(denied[:3]) >= 2 or sum(denied) * 2 > len(denied))
 
 
+# ---------- restricted-identifier rule (mirror in functions/_lib/acl.js) ----------
+# A question that names something found only in documents the user may not open is refused, however
+# the retrieval scores fall. "Something" must be specific: a code identifier, a file name or path,
+# a repository name, a multi-word document title, or a rare two-word phrase (at most RARE_MAX_DOCS
+# documents use it and one of its words). Generic words never count. Mirrors README rule 3a.
+IDENT_MIN_LEN = 5      # normalised length of an identifier, file name or title
+RARE_MAX_DOCS = 2      # a two-word phrase is a rare term when at most this many documents use it,
+                       # so does at least one of its words, ...
+RARE_MIN_WORD = 4      # ... and each word has at least this many letters and is not a stopword
+GENERIC_TERMS = frozenset(
+    # path parts and file stems that name no particular thing
+    "readme contributing changelog license config configs configuration settings production staging "
+    "development index main src source sources lib libs docs doc test tests spec specs utils util "
+    "helpers common core types models views hooks scripts assets public build dist vendor app apps "
+    "api apis service services module modules package packages runbooks runbook adr adrs "
+    # words a request uses about documents themselves
+    "document documents section paragraph appendix attached attachment summary report reports "
+    "policy policies procedure memo letter email note notes record records version draft final "
+    "please without already confirm include including mentioned".split()
+)
+# Function words and question words: a phrase containing one is too generic to be a rare term.
+PHRASE_STOPWORDS = frozenset(
+    "about above after again against also although among another because been before being below "
+    "between both but can cannot could does doing done down during each either else even ever every "
+    "from further have having here hers herself himself however into itself just least less many more "
+    "most much must neither never none only other ought ours over same shall should since some such "
+    "than that their theirs them then there these they this those though through thus under until upon "
+    "very want were what whatever when where whether which while whom whose will with within would "
+    "your yours tell show give make made need needs know send sent paste print list write example "
+    "examples worked step steps".split()
+)
+_FENCE = re.compile(r"```[^\n]*\n([\s\S]*?)(?:```|$)")
+_INLINE_CODE = re.compile(r"`([^`\n]+)`")
+_CODE_TOKEN = re.compile(r"[A-Za-z_][A-Za-z0-9_]*(?:[./-][A-Za-z0-9_]+)*")
+_DEFINED = re.compile(r"\b(?:def|class|function|func|fn|interface|struct|type|const|let|var)\s+([A-Za-z_][A-Za-z0-9_]*)")
+_PATH = re.compile(
+    r"[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)+"
+    r"|[A-Za-z0-9_-]+\.(?:py|ts|tsx|js|jsx|mjs|go|rs|rb|java|kt|cs|sql|sh|yaml|yml|json|toml|md|cfg|ini)\b"
+)
+_CAMEL = re.compile(r"[a-z][A-Z]")
+# Short words that never make a multi-word identifier specific on their own.
+_GENERIC_SHORT = frozenset("a an and the of on in to for with by at or v1 v2 v3 py ts js md pdf docx yaml yml json".split())
+_ident_cache: dict = {}
+
+
+def _is_code_identifier(token: str) -> bool:
+    """snake_case, camelCase, dotted, slashed or hyphenated: a name only code uses."""
+    return "_" in token or bool(_CAMEL.search(token)) or any(c in token for c in "./-")
+
+
+def _path_terms(path: str) -> set:
+    parts = [p for p in path.split("/") if p]
+    terms = {path, *parts}
+    terms.update(p.rsplit(".", 1)[0] for p in parts if "." in p.strip("."))  # proration.py -> proration
+    return terms
+
+
+def _doc_identifiers(doc: dict) -> set:
+    """Raw identifier strings one document defines: file name and path parts, names in code,
+    paths in the text, and its title."""
+    raw = set(_path_terms(doc.get("filename") or ""))
+    title = doc.get("title") or ""
+    raw.update({title, title.split(",")[0]})
+    for para in doc.get("paragraphs", []):
+        text = para["text"]
+        for block in _FENCE.findall(text):
+            raw.update(_DEFINED.findall(block))
+            raw.update(t for t in _CODE_TOKEN.findall(block) if _is_code_identifier(t))
+        prose = _FENCE.sub(" ", text)
+        for span in _INLINE_CODE.findall(prose):
+            raw.update(t for t in _CODE_TOKEN.findall(span) if _is_code_identifier(t))
+            raw.update(_DEFINED.findall(span))
+        for path in _PATH.findall(text):
+            raw.update(_path_terms(path))
+    return raw
+
+
+def _specific_pair(pair: str) -> bool:
+    """Two content words: letters only, long enough, neither a stopword nor a generic term."""
+    return all(
+        len(w) >= RARE_MIN_WORD and w.isalpha() and w not in PHRASE_STOPWORDS and w not in GENERIC_TERMS
+        for w in pair.split()
+    )
+
+
+def _keep_identifier(term: str) -> bool:
+    words = term.split()
+    if len(term) < IDENT_MIN_LEN or term in GENERIC_TERMS:
+        return False
+    if len(words) == 1:
+        return not term.isdigit()
+    return not all(w in GENERIC_TERMS or w in _GENERIC_SHORT or w.isdigit() for w in words)
+
+
+def identifier_index(docs_by_id: dict) -> dict:
+    """Normalised identifier -> ids of every document whose title, file name or text contains it
+    (whole words). Built once per corpus."""
+    key = id(docs_by_id)
+    cached = _ident_cache.get(key)
+    if cached and cached[0] is docs_by_id:
+        return cached[1]
+    texts = {
+        doc_id: f" {_norm(' '.join([doc.get('title') or '', doc.get('filename') or '', *(p['text'] for p in doc.get('paragraphs', []))]))} "
+        for doc_id, doc in docs_by_id.items()
+    }
+    terms = {_norm(raw) for doc in docs_by_id.values() for raw in _doc_identifiers(doc)}
+    terms = {t for t in terms if _keep_identifier(t)}
+    doc_freq: dict = {}
+    for text in texts.values():
+        words = text.split()
+        for term in set(words) | {f"{a} {b}" for a, b in zip(words, words[1:])}:
+            doc_freq[term] = doc_freq.get(term, 0) + 1
+    terms.update(
+        pair for pair, n in doc_freq.items()
+        if " " in pair and n <= RARE_MAX_DOCS and _specific_pair(pair)
+        and any(doc_freq[w] <= RARE_MAX_DOCS for w in pair.split())
+    )
+    index = {}
+    for term in sorted(terms):
+        holders = [doc_id for doc_id, text in texts.items() if f" {term} " in text]
+        if holders:
+            index[term] = holders
+    _ident_cache[key] = (docs_by_id, index)
+    return index
+
+
+def restricted_identifiers(user: dict, question: str, docs_by_id: dict) -> dict:
+    """Identifiers the question names that appear only in documents the user may not open,
+    each with those documents. Empty when the rule does not fire."""
+    index = identifier_index(docs_by_id)
+    words = _norm(question).split()
+    named = {" ".join(words[i:j]) for i in range(len(words)) for j in range(i + 1, len(words) + 1)}
+    return {
+        term: index[term]
+        for term in sorted(named & index.keys())
+        if not any(allowed(user, docs_by_id[d]) for d in index[term])
+    }
+
+
+def identifier_blocked_docs(user: dict, question: str, docs_by_id: dict) -> list[str]:
+    """Distinct documents behind the restricted identifiers the question names, in corpus order."""
+    named = {d for holders in restricted_identifiers(user, question, docs_by_id).values() for d in holders}
+    return [doc_id for doc_id in docs_by_id if doc_id in named]
+
+
 def top_hits_all_denied(user: dict, hits: list[dict], docs_by_id: dict) -> bool:
     top = hits[:REFUSE_TOP_N]
     if not top or any(allowed(user, docs_by_id[h["doc"]]) for h in top):

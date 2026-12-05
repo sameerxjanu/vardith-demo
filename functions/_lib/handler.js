@@ -129,7 +129,8 @@ export async function* askEvents(run) {
     run.deps.log({
       time: new Date(run.started).toISOString(), evt: 'ask', industry: run.industry, role: run.user.id, session: run.session,
       result: outcome === 'refused' ? 'refused' : 'allowed', status: outcome,
-      docs: distinctDocs(run.sources), blocked: run.blocked, model: run.status === 'answer' ? run.model : null,
+      docs: distinctDocs(run.sources), blocked: run.blocked, blocked_docs: run.blockedDocs || [],
+      model: run.status === 'answer' ? run.model : null,
       latency_ms: run.deps.now() - run.started, ip: run.ip, ...(failure ? { error: failure } : {}),
     });
   }

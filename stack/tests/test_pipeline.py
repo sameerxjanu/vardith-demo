@@ -90,8 +90,9 @@ def test_no_answer_becomes_a_refusal_when_the_best_matches_are_withheld(health):
             return {"text": run.NOT_IN_SOURCES, "tokens_out": 3, "ms": 10}
 
     # The best hit is a clinical note the admin may not open, the second is an open protocol,
-    # so the question passes the checks made before the model.
-    question = "What was the raised blood pressure and when are blood cultures taken?"
+    # so the question passes the checks made before the model. (It avoids "blood pressure": that phrase
+    # is only in the clinical note, so the restricted-identifier rule would refuse before the model.)
+    question = "What was the raised pressure and when are cultures taken?"
     model = NotFound()
     record = run.answer_question(question, users["admin"], firm, index, model)
     assert len(model.prompts) == 1 and "162 over 98" not in model.prompts[0]

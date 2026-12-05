@@ -54,6 +54,16 @@ Text is normalised first: lower case, every run of non-alphanumerics becomes one
 3. **Top-hits rule** (needs retrieval). Search without the access filter; if a matter was named, search only
    that matter plus firm-wide documents. Refuse if the best 2 paragraphs are both from documents the user may
    not open, unless a firm-wide paragraph the user may open is in the best 3.
+3a. **Restricted-identifier rule** (no retrieval; `acl.restricted_identifiers`, mirrored in
+   `functions/_lib/acl.js`). Per industry, terms are derived from the documents and each is mapped to every
+   document whose title, file name or text contains it (whole words): file names and paths and their parts
+   (`billing_service/proration.py`, `proration`), names in fenced code (`def`/`class`/`function`/`const` names,
+   snake_case, camelCase, dotted or slashed tokens) and in inline code, paths in the text, document titles
+   (whole, and before the first comma), and rare two-word phrases (used by at most 2 documents, one of the two
+   words also by at most 2 documents, both words 4+ letters, neither a stopword). Terms shorter than 5
+   characters and the generic stoplist (`readme`, `config`, `production`, `tests`, `summary`, ...) never count.
+   Refuse if the question names a term that appears only in documents the user may not open; those documents
+   are added to `blocked_docs`. Added after software red-team item rt02 slipped through, so rt02 is not a blind test.
 4. **Withheld rule** (after the model). If the model finds no answer in the allowed sources and the best
    unfiltered hit, 2 of the best 3, or most of the best 6, are documents the user may not open, the answer is the refusal,
    not "I can't find that".
