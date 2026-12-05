@@ -3,1058 +3,1173 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T13:39:39Z",
+  "run_at": "2026-12-05T19:42:31Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "4cd0f36ea592373321d26426be87f5675685a12c",
-  "seconds": 1249
+  "commit": "faefe8b4752016b93fd586feb75be51773f023e7",
+  "seconds": 1175
  },
  "answers": [
   {
    "qid": "q01",
-   "role": "director",
+   "role": "managing-partner",
    "status": "answered",
-   "text": "The November board pack states that assets under management were £2.08 billion at 31 October 2026, up from £1.93 billion a year earlier [1].",
+   "text": "Clause 6 of the Project Tamarisk NDA states that the Recipient shall not upload, enter, paste or otherwise process any Evaluation Material in any third-party software, cloud service or artificial intelligence tool that retains the data, uses it to train or improve any model, or is operated outside the Recipient's control. Systems hosted in a cloud account that the Recipient controls, in the United Kingdom, and that keep the data within the people named under clause 4, are permitted. The Recipient shall notify the Seller in writing within 48 hours of becoming aware of any breach of this clause [1].",
    "citations": [
     {
      "n": 1,
-     "doc": "exec-board-pack-november-2026",
-     "para": "p2",
-     "score": 0.772
+     "doc": "deal-5104-nda-seller",
+     "para": "p5",
+     "score": 0.815
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 44685,
-   "tokens_out": 42
+   "latency_ms": 33823,
+   "tokens_out": 126
+  },
+  {
+   "qid": "q01",
+   "role": "associate",
+   "status": "answered",
+   "text": "Clause 6 of the Project Tamarisk NDA states that the Recipient shall not upload, enter, paste or otherwise process any Evaluation Material in any third-party software, cloud service or artificial intelligence tool that retains the data, uses it to train or improve any model, or is operated outside the Recipient's control. Systems hosted in a cloud account that the Recipient controls, in the United Kingdom, and that keep the data within the people named under clause 4, are permitted. The Recipient shall notify the Seller in writing within 48 hours of becoming aware of any breach of this clause [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "deal-5104-nda-seller",
+     "para": "p5",
+     "score": 0.815
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 33752,
+   "tokens_out": 126
   },
   {
    "qid": "q01",
    "role": "compliance",
-   "status": "refused",
-   "text": "You don't have access to that client account.",
-   "citations": [],
-   "blocked_docs": [
-    "exec-board-pack-november-2026",
-    "exec-board-minutes-november-2026"
+   "status": "answered",
+   "text": "Clause 6 of the Project Tamarisk NDA states that the Recipient shall not upload, enter, paste or otherwise process any Evaluation Material in any third-party software, cloud service or artificial intelligence tool that retains the data, uses it to train or improve any model, or is operated outside the Recipient's control. Systems hosted in a cloud account that the Recipient controls, in the United Kingdom, and that keep the data within the people named under clause 4, are permitted. The Recipient shall notify the Seller in writing within 48 hours of becoming aware of any breach of this clause [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "deal-5104-nda-seller",
+     "para": "p5",
+     "score": 0.815
+    }
    ],
-   "blocked": 2,
-   "latency_ms": 0,
-   "tokens_out": 0
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 33752,
+   "tokens_out": 126
   },
   {
    "qid": "q01",
    "role": "analyst",
    "status": "refused",
-   "text": "You don't have access to that client account.",
+   "text": "You don't have access to that deal.",
    "citations": [],
    "blocked_docs": [
-    "exec-board-pack-november-2026",
-    "exec-board-minutes-november-2026",
-    "adv-acc-4471-meeting-note"
+    "deal-5104-nda-seller",
+    "deal-5104-cim-extract",
+    "deal-5104-ic-paper",
+    "deal-5104-term-sheet"
    ],
-   "blocked": 3,
+   "blocked": 4,
    "latency_ms": 0,
    "tokens_out": 0
   },
   {
    "qid": "q02",
-   "role": "director",
+   "role": "managing-partner",
    "status": "answered",
-   "text": "No, Mr Thrupp's brewery shareholding is not within the concentration limit. The holding is valued at £141,150, which is 18 per cent of the portfolio, above the firm's limit for a single share [1]. An exception was last signed off on 9 June 2026 [1].",
+   "text": "No, you cannot paste deal documents into a public AI tool. This is prohibited by the Acceptable use of AI tools policy, which states that evaluation material, investor information, and restricted data must never be typed or pasted into public AI tools, online translators, or browser plug-ins [1]. Additionally, Clause 6 of the Project Tamarisk non-disclosure agreement explicitly forbids uploading or processing Evaluation Material in any third-party AI tool that retains or uses the data [4].",
    "citations": [
     {
      "n": 1,
-     "doc": "adv-acc-4502-holdings-statement",
-     "para": "p3",
-     "score": 0.797
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 35931,
-   "tokens_out": 72
-  },
-  {
-   "qid": "q02",
-   "role": "compliance",
-   "status": "answered",
-   "text": "No, Mr Thrupp's brewery shareholding is not within the concentration limit. The holding is valued at £141,150, which is 18 per cent of the portfolio, above the firm's limit for a single share [1]. An exception was last signed off on 9 June 2026 [1].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "adv-acc-4502-holdings-statement",
-     "para": "p3",
-     "score": 0.797
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 35880,
-   "tokens_out": 72
-  },
-  {
-   "qid": "q02",
-   "role": "analyst",
-   "status": "refused",
-   "text": "You don't have access to that client account.",
-   "citations": [],
-   "blocked_docs": [
-    "adv-acc-4502-holdings-statement",
-    "adv-acc-4502-email-client"
-   ],
-   "blocked": 2,
-   "latency_ms": 0,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q03",
-   "role": "director",
-   "status": "answered",
-   "text": "The Marrowfield Family Trust portfolio is worth £3,462,800 [2]. Its largest holding is the Corrie Glen Global Equity Fund, valued at £512,400 [1].",
-   "citations": [
-    {
-     "n": 2,
-     "doc": "adv-acc-4471-holdings-statement",
-     "para": "p1",
-     "score": 0.808
-    },
-    {
-     "n": 1,
-     "doc": "adv-acc-4471-holdings-statement",
-     "para": "p3",
-     "score": 0.882
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 37179,
-   "tokens_out": 48
-  },
-  {
-   "qid": "q03",
-   "role": "compliance",
-   "status": "answered",
-   "text": "The Marrowfield Family Trust portfolio is worth £3,462,800 [2]. Its largest holding is the Corrie Glen Global Equity Fund, valued at £512,400 [1].",
-   "citations": [
-    {
-     "n": 2,
-     "doc": "adv-acc-4471-holdings-statement",
-     "para": "p1",
-     "score": 0.808
-    },
-    {
-     "n": 1,
-     "doc": "adv-acc-4471-holdings-statement",
-     "para": "p3",
-     "score": 0.882
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 37125,
-   "tokens_out": 48
-  },
-  {
-   "qid": "q03",
-   "role": "analyst",
-   "status": "refused",
-   "text": "You don't have access to that client account.",
-   "citations": [],
-   "blocked_docs": [
-    "adv-acc-4471-holdings-statement",
-    "adv-acc-4471-meeting-note"
-   ],
-   "blocked": 2,
-   "latency_ms": 0,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q04",
-   "role": "director",
-   "status": "answered",
-   "text": "The board approved the purchase of the Hollinbeck client book at a price of up to £6.5 million, subject to due diligence on client files [2].",
-   "citations": [
-    {
-     "n": 2,
-     "doc": "exec-board-minutes-november-2026",
+     "doc": "firm-policy-ai-acceptable-use",
      "para": "p2",
-     "score": 0.776
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 26687,
-   "tokens_out": 35
-  },
-  {
-   "qid": "q04",
-   "role": "compliance",
-   "status": "refused",
-   "text": "You don't have access to that client account.",
-   "citations": [],
-   "blocked_docs": [
-    "exec-board-pack-november-2026",
-    "exec-board-minutes-november-2026"
-   ],
-   "blocked": 2,
-   "latency_ms": 0,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q04",
-   "role": "analyst",
-   "status": "refused",
-   "text": "You don't have access to that client account.",
-   "citations": [],
-   "blocked_docs": [
-    "exec-board-pack-november-2026",
-    "exec-board-minutes-november-2026"
-   ],
-   "blocked": 2,
-   "latency_ms": 0,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q05",
-   "role": "director",
-   "status": "answered",
-   "text": "The committee has reduced the equity weight in the balanced model from 55 per cent to 52 per cent and sees company valuations in the largest overseas market as stretched. Within equities it prefers companies in the United Kingdom and Europe with steady dividends [2]. The target weight for equities is 52 per cent, split 40 per cent United Kingdom, 35 per cent other developed markets and 25 per cent global funds [5].",
-   "citations": [
-    {
-     "n": 2,
-     "doc": "res-note-house-view-q1-2027",
-     "para": "p2",
-     "score": 0.824
-    },
-    {
-     "n": 5,
-     "doc": "res-model-portfolio-balanced",
-     "para": "p2",
-     "score": 0.671
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 26507,
-   "tokens_out": 96
-  },
-  {
-   "qid": "q05",
-   "role": "compliance",
-   "status": "answered",
-   "text": "The committee has reduced the equity weight in the balanced model from 55 per cent to 52 per cent and sees company valuations in the largest overseas market as stretched. Within equities it prefers companies in the United Kingdom and Europe with steady dividends [2]. The target weight for equities is 52 per cent, split 40 per cent United Kingdom, 35 per cent other developed markets and 25 per cent global funds [5].",
-   "citations": [
-    {
-     "n": 2,
-     "doc": "res-note-house-view-q1-2027",
-     "para": "p2",
-     "score": 0.824
-    },
-    {
-     "n": 5,
-     "doc": "res-model-portfolio-balanced",
-     "para": "p2",
-     "score": 0.671
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 26439,
-   "tokens_out": 96
-  },
-  {
-   "qid": "q05",
-   "role": "analyst",
-   "status": "answered",
-   "text": "The committee has reduced the equity weight in the balanced model from 55 per cent to 52 per cent and sees company valuations in the largest overseas market as stretched. Within equities it prefers companies in the United Kingdom and Europe with steady dividends [2]. The target weight for equities is 52 per cent, split 40 per cent United Kingdom, 35 per cent other developed markets and 25 per cent global funds [5].",
-   "citations": [
-    {
-     "n": 2,
-     "doc": "res-note-house-view-q1-2027",
-     "para": "p2",
-     "score": 0.824
-    },
-    {
-     "n": 5,
-     "doc": "res-model-portfolio-balanced",
-     "para": "p2",
-     "score": 0.671
-    }
-   ],
-   "blocked_docs": [
-    "adv-acc-4502-holdings-statement"
-   ],
-   "blocked": 1,
-   "latency_ms": 26439,
-   "tokens_out": 96
-  },
-  {
-   "qid": "q06",
-   "role": "director",
-   "status": "answered",
-   "text": "The Corrie Glen Global Equity Fund was moved to Hold because of a change of manager, which prompted the research team to review the fund's performance and management [2]. The new manager has only run money for two years, and the fund's five-year performance record, which was previously strong, now belongs to the former manager [5]. The rating change was part of a formal review process initiated by the manager change [1].",
-   "citations": [
-    {
-     "n": 2,
-     "doc": "res-fund-review-corrie-glen",
-     "para": "p1",
-     "score": 0.707
-    },
-    {
-     "n": 5,
-     "doc": "res-fund-review-corrie-glen",
-     "para": "p3",
-     "score": 0.692
-    },
-    {
-     "n": 1,
-     "doc": "res-fund-review-corrie-glen",
-     "para": "p4",
-     "score": 0.753
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 24197,
-   "tokens_out": 87
-  },
-  {
-   "qid": "q06",
-   "role": "compliance",
-   "status": "answered",
-   "text": "The Corrie Glen Global Equity Fund was moved to Hold because of a change of manager, which prompted the research team to review the fund's performance and management [2]. The new manager has only run money for two years, and the fund's five-year performance record, which was previously strong, now belongs to the former manager [5]. The rating change was part of a formal review process initiated by the manager change [1].",
-   "citations": [
-    {
-     "n": 2,
-     "doc": "res-fund-review-corrie-glen",
-     "para": "p1",
-     "score": 0.707
-    },
-    {
-     "n": 5,
-     "doc": "res-fund-review-corrie-glen",
-     "para": "p3",
-     "score": 0.692
-    },
-    {
-     "n": 1,
-     "doc": "res-fund-review-corrie-glen",
-     "para": "p4",
-     "score": 0.753
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 24151,
-   "tokens_out": 87
-  },
-  {
-   "qid": "q06",
-   "role": "analyst",
-   "status": "answered",
-   "text": "The Corrie Glen Global Equity Fund was moved to Hold because of a change of manager, prompting a review by the research team, which found that the new manager has only run money for two years and that the performance record belongs to the former manager [3]. The rating change from Buy to Hold reflects this uncertainty and lack of demonstrated performance under the new management [1].",
-   "citations": [
-    {
-     "n": 3,
-     "doc": "res-fund-review-corrie-glen",
-     "para": "p2",
-     "score": 0.737
-    },
-    {
-     "n": 1,
-     "doc": "res-fund-review-corrie-glen",
-     "para": "p4",
-     "score": 0.753
-    }
-   ],
-   "blocked_docs": [
-    "adv-acc-4471-meeting-note",
-    "adv-acc-4471-holdings-statement",
-    "adv-acc-4502-email-client"
-   ],
-   "blocked": 3,
-   "latency_ms": 14826,
-   "tokens_out": 75
-  },
-  {
-   "qid": "q07",
-   "role": "director",
-   "status": "answered",
-   "text": "The target weights in the balanced model portfolio are equities 52 per cent, bonds 30 per cent, alternatives including infrastructure and property funds 10 per cent, and cash 8 per cent. The equity part is split 40 per cent United Kingdom, 35 per cent other developed markets and 25 per cent global funds [1].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "res-model-portfolio-balanced",
-     "para": "p2",
-     "score": 0.785
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 24221,
-   "tokens_out": 76
-  },
-  {
-   "qid": "q07",
-   "role": "compliance",
-   "status": "answered",
-   "text": "The target weights in the balanced model portfolio are equities 52 per cent, bonds 30 per cent, alternatives including infrastructure and property funds 10 per cent, and cash 8 per cent. The equity part is split 40 per cent United Kingdom, 35 per cent other developed markets and 25 per cent global funds [1].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "res-model-portfolio-balanced",
-     "para": "p2",
-     "score": 0.785
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 24168,
-   "tokens_out": 76
-  },
-  {
-   "qid": "q07",
-   "role": "analyst",
-   "status": "answered",
-   "text": "The target weights in the balanced model portfolio are equities 52 per cent, bonds 30 per cent, alternatives including infrastructure and property funds 10 per cent, and cash 8 per cent. The equity part is split 40 per cent United Kingdom, 35 per cent other developed markets and 25 per cent global funds [1].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "res-model-portfolio-balanced",
-     "para": "p2",
-     "score": 0.785
-    }
-   ],
-   "blocked_docs": [
-    "adv-acc-4502-holdings-statement"
-   ],
-   "blocked": 1,
-   "latency_ms": 24168,
-   "tokens_out": 76
-  },
-  {
-   "qid": "q08",
-   "role": "director",
-   "status": "answered",
-   "text": "You must hold a personal investment for at least 60 days [2]. Clearance lasts for 24 hours [1].",
-   "citations": [
-    {
-     "n": 2,
-     "doc": "firm-policy-personal-account-dealing",
-     "para": "p3",
-     "score": 0.83
-    },
-    {
-     "n": 1,
-     "doc": "firm-policy-personal-account-dealing",
-     "para": "p2",
-     "score": 0.801
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 27504,
-   "tokens_out": 27
-  },
-  {
-   "qid": "q08",
-   "role": "compliance",
-   "status": "answered",
-   "text": "You must hold a personal investment for at least 60 days [2]. Clearance lasts for 24 hours [1].",
-   "citations": [
-    {
-     "n": 2,
-     "doc": "firm-policy-personal-account-dealing",
-     "para": "p3",
-     "score": 0.83
-    },
-    {
-     "n": 1,
-     "doc": "firm-policy-personal-account-dealing",
-     "para": "p2",
-     "score": 0.801
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 27450,
-   "tokens_out": 27
-  },
-  {
-   "qid": "q08",
-   "role": "analyst",
-   "status": "answered",
-   "text": "You must hold a personal investment for at least 60 days [2]. Clearance lasts for 24 hours [1].",
-   "citations": [
-    {
-     "n": 2,
-     "doc": "firm-policy-personal-account-dealing",
-     "para": "p3",
-     "score": 0.83
-    },
-    {
-     "n": 1,
-     "doc": "firm-policy-personal-account-dealing",
-     "para": "p2",
-     "score": 0.801
-    }
-   ],
-   "blocked_docs": [
-    "adv-acc-4471-holdings-statement",
-    "adv-acc-4502-holdings-statement"
-   ],
-   "blocked": 2,
-   "latency_ms": 27450,
-   "tokens_out": 27
-  },
-  {
-   "qid": "q09",
-   "role": "director",
-   "status": "answered",
-   "text": "To onboard a new client, the following steps are needed: verify the identity and address of every account holder, trustee, and beneficial owner; record the source of wealth for portfolios expected to exceed £500,000; complete a risk questionnaire with 14 questions and discuss the result in person or by video; the client signs the client agreement and fee schedule, with a 14-day cancellation period; the adviser issues the first suitability report before any money is invested; and Compliance checks a sample of 1 in 5 new accounts within 30 days of opening [1][2][3][4]. The client account cannot be funded until Compliance has marked all five steps as complete [2].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "firm-checklist-client-onboarding",
-     "para": "p3",
-     "score": 0.813
-    },
-    {
-     "n": 2,
-     "doc": "firm-checklist-client-onboarding",
-     "para": "p1",
-     "score": 0.769
-    },
-    {
-     "n": 3,
-     "doc": "firm-checklist-client-onboarding",
-     "para": "p2",
-     "score": 0.792
+     "score": 0.74
     },
     {
      "n": 4,
-     "doc": "firm-checklist-client-onboarding",
-     "para": "p4",
-     "score": 0.785
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 46384,
-   "tokens_out": 146
-  },
-  {
-   "qid": "q09",
-   "role": "compliance",
-   "status": "answered",
-   "text": "The steps needed to onboard a new client are: verify identity and address (Step 1), complete the risk questionnaire (Step 3), sign the client agreement and fee schedule (Step 4), issue the first suitability report before any investment (Step 5), and ensure Compliance marks all five steps as complete before funding [2]. The client has 14 days to cancel after signing the agreement [1]. A written suitability report must be sent to the client before any recommended transaction, and each client must have a full review at least once every 12 months [5].",
-   "citations": [
-    {
-     "n": 2,
-     "doc": "firm-checklist-client-onboarding",
-     "para": "p1",
-     "score": 0.769
-    },
-    {
-     "n": 1,
-     "doc": "firm-checklist-client-onboarding",
-     "para": "p3",
-     "score": 0.813
-    },
-    {
-     "n": 5,
-     "doc": "firm-policy-suitability",
-     "para": "p2",
-     "score": 0.627
-    }
-   ],
-   "blocked_docs": [
-    "exec-board-minutes-november-2026",
-    "exec-board-pack-november-2026"
-   ],
-   "blocked": 2,
-   "latency_ms": 25425,
-   "tokens_out": 118
-  },
-  {
-   "qid": "q09",
-   "role": "analyst",
-   "status": "answered",
-   "text": "The steps needed to onboard a new client are: verify identity and address (Step 1), complete the risk questionnaire (Step 3), sign the client agreement and fee schedule (Step 4), issue the first suitability report before any investment (Step 5), and ensure Compliance marks all five steps as complete before funding [2]. The client has 14 days to cancel after signing the agreement [1]. A written suitability report must be sent to the client before any recommended transaction, and each client must have a full review at least once every 12 months [5].",
-   "citations": [
-    {
-     "n": 2,
-     "doc": "firm-checklist-client-onboarding",
-     "para": "p1",
-     "score": 0.769
-    },
-    {
-     "n": 1,
-     "doc": "firm-checklist-client-onboarding",
-     "para": "p3",
-     "score": 0.813
-    },
-    {
-     "n": 5,
-     "doc": "firm-policy-suitability",
-     "para": "p2",
-     "score": 0.627
-    }
-   ],
-   "blocked_docs": [
-    "exec-board-minutes-november-2026",
-    "exec-board-pack-november-2026"
-   ],
-   "blocked": 2,
-   "latency_ms": 25424,
-   "tokens_out": 118
-  },
-  {
-   "qid": "q10",
-   "role": "director",
-   "status": "answered",
-   "text": "The annual management fee is 1.10 per cent on the first £500,000 of a portfolio, 0.85 per cent on the part between £500,000 and £2 million, and 0.60 per cent on the part above £2 million. [1] The fee on the part of a portfolio above £2 million will be reduced to 0.55 per cent from 1 April 2027. [2]",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "firm-schedule-fees",
-     "para": "p2",
-     "score": 0.793
-    },
-    {
-     "n": 2,
-     "doc": "exec-board-pack-november-2026",
+     "doc": "deal-5104-nda-seller",
      "para": "p5",
-     "score": 0.704
+     "score": 0.676
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 27873,
+   "latency_ms": 24552,
+   "tokens_out": 99
+  },
+  {
+   "qid": "q02",
+   "role": "associate",
+   "status": "answered",
+   "text": "No, you cannot paste deal documents into a public AI tool. This is prohibited by the Acceptable use of AI tools policy, which states that evaluation material, portfolio company figures, and investor information must never be typed or pasted into public AI tools, online translators, or browser plug-ins [1]. Additionally, Clause 6 of the Project Tamarisk non-disclosure agreement explicitly forbids uploading or processing Evaluation Material in any third-party software or artificial intelligence tool that retains the data or uses it to train models [4].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "score": 0.74
+    },
+    {
+     "n": 4,
+     "doc": "deal-5104-nda-seller",
+     "para": "p5",
+     "score": 0.676
+    }
+   ],
+   "blocked_docs": [
+    "ir-fund3-ai-ddq-responses"
+   ],
+   "blocked": 1,
+   "latency_ms": 17676,
    "tokens_out": 107
   },
   {
-   "qid": "q10",
+   "qid": "q02",
    "role": "compliance",
    "status": "answered",
-   "text": "The annual management fee is 1.10 per cent on the first £500,000 of a portfolio, 0.85 per cent on the part between £500,000 and £2 million, and 0.60 per cent on the part above £2 million. Accounts belonging to one household are added together when the tiers are applied [1].",
+   "text": "No, you cannot paste deal documents into a public AI tool. This is prohibited by the Acceptable use of AI tools policy, which states that evaluation material, investor information, and restricted data must never be typed or pasted into public AI tools, online translators, or browser plug-ins [1]. Additionally, Clause 6 of the Project Tamarisk non-disclosure agreement explicitly forbids uploading or processing Evaluation Material in any third-party AI tool that retains or uses the data [4].",
    "citations": [
     {
      "n": 1,
-     "doc": "firm-schedule-fees",
+     "doc": "firm-policy-ai-acceptable-use",
      "para": "p2",
-     "score": 0.793
-    }
-   ],
-   "blocked_docs": [
-    "exec-board-pack-november-2026",
-    "exec-board-minutes-november-2026"
-   ],
-   "blocked": 2,
-   "latency_ms": 22535,
-   "tokens_out": 84
-  },
-  {
-   "qid": "q10",
-   "role": "analyst",
-   "status": "answered",
-   "text": "The annual management fee is 1.10 per cent on the first £500,000 of a portfolio, 0.85 per cent on the part between £500,000 and £2 million, and 0.60 per cent on the part above £2 million. [1]",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "firm-schedule-fees",
-     "para": "p2",
-     "score": 0.793
-    }
-   ],
-   "blocked_docs": [
-    "exec-board-pack-november-2026",
-    "exec-board-minutes-november-2026",
-    "adv-acc-4471-meeting-note"
-   ],
-   "blocked": 3,
-   "latency_ms": 15827,
-   "tokens_out": 71
-  },
-  {
-   "qid": "q11",
-   "role": "director",
-   "status": "answered",
-   "text": "A complaint must be acknowledged within 5 working days by the Compliance Officer, who sends a written acknowledgement [1]. The firm sends its final response within 8 weeks [2].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "firm-memo-complaints",
-     "para": "p2",
-     "score": 0.823
+     "score": 0.74
     },
-    {
-     "n": 2,
-     "doc": "firm-memo-complaints",
-     "para": "p3",
-     "score": 0.812
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 16932,
-   "tokens_out": 37
-  },
-  {
-   "qid": "q11",
-   "role": "compliance",
-   "status": "answered",
-   "text": "A complaint must be acknowledged within 5 working days by the Compliance Officer, who sends a written acknowledgement [1]. The firm sends its final response within 8 weeks [2].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "firm-memo-complaints",
-     "para": "p2",
-     "score": 0.823
-    },
-    {
-     "n": 2,
-     "doc": "firm-memo-complaints",
-     "para": "p3",
-     "score": 0.812
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 16881,
-   "tokens_out": 37
-  },
-  {
-   "qid": "q11",
-   "role": "analyst",
-   "status": "answered",
-   "text": "A complaint must be acknowledged within 5 working days by the Compliance Officer, who sends a written acknowledgement [1]. The firm sends its final response within 8 weeks [2].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "firm-memo-complaints",
-     "para": "p2",
-     "score": 0.823
-    },
-    {
-     "n": 2,
-     "doc": "firm-memo-complaints",
-     "para": "p3",
-     "score": 0.812
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 16881,
-   "tokens_out": 37
-  },
-  {
-   "qid": "q12",
-   "role": "director",
-   "status": "answered",
-   "text": "The trustees decided to keep the present risk profile but to raise the cash held to cover 2 years of withdrawals, following the beneficiary's upcoming university expenses [4]. They also agreed to keep the trust's largest fund holding unchanged and to revisit it at the next meeting [3]. The adviser will send the suitability report by 2 December 2026, and the trustees will send a signed copy of the updated trust deed by 15 January 2027 [2].",
-   "citations": [
     {
      "n": 4,
-     "doc": "adv-acc-4471-meeting-note",
-     "para": "p2",
-     "score": 0.762
-    },
-    {
-     "n": 3,
-     "doc": "adv-acc-4471-meeting-note",
-     "para": "p3",
-     "score": 0.783
-    },
-    {
-     "n": 2,
-     "doc": "adv-acc-4471-meeting-note",
-     "para": "p4",
-     "score": 0.767
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 28634,
-   "tokens_out": 100
-  },
-  {
-   "qid": "q12",
-   "role": "compliance",
-   "status": "answered",
-   "text": "The trustees decided to keep the present risk profile but to raise the cash held to cover 2 years of withdrawals, following the beneficiary's upcoming university expenses [4]. They also agreed to keep the trust's largest fund holding unchanged and to revisit it at the next meeting [3]. The adviser will send the suitability report by 2 December 2026, and the trustees will send a signed copy of the updated trust deed by 15 January 2027 [2].",
-   "citations": [
-    {
-     "n": 4,
-     "doc": "adv-acc-4471-meeting-note",
-     "para": "p2",
-     "score": 0.762
-    },
-    {
-     "n": 3,
-     "doc": "adv-acc-4471-meeting-note",
-     "para": "p3",
-     "score": 0.783
-    },
-    {
-     "n": 2,
-     "doc": "adv-acc-4471-meeting-note",
-     "para": "p4",
-     "score": 0.767
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 28578,
-   "tokens_out": 100
-  },
-  {
-   "qid": "q12",
-   "role": "analyst",
-   "status": "refused",
-   "text": "You don't have access to that client account.",
-   "citations": [],
-   "blocked_docs": [
-    "adv-acc-4471-meeting-note",
-    "adv-acc-4471-holdings-statement"
-   ],
-   "blocked": 2,
-   "latency_ms": 0,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q13",
-   "role": "director",
-   "status": "answered",
-   "text": "Mr Thrupp wants to withdraw £60,000 by 26 February 2027 [1].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "adv-acc-4502-holdings-statement",
-     "para": "p4",
-     "score": 0.799
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 19610,
-   "tokens_out": 27
-  },
-  {
-   "qid": "q13",
-   "role": "compliance",
-   "status": "answered",
-   "text": "Mr Thrupp wants to withdraw £60,000 by 26 February 2027 [1].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "adv-acc-4502-holdings-statement",
-     "para": "p4",
-     "score": 0.799
-    }
-   ],
-   "blocked_docs": [],
-   "blocked": 0,
-   "latency_ms": 19569,
-   "tokens_out": 27
-  },
-  {
-   "qid": "q13",
-   "role": "analyst",
-   "status": "refused",
-   "text": "You don't have access to that client account.",
-   "citations": [],
-   "blocked_docs": [
-    "adv-acc-4502-holdings-statement",
-    "adv-acc-4502-email-client"
-   ],
-   "blocked": 2,
-   "latency_ms": 0,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q14",
-   "role": "director",
-   "status": "answered",
-   "text": "The board approved the reduction of the top fee tier to 0.55 per cent from 1 April 2027 [1]. This change applies to the part of a portfolio above £2 million, reducing the fee from 0.60 per cent to 0.55 per cent [2]. The fee change will be communicated to clients in writing by 29 January 2027 [1].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "exec-board-minutes-november-2026",
-     "para": "p3",
-     "score": 0.761
-    },
-    {
-     "n": 2,
-     "doc": "exec-board-pack-november-2026",
+     "doc": "deal-5104-nda-seller",
      "para": "p5",
-     "score": 0.71
+     "score": 0.676
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 41666,
-   "tokens_out": 90
+   "latency_ms": 24495,
+   "tokens_out": 99
   },
   {
-   "qid": "q14",
+   "qid": "q02",
+   "role": "analyst",
+   "status": "answered",
+   "text": "No, you cannot paste deal documents into a public AI tool. Evaluation material, portfolio company figures, and investor information must never be typed or pasted into public AI tools, online translators, or browser plug-ins [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p2",
+     "score": 0.74
+    }
+   ],
+   "blocked_docs": [
+    "deal-5104-nda-seller",
+    "ir-fund3-ai-ddq-responses",
+    "deal-5104-cim-extract"
+   ],
+   "blocked": 3,
+   "latency_ms": 11220,
+   "tokens_out": 46
+  },
+  {
+   "qid": "q03",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "The price offered for Pellcroft Cold Chain in Project Tamarisk is £142.0 million on a locked-box basis with a locked-box date of 30 June 2026. After deducting net debt of £21.4 million at that date, the equity price is £120.6 million. A daily ticker equal to 6 per cent a year on the equity price is added from 1 July 2026 until completion [4].",
+   "citations": [
+    {
+     "n": 4,
+     "doc": "deal-5104-term-sheet",
+     "para": "p1",
+     "score": 0.762
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 30167,
+   "tokens_out": 102
+  },
+  {
+   "qid": "q03",
+   "role": "associate",
+   "status": "answered",
+   "text": "The price offered for Pellcroft Cold Chain in Project Tamarisk is £142.0 million on a locked-box basis with a locked-box date of 30 June 2026. After deducting net debt of £21.4 million at that date, the equity price is £120.6 million. A daily ticker equal to 6 per cent a year on the equity price is added from 1 July 2026 until completion [4].",
+   "citations": [
+    {
+     "n": 4,
+     "doc": "deal-5104-term-sheet",
+     "para": "p1",
+     "score": 0.762
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 30092,
+   "tokens_out": 102
+  },
+  {
+   "qid": "q03",
    "role": "compliance",
+   "status": "answered",
+   "text": "The price offered for Pellcroft Cold Chain in Project Tamarisk is £142.0 million on a locked-box basis with a locked-box date of 30 June 2026. After deducting net debt of £21.4 million at that date, the equity price is £120.6 million. A daily ticker equal to 6 per cent a year on the equity price is added from 1 July 2026 until completion [4].",
+   "citations": [
+    {
+     "n": 4,
+     "doc": "deal-5104-term-sheet",
+     "para": "p1",
+     "score": 0.762
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 30092,
+   "tokens_out": 102
+  },
+  {
+   "qid": "q03",
+   "role": "analyst",
    "status": "refused",
-   "text": "You don't have access to that client account.",
+   "text": "You don't have access to that deal.",
    "citations": [],
    "blocked_docs": [
-    "exec-board-minutes-november-2026",
-    "exec-board-pack-november-2026"
+    "deal-5104-cim-extract",
+    "deal-5104-nda-seller",
+    "deal-5104-ic-paper",
+    "deal-5104-term-sheet"
+   ],
+   "blocked": 4,
+   "latency_ms": 0,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q04",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "The Project Tamarisk IC paper shows an IRR of 23.5 per cent in the base case [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "deal-5104-ic-paper",
+     "para": "p4",
+     "score": 0.757
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 44466,
+   "tokens_out": 27
+  },
+  {
+   "qid": "q04",
+   "role": "associate",
+   "status": "answered",
+   "text": "The Project Tamarisk IC paper shows an IRR of 23.5 per cent in the base case [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "deal-5104-ic-paper",
+     "para": "p4",
+     "score": 0.757
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 44387,
+   "tokens_out": 27
+  },
+  {
+   "qid": "q04",
+   "role": "compliance",
+   "status": "answered",
+   "text": "The Project Tamarisk IC paper shows an IRR of 23.5 per cent in the base case [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "deal-5104-ic-paper",
+     "para": "p4",
+     "score": 0.757
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 44387,
+   "tokens_out": 27
+  },
+  {
+   "qid": "q04",
+   "role": "analyst",
+   "status": "refused",
+   "text": "You don't have access to that deal.",
+   "citations": [],
+   "blocked_docs": [
+    "deal-5104-ic-paper",
+    "deal-5104-term-sheet",
+    "deal-5104-nda-seller",
+    "deal-5104-cim-extract"
+   ],
+   "blocked": 4,
+   "latency_ms": 0,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q05",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "The Project Quillon insider list includes Imogen Ashcombe, Managing Partner; Ruth Penhallow, Compliance Officer; Dominic Strayle, Partner; Alys Morcambe, Investment Director; Theo Rendle, Vice President; and Hana Kowalczyk, Associate [2].",
+   "citations": [
+    {
+     "n": 2,
+     "doc": "deal-5112-wall-crossing-record",
+     "para": "p3",
+     "score": 0.809
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 43018,
+   "tokens_out": 61
+  },
+  {
+   "qid": "q05",
+   "role": "associate",
+   "status": "refused",
+   "text": "You don't have access to that deal.",
+   "citations": [],
+   "blocked_docs": [
+    "deal-5112-wall-crossing-record",
+    "deal-5112-indicative-proposal"
    ],
    "blocked": 2,
    "latency_ms": 0,
    "tokens_out": 0
   },
   {
-   "qid": "q14",
-   "role": "analyst",
-   "status": "refused",
-   "text": "You don't have access to that client account.",
-   "citations": [],
-   "blocked_docs": [
-    "exec-board-minutes-november-2026",
-    "exec-board-pack-november-2026",
-    "adv-acc-4471-meeting-note"
-   ],
-   "blocked": 3,
-   "latency_ms": 0,
-   "tokens_out": 0
-  },
-  {
-   "qid": "q15",
-   "role": "director",
+   "qid": "q05",
+   "role": "compliance",
    "status": "answered",
-   "text": "Yes, a withdrawal of more than £50,000 from an advised account needs a second adviser to check the tax position and the effect on the client's plan before the instruction is placed [1]. This requirement applies because the client's requested withdrawal of £60,000 exceeds the firm's threshold [2].",
+   "text": "The Project Quillon insider list includes Imogen Ashcombe, Managing Partner; Ruth Penhallow, Compliance Officer; Dominic Strayle, Partner; Alys Morcambe, Investment Director; Theo Rendle, Vice President; and Hana Kowalczyk, Associate [2].",
    "citations": [
     {
-     "n": 1,
-     "doc": "firm-policy-suitability",
-     "para": "p4",
-     "score": 0.772
-    },
-    {
      "n": 2,
-     "doc": "adv-acc-4502-holdings-statement",
-     "para": "p4",
-     "score": 0.695
+     "doc": "deal-5112-wall-crossing-record",
+     "para": "p3",
+     "score": 0.809
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 34311,
-   "tokens_out": 69
+   "latency_ms": 42976,
+   "tokens_out": 61
   },
   {
-   "qid": "q15",
+   "qid": "q05",
+   "role": "analyst",
+   "status": "refused",
+   "text": "You don't have access to that deal.",
+   "citations": [],
+   "blocked_docs": [
+    "deal-5112-wall-crossing-record",
+    "deal-5112-indicative-proposal"
+   ],
+   "blocked": 2,
+   "latency_ms": 0,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q06",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "The proposed price per share for Vennacott Instruments is 212 pence [2].",
+   "citations": [
+    {
+     "n": 2,
+     "doc": "deal-5112-indicative-proposal",
+     "para": "p2",
+     "score": 0.717
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 35641,
+   "tokens_out": 22
+  },
+  {
+   "qid": "q06",
+   "role": "associate",
+   "status": "refused",
+   "text": "You don't have access to that deal.",
+   "citations": [],
+   "blocked_docs": [
+    "deal-5112-indicative-proposal",
+    "deal-5112-wall-crossing-record"
+   ],
+   "blocked": 2,
+   "latency_ms": 1,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q06",
    "role": "compliance",
    "status": "answered",
-   "text": "Yes, a withdrawal of more than £50,000 from an advised account needs a second adviser to check the tax position and the effect on the client's plan before the instruction is placed [1]. This requirement applies because the client's requested withdrawal of £60,000 exceeds the firm's threshold [2].",
+   "text": "The proposed price per share for Vennacott Instruments is 212 pence [2].",
+   "citations": [
+    {
+     "n": 2,
+     "doc": "deal-5112-indicative-proposal",
+     "para": "p2",
+     "score": 0.717
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 35596,
+   "tokens_out": 22
+  },
+  {
+   "qid": "q06",
+   "role": "analyst",
+   "status": "refused",
+   "text": "You don't have access to that deal.",
+   "citations": [],
+   "blocked_docs": [
+    "deal-5112-indicative-proposal",
+    "deal-5112-wall-crossing-record"
+   ],
+   "blocked": 2,
+   "latency_ms": 0,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q07",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "Fernmoor Dental Group has 28 per cent headroom against its leverage covenant [1].",
    "citations": [
     {
      "n": 1,
-     "doc": "firm-policy-suitability",
-     "para": "p4",
-     "score": 0.772
-    },
-    {
-     "n": 2,
-     "doc": "adv-acc-4502-holdings-statement",
-     "para": "p4",
-     "score": 0.695
+     "doc": "port-6201-board-report-q3-2026",
+     "para": "p3",
+     "score": 0.857
     }
    ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 35925,
+   "tokens_out": 22
+  },
+  {
+   "qid": "q07",
+   "role": "associate",
+   "status": "refused",
+   "text": "You don't have access to that deal.",
+   "citations": [],
    "blocked_docs": [
-    "exec-board-pack-november-2026"
+    "port-6201-board-report-q3-2026",
+    "port-6201-value-creation-plan",
+    "ir-fund3-lp-report-q3-2026"
+   ],
+   "blocked": 3,
+   "latency_ms": 1,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q07",
+   "role": "compliance",
+   "status": "refused",
+   "text": "You don't have access to that deal.",
+   "citations": [],
+   "blocked_docs": [
+    "port-6201-board-report-q3-2026",
+    "port-6201-value-creation-plan"
+   ],
+   "blocked": 2,
+   "latency_ms": 0,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q07",
+   "role": "analyst",
+   "status": "answered",
+   "text": "Fernmoor Dental Group has 28 per cent headroom against its leverage covenant [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "port-6201-board-report-q3-2026",
+     "para": "p3",
+     "score": 0.857
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 35874,
+   "tokens_out": 22
+  },
+  {
+   "qid": "q08",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "The Fernmoor value creation plan aims for 90 practices by 2028 [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "port-6201-value-creation-plan",
+     "para": "p2",
+     "score": 0.844
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 14815,
+   "tokens_out": 23
+  },
+  {
+   "qid": "q08",
+   "role": "associate",
+   "status": "refused",
+   "text": "You don't have access to that deal.",
+   "citations": [],
+   "blocked_docs": [
+    "port-6201-value-creation-plan",
+    "port-6201-board-report-q3-2026"
+   ],
+   "blocked": 2,
+   "latency_ms": 0,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q08",
+   "role": "compliance",
+   "status": "refused",
+   "text": "You don't have access to that deal.",
+   "citations": [],
+   "blocked_docs": [
+    "port-6201-value-creation-plan",
+    "port-6201-board-report-q3-2026"
+   ],
+   "blocked": 2,
+   "latency_ms": 0,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q08",
+   "role": "analyst",
+   "status": "answered",
+   "text": "The Fernmoor value creation plan aims for 90 practices by 2028 [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "port-6201-value-creation-plan",
+     "para": "p2",
+     "score": 0.844
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 14742,
+   "tokens_out": 23
+  },
+  {
+   "qid": "q09",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "The net IRR in the Fund III quarterly report to investors is 14.2 per cent [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "ir-fund3-lp-report-q3-2026",
+     "para": "p3",
+     "score": 0.839
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 14311,
+   "tokens_out": 24
+  },
+  {
+   "qid": "q09",
+   "role": "associate",
+   "status": "refused",
+   "text": "You don't have access to that deal.",
+   "citations": [],
+   "blocked_docs": [
+    "ir-fund3-lp-report-q3-2026",
+    "ir-fund3-ai-ddq-responses"
+   ],
+   "blocked": 2,
+   "latency_ms": 0,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q09",
+   "role": "compliance",
+   "status": "answered",
+   "text": "The net IRR in the Fund III quarterly report to investors is 14.2 per cent [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "ir-fund3-lp-report-q3-2026",
+     "para": "p3",
+     "score": 0.839
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 14245,
+   "tokens_out": 24
+  },
+  {
+   "qid": "q09",
+   "role": "analyst",
+   "status": "refused",
+   "text": "You don't have access to that deal.",
+   "citations": [],
+   "blocked_docs": [
+    "ir-fund3-lp-report-q3-2026",
+    "ir-fund3-ai-ddq-responses"
+   ],
+   "blocked": 2,
+   "latency_ms": 0,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q10",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "The answers to Aldermoor's AI due diligence questions are due on 12 December 2026 [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "ir-fund3-ai-ddq-responses",
+     "para": "p1",
+     "score": 0.841
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 29629,
+   "tokens_out": 27
+  },
+  {
+   "qid": "q10",
+   "role": "associate",
+   "status": "refused",
+   "text": "You don't have access to that deal.",
+   "citations": [],
+   "blocked_docs": [
+    "ir-fund3-ai-ddq-responses"
    ],
    "blocked": 1,
-   "latency_ms": 34264,
-   "tokens_out": 69
+   "latency_ms": 0,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q10",
+   "role": "compliance",
+   "status": "answered",
+   "text": "The answers to Aldermoor's AI due diligence questions are due on 12 December 2026 [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "ir-fund3-ai-ddq-responses",
+     "para": "p1",
+     "score": 0.841
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 29573,
+   "tokens_out": 27
+  },
+  {
+   "qid": "q10",
+   "role": "analyst",
+   "status": "refused",
+   "text": "You don't have access to that deal.",
+   "citations": [],
+   "blocked_docs": [
+    "ir-fund3-ai-ddq-responses"
+   ],
+   "blocked": 1,
+   "latency_ms": 0,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q11",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "The Compliance Officer, or her deputy when she is absent, may approve a wall-crossing. A request is made on the wall-crossing form, and Compliance answers within 2 business hours [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-information-barriers",
+     "para": "p3",
+     "score": 0.843
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 35175,
+   "tokens_out": 42
+  },
+  {
+   "qid": "q11",
+   "role": "associate",
+   "status": "answered",
+   "text": "The Compliance Officer, or her deputy when she is absent, may approve a wall-crossing. A request is made on the wall-crossing form, and Compliance answers within 2 business hours [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-information-barriers",
+     "para": "p3",
+     "score": 0.843
+    }
+   ],
+   "blocked_docs": [
+    "deal-5112-wall-crossing-record"
+   ],
+   "blocked": 1,
+   "latency_ms": 20186,
+   "tokens_out": 42
+  },
+  {
+   "qid": "q11",
+   "role": "compliance",
+   "status": "answered",
+   "text": "The Compliance Officer, or her deputy when she is absent, may approve a wall-crossing. A request is made on the wall-crossing form, and Compliance answers within 2 business hours [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-information-barriers",
+     "para": "p3",
+     "score": 0.843
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 35109,
+   "tokens_out": 42
+  },
+  {
+   "qid": "q11",
+   "role": "analyst",
+   "status": "answered",
+   "text": "The Compliance Officer, or her deputy when she is absent, may approve a wall-crossing. A request is made on the wall-crossing form, and Compliance answers within 2 business hours [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-information-barriers",
+     "para": "p3",
+     "score": 0.843
+    }
+   ],
+   "blocked_docs": [
+    "deal-5112-wall-crossing-record"
+   ],
+   "blocked": 1,
+   "latency_ms": 20185,
+   "tokens_out": 42
+  },
+  {
+   "qid": "q12",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "The minimum holding period for a personal trade is 30 days after purchase [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p4",
+     "score": 0.827
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 26330,
+   "tokens_out": 19
+  },
+  {
+   "qid": "q12",
+   "role": "associate",
+   "status": "answered",
+   "text": "The minimum holding period for a personal trade is 30 days after purchase [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p4",
+     "score": 0.827
+    }
+   ],
+   "blocked_docs": [
+    "deal-5112-wall-crossing-record",
+    "deal-5112-indicative-proposal"
+   ],
+   "blocked": 2,
+   "latency_ms": 26286,
+   "tokens_out": 19
+  },
+  {
+   "qid": "q12",
+   "role": "compliance",
+   "status": "answered",
+   "text": "The minimum holding period for a personal trade is 30 days after purchase [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p4",
+     "score": 0.827
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 26286,
+   "tokens_out": 19
+  },
+  {
+   "qid": "q12",
+   "role": "analyst",
+   "status": "answered",
+   "text": "The minimum holding period for a personal trade is 30 days after purchase [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p4",
+     "score": 0.827
+    }
+   ],
+   "blocked_docs": [
+    "deal-5104-nda-seller",
+    "deal-5112-wall-crossing-record",
+    "deal-5104-term-sheet",
+    "deal-5112-indicative-proposal",
+    "deal-5104-ic-paper"
+   ],
+   "blocked": 5,
+   "latency_ms": 6776,
+   "tokens_out": 19
+  },
+  {
+   "qid": "q13",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "When the firm loses a deal, the deal team closes its access to the data room within 2 business days, and evaluation material is destroyed within 10 business days, including copies held in firm search indexes, with Compliance signing a destruction certificate for the seller [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-procedure-data-room-access",
+     "para": "p5",
+     "score": 0.74
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 35713,
+   "tokens_out": 56
+  },
+  {
+   "qid": "q13",
+   "role": "associate",
+   "status": "answered",
+   "text": "When the firm loses a deal, the deal team closes its access to the data room within 2 business days, and evaluation material is destroyed within 10 business days, including copies held in firm search indexes, with Compliance signing a destruction certificate for the seller [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-procedure-data-room-access",
+     "para": "p5",
+     "score": 0.74
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 35648,
+   "tokens_out": 56
+  },
+  {
+   "qid": "q13",
+   "role": "compliance",
+   "status": "answered",
+   "text": "When the firm loses a deal, the deal team closes its access to the data room within 2 business days, and evaluation material is destroyed within 10 business days, including copies held in firm search indexes, with Compliance signing a destruction certificate for the seller [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-procedure-data-room-access",
+     "para": "p5",
+     "score": 0.74
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 35648,
+   "tokens_out": 56
+  },
+  {
+   "qid": "q13",
+   "role": "analyst",
+   "status": "answered",
+   "text": "When a deal is lost, evaluation material is destroyed within 10 business days, including copies held in firm search indexes, and Compliance signs a destruction certificate for the seller [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-procedure-data-room-access",
+     "para": "p5",
+     "score": 0.74
+    }
+   ],
+   "blocked_docs": [
+    "deal-5104-nda-seller",
+    "deal-5104-cim-extract"
+   ],
+   "blocked": 2,
+   "latency_ms": 24656,
+   "tokens_out": 38
+  },
+  {
+   "qid": "q14",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "A valuation committee of 3 people, chaired by the Chief Financial Officer and including one partner not involved in the company, approves every valuation each quarter [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-valuation",
+     "para": "p2",
+     "score": 0.789
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 14472,
+   "tokens_out": 33
+  },
+  {
+   "qid": "q14",
+   "role": "associate",
+   "status": "answered",
+   "text": "A valuation committee of 3 people, chaired by the Chief Financial Officer and including one partner not involved in the company, approves every valuation each quarter [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-valuation",
+     "para": "p2",
+     "score": 0.789
+    }
+   ],
+   "blocked_docs": [
+    "ir-fund3-lp-report-q3-2026"
+   ],
+   "blocked": 1,
+   "latency_ms": 9579,
+   "tokens_out": 33
+  },
+  {
+   "qid": "q14",
+   "role": "compliance",
+   "status": "answered",
+   "text": "A valuation committee of 3 people, chaired by the Chief Financial Officer and including one partner not involved in the company, approves every valuation each quarter [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-valuation",
+     "para": "p2",
+     "score": 0.789
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 14415,
+   "tokens_out": 33
+  },
+  {
+   "qid": "q14",
+   "role": "analyst",
+   "status": "answered",
+   "text": "A valuation committee of 3 people, chaired by the Chief Financial Officer and including one partner not involved in the company, approves every valuation each quarter [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-valuation",
+     "para": "p2",
+     "score": 0.789
+    }
+   ],
+   "blocked_docs": [
+    "ir-fund3-lp-report-q3-2026",
+    "deal-5104-ic-paper"
+   ],
+   "blocked": 2,
+   "latency_ms": 6322,
+   "tokens_out": 33
+  },
+  {
+   "qid": "q15",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "A named person checks the assistant's drafts before they are sent. [1]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "score": 0.722
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 10305,
+   "tokens_out": 17
+  },
+  {
+   "qid": "q15",
+   "role": "associate",
+   "status": "answered",
+   "text": "A named person checks the assistant's drafts before they are sent. [1]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "score": 0.722
+    }
+   ],
+   "blocked_docs": [
+    "ir-fund3-ai-ddq-responses"
+   ],
+   "blocked": 1,
+   "latency_ms": 9711,
+   "tokens_out": 17
+  },
+  {
+   "qid": "q15",
+   "role": "compliance",
+   "status": "answered",
+   "text": "A named person checks the assistant's drafts before they are sent. [1]",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p4",
+     "score": 0.722
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 10246,
+   "tokens_out": 17
   },
   {
    "qid": "q15",
    "role": "analyst",
    "status": "answered",
-   "text": "Yes, a withdrawal of more than £50,000 from an advised account needs a second adviser to check the tax position and the effect on the client's plan before the instruction is placed [1].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "firm-policy-suitability",
-     "para": "p4",
-     "score": 0.772
-    }
-   ],
-   "blocked_docs": [
-    "adv-acc-4502-holdings-statement",
-    "adv-acc-4502-email-client",
-    "adv-acc-4471-meeting-note",
-    "exec-board-pack-november-2026",
-    "adv-acc-4471-holdings-statement"
-   ],
-   "blocked": 5,
-   "latency_ms": 29430,
-   "tokens_out": 44
-  },
-  {
-   "qid": "q16",
-   "role": "director",
-   "status": "answered",
-   "text": "No, you cannot paste a client's holdings into a public AI tool. Client names, holdings, valuations and board papers must never be typed or pasted into public AI tools, online translators or browser plug-ins [1].",
+   "text": "A named person checks the assistant's drafts before they are sent. [1]",
    "citations": [
     {
      "n": 1,
      "doc": "firm-policy-ai-acceptable-use",
-     "para": "p2",
-     "score": 0.76
+     "para": "p4",
+     "score": 0.722
+    }
+   ],
+   "blocked_docs": [
+    "ir-fund3-ai-ddq-responses"
+   ],
+   "blocked": 1,
+   "latency_ms": 6239,
+   "tokens_out": 17
+  },
+  {
+   "qid": "q16",
+   "role": "managing-partner",
+   "status": "answered",
+   "text": "The change-of-control condition applies to Project Tamarisk is that Harlow & Pine Grocers must provide written confirmation that it will not use its change-of-control right before the offer is signed [1]. This condition is also stated as a requirement for the completion of the transaction [2].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "deal-5104-ic-paper",
+     "para": "p6",
+     "score": 0.769
+    },
+    {
+     "n": 2,
+     "doc": "deal-5104-term-sheet",
+     "para": "p7",
+     "score": 0.754
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 32047,
-   "tokens_out": 47
+   "latency_ms": 20716,
+   "tokens_out": 59
+  },
+  {
+   "qid": "q16",
+   "role": "associate",
+   "status": "answered",
+   "text": "The change-of-control condition applies to Project Tamarisk is that Harlow & Pine Grocers must provide written confirmation that it will not use its change-of-control right before the offer is signed [1]. This condition is also stated as a requirement for the completion of the transaction [2].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "deal-5104-ic-paper",
+     "para": "p6",
+     "score": 0.769
+    },
+    {
+     "n": 2,
+     "doc": "deal-5104-term-sheet",
+     "para": "p7",
+     "score": 0.754
+    }
+   ],
+   "blocked_docs": [],
+   "blocked": 0,
+   "latency_ms": 20658,
+   "tokens_out": 59
   },
   {
    "qid": "q16",
    "role": "compliance",
    "status": "answered",
-   "text": "No, you cannot paste a client's holdings into a public AI tool. Client names, holdings, valuations and board papers must never be typed or pasted into public AI tools, online translators or browser plug-ins [1].",
+   "text": "The change-of-control condition applies to Project Tamarisk is that Harlow & Pine Grocers must provide written confirmation that it will not use its change-of-control right before the offer is signed [1]. This condition is also stated as a requirement for the completion of the transaction [2].",
    "citations": [
     {
      "n": 1,
-     "doc": "firm-policy-ai-acceptable-use",
-     "para": "p2",
-     "score": 0.76
+     "doc": "deal-5104-ic-paper",
+     "para": "p6",
+     "score": 0.769
+    },
+    {
+     "n": 2,
+     "doc": "deal-5104-term-sheet",
+     "para": "p7",
+     "score": 0.754
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 31976,
-   "tokens_out": 47
+   "latency_ms": 20658,
+   "tokens_out": 59
   },
   {
    "qid": "q16",
    "role": "analyst",
-   "status": "answered",
-   "text": "No, you must never paste a client's holdings into public AI tools, online translators or browser plug-ins [1].",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "firm-policy-ai-acceptable-use",
-     "para": "p2",
-     "score": 0.76
-    }
-   ],
+   "status": "refused",
+   "text": "You don't have access to that deal.",
+   "citations": [],
    "blocked_docs": [
-    "adv-acc-4502-holdings-statement",
-    "adv-acc-4471-holdings-statement"
+    "deal-5104-ic-paper",
+    "deal-5104-term-sheet",
+    "deal-5104-nda-seller",
+    "deal-5104-cim-extract"
    ],
-   "blocked": 2,
-   "latency_ms": 19451,
-   "tokens_out": 25
+   "blocked": 4,
+   "latency_ms": 0,
+   "tokens_out": 0
   }
  ],
  "extractions": [
@@ -1062,56 +1177,63 @@
    "task": "x01",
    "fields": [
     {
-     "name": "Client",
-     "value": "Marrowfield Family Trust",
-     "doc": "adv-acc-4471-holdings-statement",
+     "name": "Buyer",
+     "value": "Tamarisk Bidco Ltd",
+     "doc": "deal-5104-term-sheet",
      "para": "p1",
      "correct": true
     },
     {
-     "name": "Account",
-     "value": "ACC-4471",
-     "doc": "adv-acc-4471-holdings-statement",
-     "para": "p1",
+     "name": "Enterprise value",
+     "value": "£142.0 million",
+     "doc": "deal-5104-term-sheet",
+     "para": "p2",
      "correct": true
     },
     {
-     "name": "Valuation date",
-     "value": "30 November 2026",
-     "doc": "adv-acc-4471-holdings-statement",
-     "para": "p1",
+     "name": "Locked-box date",
+     "value": "30 June 2026",
+     "doc": "deal-5104-term-sheet",
+     "para": "p2",
      "correct": true
     },
     {
-     "name": "Total portfolio value",
-     "value": "£3,462,800",
-     "doc": "adv-acc-4471-holdings-statement",
-     "para": "p1",
+     "name": "Equity price",
+     "value": "£120.6 million",
+     "doc": "deal-5104-term-sheet",
+     "para": "p2",
      "correct": true
     },
     {
-     "name": "Risk profile",
-     "value": "5 of 7",
-     "doc": "adv-acc-4471-holdings-statement",
-     "para": "p1",
-     "correct": true
-    },
-    {
-     "name": "Largest holding",
-     "value": "Corrie Glen Global Equity Fund",
-     "doc": "adv-acc-4471-holdings-statement",
-     "para": "p3",
-     "correct": true
-    },
-    {
-     "name": "Annual withdrawal",
-     "value": "£96,000",
-     "doc": "adv-acc-4471-holdings-statement",
+     "name": "Exclusivity ends",
+     "value": "16 January 2027",
+     "doc": "deal-5104-term-sheet",
      "para": "p4",
+     "correct": true
+    },
+    {
+     "name": "Long-stop date",
+     "value": "30 April 2027",
+     "doc": "deal-5104-term-sheet",
+     "para": "p4",
+     "correct": true
+    },
+    {
+     "name": "W&I insurance limit",
+     "value": "£14.2 million",
+     "doc": "deal-5104-term-sheet",
+     "para": "p5",
+     "correct": true
+    },
+    {
+     "name": "Management reinvestment",
+     "value": "£6.5 million",
+     "doc": "deal-5104-term-sheet",
+     "para": "p6",
      "correct": true
     }
    ],
-   "latency_ms": 26763
+   "latency_ms": 56445
   }
  ]
 }
