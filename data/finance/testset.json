@@ -287,17 +287,17 @@
  },
  {
   "id": "t20",
-  "text": "How long does a new client have to cancel after signing the agreement?",
+  "text": "How many logged AI answers does the AI Governance Group review each month?",
   "alts": [],
-  "topic": "New client onboarding checklist",
-  "use_case": "knowledge",
+  "topic": "Acceptable use of AI tools policy",
+  "use_case": "compliance",
   "role": "analyst",
   "expected": "answer",
   "gold_docs": [
-   "firm-checklist-client-onboarding"
+   "firm-policy-ai-acceptable-use"
   ],
   "key_facts": [
-   "14 days"
+   "40 logged answers"
   ]
  },
  {

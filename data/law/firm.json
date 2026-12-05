@@ -162,9 +162,13 @@
    "classes": []
   }
  ],
+ "class_labels": {
+  "billing": "billing notes"
+ },
  "access_rules": {
   "rule": "allowed(user, doc) is true when doc.group == 'firm' OR doc.group in user.groups OR doc.matter in user.matters; and when doc.class == 'billing' the doc's class must also be in user.classes (billing notes need the billing class).",
   "refusal_text": "You don't have access to that matter.",
+  "refusal": "You don't have access to that matter.",
   "notes": [
    "Firm-wide documents are open to every user.",
    "Partners and associates see their own practice group.",

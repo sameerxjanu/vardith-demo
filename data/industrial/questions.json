@@ -344,5 +344,28 @@
    "£412 per tonne",
    "45 days"
   ]
+ },
+ {
+  "id": "q16",
+  "text": "Can I rely on the plant assistant's answer without reading the manual?",
+  "alts": [
+   "AI policy",
+   "Where does the plant assistant run?"
+  ],
+  "scene": "free",
+  "topic": "AI policy",
+  "use_case": "compliance",
+  "expect": {
+   "manager": "answer",
+   "quality": "answer",
+   "technician": "answer"
+  },
+  "gold_docs": [
+   "firm-policy-ai-acceptable-use"
+  ],
+  "key_facts": [
+   "no connection to the internet",
+   "Read the cited page"
+  ]
  }
 ]

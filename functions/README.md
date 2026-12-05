@@ -24,7 +24,8 @@ from each industry's `firm.json`.
 3. Validate: role must be a user in that industry's `firm.json`, question 3 to 300 characters. Otherwise `400` JSON.
 4. Matter check: a question that names a matter the role may not open (id, project name, either side of
    "X v Y", client or its leading words, as in `stack/acl.py`; or a proper noun only that matter's documents
-   use) gets the exact refusal `You don't have access to that matter.` The model is not called.
+   use) gets that industry's refusal from `firm.json` `access_rules.refusal` (law: `You don't have access to
+   that matter.`, which is also the fallback). The model is not called.
 5. Billing check, as in `stack/acl.py`, where the organisation has billing documents: without the billing
    class, any question that uses a billing term is refused, whether or not it names a matter.
 6. Topic gate: when no matter is named and the best paragraph covers under 30% of the question's BM25 idf

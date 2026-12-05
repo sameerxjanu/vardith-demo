@@ -34,6 +34,17 @@ export const GLOBAL_PER_MINUTE = 30;
 export const GLOBAL_PER_DAY = 1500;
 
 export const REFUSAL_TEXT = "You don't have access to that matter.";
+const REFUSAL_MAX = 200;
+
+/**
+ * Each industry words its own refusal in firm.json `access_rules.refusal` (`refusal_text` in older
+ * files); the SPEC text is the fallback.
+ */
+export function refusalText(firm) {
+  const rules = (firm && firm.access_rules) || {};
+  const text = rules.refusal ?? rules.refusal_text;
+  return typeof text === 'string' && text.trim() && text.length <= REFUSAL_MAX ? text.trim() : REFUSAL_TEXT;
+}
 export const NO_ANSWER_TEXT = "I can't find that in the documents you can open.";
 export const offTopicText = (org) => `This demo only covers the synthetic documents of ${org}. Ask about those.`;
 export const INDUSTRY_PATTERN = /^[a-z][a-z0-9-]{1,23}$/;

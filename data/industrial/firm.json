@@ -102,6 +102,11 @@
  ],
  "access_rules": {
   "rule": "allowed(user, doc) is true when doc.group == 'firm' OR doc.group in user.groups OR doc.matter in user.matters; and when the doc has a class, that class must also be in user.classes.",
-  "refusal_text": "You don't have access to that matter."
+  "refusal_text": "You don't have access to those documents.",
+  "refusal": "You don't have access to those documents."
+ },
+ "class_labels": {
+  "hr": "HR documents",
+  "commercial": "commercial contracts"
  }
 }

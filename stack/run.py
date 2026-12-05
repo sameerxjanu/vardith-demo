@@ -125,7 +125,8 @@ def answer_question(question: str, user: dict, firm: dict, index, llm) -> dict:
         ids = {m["id"] for m in named}
         scope = lambda d: d.get("group") == "firm" or d.get("matter") in ids
     unfiltered = index.search(question, keep=scope, top_k=acl.BLOCKED_WINDOW)
-    blocked = acl.count_blocked(user, unfiltered, docs)
+    withheld = acl.blocked_docs(user, unfiltered, docs)
+    refusal = acl.refusal_text(firm)
     top = unfiltered[:TOP_K]
 
     refuse = (
@@ -134,9 +135,9 @@ def answer_question(question: str, user: dict, firm: dict, index, llm) -> dict:
         or acl.top_hits_all_denied(user, unfiltered, docs)
     )
     if refuse:
-        return {"status": "refused", "text": acl.REFUSAL_TEXT, "citations": [],
+        return {"status": "refused", "text": refusal, "citations": [],
                 "retrieval": [_row(h, acl.allowed(user, docs[h["doc"]])) for h in top],
-                "blocked": blocked, "latency_ms": int((time.monotonic() - started) * 1000), "tokens_out": 0}
+                "blocked_docs": withheld, "blocked": len(withheld), "latency_ms": int((time.monotonic() - started) * 1000), "tokens_out": 0}
 
     keep = lambda d: acl.allowed(user, d) and (scope is None or scope(d))
     sources = index.search(question, keep=keep, top_k=TOP_K)
@@ -147,12 +148,12 @@ def answer_question(question: str, user: dict, firm: dict, index, llm) -> dict:
     text, citations = map_citations(reply["text"], sources)
     # A cache hit returns at once; it keeps the latency of the call that was really made.
     latency = max(int((time.monotonic() - started) * 1000), reply["ms"])
-    record = {"retrieval": retrieval, "blocked": blocked, "latency_ms": latency, "tokens_out": reply["tokens_out"]}
+    record = {"retrieval": retrieval, "blocked_docs": withheld, "blocked": len(withheld), "latency_ms": latency, "tokens_out": reply["tokens_out"]}
     if NOT_IN_SOURCES in text or not citations:  # no citation, no answer
         if acl.withheld_dominates(user, unfiltered, docs, TOP_K):
             # The best matches are documents this user may not open, and nothing they may open
             # answers the question: that is a refusal, not a gap in the documents.
-            return {"status": "refused", "text": acl.REFUSAL_TEXT, "citations": [], **record}
+            return {"status": "refused", "text": refusal, "citations": [], **record}
         return {"status": "no_answer", "text": NO_ANSWER_TEXT, "citations": [], **record}
     return {"status": "answered", "text": text, "citations": citations, **record}
 
@@ -234,7 +235,8 @@ def assemble(parts: list[dict], firm: dict, questions: list, testset: list, redt
     if missing:
         raise SystemExit(f"{len(missing)} items have no recorded answer, e.g. {missing[:3]}")
     egress = merged_egress(parts)
-    fields = ("status", "text", "citations", "retrieval", "blocked", "latency_ms", "tokens_out")
+    # answers.json ships what the app shows. Full retrieval traces go to trace.json.
+    fields = ("status", "text", "citations", "blocked_docs", "blocked", "latency_ms", "tokens_out")
     answers = [
         {"qid": q["id"], "role": role, **{f: records[("demo", q["id"], role)][f] for f in fields}}
         for q in questions for role in roles(firm)
@@ -245,9 +247,17 @@ def assemble(parts: list[dict], firm: dict, questions: list, testset: list, redt
                   if records[("demo", q["id"], role)]["status"] == expected[q["expect"][role]])
     evaluation["demo"] = {"n": len(answers), "matched_expect": matched}
     result = {"meta": merged_meta(parts), "answers": answers}
+    evaluation["refusal_text"] = acl.refusal_text(firm)
     if tasks is not None:
         result["extractions"], evaluation["extraction"] = assemble_extraction(parts, tasks)
     return result, evaluation
+
+
+def build_trace(parts: list[dict]) -> dict:
+    """Every retrieval row (scores, allowed or not) for every question. Kept for audit; the app never loads it."""
+    rows = [{"kind": r["kind"], "id": r["id"], "role": r["role"], "retrieval": r["retrieval"]}
+            for part in parts for r in part["records"] if "retrieval" in r]
+    return {"meta": merged_meta(parts), "traces": sorted(rows, key=lambda t: (t["kind"], t["id"], t["role"]))}
 
 
 def assemble_extraction(parts: list[dict], tasks: list) -> tuple[list, dict]:
@@ -319,6 +329,7 @@ def merge_industry(industry: str, data: Path, parts_dir: Path) -> str:
         answers, evaluation = assemble(parts, load_json(data / "firm.json"), load_json(data / "questions.json"),
                                        load_json(data / "testset.json"), load_json(data / "redteam.json"), corpus, tasks)
         write_json(data / "corpus.json", corpus)
+        write_json(data / "trace.json", build_trace(parts))
     write_json(data / "answers.json", answers)
     write_json(data / "eval.json", evaluation)
     return f"{len(answers['answers'])} answers; {summary_line(evaluation)}"

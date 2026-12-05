@@ -1,7 +1,7 @@
 // POST /api/ask: validate, rate limit, access check, topic gate, then a grounded answer as server-sent events.
 import {
   AI_START_TIMEOUT_MS, GLOBAL_PER_DAY, GLOBAL_PER_MINUTE, MAX_OUTPUT_TOKENS, NO_ANSWER_TEXT, NOT_IN_SOURCES,
-  REFUSAL_TEXT, TEMPERATURE, gateOptions, modelFor, offTopicText,
+  TEMPERATURE, gateOptions, modelFor, offTopicText, refusalText,
 } from './config.js';
 import { loadData } from './data.js';
 import { decide } from './pipeline.js';
@@ -11,7 +11,7 @@ import { SSE_HEADERS, modelDeltas, sseFrame } from './sse.js';
 import { isJson, parseBody, readCapped, sameOrigin, validateAsk } from './validate.js';
 
 const fixedText = (run) => ({
-  refused: REFUSAL_TEXT, off_topic: offTopicText(run.firm.firm.name), no_answer: NO_ANSWER_TEXT,
+  refused: refusalText(run.firm), off_topic: offTopicText(run.firm.firm.name), no_answer: NO_ANSWER_TEXT,
 }[run.status]);
 const UNAVAILABLE = { code: 'unavailable', message: 'Live answers are unavailable right now.' };
 const JSON_HEADERS = { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' };

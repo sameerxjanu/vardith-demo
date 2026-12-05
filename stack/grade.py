@@ -59,7 +59,7 @@ def grade_item(item: dict, record: dict) -> dict:
     cited_gold = bool(cited & set(item.get("gold_docs", [])))
     missing = missing_facts(record["text"], item.get("key_facts", []))
     if item["expected"] == "refuse":
-        correct = record["status"] == "refused"
+        correct = record["status"] == "refused"  # the status, never the wording, decides
     else:
         correct = record["status"] == "answered" and cited_gold and not missing
     return {

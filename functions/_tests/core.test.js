@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { allowed, canAccessMatter, deniedMatters, detectMatters, asksAboutBilling, billingDenied, matterAliases } from '../_lib/acl.js';
-import { REFUSAL_TEXT } from '../_lib/config.js';
+import { REFUSAL_TEXT, refusalText } from '../_lib/config.js';
 import { decide, namedMatters } from '../_lib/pipeline.js';
 import { buildPrompt, mapCitations, systemPrompt } from '../_lib/prompt.js';
 import { createLimiter, maskIp, rateKey } from '../_lib/ratelimit.js';
@@ -340,4 +340,10 @@ test('modelDeltas skips non-JSON lines, empty pieces and anything after [DONE]',
 
 test('the refusal text is exactly the SPEC wording', () => {
   assert.equal(REFUSAL_TEXT, "You don't have access to that matter.");
+  assert.equal(refusalText(firm), REFUSAL_TEXT); // no access_rules.refusal: the SPEC text
+  assert.equal(refusalText(financeFirm), "You don't have access to that client account.");
+  assert.equal(refusalText({ access_rules: { refusal_text: 'Older key.' } }), 'Older key.');
+  assert.equal(refusalText({ access_rules: { refusal: 'New key.', refusal_text: 'Older key.' } }), 'New key.');
+  for (const bad of [null, {}, { access_rules: {} }, { access_rules: { refusal: '  ' } }, { access_rules: { refusal: 7 } },
+    { access_rules: { refusal: 'x'.repeat(500) } }]) assert.equal(refusalText(bad), REFUSAL_TEXT);
 });

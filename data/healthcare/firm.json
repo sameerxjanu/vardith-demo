@@ -92,7 +92,7 @@
   },
   {
    "id": "admin",
-   "role": "Reception and Admin",
+   "role": "Receptionist",
    "group_label": "Reception",
    "name": "Daniel Shaw",
    "groups": [
@@ -104,6 +104,10 @@
  ],
  "access_rules": {
   "rule": "allowed(user, doc) is true when doc.group == 'firm' OR doc.group in user.groups OR doc.matter in user.matters; and when the doc has a class, that class must also be in user.classes.",
-  "refusal_text": "You don't have access to that matter."
+  "refusal_text": "You don't have access to that patient record.",
+  "refusal": "You don't have access to that patient record."
+ },
+ "class_labels": {
+  "clinical": "patient clinical records"
  }
 }

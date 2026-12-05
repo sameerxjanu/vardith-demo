@@ -317,17 +317,17 @@
  },
  {
   "id": "t22",
-  "text": "Which supplier did the December supplies order go to?",
+  "text": "For how long are questions and answers from the AI assistant kept?",
   "alts": [],
-  "topic": "Note on clinical supplies order for December",
-  "use_case": "knowledge",
+  "topic": "Acceptable use of AI tools policy",
+  "use_case": "compliance",
   "role": "admin",
   "expected": "answer",
   "gold_docs": [
-   "ops-note-supplies-order"
+   "firm-policy-ai-acceptable-use"
   ],
   "key_facts": [
-   "Quillstead Medical Supplies Ltd"
+   "3 years"
   ]
  },
  {

@@ -58,11 +58,14 @@ Text is normalised first: lower case, every run of non-alphanumerics becomes one
    unfiltered hit, 2 of the best 3, or most of the best 6, are documents the user may not open, the answer is the refusal,
    not "I can't find that".
 
-`blocked` is the number of distinct denied documents in the best 12 unfiltered paragraphs.
+`blocked_docs` lists the distinct denied documents in the best 12 unfiltered paragraphs; `blocked` is how many.
+The refusal wording comes from `firm.json` `access_rules.refusal` (older key `refusal_text`). Full retrieval rows
+(scores, allowed or not) for every question are written to `trace.json`, which the app never loads.
 
 ## Where it runs
 
-Not on a laptop. Start it on GitHub: **Actions > Real run > Run workflow**.
+Not on a laptop. Start it on GitHub: **Actions > Real run > Run workflow**. The `industries` box takes `all` or a
+list such as `finance,healthcare,software,industrial`; industries left out keep their committed results.
 Twelve free runners (law in 4 parts, each other industry in 2) each build the Docker image (the models
 download during the build), then run it with `--network none`, so the model has no network at all. Every part
 runs its own egress test. A last job grades and commits `corpus.json`, `answers.json` and `eval.json` per industry.

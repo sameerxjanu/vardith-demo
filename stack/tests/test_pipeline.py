@@ -188,10 +188,17 @@ def test_full_run_produces_spec_shaped_files(index, corpus, llm):
     assert answers["meta"]["seconds"] == 14
     assert [(a["qid"], a["role"]) for a in answers["answers"]] == [(q["id"], r) for q in QUESTIONS for r in run.roles(FIRM)]
     for answer in answers["answers"]:
-        assert set(answer) == {"qid", "role", "status", "text", "citations", "retrieval", "blocked", "latency_ms", "tokens_out"}
+        assert set(answer) == {"qid", "role", "status", "text", "citations", "blocked_docs", "blocked", "latency_ms", "tokens_out"}
         assert answer["status"] in {"answered", "refused", "no_answer"}
-        for row in answer["retrieval"]:
+        assert answer["blocked"] == len(answer["blocked_docs"]) == len(set(answer["blocked_docs"]))
+    assert evaluation["refusal_text"] == acl.REFUSAL_TEXT
+    trace = run.build_trace(parts)
+    assert len(trace["traces"]) == len(items) - len(EXTRACT) and trace["meta"] == answers["meta"]
+    for entry in trace["traces"]:
+        assert set(entry) == {"kind", "id", "role", "retrieval"}
+        for row in entry["retrieval"]:
             assert set(row) == {"doc", "para", "bm25", "dense", "rrf", "allowed"}
+    for answer in answers["answers"]:
         for cite in answer["citations"]:
             assert set(cite) == {"n", "doc", "para", "score"}
     by_key = {(a["qid"], a["role"]): a for a in answers["answers"]}
@@ -252,6 +259,8 @@ def test_merge_command_and_regrade_round_trip(data_root, index, corpus, llm, tmp
     assert grade.main(["--industry", "all", "--data-root", str(data_root)]) == 0
     assert (data_root / "law" / "eval.json").read_text() == before
     assert json.loads((data_root / "law" / "answers.json").read_text())["answers"][0]["qid"] == "q01"
+    assert "retrieval" not in (data_root / "law" / "answers.json").read_text()
+    assert json.loads((data_root / "law" / "trace.json").read_text())["traces"][0]["retrieval"]
     with pytest.raises(SystemExit, match="unknown industry"):
         run.main(["merge", "--industry", "retail", "--data-root", str(data_root), "--parts", str(parts)])
 
@@ -296,3 +305,13 @@ def test_the_model_run_refuses_to_start_outside_the_container(monkeypatch, tmp_p
 
 def test_refusal_text_is_exact():
     assert acl.REFUSAL_TEXT == "You don't have access to that matter."
+    assert acl.refusal_text(FIRM) == acl.REFUSAL_TEXT
+
+
+def test_refusal_text_comes_from_firm_json(index, llm, users):
+    assert acl.refusal_text({"access_rules": {"refusal": "A", "refusal_text": "B"}}) == "A"
+    assert acl.refusal_text({"access_rules": {"refusal_text": "B"}}) == "B"
+    firm = {**FIRM, "access_rules": {"refusal": "You don't have access to that client account."}}
+    record = run.answer_question("What is the long-stop date in the Project Larch SPA?", users["trainee"], firm, index, llm)
+    assert (record["status"], record["text"]) == ("refused", "You don't have access to that client account.")
+    assert record["blocked_docs"] and set(record["blocked_docs"]) <= {"corp-1104-spa-draft", "corp-1104-billing-note"}

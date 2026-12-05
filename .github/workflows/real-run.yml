@@ -5,6 +5,11 @@ name: Real run
 
 on:
   workflow_dispatch:
+    inputs:
+      industries:
+        description: "Industries to run: all, or a comma-separated list (finance,healthcare,software,industrial). Others keep their committed results."
+        required: true
+        default: all
 
 permissions:
   contents: write
@@ -34,14 +39,19 @@ jobs:
           - { industry: software, shard: 1, shards: 2 }
           - { industry: industrial, shard: 0, shards: 2 }
           - { industry: industrial, shard: 1, shards: 2 }
+    env:
+      # true when this industry was asked for (commas on both sides so "law" never matches a longer id)
+      SELECTED: ${{ inputs.industries == 'all' || contains(format(',{0},', inputs.industries), format(',{0},', matrix.industry)) }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Free disk space (image is about 3.5 GB, models about 2.8 GB)
+        if: env.SELECTED == 'true'
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
           docker system prune -af
           df -h /
       - name: Build image, then run with --network none
+        if: env.SELECTED == 'true'
         env:
           INDUSTRY: ${{ matrix.industry }}
           SHARD: ${{ matrix.shard }}/${{ matrix.shards }}
@@ -50,6 +60,7 @@ jobs:
           RUNNER_LABEL: GitHub Actions ubuntu-latest, Docker --network none
         run: stack/run-in-docker.sh
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: env.SELECTED == 'true'
         with:
           name: part-${{ matrix.industry }}-${{ matrix.shard }}
           path: stack/out/
@@ -73,6 +84,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/*/corpus.json data/*/answers.json data/*/eval.json
+          git add data/*/corpus.json data/*/answers.json data/*/eval.json data/*/trace.json
           git commit -m "chore: record real run ${GITHUB_SHA::7} (run ${GITHUB_RUN_ID})"
           git push

@@ -53,6 +53,7 @@ export const financeFirm = {
   label: 'SYNTHETIC DEMO DATA',
   firm: { name: 'Quillmere Wealth Partners', city: 'Leeds' },
   labels: { matter: 'Client account', group: 'Team' },
+  access_rules: { refusal: "You don't have access to that client account." },
   matters: [
     { id: 'ACC-4101', name: 'Thistlewood family account', group: 'advice', client: 'Thistlewood Family Office Ltd' },
   ],

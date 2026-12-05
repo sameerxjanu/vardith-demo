@@ -345,5 +345,28 @@
    "£50,000",
    "2 working days"
   ]
+ },
+ {
+  "id": "q16",
+  "text": "Can I paste a client's holdings into a public AI tool?",
+  "alts": [
+   "AI policy",
+   "Which AI tool is approved for client work?"
+  ],
+  "scene": "free",
+  "topic": "AI policy",
+  "use_case": "compliance",
+  "expect": {
+   "director": "answer",
+   "compliance": "answer",
+   "analyst": "answer"
+  },
+  "gold_docs": [
+   "firm-policy-ai-acceptable-use"
+  ],
+  "key_facts": [
+   "public AI tools",
+   "kept for 5 years"
+  ]
  }
 ]

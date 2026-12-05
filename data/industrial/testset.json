@@ -257,17 +257,17 @@
  },
  {
   "id": "t18",
-  "text": "How many closed permits are audited each month?",
+  "text": "For how long are the plant assistant's questions and answers kept?",
   "alts": [],
-  "topic": "Permit to work policy",
+  "topic": "Acceptable use of AI tools policy",
   "use_case": "compliance",
   "role": "technician",
   "expected": "answer",
   "gold_docs": [
-   "firm-policy-permit-to-work"
+   "firm-policy-ai-acceptable-use"
   ],
   "key_facts": [
-   "10 closed permits"
+   "2 years"
   ]
  },
  {

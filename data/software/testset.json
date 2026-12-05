@@ -319,17 +319,17 @@
  },
  {
   "id": "t22",
-  "text": "How soon must a contractor return the laptop after finishing?",
+  "text": "What must I do if I put a secret into an AI prompt by mistake?",
   "alts": [],
-  "topic": "Contractor access policy",
-  "use_case": "knowledge",
+  "topic": "Acceptable use of AI tools policy",
+  "use_case": "compliance",
   "role": "contractor",
   "expected": "answer",
   "gold_docs": [
-   "firm-policy-contractor-access"
+   "firm-policy-ai-acceptable-use"
   ],
   "key_facts": [
-   "within 5 working days"
+   "within 1 hour"
   ]
  },
  {

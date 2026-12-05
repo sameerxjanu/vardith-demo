@@ -166,7 +166,8 @@ test('the industry picks the organisation: its roles, its documents, its class r
   const { ask, calls } = setup();
   const board = 'What dividend did the board approve?';
   const refused = await events(await ask({ question: board, role: 'analyst', industry: 'finance' }));
-  assert.equal(refused[0].data.text, REFUSAL_TEXT);
+  assert.equal(refused[0].data.text, "You don't have access to that client account."); // from firm.json access_rules.refusal
+  assert.equal(refused.at(-1).data.text, "You don't have access to that client account.");
   assert.equal(refused.find((item) => item.event === 'audit').data.industry, 'finance');
   assert.equal(calls.length, 0);
 

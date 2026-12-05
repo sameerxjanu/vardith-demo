@@ -8,7 +8,13 @@ from __future__ import annotations
 
 import re
 
-REFUSAL_TEXT = "You don't have access to that matter."
+REFUSAL_TEXT = "You don't have access to that matter."  # default; firm.json may set its own
+
+
+def refusal_text(firm: dict) -> str:
+    """firm.json access_rules.refusal (or the older key refusal_text), else the default."""
+    rules = firm.get("access_rules") or {}
+    return rules.get("refusal") or rules.get("refusal_text") or REFUSAL_TEXT
 # Refuse when every one of the best REFUSE_TOP_N unfiltered hits is denied, unless a firm-wide
 # paragraph the user may open also ranks in the best FIRM_WIDE_WINDOW hits (then the question
 # is probably about firm policy and the denied hits are noise).
@@ -151,6 +157,15 @@ def class_denied(user: dict, question: str, firm: dict) -> bool:
 def billing_denied(user: dict, question: str) -> bool:
     """v1 name of the class rule for billing; kept for callers that have no firm at hand."""
     return "billing" not in user_classes(user) and asks_about_billing(question)
+
+
+def blocked_docs(user: dict, hits: list[dict], docs_by_id: dict) -> list[str]:
+    """Ids of the distinct denied documents among the best unfiltered hits, best first."""
+    ids: list[str] = []
+    for hit in hits[:BLOCKED_WINDOW]:
+        if hit["doc"] not in ids and not allowed(user, docs_by_id[hit["doc"]]):
+            ids.append(hit["doc"])
+    return ids
 
 
 def count_blocked(user: dict, hits: list[dict], docs_by_id: dict) -> int:

@@ -346,5 +346,28 @@
    "usage_based_pricing: false",
    "off in production"
   ]
+ },
+ {
+  "id": "q16",
+  "text": "Can I paste company code into a public AI coding assistant?",
+  "alts": [
+   "AI policy",
+   "What label goes on a pull request written with AI help?"
+  ],
+  "scene": "free",
+  "topic": "AI policy",
+  "use_case": "compliance",
+  "expect": {
+   "head": "answer",
+   "security": "answer",
+   "contractor": "answer"
+  },
+  "gold_docs": [
+   "firm-policy-ai-acceptable-use"
+  ],
+  "key_facts": [
+   "private coding assistant",
+   "ai-assisted"
+  ]
  }
 ]
