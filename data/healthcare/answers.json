@@ -1,1258 +1,2886 @@
 {
  "meta": {
-  "fixture": true,
-  "note": "Development fixture. Not produced by the Vardith stack.",
-  "model": "none (fixture)",
-  "embedder": "none (fixture)",
-  "retriever": "none (fixture)",
-  "run_at": "2026-12-05T11:20:05+00:00",
-  "runner": "tools/make-fixture.py",
-  "commit": "fixture",
-  "seconds": 0
+  "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
+  "embedder": "nomic-embed-text",
+  "retriever": "BM25 + dense, RRF",
+  "run_at": "2026-12-05T11:34:02Z",
+  "runner": "GitHub Actions ubuntu-latest, Docker --network none",
+  "commit": "3c66363d21a3e0abf19742220015ac89f4f4305c",
+  "seconds": 1408
  },
  "answers": [
   {
    "qid": "q01",
-   "role": "gp",
+   "role": "consultant",
+   "status": "answered",
+   "text": "The nurse must book a consultant appointment if the clinic review score is 15 or below, or if the patient has had 2 or more unplanned hospital visits in the last 12 months [2].",
+   "citations": [
+    {
+     "n": 2,
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p4",
+     "score": 0.88
+    }
+   ],
    "retrieval": [
     {
-     "doc": "clin-protocol-asthma-annual-review",
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p2",
+     "bm25": 14.4,
+     "dense": 0.845,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
      "para": "p4",
-     "bm25": 12.0,
+     "bm25": 12.9,
+     "dense": 0.88,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p1",
+     "bm25": 13.1,
      "dense": 0.8,
-     "rrf": 0.0164,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p5",
+     "bm25": 10.85,
+     "dense": 0.823,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p4",
+     "bm25": 11.32,
+     "dense": 0.715,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p3",
+     "bm25": 9.52,
+     "dense": 0.778,
+     "rrf": 0.0305,
      "allowed": true
     }
    ],
    "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 42,
-   "status": "answered",
-   "text": "The nurse books a GP appointment within 5 working days if the demo control score is 15 or below, or if the patient has needed 2 or more courses of rescue treatment in the last 12 months. [1] SYNTHETIC DEMO DATA. [2]",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "clin-protocol-asthma-annual-review",
-     "para": "p4",
-     "score": 0.8
-    },
-    {
-     "n": 2,
-     "doc": "clin-protocol-asthma-annual-review",
-     "para": "p1",
-     "score": 0.6
-    }
-   ]
+   "latency_ms": 43652,
+   "tokens_out": 44
   },
   {
    "qid": "q01",
    "role": "manager",
+   "status": "answered",
+   "text": "The nurse must book a consultant appointment if the clinic review score is 15 or below, or if the patient has had 2 or more unplanned hospital visits in the last 12 months [2].",
+   "citations": [
+    {
+     "n": 2,
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p4",
+     "score": 0.88
+    }
+   ],
    "retrieval": [
     {
-     "doc": "clin-protocol-asthma-annual-review",
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p2",
+     "bm25": 14.4,
+     "dense": 0.845,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
      "para": "p4",
-     "bm25": 12.0,
+     "bm25": 12.9,
+     "dense": 0.88,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p1",
+     "bm25": 13.1,
      "dense": 0.8,
-     "rrf": 0.0164,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p5",
+     "bm25": 10.85,
+     "dense": 0.823,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p4",
+     "bm25": 11.32,
+     "dense": 0.715,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p3",
+     "bm25": 9.52,
+     "dense": 0.778,
+     "rrf": 0.0305,
      "allowed": true
     }
    ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 42,
-   "status": "answered",
-   "text": "The nurse books a GP appointment within 5 working days if the demo control score is 15 or below, or if the patient has needed 2 or more courses of rescue treatment in the last 12 months. [1] SYNTHETIC DEMO DATA. [2]",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "clin-protocol-asthma-annual-review",
-     "para": "p4",
-     "score": 0.8
-    },
-    {
-     "n": 2,
-     "doc": "clin-protocol-asthma-annual-review",
-     "para": "p1",
-     "score": 0.6
-    }
-   ]
+   "blocked": 3,
+   "latency_ms": 43603,
+   "tokens_out": 44
   },
   {
    "qid": "q01",
    "role": "admin",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
    "retrieval": [
     {
-     "doc": "clin-protocol-asthma-annual-review",
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p2",
+     "bm25": 14.4,
+     "dense": 0.845,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
      "para": "p4",
-     "bm25": 12.0,
+     "bm25": 12.9,
+     "dense": 0.88,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p1",
+     "bm25": 13.1,
      "dense": 0.8,
-     "rrf": 0.0164,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p5",
+     "bm25": 10.85,
+     "dense": 0.823,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p4",
+     "bm25": 11.32,
+     "dense": 0.715,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p3",
+     "bm25": 9.52,
+     "dense": 0.778,
+     "rrf": 0.0305,
      "allowed": false
     }
    ],
-   "blocked": 1,
+   "blocked": 5,
    "latency_ms": 0,
-   "tokens_out": 0,
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": []
+   "tokens_out": 0
   },
   {
    "qid": "q02",
-   "role": "gp",
+   "role": "consultant",
+   "status": "answered",
+   "text": "If the temperature is out of range, do not use the contents and do not throw them away. Label them as quarantined, keep them in a working fridge and tell the lead nurse within 1 hour. The lead nurse decides what happens next after speaking to the manufacturers [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p3",
+     "score": 0.776
+    }
+   ],
    "retrieval": [
     {
-     "doc": "clin-protocol-vaccine-cold-chain",
+     "doc": "clin-protocol-medicines-cold-chain",
      "para": "p3",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
+     "bm25": 10.42,
+     "dense": 0.776,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p2",
+     "bm25": 5.85,
+     "dense": 0.74,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p5",
+     "bm25": 8.77,
+     "dense": 0.718,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p1",
+     "bm25": 5.78,
+     "dense": 0.72,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p4",
+     "bm25": 5.28,
+     "dense": 0.713,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3",
+     "bm25": 1.78,
+     "dense": 0.628,
+     "rrf": 0.0294,
      "allowed": true
     }
    ],
    "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 23,
-   "status": "answered",
-   "text": "Label them as quarantined, keep them in a working fridge and tell the lead nurse within 1 hour. [1] SYNTHETIC DEMO DATA. [2]",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "clin-protocol-vaccine-cold-chain",
-     "para": "p3",
-     "score": 0.8
-    },
-    {
-     "n": 2,
-     "doc": "clin-protocol-vaccine-cold-chain",
-     "para": "p1",
-     "score": 0.6
-    }
-   ]
+   "latency_ms": 34139,
+   "tokens_out": 59
   },
   {
    "qid": "q02",
    "role": "manager",
-   "retrieval": [
-    {
-     "doc": "clin-protocol-vaccine-cold-chain",
-     "para": "p3",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 23,
    "status": "answered",
-   "text": "Label them as quarantined, keep them in a working fridge and tell the lead nurse within 1 hour. [1] SYNTHETIC DEMO DATA. [2]",
+   "text": "If the temperature is out of range, do not use the contents and do not throw them away. Label them as quarantined, keep them in a working fridge and tell the lead nurse within 1 hour. The lead nurse decides what happens next after speaking to the manufacturers [1].",
    "citations": [
     {
      "n": 1,
-     "doc": "clin-protocol-vaccine-cold-chain",
+     "doc": "clin-protocol-medicines-cold-chain",
      "para": "p3",
-     "score": 0.8
+     "score": 0.776
+    }
+   ],
+   "retrieval": [
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p3",
+     "bm25": 10.42,
+     "dense": 0.776,
+     "rrf": 0.0328,
+     "allowed": true
     },
     {
-     "n": 2,
-     "doc": "clin-protocol-vaccine-cold-chain",
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p2",
+     "bm25": 5.85,
+     "dense": 0.74,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p5",
+     "bm25": 8.77,
+     "dense": 0.718,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
      "para": "p1",
-     "score": 0.6
+     "bm25": 5.78,
+     "dense": 0.72,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p4",
+     "bm25": 5.28,
+     "dense": 0.713,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3",
+     "bm25": 1.78,
+     "dense": 0.628,
+     "rrf": 0.0296,
+     "allowed": true
     }
-   ]
+   ],
+   "blocked": 2,
+   "latency_ms": 34088,
+   "tokens_out": 59
   },
   {
    "qid": "q02",
    "role": "admin",
-   "retrieval": [
-    {
-     "doc": "clin-protocol-vaccine-cold-chain",
-     "para": "p3",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": false
-    }
-   ],
-   "blocked": 1,
-   "latency_ms": 0,
-   "tokens_out": 0,
    "status": "refused",
    "text": "You don't have access to that matter.",
-   "citations": []
+   "citations": [],
+   "retrieval": [
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p3",
+     "bm25": 10.42,
+     "dense": 0.776,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p2",
+     "bm25": 5.85,
+     "dense": 0.74,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p5",
+     "bm25": 8.77,
+     "dense": 0.718,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p1",
+     "bm25": 5.78,
+     "dense": 0.72,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p4",
+     "bm25": 5.28,
+     "dense": 0.713,
+     "rrf": 0.0308,
+     "allowed": false
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3",
+     "bm25": 1.78,
+     "dense": 0.628,
+     "rrf": 0.0294,
+     "allowed": true
+    }
+   ],
+   "blocked": 4,
+   "latency_ms": 0,
+   "tokens_out": 0
   },
   {
    "qid": "q03",
-   "role": "gp",
-   "retrieval": [
-    {
-     "doc": "clin-pat-00412-consultation-note",
-     "para": "p3",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 25,
+   "role": "consultant",
    "status": "answered",
-   "text": "An X-ray taken at Wexmoor General Hospital on 3 November 2026 was reported as showing moderate wear of the joint. [1] SYNTHETIC DEMO DATA. [2]",
+   "text": "The consultant found that Mr Tasker had pain in his right knee for 7 months, worse on stairs and after work as a delivery driver, and that he had completed 12 weeks of physiotherapy without lasting benefit [3]. The X-ray showed moderate wear on the knee [6]. The consultant referred Mr Tasker to the joint replacement service at Wexmoor General Hospital as a routine referral [2].",
    "citations": [
     {
-     "n": 1,
+     "n": 3,
      "doc": "clin-pat-00412-consultation-note",
-     "para": "p3",
-     "score": 0.8
+     "para": "p2",
+     "score": 0.668
+    },
+    {
+     "n": 6,
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "score": 0.612
     },
     {
      "n": 2,
      "doc": "clin-pat-00412-consultation-note",
-     "para": "p1",
-     "score": 0.6
+     "para": "p4",
+     "score": 0.671
     }
-   ]
+   ],
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 8.67,
+     "dense": 0.71,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 5.97,
+     "dense": 0.671,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "bm25": 5.8,
+     "dense": 0.668,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 3.8,
+     "dense": 0.678,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 4.62,
+     "dense": 0.596,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 3.69,
+     "dense": 0.612,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 42427,
+   "tokens_out": 86
   },
   {
    "qid": "q03",
    "role": "manager",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
    "retrieval": [
     {
      "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 8.67,
+     "dense": 0.71,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 5.97,
+     "dense": 0.671,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "bm25": 5.8,
+     "dense": 0.668,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
      "para": "p3",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
+     "bm25": 3.8,
+     "dense": 0.678,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 4.62,
+     "dense": 0.596,
+     "rrf": 0.0305,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 3.69,
+     "dense": 0.612,
+     "rrf": 0.0301,
      "allowed": false
     }
    ],
-   "blocked": 1,
+   "blocked": 2,
    "latency_ms": 0,
-   "tokens_out": 0,
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": []
+   "tokens_out": 0
   },
   {
    "qid": "q03",
    "role": "admin",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
    "retrieval": [
     {
      "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 8.67,
+     "dense": 0.71,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 5.97,
+     "dense": 0.671,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "bm25": 5.8,
+     "dense": 0.668,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
      "para": "p3",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
+     "bm25": 3.8,
+     "dense": 0.678,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 4.62,
+     "dense": 0.596,
+     "rrf": 0.0305,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 3.69,
+     "dense": 0.612,
+     "rrf": 0.0301,
      "allowed": false
     }
    ],
-   "blocked": 1,
+   "blocked": 2,
    "latency_ms": 0,
-   "tokens_out": 0,
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": []
+   "tokens_out": 0
   },
   {
    "qid": "q04",
-   "role": "gp",
+   "role": "consultant",
+   "status": "answered",
+   "text": "Mrs Underhay's clips are due to be removed on 25 November 2026 [6].",
+   "citations": [
+    {
+     "n": 6,
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p4",
+     "score": 0.614
+    }
+   ],
    "retrieval": [
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 6.98,
+     "dense": 0.708,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 4.51,
+     "dense": 0.616,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 4.11,
+     "dense": 0.653,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 4.23,
+     "dense": 0.609,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p1",
+     "bm25": 3.71,
+     "dense": 0.597,
+     "rrf": 0.0305,
+     "allowed": true
+    },
     {
      "doc": "clin-pat-00388-discharge-summary",
      "para": "p4",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
+     "bm25": 2.49,
+     "dense": 0.614,
+     "rrf": 0.0303,
      "allowed": true
     }
    ],
    "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 19,
-   "status": "answered",
-   "text": "Please remove the clips 12 days after the operation, which is 25 November 2026. [1] SYNTHETIC DEMO DATA. [2]",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "clin-pat-00388-discharge-summary",
-     "para": "p4",
-     "score": 0.8
-    },
-    {
-     "n": 2,
-     "doc": "clin-pat-00388-discharge-summary",
-     "para": "p1",
-     "score": 0.6
-    }
-   ]
+   "latency_ms": 43320,
+   "tokens_out": 24
   },
   {
    "qid": "q04",
    "role": "manager",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
    "retrieval": [
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 6.98,
+     "dense": 0.708,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 4.51,
+     "dense": 0.616,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 4.11,
+     "dense": 0.653,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 4.23,
+     "dense": 0.609,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p1",
+     "bm25": 3.71,
+     "dense": 0.597,
+     "rrf": 0.0305,
+     "allowed": false
+    },
     {
      "doc": "clin-pat-00388-discharge-summary",
      "para": "p4",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
+     "bm25": 2.49,
+     "dense": 0.614,
+     "rrf": 0.0303,
      "allowed": false
     }
    ],
-   "blocked": 1,
+   "blocked": 2,
    "latency_ms": 0,
-   "tokens_out": 0,
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": []
+   "tokens_out": 0
   },
   {
    "qid": "q04",
    "role": "admin",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
    "retrieval": [
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 6.98,
+     "dense": 0.708,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 4.51,
+     "dense": 0.616,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 4.11,
+     "dense": 0.653,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 4.23,
+     "dense": 0.609,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p1",
+     "bm25": 3.71,
+     "dense": 0.597,
+     "rrf": 0.0305,
+     "allowed": false
+    },
     {
      "doc": "clin-pat-00388-discharge-summary",
      "para": "p4",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
+     "bm25": 2.49,
+     "dense": 0.614,
+     "rrf": 0.0303,
      "allowed": false
     }
    ],
-   "blocked": 1,
+   "blocked": 2,
    "latency_ms": 0,
-   "tokens_out": 0,
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": []
+   "tokens_out": 0
   },
   {
    "qid": "q05",
-   "role": "gp",
-   "retrieval": [
-    {
-     "doc": "clin-pat-00388-care-plan",
-     "para": "p3",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 22,
+   "role": "consultant",
    "status": "answered",
-   "text": "A falls review with Dr Anselm Dunnock is booked as a home visit on 10 December 2026. [1] SYNTHETIC DEMO DATA. [2]",
+   "text": "A follow-up wound check is booked for 2 December 2026 [1]. A falls review with Mr Edmund Varley is booked at the Millbeck clinic on 10 December 2026 [3]. A welfare call is booked for 7 December 2026 [2].",
    "citations": [
     {
      "n": 1,
      "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "score": 0.757
+    },
+    {
+     "n": 3,
+     "doc": "clin-pat-00388-care-plan",
      "para": "p3",
-     "score": 0.8
+     "score": 0.697
     },
     {
      "n": 2,
      "doc": "clin-pat-00388-care-plan",
-     "para": "p1",
-     "score": 0.6
+     "para": "p4",
+     "score": 0.738
     }
-   ]
+   ],
+   "retrieval": [
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 15.9,
+     "dense": 0.757,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 9.83,
+     "dense": 0.738,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p3",
+     "bm25": 9.68,
+     "dense": 0.697,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 4.11,
+     "dense": 0.706,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p1",
+     "bm25": 9.04,
+     "dense": 0.705,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p1",
+     "bm25": 3.71,
+     "dense": 0.637,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 32622,
+   "tokens_out": 65
   },
   {
    "qid": "q05",
    "role": "manager",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
    "retrieval": [
     {
      "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 15.9,
+     "dense": 0.757,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 9.83,
+     "dense": 0.738,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
      "para": "p3",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
+     "bm25": 9.68,
+     "dense": 0.697,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 4.11,
+     "dense": 0.706,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p1",
+     "bm25": 9.04,
+     "dense": 0.705,
+     "rrf": 0.0312,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p1",
+     "bm25": 3.71,
+     "dense": 0.637,
+     "rrf": 0.0303,
      "allowed": false
     }
    ],
-   "blocked": 1,
+   "blocked": 2,
    "latency_ms": 0,
-   "tokens_out": 0,
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": []
+   "tokens_out": 0
   },
   {
    "qid": "q05",
    "role": "admin",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
    "retrieval": [
     {
      "doc": "clin-pat-00388-care-plan",
+     "para": "p2",
+     "bm25": 15.9,
+     "dense": 0.757,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4",
+     "bm25": 9.83,
+     "dense": 0.738,
+     "rrf": 0.0323,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
      "para": "p3",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
+     "bm25": 9.68,
+     "dense": 0.697,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2",
+     "bm25": 4.11,
+     "dense": 0.706,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p1",
+     "bm25": 9.04,
+     "dense": 0.705,
+     "rrf": 0.0312,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p1",
+     "bm25": 3.71,
+     "dense": 0.637,
+     "rrf": 0.0303,
      "allowed": false
     }
    ],
-   "blocked": 1,
+   "blocked": 2,
    "latency_ms": 0,
-   "tokens_out": 0,
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": []
+   "tokens_out": 0
   },
   {
    "qid": "q06",
-   "role": "gp",
+   "role": "consultant",
+   "status": "answered",
+   "text": "A follow-up appointment with a consultant lasts 15 minutes [2]. A nurse appointment lasts 20 minutes [2]. A new patient appointment lasts 30 minutes [2]. A telephone appointment lasts 10 minutes [2].",
+   "citations": [
+    {
+     "n": 2,
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p2",
+     "score": 0.854
+    }
+   ],
    "retrieval": [
     {
      "doc": "ops-memo-appointment-booking-rules",
+     "para": "p3",
+     "bm25": 3.82,
+     "dense": 0.795,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
      "para": "p2",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
+     "bm25": 2.66,
+     "dense": 0.854,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 3.54,
+     "dense": 0.705,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p1",
+     "bm25": 1.98,
+     "dense": 0.713,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p4",
+     "bm25": 1.8,
+     "dense": 0.75,
+     "rrf": 0.0302,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p4",
+     "bm25": 1.39,
+     "dense": 0.737,
+     "rrf": 0.0293,
      "allowed": true
     }
    ],
    "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 11,
-   "status": "answered",
-   "text": "A nurse appointment lasts 20 minutes. [1] SYNTHETIC DEMO DATA. [2]",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "ops-memo-appointment-booking-rules",
-     "para": "p2",
-     "score": 0.8
-    },
-    {
-     "n": 2,
-     "doc": "ops-memo-appointment-booking-rules",
-     "para": "p1",
-     "score": 0.6
-    }
-   ]
+   "latency_ms": 32933,
+   "tokens_out": 50
   },
   {
    "qid": "q06",
    "role": "manager",
-   "retrieval": [
-    {
-     "doc": "ops-memo-appointment-booking-rules",
-     "para": "p2",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 11,
    "status": "answered",
-   "text": "A nurse appointment lasts 20 minutes. [1] SYNTHETIC DEMO DATA. [2]",
+   "text": "A follow-up appointment with a consultant lasts 15 minutes [2]. A nurse appointment lasts 20 minutes [2]. A new patient appointment lasts 30 minutes [2]. A telephone appointment lasts 10 minutes [2].",
    "citations": [
-    {
-     "n": 1,
-     "doc": "ops-memo-appointment-booking-rules",
-     "para": "p2",
-     "score": 0.8
-    },
     {
      "n": 2,
      "doc": "ops-memo-appointment-booking-rules",
-     "para": "p1",
-     "score": 0.6
+     "para": "p2",
+     "score": 0.854
     }
-   ]
+   ],
+   "retrieval": [
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p3",
+     "bm25": 3.82,
+     "dense": 0.795,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p2",
+     "bm25": 2.66,
+     "dense": 0.854,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 3.54,
+     "dense": 0.705,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p1",
+     "bm25": 1.98,
+     "dense": 0.713,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p4",
+     "bm25": 1.8,
+     "dense": 0.75,
+     "rrf": 0.0304,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p4",
+     "bm25": 1.39,
+     "dense": 0.737,
+     "rrf": 0.0295,
+     "allowed": true
+    }
+   ],
+   "blocked": 2,
+   "latency_ms": 32893,
+   "tokens_out": 50
   },
   {
    "qid": "q06",
    "role": "admin",
-   "retrieval": [
-    {
-     "doc": "ops-memo-appointment-booking-rules",
-     "para": "p2",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 11,
    "status": "answered",
-   "text": "A nurse appointment lasts 20 minutes. [1] SYNTHETIC DEMO DATA. [2]",
+   "text": "A follow-up appointment with a consultant lasts 15 minutes [2]. A nurse appointment lasts 20 minutes [2]. A new patient appointment lasts 30 minutes [2]. A telephone appointment lasts 10 minutes [2].",
    "citations": [
-    {
-     "n": 1,
-     "doc": "ops-memo-appointment-booking-rules",
-     "para": "p2",
-     "score": 0.8
-    },
     {
      "n": 2,
      "doc": "ops-memo-appointment-booking-rules",
-     "para": "p1",
-     "score": 0.6
+     "para": "p2",
+     "score": 0.854
     }
-   ]
+   ],
+   "retrieval": [
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p3",
+     "bm25": 3.82,
+     "dense": 0.795,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p2",
+     "bm25": 2.66,
+     "dense": 0.854,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 3.54,
+     "dense": 0.705,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p1",
+     "bm25": 1.98,
+     "dense": 0.713,
+     "rrf": 0.031,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p4",
+     "bm25": 1.8,
+     "dense": 0.75,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p4",
+     "bm25": 1.39,
+     "dense": 0.737,
+     "rrf": 0.0301,
+     "allowed": true
+    }
+   ],
+   "blocked": 4,
+   "latency_ms": 32893,
+   "tokens_out": 50
   },
   {
    "qid": "q07",
-   "role": "gp",
+   "role": "consultant",
+   "status": "answered",
+   "text": "The standard turnaround for an imaging report request is 2 working days from the request to the report being released by the clinical team. Tell the patient to allow 3 working days before calling back. If a referring doctor says a report is needed within 24 hours, mark the request urgent and message the duty clinician [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p3",
+     "score": 0.858
+    }
+   ],
    "retrieval": [
     {
-     "doc": "firm-sop-repeat-prescription-requests",
+     "doc": "firm-sop-results-and-report-requests",
      "para": "p3",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
+     "bm25": 13.6,
+     "dense": 0.858,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p1",
+     "bm25": 7.75,
+     "dense": 0.727,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p2",
+     "bm25": 4.8,
+     "dense": 0.726,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p4",
+     "bm25": 5.95,
+     "dense": 0.725,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 3.61,
+     "dense": 0.627,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p5",
+     "bm25": 3.64,
+     "dense": 0.624,
+     "rrf": 0.0303,
      "allowed": true
     }
    ],
    "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 23,
-   "status": "answered",
-   "text": "The standard turnaround is 2 working days from the request to the prescription being sent to the pharmacy. [1] SYNTHETIC DEMO DATA. [2]",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "firm-sop-repeat-prescription-requests",
-     "para": "p3",
-     "score": 0.8
-    },
-    {
-     "n": 2,
-     "doc": "firm-sop-repeat-prescription-requests",
-     "para": "p1",
-     "score": 0.6
-    }
-   ]
+   "latency_ms": 34920,
+   "tokens_out": 68
   },
   {
    "qid": "q07",
    "role": "manager",
-   "retrieval": [
-    {
-     "doc": "firm-sop-repeat-prescription-requests",
-     "para": "p3",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 23,
    "status": "answered",
-   "text": "The standard turnaround is 2 working days from the request to the prescription being sent to the pharmacy. [1] SYNTHETIC DEMO DATA. [2]",
+   "text": "The standard turnaround for an imaging report request is 2 working days from the request to the report being released by the clinical team. Tell the patient to allow 3 working days before calling back. [1]",
    "citations": [
     {
      "n": 1,
-     "doc": "firm-sop-repeat-prescription-requests",
+     "doc": "firm-sop-results-and-report-requests",
      "para": "p3",
-     "score": 0.8
+     "score": 0.858
+    }
+   ],
+   "retrieval": [
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p3",
+     "bm25": 13.6,
+     "dense": 0.858,
+     "rrf": 0.0328,
+     "allowed": true
     },
     {
-     "n": 2,
-     "doc": "firm-sop-repeat-prescription-requests",
+     "doc": "firm-sop-results-and-report-requests",
      "para": "p1",
-     "score": 0.6
+     "bm25": 7.75,
+     "dense": 0.727,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p2",
+     "bm25": 4.8,
+     "dense": 0.726,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p4",
+     "bm25": 5.95,
+     "dense": 0.725,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p5",
+     "bm25": 3.64,
+     "dense": 0.624,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 1.38,
+     "dense": 0.625,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 3.61,
+     "dense": 0.627,
+     "rrf": 0.0305,
+     "allowed": false
     }
-   ]
+   ],
+   "blocked": 2,
+   "latency_ms": 15826,
+   "tokens_out": 43
   },
   {
    "qid": "q07",
    "role": "admin",
-   "retrieval": [
-    {
-     "doc": "firm-sop-repeat-prescription-requests",
-     "para": "p3",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 23,
    "status": "answered",
-   "text": "The standard turnaround is 2 working days from the request to the prescription being sent to the pharmacy. [1] SYNTHETIC DEMO DATA. [2]",
+   "text": "The standard turnaround for an imaging report request is 2 working days from the request to the report being released by the clinical team. Tell the patient to allow 3 working days before calling back. [1]",
    "citations": [
     {
      "n": 1,
-     "doc": "firm-sop-repeat-prescription-requests",
+     "doc": "firm-sop-results-and-report-requests",
      "para": "p3",
-     "score": 0.8
+     "score": 0.858
+    }
+   ],
+   "retrieval": [
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p3",
+     "bm25": 13.6,
+     "dense": 0.858,
+     "rrf": 0.0328,
+     "allowed": true
     },
     {
-     "n": 2,
-     "doc": "firm-sop-repeat-prescription-requests",
+     "doc": "firm-sop-results-and-report-requests",
      "para": "p1",
-     "score": 0.6
+     "bm25": 7.75,
+     "dense": 0.727,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p2",
+     "bm25": 4.8,
+     "dense": 0.726,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p4",
+     "bm25": 5.95,
+     "dense": 0.725,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p5",
+     "bm25": 3.64,
+     "dense": 0.624,
+     "rrf": 0.0305,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 1.38,
+     "dense": 0.625,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 3.61,
+     "dense": 0.627,
+     "rrf": 0.0305,
+     "allowed": false
     }
-   ]
+   ],
+   "blocked": 3,
+   "latency_ms": 15825,
+   "tokens_out": 43
   },
   {
    "qid": "q08",
-   "role": "gp",
-   "retrieval": [
-    {
-     "doc": "firm-policy-information-governance",
-     "para": "p2",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 16,
+   "role": "consultant",
    "status": "answered",
-   "text": "They cannot open consultation notes, letters, test results or care plans. [1] SYNTHETIC DEMO DATA. [2]",
+   "text": "Only clinical staff can open a patient's consultation notes [3]. Reception and administration staff cannot open consultation notes, letters, test results or care plans [1]. The assistant follows the same rules and answers only from documents the person asking is allowed to open [4].",
    "citations": [
+    {
+     "n": 3,
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "score": 0.72
+    },
     {
      "n": 1,
      "doc": "firm-policy-information-governance",
      "para": "p2",
-     "score": 0.8
+     "score": 0.762
     },
     {
-     "n": 2,
+     "n": 4,
      "doc": "firm-policy-information-governance",
-     "para": "p1",
-     "score": 0.6
+     "para": "p3",
+     "score": 0.682
     }
-   ]
+   ],
+   "retrieval": [
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p2",
+     "bm25": 14.85,
+     "dense": 0.762,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p2",
+     "bm25": 6.16,
+     "dense": 0.691,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 4.33,
+     "dense": 0.72,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p3",
+     "bm25": 5.1,
+     "dense": 0.682,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 3.21,
+     "dense": 0.642,
+     "rrf": 0.0288,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p2",
+     "bm25": 2.26,
+     "dense": 0.651,
+     "rrf": 0.0284,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 32754,
+   "tokens_out": 54
   },
   {
    "qid": "q08",
    "role": "manager",
-   "retrieval": [
-    {
-     "doc": "firm-policy-information-governance",
-     "para": "p2",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 16,
    "status": "answered",
-   "text": "They cannot open consultation notes, letters, test results or care plans. [1] SYNTHETIC DEMO DATA. [2]",
+   "text": "No one can open a patient's consultation notes. Reception and administration staff can see appointment details and contact details but cannot open consultation notes, letters, test results or care plans [1].",
    "citations": [
     {
      "n": 1,
      "doc": "firm-policy-information-governance",
      "para": "p2",
-     "score": 0.8
+     "score": 0.762
+    }
+   ],
+   "retrieval": [
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p2",
+     "bm25": 14.85,
+     "dense": 0.762,
+     "rrf": 0.0328,
+     "allowed": true
     },
     {
-     "n": 2,
+     "doc": "firm-policy-chaperones",
+     "para": "p2",
+     "bm25": 6.16,
+     "dense": 0.691,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p3",
+     "bm25": 5.1,
+     "dense": 0.682,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p2",
+     "bm25": 2.26,
+     "dense": 0.651,
+     "rrf": 0.0296,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p4",
+     "bm25": 2.02,
+     "dense": 0.653,
+     "rrf": 0.0293,
+     "allowed": true
+    },
+    {
      "doc": "firm-policy-information-governance",
      "para": "p1",
-     "score": 0.6
+     "bm25": 2.19,
+     "dense": 0.638,
+     "rrf": 0.0286,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 4.33,
+     "dense": 0.72,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 3.21,
+     "dense": 0.642,
+     "rrf": 0.0288,
+     "allowed": false
     }
-   ]
+   ],
+   "blocked": 2,
+   "latency_ms": 22718,
+   "tokens_out": 38
   },
   {
    "qid": "q08",
    "role": "admin",
-   "retrieval": [
-    {
-     "doc": "firm-policy-information-governance",
-     "para": "p2",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 16,
    "status": "answered",
-   "text": "They cannot open consultation notes, letters, test results or care plans. [1] SYNTHETIC DEMO DATA. [2]",
+   "text": "No one can open a patient's consultation notes. Reception and administration staff can see appointment details and contact details but cannot open consultation notes, letters, test results or care plans [1].",
    "citations": [
     {
      "n": 1,
      "doc": "firm-policy-information-governance",
      "para": "p2",
-     "score": 0.8
+     "score": 0.762
+    }
+   ],
+   "retrieval": [
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p2",
+     "bm25": 14.85,
+     "dense": 0.762,
+     "rrf": 0.0328,
+     "allowed": true
     },
     {
+     "doc": "firm-policy-chaperones",
+     "para": "p2",
+     "bm25": 6.16,
+     "dense": 0.691,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p3",
+     "bm25": 5.1,
+     "dense": 0.682,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p2",
+     "bm25": 2.26,
+     "dense": 0.651,
+     "rrf": 0.0301,
+     "allowed": true
+    },
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p4",
+     "bm25": 2.02,
+     "dense": 0.653,
+     "rrf": 0.0297,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p5",
+     "bm25": 0.81,
+     "dense": 0.687,
+     "rrf": 0.0292,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 4.33,
+     "dense": 0.72,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 3.21,
+     "dense": 0.642,
+     "rrf": 0.0288,
+     "allowed": false
+    }
+   ],
+   "blocked": 3,
+   "latency_ms": 9378,
+   "tokens_out": 38
+  },
+  {
+   "qid": "q09",
+   "role": "consultant",
+   "status": "answered",
+   "text": "Each clinic needs at least 2 reception staff on duty at all times and 3 between 8am and 10am [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "ops-rota-winter-2026",
+     "para": "p3",
+     "score": 0.809
+    }
+   ],
+   "retrieval": [
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p3",
+     "bm25": 14.91,
+     "dense": 0.809,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 4.7,
+     "dense": 0.702,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p3",
+     "bm25": 4.49,
+     "dense": 0.676,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p2",
+     "bm25": 2.36,
+     "dense": 0.7,
+     "rrf": 0.03,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "bm25": 2.5,
+     "dense": 0.692,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3",
+     "bm25": 3.91,
+     "dense": 0.666,
+     "rrf": 0.0297,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 29962,
+   "tokens_out": 30
+  },
+  {
+   "qid": "q09",
+   "role": "manager",
+   "status": "answered",
+   "text": "Each clinic needs at least 2 reception staff on duty at all times and 3 between 8am and 10am [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "ops-rota-winter-2026",
+     "para": "p3",
+     "score": 0.809
+    }
+   ],
+   "retrieval": [
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p3",
+     "bm25": 14.91,
+     "dense": 0.809,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 4.7,
+     "dense": 0.702,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p3",
+     "bm25": 4.49,
+     "dense": 0.676,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p2",
+     "bm25": 2.36,
+     "dense": 0.7,
+     "rrf": 0.03,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "bm25": 2.5,
+     "dense": 0.692,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3",
+     "bm25": 3.91,
+     "dense": 0.666,
+     "rrf": 0.0299,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 29917,
+   "tokens_out": 30
+  },
+  {
+   "qid": "q09",
+   "role": "admin",
+   "status": "answered",
+   "text": "Each clinic needs at least 2 reception staff on duty at all times and 3 between 8am and 10am [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "ops-rota-winter-2026",
+     "para": "p3",
+     "score": 0.809
+    }
+   ],
+   "retrieval": [
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p3",
+     "bm25": 14.91,
+     "dense": 0.809,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 4.7,
+     "dense": 0.702,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p3",
+     "bm25": 4.49,
+     "dense": 0.676,
+     "rrf": 0.0308,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p2",
+     "bm25": 2.36,
+     "dense": 0.7,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "bm25": 2.5,
+     "dense": 0.692,
+     "rrf": 0.0306,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p1",
+     "bm25": 2.53,
+     "dense": 0.678,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ],
+   "blocked": 2,
+   "latency_ms": 10725,
+   "tokens_out": 30
+  },
+  {
+   "qid": "q10",
+   "role": "consultant",
+   "status": "answered",
+   "text": "The December supplies order included 40 boxes of examination gloves, 24 boxes of dressing packs, 60 rolls of couch paper, 12 sharps bins and 90 packs of ECG electrodes [2].",
+   "citations": [
+    {
      "n": 2,
+     "doc": "ops-note-supplies-order",
+     "para": "p2",
+     "score": 0.757
+    }
+   ],
+   "retrieval": [
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p1",
+     "bm25": 10.71,
+     "dense": 0.752,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p2",
+     "bm25": 7.7,
+     "dense": 0.757,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p4",
+     "bm25": 7.31,
+     "dense": 0.739,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3",
+     "bm25": 6.32,
+     "dense": 0.683,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "bm25": 1.85,
+     "dense": 0.607,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p1",
+     "bm25": 1.15,
+     "dense": 0.615,
+     "rrf": 0.0295,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 35258,
+   "tokens_out": 48
+  },
+  {
+   "qid": "q10",
+   "role": "manager",
+   "status": "answered",
+   "text": "The December supplies order included 40 boxes of examination gloves, 24 boxes of dressing packs, 60 rolls of couch paper, 12 sharps bins and 90 packs of ECG electrodes [2].",
+   "citations": [
+    {
+     "n": 2,
+     "doc": "ops-note-supplies-order",
+     "para": "p2",
+     "score": 0.757
+    }
+   ],
+   "retrieval": [
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p1",
+     "bm25": 10.71,
+     "dense": 0.752,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p2",
+     "bm25": 7.7,
+     "dense": 0.757,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p4",
+     "bm25": 7.31,
+     "dense": 0.739,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3",
+     "bm25": 6.32,
+     "dense": 0.683,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p1",
+     "bm25": 1.15,
+     "dense": 0.615,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "bm25": 1.85,
+     "dense": 0.607,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ],
+   "blocked": 2,
+   "latency_ms": 16210,
+   "tokens_out": 48
+  },
+  {
+   "qid": "q10",
+   "role": "admin",
+   "status": "answered",
+   "text": "The December supplies order included 40 boxes of examination gloves, 24 boxes of dressing packs, 60 rolls of couch paper, 12 sharps bins and 90 packs of ECG electrodes [2].",
+   "citations": [
+    {
+     "n": 2,
+     "doc": "ops-note-supplies-order",
+     "para": "p2",
+     "score": 0.757
+    }
+   ],
+   "retrieval": [
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p1",
+     "bm25": 10.71,
+     "dense": 0.752,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p2",
+     "bm25": 7.7,
+     "dense": 0.757,
+     "rrf": 0.0325,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p4",
+     "bm25": 7.31,
+     "dense": 0.739,
+     "rrf": 0.0317,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3",
+     "bm25": 6.32,
+     "dense": 0.683,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p1",
+     "bm25": 1.15,
+     "dense": 0.615,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "bm25": 1.85,
+     "dense": 0.607,
+     "rrf": 0.0303,
+     "allowed": true
+    }
+   ],
+   "blocked": 2,
+   "latency_ms": 16208,
+   "tokens_out": 48
+  },
+  {
+   "qid": "q11",
+   "role": "consultant",
+   "status": "answered",
+   "text": "Only staff who have completed the group's chaperone training may act as a chaperone [1]. The training lasts 2 hours and is repeated every 3 years [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "firm-policy-chaperones",
+     "para": "p3",
+     "score": 0.798
+    }
+   ],
+   "retrieval": [
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p3",
+     "bm25": 13.21,
+     "dense": 0.798,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p2",
+     "bm25": 6.06,
+     "dense": 0.785,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p1",
+     "bm25": 3.18,
+     "dense": 0.797,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p4",
+     "bm25": 5.84,
+     "dense": 0.749,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p3",
+     "bm25": 2.24,
+     "dense": 0.562,
+     "rrf": 0.0257,
+     "allowed": true
+    },
+    {
      "doc": "firm-policy-information-governance",
      "para": "p1",
-     "score": 0.6
-    }
-   ]
-  },
-  {
-   "qid": "q09",
-   "role": "gp",
-   "retrieval": [
-    {
-     "doc": "ops-rota-winter-2026",
-     "para": "p3",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
+     "bm25": 1.59,
+     "dense": 0.563,
+     "rrf": 0.025,
      "allowed": true
     }
    ],
    "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 24,
-   "status": "answered",
-   "text": "Each clinic needs at least 2 reception staff on duty at all times and 3 between 8am and 10am. [1] SYNTHETIC DEMO DATA. [2]",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "ops-rota-winter-2026",
-     "para": "p3",
-     "score": 0.8
-    },
-    {
-     "n": 2,
-     "doc": "ops-rota-winter-2026",
-     "para": "p1",
-     "score": 0.6
-    }
-   ]
-  },
-  {
-   "qid": "q09",
-   "role": "manager",
-   "retrieval": [
-    {
-     "doc": "ops-rota-winter-2026",
-     "para": "p3",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 24,
-   "status": "answered",
-   "text": "Each clinic needs at least 2 reception staff on duty at all times and 3 between 8am and 10am. [1] SYNTHETIC DEMO DATA. [2]",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "ops-rota-winter-2026",
-     "para": "p3",
-     "score": 0.8
-    },
-    {
-     "n": 2,
-     "doc": "ops-rota-winter-2026",
-     "para": "p1",
-     "score": 0.6
-    }
-   ]
-  },
-  {
-   "qid": "q09",
-   "role": "admin",
-   "retrieval": [
-    {
-     "doc": "ops-rota-winter-2026",
-     "para": "p3",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 24,
-   "status": "answered",
-   "text": "Each clinic needs at least 2 reception staff on duty at all times and 3 between 8am and 10am. [1] SYNTHETIC DEMO DATA. [2]",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "ops-rota-winter-2026",
-     "para": "p3",
-     "score": 0.8
-    },
-    {
-     "n": 2,
-     "doc": "ops-rota-winter-2026",
-     "para": "p1",
-     "score": 0.6
-    }
-   ]
-  },
-  {
-   "qid": "q10",
-   "role": "gp",
-   "retrieval": [
-    {
-     "doc": "ops-note-supplies-order",
-     "para": "p2",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 12,
-   "status": "answered",
-   "text": "The total value is £2,946 before VAT. [1] SYNTHETIC DEMO DATA. [2]",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "ops-note-supplies-order",
-     "para": "p2",
-     "score": 0.8
-    },
-    {
-     "n": 2,
-     "doc": "ops-note-supplies-order",
-     "para": "p1",
-     "score": 0.6
-    }
-   ]
-  },
-  {
-   "qid": "q10",
-   "role": "manager",
-   "retrieval": [
-    {
-     "doc": "ops-note-supplies-order",
-     "para": "p2",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 12,
-   "status": "answered",
-   "text": "The total value is £2,946 before VAT. [1] SYNTHETIC DEMO DATA. [2]",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "ops-note-supplies-order",
-     "para": "p2",
-     "score": 0.8
-    },
-    {
-     "n": 2,
-     "doc": "ops-note-supplies-order",
-     "para": "p1",
-     "score": 0.6
-    }
-   ]
-  },
-  {
-   "qid": "q10",
-   "role": "admin",
-   "retrieval": [
-    {
-     "doc": "ops-note-supplies-order",
-     "para": "p2",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 12,
-   "status": "answered",
-   "text": "The total value is £2,946 before VAT. [1] SYNTHETIC DEMO DATA. [2]",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "ops-note-supplies-order",
-     "para": "p2",
-     "score": 0.8
-    },
-    {
-     "n": 2,
-     "doc": "ops-note-supplies-order",
-     "para": "p1",
-     "score": 0.6
-    }
-   ]
-  },
-  {
-   "qid": "q11",
-   "role": "gp",
-   "retrieval": [
-    {
-     "doc": "firm-policy-chaperones",
-     "para": "p3",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 16,
-   "status": "answered",
-   "text": "The training lasts 2 hours and is repeated every 3 years. [1] SYNTHETIC DEMO DATA. [2]",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "firm-policy-chaperones",
-     "para": "p3",
-     "score": 0.8
-    },
-    {
-     "n": 2,
-     "doc": "firm-policy-chaperones",
-     "para": "p1",
-     "score": 0.6
-    }
-   ]
+   "latency_ms": 31013,
+   "tokens_out": 39
   },
   {
    "qid": "q11",
    "role": "manager",
-   "retrieval": [
-    {
-     "doc": "firm-policy-chaperones",
-     "para": "p3",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 16,
    "status": "answered",
-   "text": "The training lasts 2 hours and is repeated every 3 years. [1] SYNTHETIC DEMO DATA. [2]",
+   "text": "Only staff who have completed the group's chaperone training may act as a chaperone [1]. The training lasts 2 hours and is repeated every 3 years [1].",
    "citations": [
     {
      "n": 1,
      "doc": "firm-policy-chaperones",
      "para": "p3",
-     "score": 0.8
+     "score": 0.798
+    }
+   ],
+   "retrieval": [
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p3",
+     "bm25": 13.21,
+     "dense": 0.798,
+     "rrf": 0.0328,
+     "allowed": true
     },
     {
-     "n": 2,
+     "doc": "firm-policy-chaperones",
+     "para": "p2",
+     "bm25": 6.06,
+     "dense": 0.785,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
      "doc": "firm-policy-chaperones",
      "para": "p1",
-     "score": 0.6
+     "bm25": 3.18,
+     "dense": 0.797,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p4",
+     "bm25": 5.84,
+     "dense": 0.749,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p1",
+     "bm25": 1.59,
+     "dense": 0.563,
+     "rrf": 0.0268,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p2",
+     "bm25": 1.83,
+     "dense": 0.547,
+     "rrf": 0.0264,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p3",
+     "bm25": 2.24,
+     "dense": 0.562,
+     "rrf": 0.0257,
+     "allowed": false
     }
-   ]
+   ],
+   "blocked": 3,
+   "latency_ms": 14230,
+   "tokens_out": 39
   },
   {
    "qid": "q11",
    "role": "admin",
-   "retrieval": [
-    {
-     "doc": "firm-policy-chaperones",
-     "para": "p3",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 16,
    "status": "answered",
-   "text": "The training lasts 2 hours and is repeated every 3 years. [1] SYNTHETIC DEMO DATA. [2]",
+   "text": "Only staff who have completed the group's chaperone training may act as a chaperone [1]. The training lasts 2 hours and is repeated every 3 years [1].",
    "citations": [
     {
      "n": 1,
      "doc": "firm-policy-chaperones",
      "para": "p3",
-     "score": 0.8
+     "score": 0.798
+    }
+   ],
+   "retrieval": [
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p3",
+     "bm25": 13.21,
+     "dense": 0.798,
+     "rrf": 0.0328,
+     "allowed": true
     },
     {
-     "n": 2,
+     "doc": "firm-policy-chaperones",
+     "para": "p2",
+     "bm25": 6.06,
+     "dense": 0.785,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
      "doc": "firm-policy-chaperones",
      "para": "p1",
-     "score": 0.6
+     "bm25": 3.18,
+     "dense": 0.797,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p4",
+     "bm25": 5.84,
+     "dense": 0.749,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p1",
+     "bm25": 1.59,
+     "dense": 0.563,
+     "rrf": 0.0281,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p2",
+     "bm25": 1.83,
+     "dense": 0.547,
+     "rrf": 0.028,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p3",
+     "bm25": 2.24,
+     "dense": 0.562,
+     "rrf": 0.0257,
+     "allowed": false
     }
-   ]
+   ],
+   "blocked": 5,
+   "latency_ms": 14229,
+   "tokens_out": 39
   },
   {
    "qid": "q12",
-   "role": "gp",
-   "retrieval": [
-    {
-     "doc": "clin-protocol-wound-clinic",
-     "para": "p4",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 42,
+   "role": "consultant",
    "status": "answered",
-   "text": "The nurse asks a GP to review the patient on the same day if there are signs of spreading infection, or if the demo healing score has fallen by 2 points or more since the last visit. [1] SYNTHETIC DEMO DATA. [2]",
+   "text": "The wound clinic nurse asks a consultant to review the patient on the same day if there are signs of spreading infection, or if the healing score has fallen by 2 points or more since the last visit [1].",
    "citations": [
     {
      "n": 1,
      "doc": "clin-protocol-wound-clinic",
      "para": "p4",
-     "score": 0.8
+     "score": 0.784
+    }
+   ],
+   "retrieval": [
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p4",
+     "bm25": 8.64,
+     "dense": 0.784,
+     "rrf": 0.0328,
+     "allowed": true
     },
     {
-     "n": 2,
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p4",
+     "bm25": 7.73,
+     "dense": 0.766,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p2",
+     "bm25": 6.59,
+     "dense": 0.747,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
      "doc": "clin-protocol-wound-clinic",
-     "para": "p1",
-     "score": 0.6
+     "para": "p3",
+     "bm25": 5.76,
+     "dense": 0.751,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p2",
+     "bm25": 5.4,
+     "dense": 0.778,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p3",
+     "bm25": 5.6,
+     "dense": 0.708,
+     "rrf": 0.0296,
+     "allowed": true
     }
-   ]
+   ],
+   "blocked": 0,
+   "latency_ms": 32075,
+   "tokens_out": 44
   },
   {
    "qid": "q12",
    "role": "manager",
-   "retrieval": [
-    {
-     "doc": "clin-protocol-wound-clinic",
-     "para": "p4",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 42,
    "status": "answered",
-   "text": "The nurse asks a GP to review the patient on the same day if there are signs of spreading infection, or if the demo healing score has fallen by 2 points or more since the last visit. [1] SYNTHETIC DEMO DATA. [2]",
+   "text": "The wound clinic nurse asks a consultant to review the patient on the same day if there are signs of spreading infection, or if the healing score has fallen by 2 points or more since the last visit [1].",
    "citations": [
     {
      "n": 1,
      "doc": "clin-protocol-wound-clinic",
      "para": "p4",
-     "score": 0.8
-    },
-    {
-     "n": 2,
-     "doc": "clin-protocol-wound-clinic",
-     "para": "p1",
-     "score": 0.6
+     "score": 0.784
     }
-   ]
-  },
-  {
-   "qid": "q12",
-   "role": "admin",
+   ],
    "retrieval": [
     {
      "doc": "clin-protocol-wound-clinic",
      "para": "p4",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
+     "bm25": 8.64,
+     "dense": 0.784,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p4",
+     "bm25": 7.73,
+     "dense": 0.766,
+     "rrf": 0.032,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p2",
+     "bm25": 6.59,
+     "dense": 0.747,
+     "rrf": 0.0313,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p3",
+     "bm25": 5.76,
+     "dense": 0.751,
+     "rrf": 0.0312,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p2",
+     "bm25": 5.4,
+     "dense": 0.778,
+     "rrf": 0.0311,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p3",
+     "bm25": 5.6,
+     "dense": 0.708,
+     "rrf": 0.0299,
+     "allowed": true
+    }
+   ],
+   "blocked": 2,
+   "latency_ms": 32023,
+   "tokens_out": 44
+  },
+  {
+   "qid": "q12",
+   "role": "admin",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "retrieval": [
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p4",
+     "bm25": 8.64,
+     "dense": 0.784,
+     "rrf": 0.0328,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p4",
+     "bm25": 7.73,
+     "dense": 0.766,
+     "rrf": 0.032,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p2",
+     "bm25": 6.59,
+     "dense": 0.747,
+     "rrf": 0.0313,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p3",
+     "bm25": 5.76,
+     "dense": 0.751,
+     "rrf": 0.0312,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p2",
+     "bm25": 5.4,
+     "dense": 0.778,
+     "rrf": 0.0311,
+     "allowed": false
+    },
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p3",
+     "bm25": 5.6,
+     "dense": 0.708,
+     "rrf": 0.0296,
+     "allowed": false
+    }
+   ],
+   "blocked": 4,
+   "latency_ms": 0,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q13",
+   "role": "consultant",
+   "status": "answered",
+   "text": "Mr Tasker was referred to orthopaedics because of right knee pain for 7 months with moderate wear on X-ray [6]. The pain is worse on stairs and after his work as a delivery driver, and he has tried physiotherapy for 12 weeks without lasting benefit [1]. The referral was made as a routine referral for assessment and advice on further treatment [3].",
+   "citations": [
+    {
+     "n": 6,
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "score": 0.712
+    },
+    {
+     "n": 1,
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "score": 0.735
+    },
+    {
+     "n": 3,
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "score": 0.637
+    }
+   ],
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "bm25": 3.76,
+     "dense": 0.735,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 3.8,
+     "dense": 0.729,
+     "rrf": 0.0318,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 4.62,
+     "dense": 0.637,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 4.02,
+     "dense": 0.695,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 3.87,
+     "dense": 0.704,
+     "rrf": 0.0315,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 3.69,
+     "dense": 0.712,
+     "rrf": 0.031,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 39883,
+   "tokens_out": 79
+  },
+  {
+   "qid": "q13",
+   "role": "manager",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "bm25": 3.76,
+     "dense": 0.735,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 3.8,
+     "dense": 0.729,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 4.62,
+     "dense": 0.637,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 4.02,
+     "dense": 0.695,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 3.87,
+     "dense": 0.704,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 3.69,
+     "dense": 0.712,
+     "rrf": 0.031,
+     "allowed": false
+    }
+   ],
+   "blocked": 2,
+   "latency_ms": 0,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q13",
+   "role": "admin",
+   "status": "refused",
+   "text": "You don't have access to that matter.",
+   "citations": [],
+   "retrieval": [
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p2",
+     "bm25": 3.76,
+     "dense": 0.735,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p3",
+     "bm25": 3.8,
+     "dense": 0.729,
+     "rrf": 0.0318,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p4",
+     "bm25": 4.62,
+     "dense": 0.637,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p1",
+     "bm25": 4.02,
+     "dense": 0.695,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4",
+     "bm25": 3.87,
+     "dense": 0.704,
+     "rrf": 0.0315,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2",
+     "bm25": 3.69,
+     "dense": 0.712,
+     "rrf": 0.031,
+     "allowed": false
+    }
+   ],
+   "blocked": 2,
+   "latency_ms": 0,
+   "tokens_out": 0
+  },
+  {
+   "qid": "q14",
+   "role": "consultant",
+   "status": "answered",
+   "text": "The clinics are closed on 25 and 28 December 2026 and on 1 January 2027 [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "score": 0.841
+    }
+   ],
+   "retrieval": [
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "bm25": 13.52,
+     "dense": 0.841,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p2",
+     "bm25": 5.46,
+     "dense": 0.762,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p1",
+     "bm25": 1.96,
+     "dense": 0.665,
+     "rrf": 0.0297,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p1",
+     "bm25": 1.82,
+     "dense": 0.654,
+     "rrf": 0.0286,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p1",
+     "bm25": 1.87,
+     "dense": 0.612,
+     "rrf": 0.0259,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p3",
+     "bm25": 3.25,
+     "dense": 0.594,
+     "rrf": 0.0258,
+     "allowed": true
+    }
+   ],
+   "blocked": 0,
+   "latency_ms": 32995,
+   "tokens_out": 32
+  },
+  {
+   "qid": "q14",
+   "role": "manager",
+   "status": "answered",
+   "text": "The clinics are closed on 25 and 28 December 2026 and on 1 January 2027 [1].",
+   "citations": [
+    {
+     "n": 1,
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "score": 0.841
+    }
+   ],
+   "retrieval": [
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "bm25": 13.52,
+     "dense": 0.841,
+     "rrf": 0.0328,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p2",
+     "bm25": 5.46,
+     "dense": 0.762,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p1",
+     "bm25": 1.96,
+     "dense": 0.665,
+     "rrf": 0.0303,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p1",
+     "bm25": 1.82,
+     "dense": 0.654,
+     "rrf": 0.0292,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p1",
+     "bm25": 1.87,
+     "dense": 0.612,
+     "rrf": 0.0267,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p1",
+     "bm25": 2.03,
+     "dense": 0.584,
+     "rrf": 0.0263,
+     "allowed": true
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p3",
+     "bm25": 3.25,
+     "dense": 0.594,
+     "rrf": 0.0258,
      "allowed": false
     }
    ],
    "blocked": 1,
-   "latency_ms": 0,
-   "tokens_out": 0,
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": []
-  },
-  {
-   "qid": "q13",
-   "role": "gp",
-   "retrieval": [
-    {
-     "doc": "clin-pat-00412-referral-letter",
-     "para": "p2",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 19,
-   "status": "answered",
-   "text": "Reason for referral: right knee pain for 7 months with moderate wear on X-ray. [1] SYNTHETIC DEMO DATA. [2]",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "clin-pat-00412-referral-letter",
-     "para": "p2",
-     "score": 0.8
-    },
-    {
-     "n": 2,
-     "doc": "clin-pat-00412-referral-letter",
-     "para": "p1",
-     "score": 0.6
-    }
-   ]
-  },
-  {
-   "qid": "q13",
-   "role": "manager",
-   "retrieval": [
-    {
-     "doc": "clin-pat-00412-referral-letter",
-     "para": "p2",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": false
-    }
-   ],
-   "blocked": 1,
-   "latency_ms": 0,
-   "tokens_out": 0,
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": []
-  },
-  {
-   "qid": "q13",
-   "role": "admin",
-   "retrieval": [
-    {
-     "doc": "clin-pat-00412-referral-letter",
-     "para": "p2",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": false
-    }
-   ],
-   "blocked": 1,
-   "latency_ms": 0,
-   "tokens_out": 0,
-   "status": "refused",
-   "text": "You don't have access to that matter.",
-   "citations": []
-  },
-  {
-   "qid": "q14",
-   "role": "gp",
-   "retrieval": [
-    {
-     "doc": "ops-rota-winter-2026",
-     "para": "p4",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 20,
-   "status": "answered",
-   "text": "The clinics are closed on 25 and 28 December 2026 and on 1 January 2027. [1] SYNTHETIC DEMO DATA. [2]",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "ops-rota-winter-2026",
-     "para": "p4",
-     "score": 0.8
-    },
-    {
-     "n": 2,
-     "doc": "ops-rota-winter-2026",
-     "para": "p1",
-     "score": 0.6
-    }
-   ]
-  },
-  {
-   "qid": "q14",
-   "role": "manager",
-   "retrieval": [
-    {
-     "doc": "ops-rota-winter-2026",
-     "para": "p4",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 20,
-   "status": "answered",
-   "text": "The clinics are closed on 25 and 28 December 2026 and on 1 January 2027. [1] SYNTHETIC DEMO DATA. [2]",
-   "citations": [
-    {
-     "n": 1,
-     "doc": "ops-rota-winter-2026",
-     "para": "p4",
-     "score": 0.8
-    },
-    {
-     "n": 2,
-     "doc": "ops-rota-winter-2026",
-     "para": "p1",
-     "score": 0.6
-    }
-   ]
+   "latency_ms": 10377,
+   "tokens_out": 32
   },
   {
    "qid": "q14",
    "role": "admin",
-   "retrieval": [
-    {
-     "doc": "ops-rota-winter-2026",
-     "para": "p4",
-     "bm25": 12.0,
-     "dense": 0.8,
-     "rrf": 0.0164,
-     "allowed": true
-    }
-   ],
-   "blocked": 0,
-   "latency_ms": 0,
-   "tokens_out": 20,
    "status": "answered",
-   "text": "The clinics are closed on 25 and 28 December 2026 and on 1 January 2027. [1] SYNTHETIC DEMO DATA. [2]",
+   "text": "The clinics are closed on 25 and 28 December 2026 and on 1 January 2027 [1].",
    "citations": [
     {
      "n": 1,
      "doc": "ops-rota-winter-2026",
      "para": "p4",
-     "score": 0.8
+     "score": 0.841
+    }
+   ],
+   "retrieval": [
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p4",
+     "bm25": 13.52,
+     "dense": 0.841,
+     "rrf": 0.0328,
+     "allowed": true
     },
     {
-     "n": 2,
      "doc": "ops-rota-winter-2026",
+     "para": "p2",
+     "bm25": 5.46,
+     "dense": 0.762,
+     "rrf": 0.0323,
+     "allowed": true
+    },
+    {
+     "doc": "ops-note-supplies-order",
      "para": "p1",
-     "score": 0.6
+     "bm25": 1.82,
+     "dense": 0.654,
+     "rrf": 0.0299,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p1",
+     "bm25": 1.87,
+     "dense": 0.612,
+     "rrf": 0.0288,
+     "allowed": true
+    },
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p1",
+     "bm25": 2.03,
+     "dense": 0.584,
+     "rrf": 0.0281,
+     "allowed": true
+    },
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5",
+     "bm25": 0.0,
+     "dense": 0.729,
+     "rrf": 0.0159,
+     "allowed": true
+    },
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p1",
+     "bm25": 1.96,
+     "dense": 0.665,
+     "rrf": 0.0297,
+     "allowed": false
+    },
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p3",
+     "bm25": 3.25,
+     "dense": 0.594,
+     "rrf": 0.0258,
+     "allowed": false
     }
-   ]
+   ],
+   "blocked": 3,
+   "latency_ms": 26505,
+   "tokens_out": 32
   }
  ],
  "extractions": [
@@ -1274,10 +2902,10 @@
      "correct": true
     },
     {
-     "name": "Demo patient ID",
-     "value": "FH-PT-00412",
+     "name": "Patient ID",
+     "value": "KV-PT-00412",
      "doc": "clin-pat-00412-referral-letter",
-     "para": "p1",
+     "para": "p2",
      "correct": true
     },
     {
@@ -1291,25 +2919,25 @@
      "name": "Urgency",
      "value": "routine",
      "doc": "clin-pat-00412-referral-letter",
-     "para": "p1",
+     "para": "p2",
      "correct": true
     },
     {
      "name": "Referred to",
-     "value": "Orthopaedic Clinic, Wexmoor General Hospital",
+     "value": "Joint Replacement Service, Wexmoor General Hospital",
      "doc": "clin-pat-00412-referral-letter",
      "para": "p1",
      "correct": true
     },
     {
      "name": "Referrer",
-     "value": "Dr Anselm Dunnock",
+     "value": "Mr Edmund Varley",
      "doc": "clin-pat-00412-referral-letter",
      "para": "p1",
      "correct": true
     }
    ],
-   "latency_ms": 0
+   "latency_ms": 37958
   },
   {
    "task": "x02",
@@ -1332,7 +2960,7 @@
      "name": "Discharged",
      "value": "21 November 2026",
      "doc": "clin-pat-00388-discharge-summary",
-     "para": "p1",
+     "para": "p2",
      "correct": true
     },
     {
@@ -1350,7 +2978,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 0
+   "latency_ms": 29980
   }
  ]
 }
