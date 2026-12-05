@@ -3,10 +3,10 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T12:15:13Z",
+  "run_at": "2026-12-05T13:39:29Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "6621fca3e19f0f5a899cdf6acdfbe4d4d48e8c5b",
-  "seconds": 941
+  "commit": "4cd0f36ea592373321d26426be87f5675685a12c",
+  "seconds": 620
  },
  "traces": [
   {
@@ -4325,7 +4325,7 @@
      "doc": "com-contract-dunmarrow-metals",
      "para": "p4",
      "bm25": 8.5,
-     "dense": 0.605,
+     "dense": 0.604,
      "rrf": 0.0304,
      "allowed": false
     },
@@ -4372,7 +4372,7 @@
      "doc": "com-contract-dunmarrow-metals",
      "para": "p3",
      "bm25": 12.52,
-     "dense": 0.785,
+     "dense": 0.784,
      "rrf": 0.0323,
      "allowed": false
     },

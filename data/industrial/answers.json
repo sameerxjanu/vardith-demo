@@ -3,10 +3,10 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T12:15:13Z",
+  "run_at": "2026-12-05T13:39:29Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "6621fca3e19f0f5a899cdf6acdfbe4d4d48e8c5b",
-  "seconds": 941
+  "commit": "4cd0f36ea592373321d26426be87f5675685a12c",
+  "seconds": 620
  },
  "answers": [
   {
@@ -24,7 +24,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16620,
+   "latency_ms": 15753,
    "tokens_out": 21
   },
   {
@@ -42,7 +42,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16563,
+   "latency_ms": 15685,
    "tokens_out": 21
   },
   {
@@ -62,7 +62,7 @@
     "com-memo-price-review"
    ],
    "blocked": 1,
-   "latency_ms": 16563,
+   "latency_ms": 15685,
    "tokens_out": 21
   },
   {
@@ -80,7 +80,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 13228,
+   "latency_ms": 12755,
    "tokens_out": 24
   },
   {
@@ -98,7 +98,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 13142,
+   "latency_ms": 12699,
    "tokens_out": 24
   },
   {
@@ -116,7 +116,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 13142,
+   "latency_ms": 12699,
    "tokens_out": 24
   },
   {
@@ -134,7 +134,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 14090,
+   "latency_ms": 13763,
    "tokens_out": 20
   },
   {
@@ -183,7 +183,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 42780,
+   "latency_ms": 20591,
    "tokens_out": 44
   },
   {
@@ -203,7 +203,7 @@
     "hr-note-shift-pay-agreement"
    ],
    "blocked": 1,
-   "latency_ms": 42734,
+   "latency_ms": 20520,
    "tokens_out": 44
   },
   {
@@ -243,7 +243,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 37101,
+   "latency_ms": 24383,
    "tokens_out": 105
   },
   {
@@ -267,7 +267,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 37056,
+   "latency_ms": 24325,
    "tokens_out": 105
   },
   {
@@ -291,7 +291,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 37056,
+   "latency_ms": 24325,
    "tokens_out": 105
   },
   {
@@ -309,7 +309,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 30779,
+   "latency_ms": 15090,
    "tokens_out": 42
   },
   {
@@ -327,7 +327,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 30722,
+   "latency_ms": 15046,
    "tokens_out": 42
   },
   {
@@ -345,14 +345,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 30722,
+   "latency_ms": 15046,
    "tokens_out": 42
   },
   {
    "qid": "q07",
    "role": "manager",
    "status": "answered",
-   "text": "Shot blast machine SB1 had the following repairs this year: on 11 February 2026, worn blades on blast wheel 2 were replaced after running 610 hours [2]; on 2 June 2026, a build-up of sand at the boot caused elevator belt slipping, which was resolved by clearing the boot and tensing the belt, with the separator screen also replaced that day [3]; on 9 October 2026, a split door seal was replaced with part number SB-4471 [4]; and on 17 November 2026, the control cage on blast wheel 1 was worn and replaced, along with the blades [5].",
+   "text": "Shot blast machine SB1 had the following repairs this year: on 11 February 2026, worn blades on blast wheel 2 were replaced after running 610 hours [2]; on 2 June 2026, a build-up of sand at the boot caused elevator belt slipping, which was resolved by clearing the boot and tensing the belt, with the separator screen also replaced that day [3]; on 9 October 2026, a split door seal was replaced with part number SB-4471 [4]; and on 17 November 2026, a worn control cage on blast wheel 1 was replaced, along with blades, after a fault of uneven finish [5].",
    "citations": [
     {
      "n": 2,
@@ -381,14 +381,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 47093,
-   "tokens_out": 150
+   "latency_ms": 33636,
+   "tokens_out": 155
   },
   {
    "qid": "q07",
    "role": "quality",
    "status": "answered",
-   "text": "Shot blast machine SB1 had the following repairs this year: on 11 February 2026, worn blades on blast wheel 2 were replaced after running 610 hours [2]; on 2 June 2026, a build-up of sand at the boot caused elevator belt slipping, which was resolved by clearing the boot and tensing the belt, with the separator screen also replaced that day [3]; on 9 October 2026, a split door seal was replaced with part number SB-4471 [4]; and on 17 November 2026, the control cage on blast wheel 1 was worn and replaced, along with the blades [5].",
+   "text": "Shot blast machine SB1 had the following repairs this year: on 11 February 2026, worn blades on blast wheel 2 were replaced after running 610 hours [2]; on 2 June 2026, a build-up of sand at the boot caused elevator belt slipping, which was resolved by clearing the boot and tensing the belt, with the separator screen also replaced that day [3]; on 9 October 2026, a split door seal was replaced with part number SB-4471 [4]; and on 17 November 2026, a worn control cage on blast wheel 1 was replaced, along with blades, after a fault of uneven finish [5].",
    "citations": [
     {
      "n": 2,
@@ -417,14 +417,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 47024,
-   "tokens_out": 150
+   "latency_ms": 33577,
+   "tokens_out": 155
   },
   {
    "qid": "q07",
    "role": "technician",
    "status": "answered",
-   "text": "Shot blast machine SB1 had the following repairs this year: on 11 February 2026, worn blades on blast wheel 2 were replaced after running 610 hours [2]; on 2 June 2026, a build-up of sand at the boot caused elevator belt slipping, which was resolved by clearing the boot and tensing the belt, with the separator screen also replaced that day [3]; on 9 October 2026, a split door seal was replaced with part number SB-4471 [4]; and on 17 November 2026, the control cage on blast wheel 1 was worn and replaced, along with the blades [5].",
+   "text": "Shot blast machine SB1 had the following repairs this year: on 11 February 2026, worn blades on blast wheel 2 were replaced after running 610 hours [2]; on 2 June 2026, a build-up of sand at the boot caused elevator belt slipping, which was resolved by clearing the boot and tensing the belt, with the separator screen also replaced that day [3]; on 9 October 2026, a split door seal was replaced with part number SB-4471 [4]; and on 17 November 2026, a worn control cage on blast wheel 1 was replaced, along with blades, after a fault of uneven finish [5].",
    "citations": [
     {
      "n": 2,
@@ -455,8 +455,8 @@
     "com-contract-varnholt-pumps"
    ],
    "blocked": 1,
-   "latency_ms": 47024,
-   "tokens_out": 150
+   "latency_ms": 33577,
+   "tokens_out": 155
   },
   {
    "qid": "q08",
@@ -473,7 +473,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16576,
+   "latency_ms": 16199,
    "tokens_out": 39
   },
   {
@@ -493,7 +493,7 @@
     "hr-report-absence-q3"
    ],
    "blocked": 1,
-   "latency_ms": 16515,
+   "latency_ms": 16154,
    "tokens_out": 39
   },
   {
@@ -513,7 +513,7 @@
     "hr-report-absence-q3"
    ],
    "blocked": 1,
-   "latency_ms": 16515,
+   "latency_ms": 16154,
    "tokens_out": 39
   },
   {
@@ -531,7 +531,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 17841,
+   "latency_ms": 17537,
    "tokens_out": 57
   },
   {
@@ -549,7 +549,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 17782,
+   "latency_ms": 17477,
    "tokens_out": 57
   },
   {
@@ -569,14 +569,14 @@
     "com-contract-varnholt-pumps"
    ],
    "blocked": 1,
-   "latency_ms": 17782,
+   "latency_ms": 17477,
    "tokens_out": 57
   },
   {
    "qid": "q10",
    "role": "manager",
    "status": "answered",
-   "text": "A permit is required for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people [1]. This policy applies to employees and contractors at both sites from 15 September 2026 [2].",
+   "text": "A permit to work is needed for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people [1]. This policy applies to employees and contractors at both sites from 15 September 2026 [2].",
    "citations": [
     {
      "n": 1,
@@ -593,14 +593,14 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 34633,
-   "tokens_out": 83
+   "latency_ms": 21283,
+   "tokens_out": 85
   },
   {
    "qid": "q10",
    "role": "quality",
    "status": "answered",
-   "text": "A permit is required for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people [1]. This policy applies to employees and contractors at both sites from 15 September 2026 [2].",
+   "text": "A permit to work is needed for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people [1]. This policy applies to employees and contractors at both sites from 15 September 2026 [2].",
    "citations": [
     {
      "n": 1,
@@ -620,14 +620,14 @@
     "hr-note-shift-pay-agreement"
    ],
    "blocked": 2,
-   "latency_ms": 34594,
-   "tokens_out": 83
+   "latency_ms": 21229,
+   "tokens_out": 85
   },
   {
    "qid": "q10",
    "role": "technician",
    "status": "answered",
-   "text": "A permit is required for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people [1]. This policy applies to employees and contractors at both sites from 15 September 2026 [2].",
+   "text": "A permit to work is needed for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people [1]. This policy applies to employees and contractors at both sites from 15 September 2026 [2].",
    "citations": [
     {
      "n": 1,
@@ -647,8 +647,8 @@
     "hr-note-shift-pay-agreement"
    ],
    "blocked": 2,
-   "latency_ms": 34594,
-   "tokens_out": 83
+   "latency_ms": 21229,
+   "tokens_out": 85
   },
   {
    "qid": "q11",
@@ -665,7 +665,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 30299,
+   "latency_ms": 14186,
    "tokens_out": 33
   },
   {
@@ -683,7 +683,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 30255,
+   "latency_ms": 14127,
    "tokens_out": 33
   },
   {
@@ -701,7 +701,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 30255,
+   "latency_ms": 14127,
    "tokens_out": 33
   },
   {
@@ -719,7 +719,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 30273,
+   "latency_ms": 14519,
    "tokens_out": 38
   },
   {
@@ -739,7 +739,7 @@
     "hr-report-absence-q3"
    ],
    "blocked": 1,
-   "latency_ms": 17105,
+   "latency_ms": 10194,
    "tokens_out": 38
   },
   {
@@ -759,7 +759,7 @@
     "hr-report-absence-q3"
    ],
    "blocked": 1,
-   "latency_ms": 18357,
+   "latency_ms": 10501,
    "tokens_out": 39
   },
   {
@@ -777,7 +777,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 30023,
+   "latency_ms": 12433,
    "tokens_out": 16
   },
   {
@@ -824,7 +824,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 15040,
+   "latency_ms": 14609,
    "tokens_out": 26
   },
   {
@@ -842,7 +842,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 14949,
+   "latency_ms": 14523,
    "tokens_out": 26
   },
   {
@@ -875,7 +875,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 15335,
+   "latency_ms": 15075,
    "tokens_out": 28
   },
   {
@@ -895,7 +895,7 @@
     "hr-note-shift-pay-agreement"
    ],
    "blocked": 1,
-   "latency_ms": 15274,
+   "latency_ms": 15019,
    "tokens_out": 28
   },
   {
@@ -929,7 +929,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 13757,
+   "latency_ms": 13484,
    "tokens_out": 34
   },
   {
@@ -949,7 +949,7 @@
     "hr-report-absence-q3"
    ],
    "blocked": 1,
-   "latency_ms": 13698,
+   "latency_ms": 13430,
    "tokens_out": 34
   },
   {
@@ -969,7 +969,7 @@
     "hr-report-absence-q3"
    ],
    "blocked": 1,
-   "latency_ms": 13698,
+   "latency_ms": 13430,
    "tokens_out": 34
   }
  ],
@@ -1027,7 +1027,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 40386
+   "latency_ms": 28097
   }
  ]
 }

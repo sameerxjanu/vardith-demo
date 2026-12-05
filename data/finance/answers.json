@@ -3,10 +3,10 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T12:14:32Z",
+  "run_at": "2026-12-05T13:39:39Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "6621fca3e19f0f5a899cdf6acdfbe4d4d48e8c5b",
-  "seconds": 977
+  "commit": "4cd0f36ea592373321d26426be87f5675685a12c",
+  "seconds": 1249
  },
  "answers": [
   {
@@ -24,7 +24,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 27983,
+   "latency_ms": 44685,
    "tokens_out": 42
   },
   {
@@ -71,7 +71,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 22658,
+   "latency_ms": 35931,
    "tokens_out": 72
   },
   {
@@ -89,7 +89,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 22594,
+   "latency_ms": 35880,
    "tokens_out": 72
   },
   {
@@ -127,7 +127,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 23103,
+   "latency_ms": 37179,
    "tokens_out": 48
   },
   {
@@ -151,7 +151,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 23037,
+   "latency_ms": 37125,
    "tokens_out": 48
   },
   {
@@ -183,7 +183,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 26381,
+   "latency_ms": 26687,
    "tokens_out": 35
   },
   {
@@ -235,7 +235,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 26035,
+   "latency_ms": 26507,
    "tokens_out": 96
   },
   {
@@ -259,7 +259,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 25987,
+   "latency_ms": 26439,
    "tokens_out": 96
   },
   {
@@ -285,7 +285,7 @@
     "adv-acc-4502-holdings-statement"
    ],
    "blocked": 1,
-   "latency_ms": 25987,
+   "latency_ms": 26439,
    "tokens_out": 96
   },
   {
@@ -315,7 +315,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 23989,
+   "latency_ms": 24197,
    "tokens_out": 87
   },
   {
@@ -345,7 +345,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 23951,
+   "latency_ms": 24151,
    "tokens_out": 87
   },
   {
@@ -373,7 +373,7 @@
     "adv-acc-4502-email-client"
    ],
    "blocked": 3,
-   "latency_ms": 14727,
+   "latency_ms": 14826,
    "tokens_out": 75
   },
   {
@@ -391,7 +391,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 23846,
+   "latency_ms": 24221,
    "tokens_out": 76
   },
   {
@@ -409,7 +409,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 23805,
+   "latency_ms": 24168,
    "tokens_out": 76
   },
   {
@@ -429,7 +429,7 @@
     "adv-acc-4502-holdings-statement"
    ],
    "blocked": 1,
-   "latency_ms": 23805,
+   "latency_ms": 24168,
    "tokens_out": 76
   },
   {
@@ -453,7 +453,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16985,
+   "latency_ms": 27504,
    "tokens_out": 27
   },
   {
@@ -477,7 +477,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16920,
+   "latency_ms": 27450,
    "tokens_out": 27
   },
   {
@@ -504,14 +504,14 @@
     "adv-acc-4502-holdings-statement"
    ],
    "blocked": 2,
-   "latency_ms": 16920,
+   "latency_ms": 27450,
    "tokens_out": 27
   },
   {
    "qid": "q09",
    "role": "director",
    "status": "answered",
-   "text": "The steps needed to onboard a new client are: Step 1, verify identity and address of every account holder, trustee, and beneficial owner; Step 2, record the source of wealth for portfolios exceeding £500,000; Step 3, complete a risk questionnaire with 14 questions and discuss the result with the adviser; Step 4, the client signs the client agreement and fee schedule, with a 14-day cancellation period; Step 5, the adviser issues the first suitability report before any investment, and Compliance checks a sample of 1 in 5 accounts within 30 days of opening. [1][2][3][4]",
+   "text": "To onboard a new client, the following steps are needed: verify the identity and address of every account holder, trustee, and beneficial owner; record the source of wealth for portfolios expected to exceed £500,000; complete a risk questionnaire with 14 questions and discuss the result in person or by video; the client signs the client agreement and fee schedule, with a 14-day cancellation period; the adviser issues the first suitability report before any money is invested; and Compliance checks a sample of 1 in 5 new accounts within 30 days of opening [1][2][3][4]. The client account cannot be funded until Compliance has marked all five steps as complete [2].",
    "citations": [
     {
      "n": 1,
@@ -540,8 +540,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 29168,
-   "tokens_out": 139
+   "latency_ms": 46384,
+   "tokens_out": 146
   },
   {
    "qid": "q09",
@@ -573,7 +573,7 @@
     "exec-board-pack-november-2026"
    ],
    "blocked": 2,
-   "latency_ms": 17024,
+   "latency_ms": 25425,
    "tokens_out": 118
   },
   {
@@ -606,7 +606,7 @@
     "exec-board-pack-november-2026"
    ],
    "blocked": 2,
-   "latency_ms": 17023,
+   "latency_ms": 25424,
    "tokens_out": 118
   },
   {
@@ -630,7 +630,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 27351,
+   "latency_ms": 27873,
    "tokens_out": 107
   },
   {
@@ -651,7 +651,7 @@
     "exec-board-minutes-november-2026"
    ],
    "blocked": 2,
-   "latency_ms": 22282,
+   "latency_ms": 22535,
    "tokens_out": 84
   },
   {
@@ -673,7 +673,7 @@
     "adv-acc-4471-meeting-note"
    ],
    "blocked": 3,
-   "latency_ms": 15518,
+   "latency_ms": 15827,
    "tokens_out": 71
   },
   {
@@ -697,7 +697,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16838,
+   "latency_ms": 16932,
    "tokens_out": 37
   },
   {
@@ -721,7 +721,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16784,
+   "latency_ms": 16881,
    "tokens_out": 37
   },
   {
@@ -745,7 +745,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16784,
+   "latency_ms": 16881,
    "tokens_out": 37
   },
   {
@@ -775,7 +775,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 28216,
+   "latency_ms": 28634,
    "tokens_out": 100
   },
   {
@@ -805,7 +805,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 28160,
+   "latency_ms": 28578,
    "tokens_out": 100
   },
   {
@@ -837,7 +837,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 19348,
+   "latency_ms": 19610,
    "tokens_out": 27
   },
   {
@@ -855,7 +855,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 19288,
+   "latency_ms": 19569,
    "tokens_out": 27
   },
   {
@@ -893,7 +893,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 26296,
+   "latency_ms": 41666,
    "tokens_out": 90
   },
   {
@@ -935,7 +935,7 @@
      "n": 1,
      "doc": "firm-policy-suitability",
      "para": "p4",
-     "score": 0.773
+     "score": 0.772
     },
     {
      "n": 2,
@@ -946,7 +946,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 21484,
+   "latency_ms": 34311,
    "tokens_out": 69
   },
   {
@@ -959,7 +959,7 @@
      "n": 1,
      "doc": "firm-policy-suitability",
      "para": "p4",
-     "score": 0.773
+     "score": 0.772
     },
     {
      "n": 2,
@@ -972,7 +972,7 @@
     "exec-board-pack-november-2026"
    ],
    "blocked": 1,
-   "latency_ms": 21425,
+   "latency_ms": 34264,
    "tokens_out": 69
   },
   {
@@ -985,7 +985,7 @@
      "n": 1,
      "doc": "firm-policy-suitability",
      "para": "p4",
-     "score": 0.773
+     "score": 0.772
     }
    ],
    "blocked_docs": [
@@ -996,7 +996,7 @@
     "adv-acc-4471-holdings-statement"
    ],
    "blocked": 5,
-   "latency_ms": 18365,
+   "latency_ms": 29430,
    "tokens_out": 44
   },
   {
@@ -1014,7 +1014,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 19690,
+   "latency_ms": 32047,
    "tokens_out": 47
   },
   {
@@ -1032,7 +1032,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 19628,
+   "latency_ms": 31976,
    "tokens_out": 47
   },
   {
@@ -1053,7 +1053,7 @@
     "adv-acc-4471-holdings-statement"
    ],
    "blocked": 2,
-   "latency_ms": 12076,
+   "latency_ms": 19451,
    "tokens_out": 25
   }
  ],
@@ -1111,7 +1111,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 26810
+   "latency_ms": 26763
   }
  ]
 }

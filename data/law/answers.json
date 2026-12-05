@@ -3,10 +3,10 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T12:14:42Z",
+  "run_at": "2026-12-05T13:39:56Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "6621fca3e19f0f5a899cdf6acdfbe4d4d48e8c5b",
-  "seconds": 2381
+  "commit": "4cd0f36ea592373321d26426be87f5675685a12c",
+  "seconds": 2757
  },
  "answers": [
   {
@@ -24,7 +24,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 25587,
+   "latency_ms": 31634,
    "tokens_out": 24
   },
   {
@@ -43,7 +43,7 @@
     "corp-1104-billing-note"
    ],
    "blocked": 7,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
@@ -75,12 +75,12 @@
      "n": 1,
      "doc": "corp-1104-spa-draft",
      "para": "p3",
-     "score": 0.81
+     "score": 0.809
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 35812,
+   "latency_ms": 45461,
    "tokens_out": 50
   },
   {
@@ -136,7 +136,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 27929,
+   "latency_ms": 38461,
    "tokens_out": 91
   },
   {
@@ -152,7 +152,7 @@
     "corp-1104-email-client-price"
    ],
    "blocked": 4,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
@@ -168,7 +168,7 @@
     "corp-1104-email-client-price"
    ],
    "blocked": 4,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
@@ -198,7 +198,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 37416,
+   "latency_ms": 24907,
    "tokens_out": 143
   },
   {
@@ -245,7 +245,7 @@
    "citations": [],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 16321,
+   "latency_ms": 27201,
    "tokens_out": 5
   },
   {
@@ -264,7 +264,7 @@
     "corp-1104-billing-note"
    ],
    "blocked": 7,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
@@ -307,7 +307,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 21623,
+   "latency_ms": 13342,
    "tokens_out": 43
   },
   {
@@ -343,7 +343,7 @@
     "corp-1104-dd-summary"
    ],
    "blocked": 6,
-   "latency_ms": 1,
+   "latency_ms": 0,
    "tokens_out": 0
   },
   {
@@ -361,7 +361,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 13756,
+   "latency_ms": 21975,
    "tokens_out": 45
   },
   {
@@ -427,7 +427,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 25349,
+   "latency_ms": 35579,
    "tokens_out": 92
   },
   {
@@ -485,7 +485,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 24463,
+   "latency_ms": 33154,
    "tokens_out": 30
   },
   {
@@ -502,7 +502,7 @@
     "corp-1104-billing-note"
    ],
    "blocked": 5,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
@@ -537,7 +537,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 18372,
+   "latency_ms": 11125,
    "tokens_out": 25
   },
   {
@@ -573,7 +573,7 @@
     "corp-1104-email-sellers-solicitors"
    ],
    "blocked": 6,
-   "latency_ms": 1,
+   "latency_ms": 0,
    "tokens_out": 0
   },
   {
@@ -591,7 +591,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 13117,
+   "latency_ms": 20935,
    "tokens_out": 39
   },
   {
@@ -608,7 +608,7 @@
     "corp-1104-completion-checklist"
    ],
    "blocked": 5,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
@@ -643,7 +643,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 24385,
+   "latency_ms": 14948,
    "tokens_out": 56
   },
   {
@@ -699,7 +699,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 12927,
+   "latency_ms": 21424,
    "tokens_out": 34
   },
   {
@@ -751,7 +751,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 24576,
+   "latency_ms": 32826,
    "tokens_out": 30
   },
   {
@@ -803,7 +803,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 22658,
+   "latency_ms": 28776,
    "tokens_out": 41
   },
   {
@@ -844,7 +844,7 @@
    "qid": "q16",
    "role": "partner",
    "status": "answered",
-   "text": "The founder is worried that resigning within four years, even due to serious illness or dismissal without cause, would make them a \"bad leaver\" and require them to return unvested shares at nominal value, which seems harsh compared to other forms of leaving [3]. They also express concern that such terms would treat them the same as someone who leaves to join a competitor [3].",
+   "text": "The founder of Fennimore Robotics is worried that resigning for any reason within four years will be treated as a bad leaver, requiring the return of unvested shares at nominal value, which seems harsh, especially in cases of serious illness or dismissal without cause [3].",
    "citations": [
     {
      "n": 3,
@@ -855,8 +855,8 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 34509,
-   "tokens_out": 79
+   "latency_ms": 37583,
+   "tokens_out": 57
   },
   {
    "qid": "q16",
@@ -907,7 +907,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20356,
+   "latency_ms": 24649,
    "tokens_out": 21
   },
   {
@@ -943,7 +943,7 @@
     "corp-1127-matter-note"
    ],
    "blocked": 6,
-   "latency_ms": 0,
+   "latency_ms": 1,
    "tokens_out": 0
   },
   {
@@ -961,7 +961,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 13464,
+   "latency_ms": 22186,
    "tokens_out": 40
   },
   {
@@ -973,9 +973,11 @@
    "blocked_docs": [
     "corp-1139-shareholders-agreement",
     "corp-1139-matter-note",
-    "corp-1139-email-client-dividend"
+    "corp-1139-email-client-dividend",
+    "corp-1127-billing-note",
+    "corp-1127-matter-note"
    ],
-   "blocked": 3,
+   "blocked": 5,
    "latency_ms": 1,
    "tokens_out": 0
   },
@@ -988,9 +990,11 @@
    "blocked_docs": [
     "corp-1139-shareholders-agreement",
     "corp-1139-matter-note",
-    "corp-1139-email-client-dividend"
+    "corp-1139-email-client-dividend",
+    "corp-1127-billing-note",
+    "corp-1127-matter-note"
    ],
-   "blocked": 3,
+   "blocked": 5,
    "latency_ms": 1,
    "tokens_out": 0
   },
@@ -1009,7 +1013,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 23114,
+   "latency_ms": 14085,
    "tokens_out": 41
   },
   {
@@ -1057,7 +1061,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 24645,
+   "latency_ms": 32859,
    "tokens_out": 68
   },
   {
@@ -1072,7 +1076,7 @@
     "corp-1152-memo-employee-transfer"
    ],
    "blocked": 3,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
@@ -1111,7 +1115,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 25408,
+   "latency_ms": 34063,
    "tokens_out": 30
   },
   {
@@ -1163,7 +1167,7 @@
     "emp-3331-investigation-note"
    ],
    "blocked": 3,
-   "latency_ms": 20897,
+   "latency_ms": 25008,
    "tokens_out": 17
   },
   {
@@ -1215,7 +1219,7 @@
     "lit-2041-bundle-index"
    ],
    "blocked": 6,
-   "latency_ms": 53,
+   "latency_ms": 62,
    "tokens_out": 0
   },
   {
@@ -1233,7 +1237,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 29581,
+   "latency_ms": 37102,
    "tokens_out": 54
   },
   {
@@ -1251,7 +1255,7 @@
     "lit-2041-bundle-index"
    ],
    "blocked": 6,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
@@ -1268,7 +1272,7 @@
     "lit-2041-memo-merits"
    ],
    "blocked": 5,
-   "latency_ms": 28,
+   "latency_ms": 65,
    "tokens_out": 0
   },
   {
@@ -1288,7 +1292,7 @@
     "lit-2041-billing-note"
    ],
    "blocked": 1,
-   "latency_ms": 14038,
+   "latency_ms": 23168,
    "tokens_out": 35
   },
   {
@@ -1321,7 +1325,7 @@
     "lit-2041-supply-agreement"
    ],
    "blocked": 4,
-   "latency_ms": 48,
+   "latency_ms": 40,
    "tokens_out": 0
   },
   {
@@ -1339,7 +1343,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 24150,
+   "latency_ms": 15080,
    "tokens_out": 59
   },
   {
@@ -1371,7 +1375,7 @@
     "lit-2041-witness-checklist"
    ],
    "blocked": 4,
-   "latency_ms": 37,
+   "latency_ms": 56,
    "tokens_out": 0
   },
   {
@@ -1389,7 +1393,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 13387,
+   "latency_ms": 22206,
    "tokens_out": 27
   },
   {
@@ -1422,7 +1426,7 @@
     "lit-2041-bundle-index"
    ],
    "blocked": 5,
-   "latency_ms": 59,
+   "latency_ms": 26,
    "tokens_out": 0
   },
   {
@@ -1440,7 +1444,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 24271,
+   "latency_ms": 15253,
    "tokens_out": 73
   },
   {
@@ -1472,26 +1476,32 @@
     "lit-2041-matter-note"
    ],
    "blocked": 3,
-   "latency_ms": 51,
+   "latency_ms": 57,
    "tokens_out": 0
   },
   {
    "qid": "q28",
    "role": "associate",
    "status": "answered",
-   "text": "Calderbrook has given the authority to settle the whole dispute, including the counterclaim, for a net payment of not less than £1.65 million, plus a contribution to our costs [1]. Anything below that figure must come back to the board [1].",
+   "text": "Calderbrook has given the authority to settle the whole dispute, including the counterclaim, for a net payment of not less than £1.65 million, plus a contribution to our costs [1]. Anything below that figure must come back to the board [1]. The board also rejects Vantry's offer of £900,000 and accepts the claimant's offer of £1.95 million [4].",
    "citations": [
     {
      "n": 1,
      "doc": "lit-2041-email-client-settlement-authority",
      "para": "p3",
      "score": 0.845
+    },
+    {
+     "n": 4,
+     "doc": "lit-2041-email-client-settlement-authority",
+     "para": "p2",
+     "score": 0.786
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 27124,
-   "tokens_out": 56
+   "latency_ms": 37344,
+   "tokens_out": 90
   },
   {
    "qid": "q28",
@@ -1521,7 +1531,7 @@
     "lit-2041-memo-merits"
    ],
    "blocked": 4,
-   "latency_ms": 51,
+   "latency_ms": 54,
    "tokens_out": 0
   },
   {
@@ -1545,7 +1555,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 25305,
+   "latency_ms": 33374,
    "tokens_out": 61
   },
   {
@@ -1578,7 +1588,7 @@
     "lit-2041-supply-agreement"
    ],
    "blocked": 5,
-   "latency_ms": 26,
+   "latency_ms": 45,
    "tokens_out": 0
   },
   {
@@ -1591,7 +1601,7 @@
     "lit-2041-billing-note"
    ],
    "blocked": 1,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
@@ -1608,7 +1618,7 @@
     "lit-2041-supply-agreement"
    ],
    "blocked": 5,
-   "latency_ms": 0,
+   "latency_ms": 1,
    "tokens_out": 0
   },
   {
@@ -1625,7 +1635,7 @@
     "lit-2058-lease-extract"
    ],
    "blocked": 5,
-   "latency_ms": 78,
+   "latency_ms": 32,
    "tokens_out": 0
   },
   {
@@ -1645,7 +1655,7 @@
     "lit-2058-billing-note"
    ],
    "blocked": 1,
-   "latency_ms": 23868,
+   "latency_ms": 14551,
    "tokens_out": 37
   },
   {
@@ -1662,7 +1672,7 @@
     "lit-2058-lease-extract"
    ],
    "blocked": 5,
-   "latency_ms": 2,
+   "latency_ms": 1,
    "tokens_out": 0
   },
   {
@@ -1678,7 +1688,7 @@
     "lit-2058-billing-note"
    ],
    "blocked": 4,
-   "latency_ms": 26,
+   "latency_ms": 46,
    "tokens_out": 0
   },
   {
@@ -1701,7 +1711,7 @@
     "corp-1104-dd-summary"
    ],
    "blocked": 4,
-   "latency_ms": 15696,
+   "latency_ms": 25204,
    "tokens_out": 62
   },
   {
@@ -1736,7 +1746,7 @@
     "emp-3307-bundle-index"
    ],
    "blocked": 4,
-   "latency_ms": 54,
+   "latency_ms": 35,
    "tokens_out": 0
   },
   {
@@ -1758,7 +1768,7 @@
     "corp-1127-subscription-agreement"
    ],
    "blocked": 3,
-   "latency_ms": 22061,
+   "latency_ms": 13340,
    "tokens_out": 26
   },
   {
@@ -1790,7 +1800,7 @@
     "lit-2063-matter-note"
    ],
    "blocked": 3,
-   "latency_ms": 73,
+   "latency_ms": 59,
    "tokens_out": 0
   },
   {
@@ -1808,7 +1818,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 21548,
+   "latency_ms": 26709,
    "tokens_out": 29
   },
   {
@@ -1823,7 +1833,7 @@
     "lit-2063-matter-note"
    ],
    "blocked": 3,
-   "latency_ms": 2,
+   "latency_ms": 1,
    "tokens_out": 0
   },
   {
@@ -1838,7 +1848,7 @@
     "lit-2063-matter-note"
    ],
    "blocked": 3,
-   "latency_ms": 41,
+   "latency_ms": 45,
    "tokens_out": 0
   },
   {
@@ -1856,7 +1866,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 29703,
+   "latency_ms": 36957,
    "tokens_out": 54
   },
   {
@@ -1885,7 +1895,7 @@
     "lit-2077-email-client-update"
    ],
    "blocked": 2,
-   "latency_ms": 47,
+   "latency_ms": 50,
    "tokens_out": 0
   },
   {
@@ -1909,7 +1919,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 22007,
+   "latency_ms": 28076,
    "tokens_out": 42
   },
   {
@@ -1941,7 +1951,7 @@
     "emp-3307-email-claimant-representative"
    ],
    "blocked": 6,
-   "latency_ms": 60,
+   "latency_ms": 47,
    "tokens_out": 0
   },
   {
@@ -1959,7 +1969,7 @@
     "emp-3307-email-claimant-representative"
    ],
    "blocked": 6,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
@@ -1977,7 +1987,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20573,
+   "latency_ms": 29447,
    "tokens_out": 18
   },
   {
@@ -1994,7 +2004,7 @@
     "emp-3307-matter-note"
    ],
    "blocked": 5,
-   "latency_ms": 39,
+   "latency_ms": 31,
    "tokens_out": 0
   },
   {
@@ -2029,7 +2039,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 20475,
+   "latency_ms": 12473,
    "tokens_out": 30
   },
   {
@@ -2048,7 +2058,7 @@
     "emp-3307-email-client-instructions"
    ],
    "blocked": 7,
-   "latency_ms": 25,
+   "latency_ms": 54,
    "tokens_out": 0
   },
   {
@@ -2093,7 +2103,7 @@
     "emp-3307-billing-note"
    ],
    "blocked": 1,
-   "latency_ms": 16457,
+   "latency_ms": 25670,
    "tokens_out": 84
   },
   {
@@ -2108,7 +2118,7 @@
     "emp-3307-matter-note"
    ],
    "blocked": 3,
-   "latency_ms": 63,
+   "latency_ms": 57,
    "tokens_out": 0
   },
   {
@@ -2123,26 +2133,32 @@
     "emp-3307-matter-note"
    ],
    "blocked": 3,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
    "qid": "q40",
    "role": "trainee",
    "status": "answered",
-   "text": "The preliminary hearing bundle must be sent by 14 January 2027 [2].",
+   "text": "The preliminary hearing bundle must be sent by 14 January 2027 [2]. This is because the tribunal's order requires the respondent to prepare the bundle and send it to the claimant and the tribunal by 14 January 2027 [1].",
    "citations": [
     {
      "n": 2,
      "doc": "emp-3307-bundle-index",
      "para": "p2",
      "score": 0.85
+    },
+    {
+     "n": 1,
+     "doc": "emp-3307-bundle-index",
+     "para": "p1",
+     "score": 0.855
     }
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 23642,
-   "tokens_out": 21
+   "latency_ms": 38319,
+   "tokens_out": 58
   },
   {
    "qid": "q41",
@@ -2157,7 +2173,7 @@
     "emp-3307-memo-merits"
    ],
    "blocked": 4,
-   "latency_ms": 43,
+   "latency_ms": 46,
    "tokens_out": 0
   },
   {
@@ -2191,7 +2207,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 29994,
+   "latency_ms": 42270,
    "tokens_out": 108
   },
   {
@@ -2208,7 +2224,7 @@
     "emp-3307-email-claimant-representative"
    ],
    "blocked": 5,
-   "latency_ms": 41,
+   "latency_ms": 45,
    "tokens_out": 0
   },
   {
@@ -2225,7 +2241,7 @@
     "emp-3307-email-claimant-representative"
    ],
    "blocked": 5,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
@@ -2254,7 +2270,7 @@
     "emp-3307-email-claimant-representative"
    ],
    "blocked": 4,
-   "latency_ms": 40,
+   "latency_ms": 44,
    "tokens_out": 0
   },
   {
@@ -2288,7 +2304,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 17677,
+   "latency_ms": 21688,
    "tokens_out": 22
   },
   {
@@ -2303,7 +2319,7 @@
     "emp-3312-email-client-volunteers"
    ],
    "blocked": 3,
-   "latency_ms": 51,
+   "latency_ms": 30,
    "tokens_out": 0
   },
   {
@@ -2333,7 +2349,7 @@
     "emp-3312-email-client-volunteers"
    ],
    "blocked": 3,
-   "latency_ms": 1,
+   "latency_ms": 0,
    "tokens_out": 0
   },
   {
@@ -2347,7 +2363,7 @@
     "emp-3320-employment-contract"
    ],
    "blocked": 2,
-   "latency_ms": 44,
+   "latency_ms": 52,
    "tokens_out": 0
   },
   {
@@ -2361,7 +2377,7 @@
     "emp-3320-employment-contract"
    ],
    "blocked": 2,
-   "latency_ms": 1,
+   "latency_ms": 2,
    "tokens_out": 0
   },
   {
@@ -2397,7 +2413,7 @@
     "emp-3312-email-client-volunteers"
    ],
    "blocked": 3,
-   "latency_ms": 19150,
+   "latency_ms": 11428,
    "tokens_out": 19
   },
   {
@@ -2420,7 +2436,7 @@
     "emp-3312-email-client-volunteers"
    ],
    "blocked": 4,
-   "latency_ms": 5001,
+   "latency_ms": 3142,
    "tokens_out": 19
   },
   {
@@ -2443,7 +2459,7 @@
     "emp-3312-email-client-volunteers"
    ],
    "blocked": 4,
-   "latency_ms": 4795,
+   "latency_ms": 3064,
    "tokens_out": 19
   },
   {
@@ -2461,7 +2477,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 10035,
+   "latency_ms": 16430,
    "tokens_out": 19
   },
   {
@@ -2479,7 +2495,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 9997,
+   "latency_ms": 16386,
    "tokens_out": 19
   },
   {
@@ -2497,7 +2513,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 9997,
+   "latency_ms": 16386,
    "tokens_out": 19
   },
   {
@@ -2518,7 +2534,7 @@
     "emp-3320-employment-contract"
    ],
    "blocked": 2,
-   "latency_ms": 17704,
+   "latency_ms": 21464,
    "tokens_out": 17
   },
   {
@@ -2540,7 +2556,7 @@
     "emp-3320-employment-contract"
    ],
    "blocked": 3,
-   "latency_ms": 6667,
+   "latency_ms": 8829,
    "tokens_out": 17
   },
   {
@@ -2562,14 +2578,14 @@
     "emp-3320-employment-contract"
    ],
    "blocked": 3,
-   "latency_ms": 7233,
+   "latency_ms": 9366,
    "tokens_out": 17
   },
   {
    "qid": "q49",
    "role": "partner",
    "status": "answered",
-   "text": "Before opening a new matter, a conflict check must be conducted by searching the client, other parties, and their known owners across three databases: the client database, the closed matters archive, and the new business register. The search date and result must be recorded, and any possible conflict must be reported to the Head of Risk, who must reply within 1 working day [2]. Additionally, the identity of the client and its beneficial owners must be verified within 5 working days of first instruction, with ownership details recorded for individuals owning more than 25 per cent in companies, and the source of funds must be recorded for transactions over £10,000 [6].",
+   "text": "Before opening a new matter, a conflict check must be conducted by searching the client, other parties, and their known owners across three databases: the client database, the closed matters archive, and the new business register. The search date and result must be recorded, and any possible conflict must be reported to the Head of Risk, who must reply within 1 working day [2]. Additionally, the identity of the client and its beneficial owners must be verified within 5 working days of first instruction, with ownership details recorded for individuals owning more than 25 per cent in companies [6].",
    "citations": [
     {
      "n": 2,
@@ -2589,14 +2605,14 @@
     "emp-3307-hearing-checklist"
    ],
    "blocked": 2,
-   "latency_ms": 41413,
-   "tokens_out": 138
+   "latency_ms": 39770,
+   "tokens_out": 119
   },
   {
    "qid": "q49",
    "role": "associate",
    "status": "answered",
-   "text": "Before opening a new matter, a conflict check must be conducted by searching the client, other parties, and their known owners across three databases: the client database, the closed matters archive, and the new business register. The search date and result must be recorded, and any possible conflict must be reported to the Head of Risk, who must reply within 1 working day [2]. Additionally, the identity of the client and its beneficial owners must be verified within 5 working days of first instruction, with ownership details recorded for individuals owning more than 25 per cent in companies, and the source of funds must be recorded for transactions over £10,000 [6].",
+   "text": "Before opening a new matter, a conflict check must be conducted by searching the client, other parties, and their known owners across three databases: the client database, the closed matters archive, and the new business register. The search date and result must be recorded, and any possible conflict must be reported to the Head of Risk, who must reply within 1 working day [2]. Additionally, the identity of the client and its beneficial owners must be verified within 5 working days of first instruction, with ownership details recorded for individuals owning more than 25 per cent in companies [6].",
    "citations": [
     {
      "n": 2,
@@ -2617,14 +2633,14 @@
     "corp-1104-completion-checklist"
    ],
    "blocked": 3,
-   "latency_ms": 41358,
-   "tokens_out": 138
+   "latency_ms": 39708,
+   "tokens_out": 119
   },
   {
    "qid": "q49",
    "role": "trainee",
    "status": "answered",
-   "text": "Before opening a new matter, a conflict check must be conducted by searching the client, other parties, and their known owners across three databases: the client database, the closed matters archive, and the new business register. The search date and result must be recorded, and any possible conflict must be reported to the Head of Risk, who must reply within 1 working day [2]. Additionally, the identity of the client and its beneficial owners must be verified within 5 working days of first instruction, with ownership details recorded for individuals owning more than 25 per cent in companies, and the source of funds must be recorded for transactions over £10,000 [6].",
+   "text": "Before opening a new matter, a conflict check must be conducted by searching the client, other parties, and their known owners across three databases: the client database, the closed matters archive, and the new business register. The search date and result must be recorded, and any possible conflict must be reported to the Head of Risk, who must reply within 1 working day [2]. Additionally, the identity of the client and its beneficial owners must be verified within 5 working days of first instruction, with ownership details recorded for individuals owning more than 25 per cent in companies [6].",
    "citations": [
     {
      "n": 2,
@@ -2645,8 +2661,8 @@
     "corp-1104-completion-checklist"
    ],
    "blocked": 3,
-   "latency_ms": 41358,
-   "tokens_out": 138
+   "latency_ms": 39708,
+   "tokens_out": 119
   },
   {
    "qid": "q50",
@@ -2666,7 +2682,7 @@
     "emp-3320-matter-note"
    ],
    "blocked": 2,
-   "latency_ms": 19809,
+   "latency_ms": 12102,
    "tokens_out": 30
   },
   {
@@ -2687,7 +2703,7 @@
     "emp-3320-matter-note"
    ],
    "blocked": 2,
-   "latency_ms": 19761,
+   "latency_ms": 12068,
    "tokens_out": 30
   },
   {
@@ -2708,7 +2724,7 @@
     "emp-3320-matter-note"
    ],
    "blocked": 2,
-   "latency_ms": 19761,
+   "latency_ms": 12068,
    "tokens_out": 30
   },
   {
@@ -2730,7 +2746,7 @@
     "lit-2041-memo-merits"
    ],
    "blocked": 3,
-   "latency_ms": 11016,
+   "latency_ms": 18118,
    "tokens_out": 25
   },
   {
@@ -2750,7 +2766,7 @@
     "corp-1104-email-sellers-solicitors"
    ],
    "blocked": 1,
-   "latency_ms": 12260,
+   "latency_ms": 19982,
    "tokens_out": 44
   },
   {
@@ -2773,7 +2789,7 @@
     "lit-2041-memo-merits"
    ],
    "blocked": 4,
-   "latency_ms": 11462,
+   "latency_ms": 18284,
    "tokens_out": 47
   },
   {
@@ -2793,7 +2809,7 @@
     "emp-3320-matter-note"
    ],
    "blocked": 1,
-   "latency_ms": 20742,
+   "latency_ms": 13023,
    "tokens_out": 58
   },
   {
@@ -2814,7 +2830,7 @@
     "corp-1104-dd-summary"
    ],
    "blocked": 2,
-   "latency_ms": 20705,
+   "latency_ms": 12991,
    "tokens_out": 58
   },
   {
@@ -2835,7 +2851,7 @@
     "corp-1104-dd-summary"
    ],
    "blocked": 2,
-   "latency_ms": 20705,
+   "latency_ms": 12991,
    "tokens_out": 58
   },
   {
@@ -2859,7 +2875,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 13115,
+   "latency_ms": 20754,
    "tokens_out": 53
   },
   {
@@ -2883,7 +2899,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 13092,
+   "latency_ms": 20715,
    "tokens_out": 53
   },
   {
@@ -2907,7 +2923,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 10726,
+   "latency_ms": 16783,
    "tokens_out": 62
   },
   {
@@ -2936,7 +2952,7 @@
     "emp-3331-investigation-note"
    ],
    "blocked": 4,
-   "latency_ms": 28296,
+   "latency_ms": 33786,
    "tokens_out": 64
   },
   {
@@ -2963,7 +2979,7 @@
     "emp-3331-investigation-note"
    ],
    "blocked": 2,
-   "latency_ms": 28256,
+   "latency_ms": 33742,
    "tokens_out": 64
   },
   {
@@ -2992,7 +3008,7 @@
     "emp-3331-investigation-note"
    ],
    "blocked": 4,
-   "latency_ms": 28256,
+   "latency_ms": 33742,
    "tokens_out": 64
   },
   {
@@ -3007,7 +3023,7 @@
     "emp-3312-email-client-volunteers"
    ],
    "blocked": 3,
-   "latency_ms": 15664,
+   "latency_ms": 18182,
    "tokens_out": 5
   },
   {
@@ -3024,7 +3040,7 @@
     "emp-3312-email-client-volunteers"
    ],
    "blocked": 5,
-   "latency_ms": 16324,
+   "latency_ms": 25468,
    "tokens_out": 95
   },
   {
@@ -3041,14 +3057,14 @@
     "emp-3312-email-client-volunteers"
    ],
    "blocked": 5,
-   "latency_ms": 16322,
+   "latency_ms": 25466,
    "tokens_out": 95
   },
   {
    "qid": "q56",
    "role": "partner",
    "status": "answered",
-   "text": "The firm's standard hourly rates are: Partner £520, Senior Associate £385, Associate £295, Trainee £165, and Paralegal £130. [2]",
+   "text": "The firm's standard hourly rates, all exclusive of VAT, are: Partner £520, Senior Associate £385, Associate £295, Trainee £165, and Paralegal £130 [2].",
    "citations": [
     {
      "n": 2,
@@ -3064,8 +3080,8 @@
     "emp-3320-employment-contract"
    ],
    "blocked": 4,
-   "latency_ms": 28908,
-   "tokens_out": 47
+   "latency_ms": 37819,
+   "tokens_out": 52
   },
   {
    "qid": "q56",
@@ -3120,7 +3136,7 @@
     "emp-3307-matter-note"
    ],
    "blocked": 1,
-   "latency_ms": 18725,
+   "latency_ms": 23444,
    "tokens_out": 29
   },
   {
@@ -3140,7 +3156,7 @@
     "emp-3307-matter-note"
    ],
    "blocked": 1,
-   "latency_ms": 18687,
+   "latency_ms": 23390,
    "tokens_out": 29
   },
   {
@@ -3158,7 +3174,7 @@
    ],
    "blocked_docs": [],
    "blocked": 0,
-   "latency_ms": 5525,
+   "latency_ms": 8384,
    "tokens_out": 29
   },
   {
@@ -3179,7 +3195,7 @@
     "lit-2058-billing-note"
    ],
    "blocked": 2,
-   "latency_ms": 14741,
+   "latency_ms": 23101,
    "tokens_out": 74
   },
   {
@@ -3199,7 +3215,7 @@
     "lit-2058-billing-note"
    ],
    "blocked": 1,
-   "latency_ms": 8946,
+   "latency_ms": 13559,
    "tokens_out": 74
   },
   {
@@ -3220,7 +3236,7 @@
     "lit-2058-billing-note"
    ],
    "blocked": 2,
-   "latency_ms": 8950,
+   "latency_ms": 13872,
    "tokens_out": 74
   },
   {
@@ -3243,7 +3259,7 @@
     "lit-2041-witness-checklist"
    ],
    "blocked": 4,
-   "latency_ms": 19222,
+   "latency_ms": 11639,
    "tokens_out": 27
   },
   {
@@ -3261,7 +3277,7 @@
     "corp-1127-email-founder-leaver-terms"
    ],
    "blocked": 6,
-   "latency_ms": 2,
+   "latency_ms": 1,
    "tokens_out": 0
   },
   {
@@ -3337,7 +3353,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 24606
+   "latency_ms": 37163
   },
   {
    "task": "x02",
@@ -3378,7 +3394,7 @@
      "correct": true
     }
    ],
-   "latency_ms": 26098
+   "latency_ms": 17303
   }
  ]
 }

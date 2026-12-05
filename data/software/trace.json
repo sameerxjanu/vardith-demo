@@ -3,10 +3,10 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T12:14:15Z",
+  "run_at": "2026-12-05T13:39:58Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "6621fca3e19f0f5a899cdf6acdfbe4d4d48e8c5b",
-  "seconds": 1317
+  "commit": "4cd0f36ea592373321d26426be87f5675685a12c",
+  "seconds": 903
  },
  "traces": [
   {
@@ -2734,51 +2734,19 @@
    "role": "contractor",
    "retrieval": [
     {
-     "doc": "eng-dash-readme",
-     "para": "p1",
-     "bm25": 4.18,
-     "dense": 0.673,
-     "rrf": 0.0313,
-     "allowed": true
-    },
-    {
      "doc": "eng-dash-source-feature-flags",
      "para": "p2",
      "bm25": 5.43,
      "dense": 0.667,
-     "rrf": 0.0311,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-contributing",
-     "para": "p4",
-     "bm25": 2.75,
-     "dense": 0.683,
-     "rrf": 0.0308,
+     "rrf": 0.0304,
      "allowed": true
     },
     {
      "doc": "eng-dash-readme",
-     "para": "p4",
-     "bm25": 2.72,
-     "dense": 0.678,
-     "rrf": 0.0303,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-source-feature-flags",
-     "para": "p4",
-     "bm25": 2.54,
-     "dense": 0.671,
-     "rrf": 0.0296,
-     "allowed": true
-    },
-    {
-     "doc": "eng-dash-readme",
-     "para": "p2",
-     "bm25": 1.98,
-     "dense": 0.687,
-     "rrf": 0.0296,
+     "para": "p1",
+     "bm25": 4.18,
+     "dense": 0.673,
+     "rrf": 0.0301,
      "allowed": true
     },
     {
@@ -2804,6 +2772,14 @@
      "dense": 0.659,
      "rrf": 0.0291,
      "allowed": false
+    },
+    {
+     "doc": "eng-dash-contributing",
+     "para": "p4",
+     "bm25": 2.75,
+     "dense": 0.683,
+     "rrf": 0.0286,
+     "allowed": true
     }
    ]
   },

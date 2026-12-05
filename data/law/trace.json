@@ -3,10 +3,10 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T12:14:42Z",
+  "run_at": "2026-12-05T13:39:56Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "6621fca3e19f0f5a899cdf6acdfbe4d4d48e8c5b",
-  "seconds": 2381
+  "commit": "4cd0f36ea592373321d26426be87f5675685a12c",
+  "seconds": 2757
  },
  "traces": [
   {
@@ -183,7 +183,7 @@
      "doc": "corp-1104-spa-draft",
      "para": "p3",
      "bm25": 15.95,
-     "dense": 0.81,
+     "dense": 0.809,
      "rrf": 0.0325,
      "allowed": false
     },
@@ -238,7 +238,7 @@
      "doc": "corp-1104-spa-draft",
      "para": "p3",
      "bm25": 15.95,
-     "dense": 0.81,
+     "dense": 0.809,
      "rrf": 0.0325,
      "allowed": true
     },
@@ -293,7 +293,7 @@
      "doc": "corp-1104-spa-draft",
      "para": "p3",
      "bm25": 15.95,
-     "dense": 0.81,
+     "dense": 0.809,
      "rrf": 0.0325,
      "allowed": false
     },
@@ -11322,7 +11322,7 @@
      "doc": "corp-1127-billing-note",
      "para": "p3",
      "bm25": 6.3,
-     "dense": 0.641,
+     "dense": 0.642,
      "rrf": 0.0318,
      "allowed": true
     },

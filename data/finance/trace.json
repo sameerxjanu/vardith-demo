@@ -3,10 +3,10 @@
   "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
-  "run_at": "2026-12-05T12:14:32Z",
+  "run_at": "2026-12-05T13:39:39Z",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "commit": "6621fca3e19f0f5a899cdf6acdfbe4d4d48e8c5b",
-  "seconds": 977
+  "commit": "4cd0f36ea592373321d26426be87f5675685a12c",
+  "seconds": 1249
  },
  "traces": [
   {
@@ -207,7 +207,7 @@
      "doc": "adv-acc-4502-holdings-statement",
      "para": "p2",
      "bm25": 5.81,
-     "dense": 0.684,
+     "dense": 0.683,
      "rrf": 0.0308,
      "allowed": false
     },
@@ -262,7 +262,7 @@
      "doc": "adv-acc-4502-holdings-statement",
      "para": "p2",
      "bm25": 5.81,
-     "dense": 0.684,
+     "dense": 0.683,
      "rrf": 0.0308,
      "allowed": true
     },
@@ -317,7 +317,7 @@
      "doc": "adv-acc-4502-holdings-statement",
      "para": "p2",
      "bm25": 5.81,
-     "dense": 0.684,
+     "dense": 0.683,
      "rrf": 0.0308,
      "allowed": true
     },
@@ -2424,7 +2424,7 @@
      "doc": "firm-policy-suitability",
      "para": "p4",
      "bm25": 14.33,
-     "dense": 0.773,
+     "dense": 0.772,
      "rrf": 0.0328,
      "allowed": true
     },
@@ -2519,7 +2519,7 @@
      "doc": "firm-policy-suitability",
      "para": "p4",
      "bm25": 14.33,
-     "dense": 0.773,
+     "dense": 0.772,
      "rrf": 0.0328,
      "allowed": true
     },
@@ -2574,7 +2574,7 @@
      "doc": "firm-policy-suitability",
      "para": "p4",
      "bm25": 14.33,
-     "dense": 0.773,
+     "dense": 0.772,
      "rrf": 0.0328,
      "allowed": true
     },
@@ -4249,7 +4249,7 @@
      "doc": "firm-schedule-fees",
      "para": "p3",
      "bm25": 5.0,
-     "dense": 0.82,
+     "dense": 0.819,
      "rrf": 0.0325,
      "allowed": true
     },
@@ -4710,19 +4710,19 @@
    "role": "compliance",
    "retrieval": [
     {
+     "doc": "exec-board-pack-november-2026",
+     "para": "p3",
+     "bm25": 13.35,
+     "dense": 0.641,
+     "rrf": 0.0325,
+     "allowed": false
+    },
+    {
      "doc": "firm-memo-complaints",
      "para": "p4",
      "bm25": 9.88,
      "dense": 0.768,
-     "rrf": 0.0328,
-     "allowed": true
-    },
-    {
-     "doc": "firm-schedule-fees",
-     "para": "p3",
-     "bm25": 3.53,
-     "dense": 0.581,
-     "rrf": 0.0306,
+     "rrf": 0.0325,
      "allowed": true
     },
     {
@@ -4730,15 +4730,15 @@
      "para": "p2",
      "bm25": 1.84,
      "dense": 0.625,
-     "rrf": 0.0304,
+     "rrf": 0.03,
      "allowed": true
     },
     {
-     "doc": "firm-memo-complaints",
-     "para": "p2",
-     "bm25": 3.28,
-     "dense": 0.58,
-     "rrf": 0.0302,
+     "doc": "firm-schedule-fees",
+     "para": "p3",
+     "bm25": 3.53,
+     "dense": 0.581,
+     "rrf": 0.0294,
      "allowed": true
     },
     {
@@ -4746,24 +4746,16 @@
      "para": "p3",
      "bm25": 1.79,
      "dense": 0.604,
-     "rrf": 0.0298,
+     "rrf": 0.0293,
      "allowed": true
     },
     {
-     "doc": "res-note-house-view-q1-2027",
-     "para": "p4",
-     "bm25": 1.58,
-     "dense": 0.595,
-     "rrf": 0.0291,
+     "doc": "firm-memo-complaints",
+     "para": "p2",
+     "bm25": 3.28,
+     "dense": 0.58,
+     "rrf": 0.029,
      "allowed": true
-    },
-    {
-     "doc": "exec-board-pack-november-2026",
-     "para": "p3",
-     "bm25": 13.35,
-     "dense": 0.641,
-     "rrf": 0.0325,
-     "allowed": false
     }
    ]
   },
