@@ -13,8 +13,8 @@
  {
   "id": "finance",
   "label": "Financial services",
-  "org": "Calder Ashby Wealth",
-  "tagline": "Policy, research and client questions answered inside the firm, with board papers and client holdings kept to the people cleared for them.",
+  "org": "Brackenholt Capital Partners",
+  "tagline": "Cited answers from deal data rooms, each open only to the deal team named in the seller's NDA.",
   "use_cases": [
    "knowledge",
    "document-processing",

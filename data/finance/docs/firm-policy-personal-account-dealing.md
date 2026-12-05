@@ -3,17 +3,19 @@ id: firm-policy-personal-account-dealing
 title: Personal account dealing policy
 type: policy
 group: firm
-date: 2026-09-14
-author: Sophie Lindqvist
-filename: CAW_Policy-Personal-Account-Dealing_v3.pdf
+date: 2026-03-02
+author: Ruth Penhallow
+filename: BCP_Policy-Personal-Account-Dealing_v3.pdf
 version: v3
 label: SYNTHETIC DEMO DATA
 ---
-Calder Ashby Wealth | Firm-wide | All staff | CAW_Policy-Personal-Account-Dealing_v3.pdf
-This policy applies to every employee and partner of Calder Ashby Wealth, a wealth manager with offices in Edinburgh and London. It covers any trade in shares, bonds or funds made for yourself, your spouse or partner, or anyone whose investments you control. The policy owner is the Compliance Officer, Sophie Lindqvist, and it is reviewed every September.
+Brackenholt Capital Partners | Firm-wide | All staff | BCP_Policy-Personal-Account-Dealing_v3.pdf
+This policy covers dealing by staff in shares and other investments for their own account or for anyone connected to them, such as a spouse, partner or child under 18. Version 3 took effect on 2 March 2026.
 
-Pre-clearance. You must ask Compliance for clearance before every personal trade, using the dealing request form. Clearance is valid for 24 hours. If you have not dealt by then, you must ask again. Compliance replies to requests received before 3pm on the same working day. Trades in broad index funds do not need clearance.
+Pre-clearance. Every trade in a listed share, bond, spread bet or contract for difference needs written pre-clearance from Compliance. Clearance is valid until the end of the next business day. Funds and investment trusts that are widely held, and government bonds, do not need clearance.
 
-Holding period. Any investment bought under this policy must be held for at least 60 days. You must not deal in any security on the restricted list, which Compliance updates every Monday. You must never deal on the basis of information about a client's orders or about a company that has not been made public.
+Restricted list. Clearance is always refused for a company on the restricted list, and Compliance will not give a reason. A refusal may itself be sensitive and must not be discussed with anyone. Staff on a deal team may also be refused clearance for shares in a listed competitor, customer or supplier of a company the firm is looking at.
 
-Reporting. Send Compliance a contract note within 7 days of each trade. Each January you must confirm your holdings in writing for the year to 31 December. A breach of this policy is a disciplinary matter and may also have to be reported to the regulator. Related file: CAW_Policy-Suitability_v2.pdf.
+Holding period. Investments must be held for at least 30 days after purchase. A loss-making position may be sold earlier with Compliance approval. Short selling is not allowed, and options or other derivatives may not be used to get round the 30-day rule.
+
+Declarations. Staff declare all their holdings when they join and every year by 31 January, and send Compliance copies of contract notes within 5 business days of each trade. Breaches are reported to the management committee and may lead to disciplinary action and the reversal of the trade at the person's own cost.

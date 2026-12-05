@@ -1,38 +1,42 @@
 [
  {
   "id": "x01",
-  "doc": "adv-acc-4471-holdings-statement",
-  "role": "compliance",
-  "title": "Read the key fields from the Marrowfield holdings statement",
+  "doc": "deal-5104-term-sheet",
+  "role": "associate",
+  "title": "Read the key fields from the Project Tamarisk offer letter",
   "use_case": "document-processing",
   "fields": [
    {
-    "name": "Client",
-    "gold": "Marrowfield Family Trust"
+    "name": "Buyer",
+    "gold": "Tamarisk Bidco Ltd"
    },
    {
-    "name": "Account",
-    "gold": "ACC-4471"
+    "name": "Enterprise value",
+    "gold": "£142.0 million"
    },
    {
-    "name": "Valuation date",
-    "gold": "30 November 2026"
+    "name": "Locked-box date",
+    "gold": "30 June 2026"
    },
    {
-    "name": "Total portfolio value",
-    "gold": "£3,462,800"
+    "name": "Equity price",
+    "gold": "£120.6 million"
    },
    {
-    "name": "Risk profile",
-    "gold": "5 of 7"
+    "name": "Exclusivity ends",
+    "gold": "16 January 2027"
    },
    {
-    "name": "Largest holding",
-    "gold": "Corrie Glen Global Equity Fund"
+    "name": "Long-stop date",
+    "gold": "30 April 2027"
    },
    {
-    "name": "Annual withdrawal",
-    "gold": "£96,000"
+    "name": "W&I insurance limit",
+    "gold": "£14.2 million"
+   },
+   {
+    "name": "Management reinvestment",
+    "gold": "£6.5 million"
    }
   ]
  }
