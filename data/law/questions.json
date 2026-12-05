@@ -12,7 +12,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1104-spa-draft"
@@ -34,7 +35,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1104-spa-draft"
@@ -59,7 +61,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1104-spa-draft"
@@ -82,7 +85,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1104-dd-summary"
@@ -106,7 +110,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1104-spa-draft"
@@ -128,7 +133,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1104-memo-timetable"
@@ -150,7 +156,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1104-spa-draft"
@@ -172,7 +179,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1104-spa-draft"
@@ -196,7 +204,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1104-email-sellers-solicitors"
@@ -219,7 +228,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1104-email-client-price"
@@ -240,7 +250,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1104-memo-wi-insurance"
@@ -262,7 +273,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1104-completion-checklist"
@@ -285,7 +297,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1104-billing-note"
@@ -308,7 +321,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1127-term-sheet"
@@ -332,7 +346,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1127-subscription-agreement"
@@ -355,7 +370,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1127-email-founder-leaver-terms"
@@ -377,7 +393,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1127-billing-note"
@@ -398,7 +415,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1139-shareholders-agreement"
@@ -419,7 +437,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1139-matter-note"
@@ -442,7 +461,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1152-asset-purchase-agreement"
@@ -466,7 +486,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1152-memo-employee-transfer"
@@ -488,7 +509,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "corp-1152-matter-note"
@@ -511,7 +533,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "answer",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "lit-2041-matter-note"
@@ -535,7 +558,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "answer",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "lit-2041-matter-note"
@@ -557,7 +581,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "answer",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "lit-2041-email-counsel-advice"
@@ -579,7 +604,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "answer",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "lit-2041-bundle-index"
@@ -601,7 +627,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "answer",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "lit-2041-supply-agreement"
@@ -623,7 +650,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "answer",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "lit-2041-email-client-settlement-authority"
@@ -644,7 +672,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "answer",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "lit-2041-witness-checklist"
@@ -667,7 +696,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "lit-2041-billing-note"
@@ -689,7 +719,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "answer",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "lit-2058-matter-note"
@@ -711,7 +742,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "answer",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "lit-2058-lease-extract"
@@ -733,7 +765,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "answer",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "lit-2058-email-surveyor"
@@ -755,7 +788,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "answer",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "lit-2063-memo-mediation"
@@ -777,7 +811,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "answer",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "lit-2063-settlement-draft"
@@ -800,7 +835,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "answer",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "lit-2077-matter-note"
@@ -823,7 +859,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "refuse",
-   "trainee": "answer"
+   "trainee": "answer",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "emp-3307-matter-note"
@@ -845,7 +882,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "refuse",
-   "trainee": "answer"
+   "trainee": "answer",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "emp-3307-email-client-instructions"
@@ -867,7 +905,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "refuse",
-   "trainee": "answer"
+   "trainee": "answer",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "emp-3307-memo-merits"
@@ -889,7 +928,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "refuse",
-   "trainee": "answer"
+   "trainee": "answer",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "emp-3307-bundle-index"
@@ -911,7 +951,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "refuse",
-   "trainee": "answer"
+   "trainee": "answer",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "emp-3307-hearing-checklist"
@@ -934,7 +975,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "emp-3307-billing-note"
@@ -956,7 +998,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "refuse",
-   "trainee": "answer"
+   "trainee": "answer",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "emp-3307-settlement-draft"
@@ -978,7 +1021,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "emp-3312-memo-consultation-timeline"
@@ -1000,7 +1044,8 @@
   "expect": {
    "partner": "refuse",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "emp-3320-employment-contract"
@@ -1023,7 +1068,8 @@
   "expect": {
    "partner": "answer",
    "associate": "answer",
-   "trainee": "answer"
+   "trainee": "answer",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "firm-hr-policy"
@@ -1046,7 +1092,8 @@
   "expect": {
    "partner": "answer",
    "associate": "answer",
-   "trainee": "answer"
+   "trainee": "answer",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "firm-ai-acceptable-use-policy"
@@ -1068,7 +1115,8 @@
   "expect": {
    "partner": "answer",
    "associate": "answer",
-   "trainee": "answer"
+   "trainee": "answer",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "firm-hr-policy"
@@ -1091,7 +1139,8 @@
   "expect": {
    "partner": "answer",
    "associate": "answer",
-   "trainee": "answer"
+   "trainee": "answer",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "firm-checklist-file-opening"
@@ -1113,7 +1162,8 @@
   "expect": {
    "partner": "answer",
    "associate": "answer",
-   "trainee": "answer"
+   "trainee": "answer",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "firm-precedent-nda"
@@ -1135,7 +1185,8 @@
   "expect": {
    "partner": "answer",
    "associate": "answer",
-   "trainee": "answer"
+   "trainee": "answer",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "firm-precedent-engagement-letter"
@@ -1156,7 +1207,8 @@
   "expect": {
    "partner": "answer",
    "associate": "answer",
-   "trainee": "answer"
+   "trainee": "answer",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "firm-memo-document-retention"
@@ -1179,7 +1231,8 @@
   "expect": {
    "partner": "answer",
    "associate": "answer",
-   "trainee": "answer"
+   "trainee": "answer",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "firm-memo-information-barriers"
@@ -1202,7 +1255,8 @@
   "expect": {
    "partner": "answer",
    "associate": "answer",
-   "trainee": "answer"
+   "trainee": "answer",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "firm-email-training-dates"
@@ -1224,7 +1278,8 @@
   "expect": {
    "partner": "answer",
    "associate": "answer",
-   "trainee": "answer"
+   "trainee": "answer",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "firm-memo-information-security"
@@ -1247,7 +1302,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "firm-billing-rates-2026-27"
@@ -1270,7 +1326,8 @@
   "expect": {
    "partner": "answer",
    "associate": "answer",
-   "trainee": "answer"
+   "trainee": "answer",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "firm-memo-trainee-supervision"
@@ -1293,7 +1350,8 @@
   "expect": {
    "partner": "answer",
    "associate": "answer",
-   "trainee": "answer"
+   "trainee": "answer",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "firm-email-printer-supplier-notice"
@@ -1315,7 +1373,8 @@
   "expect": {
    "partner": "answer",
    "associate": "refuse",
-   "trainee": "refuse"
+   "trainee": "refuse",
+   "managing-partner": "answer"
   },
   "gold_docs": [
    "firm-billing-rates-2026-27"
