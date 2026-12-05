@@ -55,14 +55,6 @@ export function status(kind, word) {
   return h('span', { class: `status ${def.cls}` }, icon(def.icon), word || def.word);
 }
 
-export function synthetic() {
-  return h('span', { class: 'synthetic', text: 'Synthetic demo data' });
-}
-
-export function crosses() {
-  return ['tl', 'tr', 'bl', 'br'].map((pos) => h('span', { class: `cross cross-${pos}`, 'aria-hidden': 'true' }));
-}
-
 export const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // Times are shown in UK time (Europe/London), never the viewer's own zone.
@@ -115,32 +107,10 @@ export function withIndustry(path, id) {
   return `${path}?${params.toString()}`;
 }
 
-const flat = (value, joiner) => {
-  if (!value) return '';
-  if (typeof value === 'string') return value;
-  if (Array.isArray(value)) return value.filter((part) => typeof part === 'string').join(joiner);
-  return Object.values(value).filter((part) => typeof part === 'string' || typeof part === 'number').join(joiner);
-};
-/** Organisation details from firm.json. `profile`, `address` and `monogram` may sit at the top level or under `firm`. */
-export function orgDetails(data) {
-  const firm = data.firm;
-  const pick = (key) => firm[key] ?? firm.firm?.[key];
-  const initials = data.org.split(/[^A-Za-z]+/).filter((word) => /^[A-Z]/.test(word)).map((word) => word[0]).slice(0, 2).join('');
-  return { profile: flat(pick('profile'), ' '), address: flat(pick('address'), ', '), monogram: String(flat(pick('monogram'), '') || initials).slice(0, 3) };
-}
-/** Monogram mark drawn in the Vardith line style: a hairline square with crosshair corners. Not a real brand. */
-export function monogram(data) {
-  const letters = orgDetails(data).monogram;
-  return s('svg', { class: 'monogram', viewBox: '0 0 40 40', role: 'img', 'aria-label': `${data.org} monogram` },
-    s('rect', { x: 4.5, y: 4.5, width: 31, height: 31 }),
-    s('path', { d: 'M1 4.5h7M4.5 1v7M32 35.5h7M35.5 32v7' }),
-    s('text', { x: 20, y: 25, 'text-anchor': 'middle', textLength: letters.length > 2 ? 24 : null, lengthAdjust: 'spacingAndGlyphs' }, letters));
-}
-
-/** File line for a document header: the realistic filename and version from the front matter. */
-export function fileLine(doc) {
-  if (!doc.filename && !doc.version) return null;
-  return h('p', { class: 'viewer-file' },
-    doc.filename && h('span', { text: doc.filename }),
-    doc.version && h('span', { class: 'muted', text: /^v/i.test(String(doc.version)) ? String(doc.version) : `Version ${doc.version}` }));
+/** Paragraph text for reading: the letterhead line (firm | group | matter | filename) that opens some documents is left off. */
+export function paraText(raw, doc) {
+  let text = String(raw).replace(/^SYNTHETIC DEMO DATA\.\s*/, '');
+  const cut = doc?.filename ? text.indexOf(doc.filename) : -1;
+  if (cut >= 0 && text.slice(0, cut).includes('|')) text = text.slice(cut + doc.filename.length).trim();
+  return text;
 }

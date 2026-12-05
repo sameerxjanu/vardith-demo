@@ -1,30 +1,26 @@
 // Scene 01. Role switch: the people in data/<industry>/firm.json. These are not logins.
-import { h, icon, capital, classLabel, monogram, orgDetails } from '../dom.js';
+import { h, icon, classLabel } from '../dom.js';
 import { countAllowed, userClasses } from '../acl.js';
 import { setRole, getState } from '../store.js';
 
-function accessLines(data, user) {
-  const lines = [];
-  (user.groups || []).forEach((id) => lines.push({ ok: true, text: `Everything in ${data.groups.get(id)?.name || id}` }));
-  (user.matters || []).forEach((id) => {
-    const matter = data.matters.get(id);
-    lines.push({ ok: true, text: matter ? `${matter.name} (${id}) only` : `${id} only` });
-  });
-  lines.push({ ok: true, text: `${data.groups.get('firm')?.name || 'Organisation-wide'} documents` });
+/** One short line on the edge of this person's access: one matter only, a class they lack, or the classes they hold. */
+function limitLine(data, user) {
+  if (!(user.groups || []).length && (user.matters || []).length) {
+    const matter = data.matters.get(user.matters[0]);
+    return `Only ${matter ? matter.name : user.matters[0]}`;
+  }
   const classes = [...new Set(data.docs.map((doc) => doc.class).filter(Boolean))];
-  classes.forEach((name) => {
-    const ok = userClasses(user).includes(name);
-    const label = classLabel(data, name);
-    lines.push({ ok, text: ok ? capital(label) : `No ${label}` });
-  });
-  return lines;
+  const held = userClasses(user);
+  const missing = classes.filter((name) => !held.includes(name)).map((name) => classLabel(data, name));
+  if (missing.length) return `No ${missing.slice(0, 2).join(' or ')}`;
+  return classes.length ? `Includes ${classes.map((name) => classLabel(data, name)).join(' and ')}` : '';
 }
 
 export default {
   id: 'signin',
   nav: 'Sign in',
   title: (data) => (data ? `Choose who you are at ${data.org}` : 'Choose who you are'),
-  intro: (data) => `${data.org} holds ${data.docs.length} documents. Each person can open a different share of them, and the assistant answers from that share alone.`,
+  intro: () => 'Each person sees different documents. The assistant answers from theirs alone.',
   render(ctx, root) {
     const { data } = ctx;
     const current = getState().role;
@@ -35,22 +31,12 @@ export default {
           class: 'role-card', type: 'button', 'aria-pressed': String(user.id === current),
           onclick: () => { setRole(user.id); ctx.go('ask'); },
         },
-        h('span', { class: 'role-top' },
-          h('span', {},
-            h('span', { class: 'role-name', text: user.role }),
-            h('span', { class: 'role-person', text: `${user.name} · ${user.group_label}` })),
-          h('span', { class: 'mono-label', text: user.id === current ? 'Current' : '' })),
-        h('span', { class: 'role-count' }, `${count}`,
-          h('small', { text: `of ${data.docs.length} documents open to this person` })),
-        h('ul', { class: 'role-access' }, accessLines(data, user).map((line) =>
-          h('li', { class: line.ok ? 'yes' : 'no' }, icon(line.ok ? 'check' : 'cross'), h('span', { text: line.text })))),
-        h('span', { class: 'role-go' }, `Continue as ${user.role}`, icon('arrow'))));
+        h('span', { class: 'role-name' }, user.role, icon('arrow')),
+        h('span', { class: 'role-person', text: `${user.name}, ${user.group_label}` }),
+        h('span', { class: 'role-count' },
+          h('b', { text: String(count) }), ` of ${data.docs.length} documents`),
+        h('span', { class: 'role-limit', text: limitLine(data, user) })));
     });
-    const org = orgDetails(data);
-    root.append(
-      (org.profile || org.address) && h('div', { class: 'org-card' }, monogram(data),
-        h('div', {}, org.profile && h('p', { text: org.profile }), org.address && h('p', { class: 'mono muted', text: org.address }))),
-      h('ul', { class: `roles roles-${Math.min(cards.length, 4)}` }, cards),
-      h('p', { class: 'roles-note', text: 'This is a role switch for the demo, so there is no password. Change person at any time from the top bar.' }));
+    root.append(h('ul', { class: `roles roles-${Math.min(cards.length, 4)}` }, cards));
   },
 };

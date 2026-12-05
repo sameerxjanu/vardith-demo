@@ -1,6 +1,6 @@
 // Document viewer: opens a document as an Exhibit sheet at the cited paragraph.
 // A reader without access sees redaction bars, the same rule the assistant follows.
-import { h, status, fmtDate, typeLabel, fileLine } from './dom.js';
+import { h, status, fmtDate, typeLabel, paraText } from './dom.js';
 import { allowed } from './acl.js';
 
 const REFUSAL = "You don't have access to this document.";
@@ -19,17 +19,10 @@ function setup() {
 function docHeader(data, doc) {
   const matter = doc.matter ? data.matters.get(doc.matter) : null;
   const group = data.groups.get(doc.group);
-  const label = ['Exhibit', typeLabel(doc.type), doc.matter || group?.name || doc.group].join(' · ');
   return [
-    h('p', { class: 'mono-label mono-square', text: label }),
+    h('p', { class: 'viewer-kind', text: [typeLabel(doc.type), matter?.name || group?.name].filter(Boolean).join(' · ') }),
     h('h2', { class: 'viewer-title', id: 'viewer-title', tabindex: '-1', text: doc.title }),
-    fileLine(doc),
-    h('div', { class: 'viewer-facts mono muted' },
-      matter && h('span', { text: matter.name }),
-      group && h('span', { text: group.name }),
-      doc.author && h('span', { text: doc.author }),
-      doc.date && h('span', { text: fmtDate(doc.date) }),
-      h('span', { text: doc.id })),
+    h('p', { class: 'viewer-facts', text: [doc.author, doc.date && fmtDate(doc.date)].filter(Boolean).join(' · ') }),
   ];
 }
 
@@ -47,8 +40,8 @@ function parasBody(doc, paraId) {
     const cited = para.id === paraId;
     return h('div', { class: `viewer-para${cited ? ' is-cited' : ''}`, id: `para-${para.id}` },
       h('span', { class: 'pn', text: `¶ ${para.id.replace(/^p/, '')}` }),
-      cited && h('span', { class: 'mono-label cited-tag', text: 'Cited paragraph' }),
-      h('p', { text: para.text }));
+      cited && h('span', { class: 'cited-tag', text: 'Cited paragraph' }),
+      h('p', { text: paraText(para.text, doc) }));
   }));
 }
 

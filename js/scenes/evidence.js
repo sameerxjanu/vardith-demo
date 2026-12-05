@@ -6,14 +6,14 @@ export default {
   id: 'evidence',
   nav: 'Evidence Pack',
   title: () => 'The Evidence Pack: every test result, failures included',
-  intro: (data) => `The accuracy score on the ${data.evalData.accuracy.n}-question test set, the red-team results and the AI policy, in a report a risk committee can file.`,
+  intro: (data) => `Accuracy on ${data.evalData.accuracy.n} test questions, the red-team attacks and the AI policy, in one report.`,
   render(ctx, root) {
     const { data } = ctx;
     const { pack, stamp } = renderEvidence(data, { onOpenDoc: ctx.openDoc });
     root.append(
       h('div', { class: 'evidence-actions' },
-        h('a', { class: 'btn btn-primary', href: `evidence/${data.industry.id}.pdf`, download: `vardith-evidence-pack-${data.industry.id}.pdf` }, 'Download the one-page PDF', icon('arrow')),
-        h('a', { class: 'btn', href: withIndustry('evidence/index.html', data.industry.id) }, 'Open the print version')),
+        h('a', { class: 'btn btn-primary', href: `evidence/${data.industry.id}.pdf`, download: `vardith-evidence-pack-${data.industry.id}.pdf` }, 'Download the PDF', icon('arrow')),
+        h('a', { class: 'btn', href: withIndustry('evidence/index.html', data.industry.id) }, 'Print version')),
       pack);
     if (prefersReducedMotion() || !('IntersectionObserver' in window)) return null;
     const observer = new IntersectionObserver((entries) => {

@@ -11,6 +11,8 @@ loadData('../').then((data) => {
   document.getElementById('back-link').href = `${withIndustry('../index.html', data.industry.id)}#evidence`;
   document.title = `Vardith Evidence Pack, sample: ${data.org}`;
   root.replaceChildren(renderSummary(data).pack);
+  // A printed page cannot be clicked open, so every detail shows here.
+  root.querySelectorAll('details').forEach((item) => { item.open = true; });
   document.documentElement.dataset.ready = 'true';
 }).catch((err) => {
   console.error(err);

@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light">
 <title>Vardith product demo: a private AI assistant at work</title>
 <meta name="description" content="Seven scenes from a private AI assistant in five industries: cited answers, a permission test, document processing with human approval, the audit log, the boundary and the Evidence Pack. Synthetic demo data.">
-<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#070B16" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/mona-sans-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="modulepreload" href="js/dom.js">
@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="css/shell.css">
 <link rel="stylesheet" href="css/scenes.css">
 <link rel="stylesheet" href="css/evidence.css">
-<script src="js/theme-init.js"></script>
+<script src="js/boot.js"></script>
 <script src="js/config.js" defer></script>
 <script type="module" src="js/main.js"></script>
 </head>
@@ -37,45 +37,30 @@
   <span>Development data. Answers and scores on this page are placeholders.</span>
 </div>
 
-<nav class="industries" aria-label="Industry">
-  <div class="wrap">
-    <ul id="industries"><li class="mono-label lead">Industry</li></ul>
-  </div>
-</nav>
-
-<header class="site-header">
-  <div class="wrap header-inner">
-    <div class="brand">
-      <a class="wordmark" href="#signin" aria-label="Vardith product demo, start">Vardith</a>
-      <span class="synthetic">Synthetic demo data</span>
-    </div>
-    <span class="header-context" id="header-context"><span class="mono-label mono-square">Product demo</span></span>
-    <div class="header-tools">
-      <a class="role-chip" id="role-chip" href="#signin">
-        <span class="avatar" id="role-avatar" aria-hidden="true">··</span>
-        <span class="sr-only">Signed in as </span><span id="role-chip-label">Partner</span><span class="who" id="role-chip-who"></span>
-        <span class="sr-only">. Switch role</span>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#signin" aria-label="Vardith product demo, start">
+      <span class="wordmark">Vardith</span>
+      <span class="brand-note">Demo on synthetic data</span>
+    </a>
+    <div class="topbar-tools">
+      <div class="menu" id="industry-menu">
+        <button class="menu-btn" type="button" id="industry-btn" aria-expanded="false" aria-controls="industries">
+          <span class="menu-key">Industry</span>
+          <span class="menu-value" id="industry-label">Law</span>
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <ul class="menu-list" id="industries" hidden></ul>
+      </div>
+      <a class="person" id="role-chip" href="#signin">
+        <span class="sr-only">Signed in as </span>
+        <span class="person-name" id="role-chip-who"></span>
+        <span class="person-role" id="role-chip-label">Partner</span>
+        <span class="sr-only">. Switch person</span>
       </a>
-      <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme">
-        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
-        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
-      </button>
-      <a class="btn btn-ink header-book js-book" href="mailto:sameerjanu165@gmail.com?subject=Vardith%20demo%3A%20book%20a%20call">Book a call</a>
+      <a class="btn btn-primary header-book js-book" href="mailto:sameerjanu165@gmail.com?subject=Vardith%20demo%3A%20book%20a%20call">Book a call</a>
     </div>
   </div>
-  <nav class="scene-nav" aria-label="Demo scenes">
-    <div class="wrap">
-      <ol id="scene-nav">
-        <li><a href="#signin"><span class="n">01</span>Sign in</a></li>
-        <li><a href="#ask"><span class="n">02</span>Ask</a></li>
-        <li><a href="#permission"><span class="n">03</span>Permission test</a></li>
-        <li><a href="#process"><span class="n">04</span>Process a document</a></li>
-        <li><a href="#audit"><span class="n">05</span>Audit log</a></li>
-        <li><a href="#boundary"><span class="n">06</span>Where your data goes</a></li>
-        <li><a href="#evidence"><span class="n">07</span>Evidence Pack</a></li>
-      </ol>
-    </div>
-  </nav>
 </header>
 
 <main id="stage" class="wrap" tabindex="-1">
@@ -85,90 +70,91 @@
   <!-- First paint: the heading for the scene in the address bar shows before any script module loads. -->
   <section class="scene early" data-early="signin">
     <header class="scene-head">
-      <div class="scene-meta"><span class="mono-label mono-square">Scene 01 of 07</span></div>
       <h1 class="scene-title">Choose who you are</h1>
-      <p class="scene-intro">Each person can open a different share of the documents, and the assistant answers from that share alone.</p>
+      <p class="scene-intro">Each person sees different documents. The assistant answers from theirs alone.</p>
     </header>
   </section>
   <section class="scene early" data-early="ask">
     <header class="scene-head">
-      <div class="scene-meta"><span class="mono-label mono-square">Scene 02 of 07</span></div>
       <h1 class="scene-title">Ask a question and check every source</h1>
-      <p class="scene-intro">Each answer carries numbered sources. Select a number to open the document at the exact paragraph it came from.</p>
+      <p class="scene-intro">Select a number in the answer to open the paragraph it came from.</p>
     </header>
   </section>
   <section class="scene early" data-early="permission">
     <header class="scene-head">
-      <div class="scene-meta"><span class="mono-label mono-square">Scene 03 of 07</span></div>
       <h1 class="scene-title">Someone asks for a document outside their access</h1>
       <p class="scene-intro">Access is checked before any document reaches the model.</p>
     </header>
   </section>
   <section class="scene early" data-early="process">
     <header class="scene-head">
-      <div class="scene-meta"><span class="mono-label mono-square">Scene 04 of 07</span></div>
       <h1 class="scene-title">Turn a document into fields, with a person approving each one</h1>
-      <p class="scene-intro"></p>
+      <p class="scene-intro">Nothing is saved until every field is confirmed.</p>
     </header>
   </section>
   <section class="scene early" data-early="audit">
     <header class="scene-head">
-      <div class="scene-meta"><span class="mono-label mono-square">Scene 05 of 07</span></div>
       <h1 class="scene-title">Every question and every approval leaves a record</h1>
-      <p class="scene-intro">Who asked, when, which documents the answer used, and whether access was allowed or refused. Your own questions and approvals join the log as you make them.</p>
+      <p class="scene-intro">Your own questions and approvals appear here as you make them.</p>
     </header>
   </section>
   <section class="scene early" data-early="boundary">
     <header class="scene-head">
-      <div class="scene-meta"><span class="mono-label mono-square">Scene 06 of 07</span></div>
-      <h1 class="scene-title">Where your data goes</h1>
+      <h1 class="scene-title">Your documents and the model stay inside your systems</h1>
       <p class="scene-intro"></p>
     </header>
   </section>
   <section class="scene early" data-early="evidence">
     <header class="scene-head">
-      <div class="scene-meta"><span class="mono-label mono-square">Scene 07 of 07</span></div>
       <h1 class="scene-title">The Evidence Pack: every test result, failures included</h1>
       <p class="scene-intro"></p>
     </header>
   </section>
 </main>
 
-<div class="dock">
-  <div class="wrap dock-inner">
-    <form class="ask-form" id="ask-form" autocomplete="off">
-      <div class="ask-field">
-        <label class="mono-label" for="ask-input" id="ask-label">Ask as Partner</label>
-        <input id="ask-input" name="q" type="text" maxlength="240" enterkeyhint="send" placeholder="Type a question about these documents" aria-labelledby="ask-label">
-      </div>
-      <button class="btn btn-primary" type="submit">Ask</button>
-    </form>
-    <div class="tour" id="tour" role="group" aria-label="Guided tour">
-      <button class="btn" type="button" id="tour-back" aria-label="Back to the previous scene">Back</button>
-      <div class="tour-progress">
-        <span class="mono-label" id="tour-label"><span class="tour-word">Tour · step </span>1 of 7</span>
-        <div class="tour-track" aria-hidden="true"><div class="tour-fill" id="tour-fill"></div></div>
-      </div>
-      <button class="btn btn-quiet" type="button" id="tour-skip">Skip tour</button>
-      <button class="btn btn-ink" type="button" id="tour-next"><span id="tour-next-text">Next</span></button>
-    </div>
-  </div>
-</div>
-
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <p>Answers recorded from a real run of the Vardith stack on synthetic data.</p>
     <div class="footer-links">
-      <span class="synthetic">Synthetic demo data</span>
       <a class="text-link" id="print-link" href="evidence/index.html">Evidence Pack, print version</a>
       <a class="text-link js-book" href="mailto:sameerjanu165@gmail.com?subject=Vardith%20demo%3A%20book%20a%20call">Book a call</a>
     </div>
   </div>
 </footer>
 
+<nav class="tourbar" id="tour" aria-label="Demo steps">
+  <div class="wrap tourbar-inner">
+    <button class="btn btn-quiet tour-back" type="button" id="tour-back">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>
+      <span class="tour-word">Back</span><span class="sr-only">to the previous step</span>
+    </button>
+    <div class="steps" id="steps">
+      <button class="steps-toggle" type="button" id="steps-toggle" aria-expanded="false" aria-controls="scene-nav">
+        <span class="steps-count" id="steps-count">1 of 7</span>
+        <span class="steps-name" id="steps-name">Sign in</span>
+        <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>
+      </button>
+      <ol class="steps-list" id="scene-nav">
+        <li><a href="#signin"><span class="n">1</span><span class="t">Sign in</span></a></li>
+        <li><a href="#ask"><span class="n">2</span><span class="t">Ask</span></a></li>
+        <li><a href="#permission"><span class="n">3</span><span class="t">Access check</span></a></li>
+        <li><a href="#process"><span class="n">4</span><span class="t">Process a document</span></a></li>
+        <li><a href="#audit"><span class="n">5</span><span class="t">Audit log</span></a></li>
+        <li><a href="#boundary"><span class="n">6</span><span class="t">Where data goes</span></a></li>
+        <li><a href="#evidence"><span class="n">7</span><span class="t">Evidence Pack</span></a></li>
+      </ol>
+    </div>
+    <button class="btn btn-quiet tour-skip" type="button" id="tour-skip"><span>Skip<span class="tour-word"> tour</span></span></button>
+    <button class="btn btn-primary tour-next" type="button" id="tour-next">
+      <span id="tour-next-text">Next</span>
+      <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+    </button>
+  </div>
+</nav>
+
 <dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
   <div class="viewer-bar">
-    <span class="synthetic">Synthetic demo data</span>
+    <span class="viewer-kicker">Source document</span>
     <button class="btn btn-sm" type="button" id="viewer-close">Close</button>
   </div>
   <div class="viewer-scroll" id="viewer-body"></div>

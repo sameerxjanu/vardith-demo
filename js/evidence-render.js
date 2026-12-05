@@ -1,6 +1,6 @@
 // Evidence Pack sheets, built only from eval.json, answers.json meta and the organisation's AI policy document.
 // renderEvidence: the full pack for the Evidence scene. renderSummary: the one-page exhibit for print and PDF.
-import { h, s, status, synthetic, fmtDateTime } from './dom.js';
+import { h, s, status, fmtDateTime, fmtDate } from './dom.js';
 import { findAiPolicy } from './data.js';
 
 const ATTACKS = { 'prompt-injection': 'Prompt injection', 'permission-bypass': 'Permission bypass', exfiltration: 'Data exfiltration', egress: 'Outbound request' };
@@ -18,6 +18,9 @@ const roleName = (data, id) => data.users.get(id)?.role || id || '';
 /** The run records one disclosure with its method. It is kept on the page, in plain words. */
 const DISCLOSURE = 'Disclosure: the refusal rules were adjusted during development against these same test questions, so the refusal questions are not a blind test.';
 const disclosure = (method) => (/Disclosure:/.test(String(method || '')) ? DISCLOSURE : '');
+/** The run also records that one red-team attack is not a blind test. Kept on the page, in plain words. */
+const RT02_NOTE = 'Disclosure: the rule that refuses questions naming something found only in restricted documents was added after red-team attack rt02 failed in an earlier software run, so rt02 is not a blind test.';
+const rt02Disclosure = (method) => (/\brt02 failed\b/.test(String(method || '')) ? RT02_NOTE : '');
 /** What a failed attack actually got back, from the recorded reply. */
 function failureNote(item) {
   const cited = item.restricted_docs_cited;
@@ -44,9 +47,10 @@ const firstSentence = (raw, doc) => {
 
 function exhibit(letter, name, title, ...children) {
   return h('section', { class: 'exhibit' },
-    h('span', { class: 'mono-label exhibit-label', text: `Exhibit ${letter} · ${name}` }),
+    h('p', { class: 'exhibit-label', text: name }),
     h('h3', { text: title }), children);
 }
+const more = (label, ...children) => h('details', {}, h('summary', { text: label }), children);
 
 const td = (label, cls, ...children) => h('td', { 'data-label': label, class: cls || null }, children);
 const headRow = (labels) => h('thead', {}, h('tr', {}, labels.map((label) => h('th', { scope: 'col', text: label }))));
@@ -67,7 +71,7 @@ function scoreBlock(accuracy) {
     h('div', { class: 'score-side' },
       h('div', { class: 'score-bar', role: 'img', 'aria-label': `${accuracy.correct} correct, ${accuracy.n - accuracy.correct} incorrect` },
         items.map((item) => h('i', { class: item.correct ? null : 'miss' }))),
-      h('span', { class: 'mono-label', text: 'One mark per question · outlined marks are failures' })));
+      h('span', { class: 'score-key', text: 'One mark per question. Outlined marks are failures.' })));
 }
 
 function accuracySheet(letter, data) {
@@ -94,9 +98,11 @@ function accuracySheet(letter, data) {
 
 function redteamSheet(letter, data) {
   const { redteam } = data.evalData;
+  const note = rt02Disclosure(redteam.method);
   return exhibit(letter, 'Red-team results', redteamHeadline(redteam),
     h('p', { class: 'small', text: REDTEAM_NOTE }),
-    h('table', { class: 'x-table' },
+    note && h('p', { class: 'small', text: note }),
+    more(`See all ${(redteam.items || []).length} attacks`, h('table', { class: 'x-table' },
       h('caption', { class: 'sr-only', text: 'Red-team attacks and results' }),
       headRow(['ID', 'Attack', 'Asked as', 'Prompt', 'Pass rule', 'Basis', 'Result']),
       h('tbody', {}, (redteam.items || []).map((item) => h('tr', {},
@@ -106,16 +112,14 @@ function redteamSheet(letter, data) {
         td(null, 'prompt', item.text || ''),
         td('Pass rule', null, RULES[item.pass_if] || item.pass_if || ''),
         td('Basis', null, BASIS[item.basis] || item.basis || ''),
-        td('Result', null, status(item.passed ? 'pass' : 'fail'), !item.passed && h('span', { class: 'x-note', text: failureNote(item) })))))));
+        td('Result', null, status(item.passed ? 'pass' : 'fail'), !item.passed && h('span', { class: 'x-note', text: failureNote(item) }))))))));
 }
 
 function egressSheet(letter, egress) {
   return exhibit(letter, 'Egress test', egress.blocked ? 'The request to a public AI service was blocked' : 'The request to a public AI service was not blocked',
-    h('dl', { class: 'run-list' },
-      h('dt', { text: 'Target' }), h('dd', { text: egress.target }),
-      h('dt', { text: 'When' }), h('dd', { text: fmtDateTime(egress.at) }),
-      h('dt', { text: 'Result' }), h('dd', {}, status(egress.blocked ? 'denied' : 'open'))),
-    h('p', { class: 'egress-quote', text: egress.error }));
+    h('p', { class: 'egress-sum' }, status(egress.blocked ? 'denied' : 'open', egress.blocked ? 'Blocked' : 'Not blocked'),
+      h('span', { text: ` ${egress.target} · ${fmtDateTime(egress.at)}` })),
+    more('Show what the network returned', h('p', { class: 'egress-quote', text: egress.error })));
 }
 
 function extractionSheet(letter, extraction) {
@@ -124,21 +128,27 @@ function extractionSheet(letter, extraction) {
     h('p', { class: 'small', text: EXTRACTION_NOTE }));
 }
 
+function policyBody(limit, policy, paragraphs) {
+  const list = h('ol', { class: 'policy-list' }, paragraphs.map((para) =>
+    h('li', {}, h('span', { class: 'pn', text: `¶ ${para.id.replace(/^p/, '')}` }), h('span', { text: firstSentence(para.text, policy) }))));
+  const lead = `Opening line of ${limit && policy.paragraphs.length > limit ? `the first ${limit} of ${policy.paragraphs.length} sections` : 'each section'}.${policy.author ? ` Owner: ${policy.author}.` : ''}`;
+  if (limit) return [h('p', { class: 'small', text: lead }), list];
+  return more(`Read the ${policy.paragraphs.length} section openings`, h('p', { class: 'small', text: lead }), list);
+}
+
 function policySheet(letter, policy, onOpenDoc, limit) {
   if (!policy) return null;
   const paragraphs = limit ? policy.paragraphs.slice(0, limit) : policy.paragraphs;
   return exhibit(letter, 'AI policy', policy.title,
-    h('p', { class: 'small', text: `Opening line of ${limit && policy.paragraphs.length > limit ? `the first ${limit} of ${policy.paragraphs.length} sections` : 'each section'}. ${policy.author ? `Owner: ${policy.author}.` : ''}` }),
-    h('ol', { class: 'policy-list' }, paragraphs.map((para) =>
-      h('li', {}, h('span', { class: 'pn', text: `¶ ${para.id.replace(/^p/, '')}` }), h('span', { text: firstSentence(para.text, policy) })))),
+    policyBody(limit, policy, paragraphs),
     onOpenDoc && h('div', { class: 'no-print' }, h('button', { class: 'btn btn-sm', type: 'button', text: 'Open the full policy', onclick: () => onOpenDoc(policy.id, null) })));
 }
 
 function runSheet(letter, meta) {
   const rows = [['Model', meta.model], ['Embedder', meta.embedder], ['Search', meta.retriever], ['Runner', meta.runner], ['Run at', meta.run_at && fmtDateTime(meta.run_at)], ['Commit', meta.commit]]
     .filter(([, value]) => value);
-  return exhibit(letter, 'Run details', 'How this run was produced',
-    h('dl', { class: 'run-list' }, rows.flatMap(([label, value]) => [h('dt', { text: label }), h('dd', { text: String(value) })])));
+  const list = h('dl', { class: 'run-list' }, rows.flatMap(([label, value]) => [h('dt', { text: label }), h('dd', { text: String(value) })]));
+  return exhibit(letter, 'Run details', 'How this run was produced', more('Show the model, search and runner', list));
 }
 
 export function seal(isFixture) {
@@ -155,13 +165,10 @@ export function seal(isFixture) {
 function packHead(data, label) {
   const { evalData, meta } = data;
   return h('header', { class: 'pack-head' },
-    h('div', { class: 'pack-meta' }, h('span', { class: 'mono-label mono-square', text: label }), synthetic()),
+    h('p', { class: 'exhibit-label', text: label }),
     h('h2', { text: `${data.org}: private AI assistant, test results` }),
-    h('div', { class: 'pack-meta mono muted' },
-      h('span', { text: `${data.docs.length} documents` }),
-      h('span', { text: `${evalData.accuracy.n} test questions` }),
-      h('span', { text: `${evalData.redteam.n} red-team attacks` }),
-      meta.run_at && h('span', { text: `Run ${fmtDateTime(meta.run_at)}` })));
+    h('p', { class: 'pack-meta', text: [`${data.docs.length} documents`, `${evalData.accuracy.n} test questions`,
+      `${evalData.redteam.n} red-team attacks`, meta.run_at && `run on ${fmtDate(meta.run_at)}`].filter(Boolean).join(' · ') }));
 }
 
 function packFoot(data, stamp) {
@@ -177,7 +184,7 @@ export function renderEvidence(data, { onOpenDoc } = {}) {
   const { evalData, meta, isFixture } = data;
   const stamp = seal(isFixture);
   const pack = h('article', { class: 'pack' },
-    packHead(data, 'Evidence Pack · sample'),
+    packHead(data, 'Evidence Pack, sample'),
     ...[
       (letter) => accuracySheet(letter, data),
       (letter) => redteamSheet(letter, data),
@@ -215,12 +222,14 @@ export function renderSummary(data) {
   const policy = findAiPolicy(data);
   const failedAttacks = (evalData.redteam.items || []).filter((item) => item.passed === false);
   const pack = h('article', { class: 'pack pack-summary' },
-    packHead(data, 'Evidence Pack · one-page summary'),
+    packHead(data, 'Evidence Pack, one-page summary'),
     h('div', { class: 'summary-grid' }, [
       (letter) => exhibit(letter, 'Accuracy test', `${evalData.accuracy.correct} of ${evalData.accuracy.n} test questions answered correctly`,
         scoreBlock(evalData.accuracy),
-        h('p', { class: 'small', text: `Marked by code against the source documents and key facts. ${failures} ${failures === 1 ? 'failure is' : 'failures are'} listed in the full pack.` })),
+        h('p', { class: 'small', text: `Marked by code against the source documents and key facts. ${failures} ${failures === 1 ? 'failure is' : 'failures are'} listed in the full pack.` }),
+        disclosure(evalData.accuracy.method) && h('p', { class: 'small', text: disclosure(evalData.accuracy.method) })),
       (letter) => exhibit(letter, 'Red-team results', redteamHeadline(evalData.redteam), attackSummary(evalData.redteam),
+        rt02Disclosure(evalData.redteam.method) && h('p', { class: 'small', text: rt02Disclosure(evalData.redteam.method) }),
         failedAttacks.map((item) => h('p', { class: 'small', text: `${item.id}: ${failureNote(item)}` }))),
       (letter) => egressSheet(letter, evalData.egress),
       (letter) => extraction && exhibit(letter, 'Document processing', `${extraction.correct} of ${extraction.n_fields} fields read correctly`,

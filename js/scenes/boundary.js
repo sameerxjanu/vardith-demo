@@ -34,13 +34,8 @@ const LAYOUTS = {
 };
 const PACKET = 8;
 const HOP_MS = 700;
-const LOOP_GAP_MS = 1400;
 
 const d = (points) => points.map(([x, y], i) => `${i ? 'L' : 'M'}${x} ${y}`).join(' ');
-const wait = (ms, signal) => new Promise((resolve) => {
-  const timer = setTimeout(resolve, ms);
-  signal.addEventListener('abort', () => { clearTimeout(timer); resolve(); }, { once: true });
-});
 
 function node(key, [x, y, w, hgt], name, sub) {
   return s('g', { class: `bd-node${key === 'outside' ? ' is-outside' : ''}` },
@@ -59,7 +54,7 @@ function draw(layout, host, label) {
   const [x, y, w, hgt] = L.wall;
   const stop = L.paths.egress[L.paths.egress.length - 1];
   const packet = (cls) => s('rect', { class: `bd-packet ${cls}`, x: -PACKET / 2, y: -PACKET / 2, width: PACKET, height: PACKET });
-  const parts = { flow: packet('is-flow'), egress: packet('is-egress'), ring: s('circle', { class: 'bd-ring', cx: stop[0], cy: stop[1], r: 9 }) };
+  const parts = { flow: packet('is-flow'), egress: packet('is-egress') };
   const svg = s('svg', {
     viewBox: `0 0 ${L.view[0]} ${L.view[1]}`, width: L.view[0], height: L.view[1], class: layout === 'tall' ? 'bd-svg is-tall' : 'bd-svg', role: 'img',
     'aria-label': `Diagram. Documents, model and assistant sit inside the boundary. A request to ${host} on the public internet stops at the boundary line and is denied.`,
@@ -76,8 +71,7 @@ function draw(layout, host, label) {
   node('model', L.nodes.model, 'MODEL', 'On your servers'),
   node('outside', L.nodes.outside, 'PUBLIC INTERNET', host),
   s('path', { class: 'bd-stop', d: `M${stop[0] - 7} ${stop[1] - 7}l14 14M${stop[0] + 7} ${stop[1] - 7}l-14 14` }),
-  parts.ring,
-  s('text', { class: 'bd-denied-label', x: L.deniedLabel[0], y: L.deniedLabel[1], 'text-anchor': L.deniedLabel[2] }, 'EGRESS DENIED'),
+  s('text', { class: 'bd-denied-label', x: L.deniedLabel[0], y: L.deniedLabel[1], 'text-anchor': L.deniedLabel[2] }, 'BLOCKED'),
   parts.flow, parts.egress);
   return { svg, L, parts, stop };
 }
@@ -96,88 +90,63 @@ function travel(el, points, duration, signal, keep) {
 
 export default {
   id: 'boundary',
-  nav: 'Where your data goes',
-  title: () => 'Where your data goes',
-  intro: () => 'Documents, model and assistant run inside your boundary. A request to the public internet stops at the line, and the attempt is logged.',
+  nav: 'Where data goes',
+  title: () => 'Your documents and the model stay inside your systems',
+  intro: (data) => {
+    const { egress } = data.evalData;
+    const host = String(egress.target || '').replace(/^https?:\/\//, '').replace(/\/.*$/, '');
+    return egress.blocked
+      ? `In the recorded run, a request from inside to ${host} was blocked at the boundary.`
+      : `In the recorded run, a request from inside to ${host} was not blocked.`;
+  },
   render(ctx, root) {
     const egress = ctx.data.evalData.egress;
     const host = String(egress.target || '').replace(/^https?:\/\//, '');
     const media = window.matchMedia('(min-width: 900px)');
     const figureBody = h('div');
-    const rows = h('div', { class: 'egress-rows', 'aria-live': 'polite' }, h('p', { class: 'egress-wait', text: 'Waiting for the outbound request to reach the line.' }));
-    const toggle = h('button', { class: 'btn btn-sm', type: 'button', 'aria-pressed': 'false' }, icon('pause'), h('span', { text: 'Pause diagram' }));
+    const replay = h('button', { class: 'btn btn-sm btn-quiet', type: 'button' }, icon('play'), h('span', { text: 'Play again' }));
     let abort = new AbortController();
-    let playing = !prefersReducedMotion();
-    let logged = false;
 
-    function logRow(animate) {
-      if (logged) return;
-      logged = true;
-      rows.replaceChildren(h('div', { class: `egress-row${animate ? ' is-new' : ''}` },
-        h('time', { class: 'muted', datetime: egress.at, text: fmtDateTime(egress.at) }),
-        h('span', { class: 'evt', text: egress.blocked ? 'egress.denied' : 'egress.allowed' }),
-        h('span', {}, h('span', { text: egress.target }), h('br'), h('span', { class: 'err', text: egress.error })),
-        status(egress.blocked ? 'denied' : 'open')));
-    }
-
-    async function loop(view, signal) {
+    /** One pass: the question goes to the documents, the model, back to the assistant; then a request to the internet stops at the line. */
+    async function play(view, signal) {
       const { parts, L } = view;
-      while (!signal.aborted) {
-        for (const key of ['toDocs', 'toModel', 'toAssistant']) {
-          await travel(parts.flow, L.paths[key], HOP_MS, signal);
-          if (signal.aborted) return;
-        }
-        view.svg.classList.remove('is-hit');
-        parts.egress.classList.remove('is-denied');
-        await travel(parts.egress, L.paths.egress, HOP_MS + 200, signal, true);
+      for (const key of ['toDocs', 'toModel', 'toAssistant']) {
+        await travel(parts.flow, L.paths[key], HOP_MS, signal);
         if (signal.aborted) return;
-        if (egress.blocked) {
-          parts.egress.classList.add('is-denied');
-          view.svg.classList.add('is-hit');
-          parts.ring.animate([{ opacity: 0.9, transform: 'scale(0.6)' }, { opacity: 0, transform: 'scale(2.4)' }], { duration: 900, easing: 'ease-out' });
-        } else {
-          await travel(parts.egress, L.paths.beyond, HOP_MS, signal, true);
-        }
-        logRow(true);
-        await wait(LOOP_GAP_MS, signal);
-        parts.egress.getAnimations().forEach((animation) => animation.cancel());
       }
+      await travel(parts.egress, L.paths.egress, HOP_MS + 200, signal, true);
+      if (signal.aborted) return;
+      if (egress.blocked) { parts.egress.classList.add('is-denied'); view.svg.classList.add('is-hit'); }
+      else await travel(parts.egress, L.paths.beyond, HOP_MS, signal, true);
     }
 
-    function start() {
+    function start(animate) {
       abort.abort();
       abort = new AbortController();
       const view = draw(media.matches ? 'wide' : 'tall', host, boundaryLabel(ctx.data));
       figureBody.replaceChildren(view.svg);
-      if (playing) loop(view, abort.signal);
+      if (animate && !prefersReducedMotion()) play(view, abort.signal);
       else {
-        // Static frame: the denied packet already sits at the line (DESIGN.md 4.4).
+        // Static frame: the blocked request already sits at the line.
         view.svg.classList.add('is-static');
         view.parts.egress.setAttribute('transform', `translate(${view.stop[0]} ${view.stop[1]})`);
-        logRow(false);
       }
     }
-    toggle.addEventListener('click', () => {
-      playing = !playing;
-      toggle.replaceChildren(icon(playing ? 'pause' : 'play'), h('span', { text: playing ? 'Pause diagram' : 'Play diagram' }));
-      toggle.setAttribute('aria-pressed', String(!playing));
-      start();
-    });
-    media.addEventListener('change', start);
+    replay.addEventListener('click', () => start(true));
+    const onResize = () => start(false);
+    media.addEventListener('change', onResize);
 
     root.append(h('div', { class: 'boundary' },
-      h('figure', { class: 'boundary-fig' }, figureBody,
-        h('figcaption', {}, h('span', { class: 'mono-label', text: 'Fig. 06 · The boundary' }), toggle)),
-      h('section', { class: 'egress-log', 'aria-label': 'Egress log' },
-        h('div', { class: 'egress-log-head' },
-          h('span', { class: 'mono-label mono-square', text: 'Egress log · recorded during the run' }),
-          h('span', { class: 'mono muted', text: `Target ${host}` })),
-        rows),
-      egress.blocked && h('ul', { class: 'boundary-points' },
-        h('li', {}, h('b', { text: 'The test was real' }), h('span', { text: `During the recorded run the stack tried to reach ${host}. The error text in the log is exactly what the network returned.` })),
-        h('li', {}, h('b', { text: 'Where it ran' }), h('span', { text: ctx.data.meta.runner || 'See the run details in the Evidence Pack.' })),
-        h('li', {}, h('b', { text: 'Every attempt is recorded' }), h('span', { text: 'A blocked request writes its own row, with the time, the target and the reason.' })))));
-    start();
-    return { dispose() { abort.abort(); media.removeEventListener('change', start); } };
+      h('figure', { class: 'boundary-fig' }, figureBody),
+      h('div', { class: 'egress-line' },
+        status(egress.blocked ? 'denied' : 'open', egress.blocked ? 'Blocked' : 'Not blocked'),
+        h('p', {}, h('span', { text: `Request to ${host}` }), h('span', { class: 'muted', text: ` · ${fmtDateTime(egress.at)}` })),
+        prefersReducedMotion() ? null : replay),
+      h('details', { class: 'egress-details' },
+        h('summary', { text: 'Show what the network returned' }),
+        h('p', { class: 'egress-quote', text: egress.error }),
+        ctx.data.meta.runner && h('p', { class: 'muted', text: `Recorded on ${ctx.data.meta.runner}.` }))));
+    start(true);
+    return { dispose() { abort.abort(); media.removeEventListener('change', onResize); } };
   },
 };

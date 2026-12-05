@@ -1,5 +1,5 @@
 // Scene 02. Ask: recorded answers stream word by word with numbered citations.
-import { h } from '../dom.js';
+import { h, icon } from '../dom.js';
 import { answerFor, blockedCount, tourAsk, usable } from '../data.js';
 import { createConsole } from '../console.js';
 import { logQuestion, getState } from '../store.js';
@@ -19,7 +19,7 @@ export default {
   id: 'ask',
   nav: 'Ask',
   title: () => 'Ask a question and check every source',
-  intro: () => 'Each answer carries numbered sources. Select a number to open the document at the exact paragraph it came from.',
+  intro: () => 'Select a number in the answer to open the paragraph it came from.',
   render(ctx, root) {
     const { data } = ctx;
     const user = ctx.user();
@@ -72,30 +72,39 @@ export default {
       }
     }
 
-    // Prepared list: questions this person gets a real answer to, then two they are refused. No-answer items stay out.
-    const shown = [...data.questions.filter((q) => usable(data, q, user.id, 'answer')).slice(0, 6),
-      ...data.questions.filter((q) => usable(data, q, user.id, 'refuse')).slice(0, 2)];
+    // Composer: type a question. The closest prepared one is replayed for this person.
+    const input = h('input', { id: 'ask-input', name: 'q', type: 'text', maxlength: '240', enterkeyhint: 'send',
+      autocomplete: 'off', placeholder: `Ask as ${user.role}`, 'aria-label': `Type a question, asked as ${user.name}, ${user.role}` });
+    const form = h('form', { class: 'composer', id: 'ask-form' },
+      input,
+      h('button', { class: 'btn btn-primary', type: 'submit' }, 'Ask', icon('arrow')));
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const text = input.value.trim();
+      if (!text) { input.focus(); return; }
+      input.value = '';
+      playTyped(text);
+    });
+
+    // A few prepared questions: three this person gets an answer to, then one they are refused.
+    const shown = [...data.questions.filter((q) => usable(data, q, user.id, 'answer')).slice(0, 3),
+      ...data.questions.filter((q) => usable(data, q, user.id, 'refuse')).slice(0, 1)];
     const list = h('ul', { class: 'bank-list' }, shown.map((question) => {
       const button = h('button', { class: 'bank-q', type: 'button', onclick: () => playBank(question, 'picked') },
-        question.topic && h('span', { class: 'mono-label', text: question.topic }),
-        h('span', { text: question.text }));
+        h('span', { text: question.text }), icon('arrow'));
       bankButtons.set(question.id, button);
       return h('li', {}, button);
     }));
 
     root.append(h('div', { class: 'ask-layout' },
       assistant.el,
-      h('aside', { class: 'bank', 'aria-label': 'Prepared questions' },
-        h('h2', { class: 'mono-label mono-square', text: `Prepared questions for ${user.name}` }),
-        list,
-        h('p', { class: 'bank-note', text: `The bank holds ${data.questions.length} questions. Type your own in the box below and the closest one is replayed for ${user.role}.` }))));
+      form,
+      h('section', { class: 'bank', 'aria-labelledby': 'bank-head' },
+        h('h2', { class: 'bank-head', id: 'bank-head', text: 'Or try one of these' }),
+        list)));
 
-    const pending = ctx.takePending();
-    if (pending) playTyped(pending);
-    else {
-      const first = tourAsk(data, user.id);
-      if (first) playBank(first, 'tour');
-    }
+    const first = tourAsk(data, user.id);
+    if (first) playBank(first, 'tour');
 
     return {
       ask: playTyped,
