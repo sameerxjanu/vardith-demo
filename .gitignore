@@ -1,16 +1,9 @@
 node_modules/
 .wrangler/
-video/*.mp4
-video/*.webm
 stack/out/
 __pycache__/
 .pytest_cache/
 .DS_Store
 public/
-video/.screenplay/
-video/.work/
-video/**/*.mp4
-video/**/*.webm
-video/**/*.png
-video/**/*.jpg
 public/
+video/

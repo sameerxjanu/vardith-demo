@@ -18,7 +18,6 @@ data/
   eval.json          PRODUCED by the real run: accuracy, red-team, egress test
 evidence/            evidence pack print page + sample PDF
 stack/               the real pipeline (Python), Dockerfile, README
-video/               recorded MP4s, captions (not deployed)
 ```
 
 ## firm.json
