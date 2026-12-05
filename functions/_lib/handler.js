@@ -5,7 +5,7 @@ import {
 } from './config.js';
 import { loadData } from './data.js';
 import { decide } from './pipeline.js';
-import { buildPrompt, mapCitations, systemPrompt } from './prompt.js';
+import { buildPrompt, mapCitations, matterNames, systemPrompt } from './prompt.js';
 import { createLimiter, maskIp, rateKey } from './ratelimit.js';
 import { SSE_HEADERS, modelDeltas, sseFrame } from './sse.js';
 import { isJson, parseBody, readCapped, sameOrigin, validateAsk } from './validate.js';
@@ -84,7 +84,7 @@ export async function* askEvents(run) {
         run.env.AI.run(run.model, {
           messages: [
             { role: 'system', content: systemPrompt(run.firm.firm.name) },
-            { role: 'user', content: buildPrompt(run.question, run.sources, run.index.docs) },
+            { role: 'user', content: buildPrompt(run.question, run.sources, run.index.docs, matterNames(run.firm.matters)) },
           ],
           stream: true, max_tokens: MAX_OUTPUT_TOKENS, temperature: TEMPERATURE,
         }),

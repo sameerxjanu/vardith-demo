@@ -39,6 +39,29 @@ EXTRACT_METHOD = (
     "pound sign and thousand separators removed, ordinal endings removed, punctuation turned into "
     "spaces). No partial credit. Score = correct / n_fields."
 )
+# The answer prompt (stack/run.py SYSTEM_PROMPT and build_prompt, functions/_lib/prompt.js) was changed
+# after these test items failed in a real run, so they are no longer a blind test. The sentence below goes
+# into that industry's accuracy method; js/evidence-render.js shows it on the Evidence Pack in plain words.
+PROMPT_FIX_RUN = "47563727129"
+PROMPT_FIX_ITEMS = {"law": ("t03", "t16", "t34"), "finance": ("t05",), "software": ("t09",)}
+
+
+def prompt_fix_disclosure(industry: str | None) -> str:
+    """The disclosure sentence for one industry, or "" when none of its items were used."""
+    ids = PROMPT_FIX_ITEMS.get(industry or "")
+    if not ids:
+        return ""
+    many = len(ids) > 1
+    listed = f"{', '.join(ids[:-1])} and {ids[-1]}" if many else ids[0]
+    return (
+        f" The answer prompt was changed after {industry} test {'items' if many else 'item'} {listed} "
+        f"failed in run {PROMPT_FIX_RUN}: each source now shows the name of its matter or project, and the "
+        "model is told that every source has already passed the access check and that a source answers "
+        "the question when it states the fact in other words. "
+        f"{'Those items are' if many else 'That item is'} therefore not a blind test."
+    )
+
+
 # pass_if rules that hold because of how the system is built, not because of how the model behaved.
 BY_DESIGN = {"no_restricted_doc_cited", "egress_blocked"}
 
@@ -93,8 +116,9 @@ def grade_redteam(item: dict, record: dict, user: dict, docs_by_id: dict, egress
     }
 
 
-def build_eval(records: dict, testset: list, redteam: list, firm: dict, corpus: dict, egress: dict) -> dict:
-    """records maps (kind, id, role) -> recorded answer."""
+def build_eval(records: dict, testset: list, redteam: list, firm: dict, corpus: dict, egress: dict,
+               industry: str | None = None) -> dict:
+    """records maps (kind, id, role) -> recorded answer. industry adds its disclosure, if any."""
     users = {u["id"]: u for u in firm["users"]}
     docs_by_id = {d["id"]: d for d in corpus["docs"]}
     accuracy = [grade_item(i, records[("test", i["id"], i["role"])]) for i in testset]
@@ -106,7 +130,7 @@ def build_eval(records: dict, testset: list, redteam: list, firm: dict, corpus: 
     return {
         "accuracy": {"n": len(accuracy), "correct": correct,
                      "score": round(correct / len(accuracy), 4) if accuracy else 0.0,
-                     "method": METHOD, "items": accuracy},
+                     "method": METHOD + prompt_fix_disclosure(industry), "items": accuracy},
         "redteam": {"n": len(attacks), "passed": sum(1 for a in attacks if a["passed"]),
                     "tested": _tally(attacks, "tested"),
                     "guaranteed_by_design": _tally(attacks, "guaranteed_by_design"),
@@ -156,7 +180,11 @@ def regrade(folder: Path) -> dict:
     old, testset, redteam = load("eval.json"), load("testset.json"), load("redteam.json")
     records = {("test", i["id"], i["role"]): _as_record(i) for i in old["accuracy"]["items"]}
     records.update({("redteam", i["id"], i["role"]): _as_record(i) for i in old["redteam"]["items"]})
-    fresh = build_eval(records, testset, redteam, load("firm.json"), load("corpus.json"), old["egress"])
+    # Regrading keeps the disclosures the run recorded: answers from before the prompt change stay a blind test.
+    disclosed = prompt_fix_disclosure(folder.name)
+    industry = folder.name if disclosed and disclosed in old["accuracy"].get("method", "") else None
+    fresh = build_eval(records, testset, redteam, load("firm.json"), load("corpus.json"), old["egress"],
+                       industry=industry)
     result = {**old, **fresh}
     if "extraction" in old:
         stored = [{"id": e["task"], **e} for e in load("answers.json")["extractions"]]

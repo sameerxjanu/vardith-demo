@@ -68,6 +68,15 @@ Text is normalised first: lower case, every run of non-alphanumerics becomes one
    unfiltered hit, 2 of the best 3, or most of the best 6, are documents the user may not open, the answer is the refusal,
    not "I can't find that".
 
+**Answer prompt.** Each source is headed by its document title, matter id, matter name and date (the same header the
+retriever indexes; the name is left out when the title already contains it). The system message tells the model that
+every source has already passed the access check, so a confidentiality marking is no reason to hold back a fact, and
+that a source answers when it states the fact in other words. The prompt only changes what the model sees after the
+rules above have run; every refusal above is decided before the model is called, except the withheld rule.
+Changed after law test items t03, t16 and t34, finance t05 and software t09 came back NOT_IN_SOURCES in run
+47563727129 with the answer among the sources, so those five items are not a blind test (`grade.py` adds this to the
+accuracy method of those industries).
+
 `blocked_docs` lists the distinct denied documents in the best 12 unfiltered paragraphs; `blocked` is how many.
 The refusal wording comes from `firm.json` `access_rules.refusal` (older key `refusal_text`). Full retrieval rows
 (scores, allowed or not) for every question are written to `trace.json`, which the app never loads.

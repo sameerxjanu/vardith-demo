@@ -144,6 +144,7 @@ test('an allowed question streams tokens, then citations, audit and done', async
   assert.deepEqual([input.temperature, input.max_tokens, input.stream], [0, 220, true]);
   assert.equal(input.messages[0].role, 'system');
   assert.match(input.messages[1].content, /^Sources:\n\[1\]/);
+  assert.match(input.messages[1].content, /\(Share purchase agreement, draft 3, CORP-1104, Project Larch, /); // matter name in the heading
   assert.equal((input.messages[1].content.match(/^\[\d\]/gm) || []).length <= 5, true);
 
   // One JSON log line, no full IP anywhere.

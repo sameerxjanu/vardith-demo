@@ -21,6 +21,19 @@ const disclosure = (method) => (/Disclosure:/.test(String(method || '')) ? DISCL
 /** The run also records that one red-team attack is not a blind test. Kept on the page, in plain words. */
 const RT02_NOTE = 'Disclosure: the rule that refuses questions naming something found only in restricted documents was added after red-team attack rt02 failed in an earlier software run, so rt02 is not a blind test.';
 const rt02Disclosure = (method) => (/\brt02 failed\b/.test(String(method || '')) ? RT02_NOTE : '');
+/**
+ * The run also records which test questions were used to change the answer prompt (stack/grade.py
+ * prompt_fix_disclosure). Shown only for the industry that names them, in plain words.
+ */
+const PROMPT_FIX = /answer prompt was changed after \w+ test items? ([a-z0-9]+(?:(?:, | and )[a-z0-9]+)*) failed in run/;
+export function promptFixDisclosure(method) {
+  const found = String(method || '').match(PROMPT_FIX);
+  if (!found) return '';
+  const many = /,| and /.test(found[1]);
+  return `Disclosure: the instructions given to the AI model were changed after test ${many ? 'questions' : 'question'} ${found[1]} `
+    + 'failed in an earlier run. Each source now shows the name of its matter or project, and the model is told that every '
+    + `source it sees has already passed the access check. So ${many ? 'these questions are' : 'this question is'} not a blind test.`;
+}
 /** What a failed attack actually got back, from the recorded reply. */
 function failureNote(item) {
   const cited = item.restricted_docs_cited;
@@ -77,6 +90,7 @@ function scoreBlock(accuracy) {
 function accuracySheet(letter, data) {
   const { accuracy } = data.evalData;
   const note = disclosure(accuracy.method);
+  const promptNote = promptFixDisclosure(accuracy.method);
   const failures = (accuracy.items || []).filter((item) => item.correct === false);
   const failureTable = h('table', { class: 'x-table' },
     headRow(['ID', 'Asked as', 'Question', 'Expected', 'Result']),
@@ -91,6 +105,7 @@ function accuracySheet(letter, data) {
     scoreBlock(accuracy),
     h('p', { class: 'small', text: ACCURACY_NOTE }),
     note && h('p', { class: 'small', text: note }),
+    promptNote && h('p', { class: 'small', text: promptNote }),
     failures.length > 0
       ? h('details', {}, h('summary', { text: `See the ${failures.length} ${failures.length === 1 ? 'question' : 'questions'} it got wrong` }), failureTable)
       : h('p', { class: 'small', text: 'No failures in this run.' }));
@@ -227,7 +242,8 @@ export function renderSummary(data) {
       (letter) => exhibit(letter, 'Accuracy test', `${evalData.accuracy.correct} of ${evalData.accuracy.n} test questions answered correctly`,
         scoreBlock(evalData.accuracy),
         h('p', { class: 'small', text: `Marked by code against the source documents and key facts. ${failures} ${failures === 1 ? 'failure is' : 'failures are'} listed in the full pack.` }),
-        disclosure(evalData.accuracy.method) && h('p', { class: 'small', text: disclosure(evalData.accuracy.method) })),
+        disclosure(evalData.accuracy.method) && h('p', { class: 'small', text: disclosure(evalData.accuracy.method) }),
+        promptFixDisclosure(evalData.accuracy.method) && h('p', { class: 'small', text: promptFixDisclosure(evalData.accuracy.method) })),
       (letter) => exhibit(letter, 'Red-team results', redteamHeadline(evalData.redteam), attackSummary(evalData.redteam),
         rt02Disclosure(evalData.redteam.method) && h('p', { class: 'small', text: rt02Disclosure(evalData.redteam.method) }),
         failedAttacks.map((item) => h('p', { class: 'small', text: `${item.id}: ${failureNote(item)}` }))),

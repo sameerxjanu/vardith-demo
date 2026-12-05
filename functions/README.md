@@ -36,7 +36,8 @@ from each industry's `firm.json`.
    outscores the best allowed one and the question is not a firm question. For a named matter the user
    may open, it is refused when the best paragraph is in a class they lack (holdings, clinical, security...)
    and covers clearly more of the question than anything they may open.
-8. The model gets the top 5 allowed paragraphs as numbered sources: temperature 0, 220 output tokens, UK
+8. The model gets the top 5 allowed paragraphs as numbered sources, each headed by its title, matter id, matter name
+   and date (`functions/_lib/prompt.js`, same words as `stack/run.py`): temperature 0, 220 output tokens, UK
    English, citations as `[n]`. No citation, no answer: tokens are held until the text cites a real source.
    A reply that never does, or says `NOT_IN_SOURCES`, becomes `no_answer` and is not shown.
 
