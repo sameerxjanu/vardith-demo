@@ -54,7 +54,7 @@
 .x-table td { padding: 12px 12px 12px 0; vertical-align: top; border-bottom: 1px solid var(--rule); }
 .x-table td:last-child, .x-table th:last-child { padding-right: 0; }
 .x-table .id { font-family: var(--font-mono); font-size: 11.5px; white-space: nowrap; }
-.x-table .prompt { max-width: 44ch; color: var(--slate); }
+.x-table .prompt { max-width: 44ch; color: var(--slate); overflow-wrap: anywhere; }
 
 .exhibit details { border-top: 1px solid var(--rule); }
 .exhibit summary {
